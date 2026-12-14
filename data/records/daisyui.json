@@ -1,0 +1,35 @@
+{
+  "id": "daisyui",
+  "name": "daisyUI",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://daisyui.com/",
+  "links": [
+    "https://daisyui.com/docs/install/",
+    "https://daisyui.com/components/",
+    "https://github.com/saadeghi/daisyui",
+    "https://daisyui.com/docs/changelog/"
+  ],
+  "what": "Tailwind CSS plugin that adds pure-CSS component class names such as btn, card and toggle.",
+  "why": "The site says it replaces long lists of utility classes with semantic class names, has no JS dependency, and works on all frameworks. It offers themes and an official MCP server.",
+  "cost": "open-source",
+  "price": "Site states: Free and open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "web",
+    "mcp"
+  ],
+  "install": "npm i -D daisyui@latest",
+  "pin": "5.8.3",
+  "tags": [
+    "tailwind",
+    "css",
+    "components",
+    "themes"
+  ],
+  "source": "https://daisyui.com/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

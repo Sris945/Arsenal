@@ -1,0 +1,25 @@
+{
+  "id": "docling",
+  "name": "Docling",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "library",
+  "url": "https://github.com/docling-project/docling",
+  "what": "IBM library that converts PDF, DOCX and other documents into clean Markdown or JSON, keeping layout and tables.",
+  "why": "Use it as the parsing step before chunking documents for RAG.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "api"
+  ],
+  "tags": [
+    "parsing",
+    "pdf",
+    "rag"
+  ],
+  "source": "https://github.com/docling-project/docling",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

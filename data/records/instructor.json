@@ -1,0 +1,26 @@
+{
+  "id": "instructor",
+  "name": "Instructor",
+  "cat": "agents",
+  "group": "LLM programming",
+  "kind": "library",
+  "url": "https://python.useinstructor.com",
+  "links": [
+    "https://github.com/567-labs/instructor"
+  ],
+  "what": "Python library that extracts structured, validated data from LLMs using Pydantic models, with retries when validation fails.",
+  "why": "Use it when you want an LLM response returned as a typed Pydantic object. The docs say it validates the response and can send validation errors back to the LLM to retry.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "install": "pip install instructor",
+  "tags": [
+    "structured-output",
+    "pydantic",
+    "python",
+    "validation"
+  ],
+  "source": "https://python.useinstructor.com",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

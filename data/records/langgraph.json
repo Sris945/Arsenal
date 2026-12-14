@@ -1,0 +1,28 @@
+{
+  "id": "langgraph",
+  "name": "LangGraph",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+  "links": [
+    "https://github.com/langchain-ai/langgraph",
+    "https://github.com/langchain-ai/langgraphjs",
+    "https://reference.langchain.com/python/langgraph"
+  ],
+  "what": "Low-level orchestration framework for building stateful, long-running agents, from LangChain's team.",
+  "why": "Reach for it when agents need durable execution that resumes after failures, human-in-the-loop inspection and editing of state, and short- and long-term memory.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "install": "pip install -U langgraph",
+  "tags": [
+    "agents",
+    "orchestration",
+    "stateful",
+    "python"
+  ],
+  "source": "https://github.com/langchain-ai/langgraph",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

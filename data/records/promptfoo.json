@@ -1,0 +1,32 @@
+{
+  "id": "promptfoo",
+  "name": "Promptfoo",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "tool",
+  "url": "https://www.promptfoo.dev/",
+  "links": [
+    "https://github.com/promptfoo/promptfoo",
+    "https://www.promptfoo.dev/docs/getting-started/",
+    "https://www.promptfoo.dev/docs/red-team/"
+  ],
+  "what": "CLI and library for evaluating and red-teaming LLM-based apps and prompts.",
+  "why": "Reach for it to test prompts and models with automated evals, scan LLM apps for vulnerabilities via red teaming, and run checks in CI/CD.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web"
+  ],
+  "install": "npm install -g promptfoo",
+  "tags": [
+    "llm-evals",
+    "red-teaming",
+    "prompt-testing",
+    "ci-cd"
+  ],
+  "source": "https://github.com/promptfoo/promptfoo",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

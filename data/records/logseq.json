@@ -1,0 +1,25 @@
+{
+  "id": "logseq",
+  "name": "Logseq",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "tool",
+  "url": "https://logseq.com/",
+  "what": "Open-source outliner and knowledge base with bidirectional links and daily journals, stored as local files.",
+  "why": "Use it for daily notes and linked thinking when you want plain files you own.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "mobile"
+  ],
+  "tags": [
+    "notes",
+    "outliner",
+    "pkm"
+  ],
+  "source": "https://logseq.com/",
+  "license": "AGPL-3.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

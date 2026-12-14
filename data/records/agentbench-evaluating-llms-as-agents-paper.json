@@ -1,0 +1,39 @@
+{
+  "id": "agentbench-evaluating-llms-as-agents-paper",
+  "name": "AgentBench: Evaluating LLMs as Agents",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2308.03688",
+  "links": [
+    "https://arxiv.org/pdf/2308.03688"
+  ],
+  "what": "A benchmark of 8 interactive environments for evaluating LLMs as agents; the abstract names poor long-term reasoning, decision-making and instruction following as main obstacles.",
+  "why": "A reference point for comparing LLM agents across diverse interactive tasks, and for understanding where agents typically fail before building on them.",
+  "cost": "free",
+  "status": "active",
+  "venue": "ICLR 2024",
+  "authors": [
+    "Xiao Liu",
+    "Hao Yu",
+    "Hanchen Zhang",
+    "Yifan Xu",
+    "Xuanyu Lei",
+    "Hanyu Lai",
+    "Yu Gu",
+    "Hangliang Ding",
+    "Kaiwen Men",
+    "Kejuan Yang",
+    "Shudan Zhang",
+    "Xiang Deng"
+  ],
+  "year": 2023,
+  "tags": [
+    "agent-benchmark",
+    "llm-agents",
+    "evaluation"
+  ],
+  "source": "https://arxiv.org/abs/2308.03688",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

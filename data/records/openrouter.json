@@ -1,0 +1,30 @@
+{
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "cat": "ai",
+  "group": "Gateways & routing",
+  "kind": "service",
+  "url": "https://openrouter.ai",
+  "links": [
+    "https://openrouter.ai/docs",
+    "https://openrouter.ai/docs/quickstart",
+    "https://openrouter.ai/models"
+  ],
+  "what": "Single API endpoint giving access to hundreds of AI models, handling fallbacks automatically and picking cost-effective options.",
+  "why": "Reach for it to call many LLM providers through one API endpoint, with automatic fallbacks, instead of integrating each provider separately.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "api",
+    "mcp"
+  ],
+  "install": "npm install @openrouter/sdk",
+  "tags": [
+    "llm-gateway",
+    "unified-api",
+    "model-routing"
+  ],
+  "source": "https://openrouter.ai/docs/quickstart",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

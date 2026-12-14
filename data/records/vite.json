@@ -1,0 +1,24 @@
+{
+  "id": "vite",
+  "name": "Vite",
+  "cat": "ui",
+  "group": "Web stack & motion",
+  "kind": "tool",
+  "url": "https://vite.dev/",
+  "what": "Frontend build tool with an instant dev server and optimised production builds through Rolldown.",
+  "why": "Use it as the default way to start a React, Vue or Svelte app with fast hot reload.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "bundler",
+    "dev-server",
+    "frontend"
+  ],
+  "source": "https://vite.dev/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

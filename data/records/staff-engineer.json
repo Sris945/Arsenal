@@ -1,0 +1,26 @@
+{
+  "id": "staff-engineer",
+  "name": "Staff Engineer (StaffEng)",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://staffeng.com/",
+  "links": [
+    "https://staffeng.com/guides",
+    "https://staffeng.com/stories",
+    "https://staffeng.com/book/"
+  ],
+  "what": "Will Larson's site of stories and guides on technical career growth beyond senior engineer, to Staff and Principal roles.",
+  "why": "Suits senior engineers weighing the Staff Engineer path. It collects stories from Staff, Principal and Distinguished engineers plus guides such as promotion packets.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "career",
+    "staff-engineer",
+    "leadership",
+    "guides"
+  ],
+  "source": "https://staffeng.com/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

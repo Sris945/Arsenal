@@ -1,0 +1,33 @@
+{
+  "id": "chroma",
+  "name": "Chroma",
+  "cat": "ai",
+  "group": "Vector databases",
+  "kind": "tool",
+  "url": "https://www.trychroma.com",
+  "links": [
+    "https://github.com/chroma-core/chroma",
+    "https://docs.trychroma.com"
+  ],
+  "what": "Open-source data infrastructure for AI with a small Python and JavaScript API for storing documents and embeddings and querying by similarity.",
+  "why": "The README shows an in-memory client for prototyping and a client-server mode via 'chroma run'. It also offers a hosted Chroma Cloud service.",
+  "cost": "open-source",
+  "price": "Chroma Cloud: $5 of free credits to start",
+  "license": "Apache License Version 2.0",
+  "status": "unclear",
+  "platforms": [
+    "api",
+    "cli",
+    "self-host"
+  ],
+  "install": "pip install chromadb",
+  "tags": [
+    "vector-database",
+    "embeddings",
+    "search",
+    "python"
+  ],
+  "source": "https://raw.githubusercontent.com/chroma-core/chroma/main/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

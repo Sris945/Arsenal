@@ -1,0 +1,29 @@
+{
+  "id": "keybr",
+  "name": "keybr.com",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "tool",
+  "url": "https://github.com/aradzie/keybr.com",
+  "links": [
+    "https://www.keybr.com/"
+  ],
+  "what": "Touch typing practice site that tracks each keystroke and generates lessons focused on your weakest keys.",
+  "why": "Suits learners who want to improve touch typing against a self-set target speed, with per-key statistics and a progress profile, per its README.",
+  "cost": "open-source",
+  "license": "AGPL-3.0",
+  "status": "unclear",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "typing",
+    "touch-typing",
+    "typing-tutor",
+    "open-source"
+  ],
+  "source": "https://github.com/aradzie/keybr.com",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "what-weve-learned-from-a-year-of-building-with-llms",
+  "name": "What We’ve Learned From A Year of Building with LLMs",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://applied-llms.org/",
+  "what": "Tactical, operational and strategic lessons from a year of building LLM products. Authors: Eugene Yan and five co-authors; published June 8, 2024.",
+  "why": "Read for practical guidance on prompting, RAG, evals, and team strategy from engineers who shipped LLM products. The page is dated June 2024 and does not mark itself outdated.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "llm-products",
+    "prompting",
+    "evals",
+    "rag"
+  ],
+  "source": "https://applied-llms.org/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

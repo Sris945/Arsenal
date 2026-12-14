@@ -1,0 +1,26 @@
+{
+  "id": "prompt-engineering-guide",
+  "name": "Prompt Engineering Guide",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "guide",
+  "url": "https://www.promptingguide.ai/",
+  "links": [
+    "https://www.promptingguide.ai/techniques/cot",
+    "https://www.promptingguide.ai/agents/introduction",
+    "https://github.com/dair-ai/Prompt-Engineering-Guide"
+  ],
+  "what": "DAIR.AI guide to prompt engineering covering prompting techniques, AI agents, model-specific guides, and LLM research findings.",
+  "why": "Use it to learn prompting techniques such as few-shot and chain-of-thought, or to get an overview of LLM agents and context engineering.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "prompt-engineering",
+    "llm",
+    "prompting-techniques",
+    "dair-ai"
+  ],
+  "source": "https://www.promptingguide.ai/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

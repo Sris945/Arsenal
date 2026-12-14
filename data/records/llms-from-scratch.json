@@ -1,0 +1,25 @@
+{
+  "id": "llms-from-scratch",
+  "name": "Build a Large Language Model (From Scratch)",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "reference",
+  "url": "https://github.com/rasbt/LLMs-from-scratch",
+  "links": [
+    "https://www.manning.com/books/build-a-large-language-model-from-scratch"
+  ],
+  "what": "Sebastian Raschka's official code repository for his Manning book (2024): code for developing, pretraining and finetuning a GPT-like LLM in PyTorch.",
+  "why": "Suits Python developers who want to code an LLM step by step alongside the book. Chapter code mirrors the print book, and bonus folders cover newer architectures such as Qwen3 and Gemma.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "llm",
+    "pytorch",
+    "gpt",
+    "book-code",
+    "finetuning"
+  ],
+  "source": "https://github.com/rasbt/LLMs-from-scratch",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

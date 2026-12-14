@@ -1,0 +1,24 @@
+{
+  "id": "fsdl-llm-bootcamp",
+  "name": "LLM Bootcamp (Full Stack Deep Learning)",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://fullstackdeeplearning.com/llm-bootcamp",
+  "links": [
+    "https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/"
+  ],
+  "what": "Free recorded lectures and materials from the April 2023 LLM Bootcamp on building LLM-powered apps, prompt engineering and LLMOps.",
+  "why": "Suits Python programmers new to building LLM apps; the page notes tools and model capabilities have evolved since the 2023 lectures were recorded, so content is dated.",
+  "cost": "free",
+  "status": "stale",
+  "tags": [
+    "llm",
+    "bootcamp",
+    "llmops",
+    "prompt-engineering"
+  ],
+  "source": "https://fullstackdeeplearning.com/llm-bootcamp",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

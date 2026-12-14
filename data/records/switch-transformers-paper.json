@@ -1,0 +1,31 @@
+{
+  "id": "switch-transformers-paper",
+  "name": "Switch Transformers: Scaling to Trillion Parameter Models",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2101.03961",
+  "links": [
+    "https://arxiv.org/pdf/2101.03961"
+  ],
+  "what": "Simplifies mixture-of-experts routing so each input uses few experts, and pre-trains sparse models up to trillion-parameter scale.",
+  "why": "Shows how sparse MoE models can be made stable and cheaper to train, including lower-precision bfloat16 training, with pretraining speedups at equal compute.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "William Fedus",
+    "Barret Zoph",
+    "Noam Shazeer"
+  ],
+  "year": 2021,
+  "venue": "JMLR",
+  "tags": [
+    "mixture-of-experts",
+    "sparsity",
+    "scaling",
+    "pretraining"
+  ],
+  "source": "https://arxiv.org/abs/2101.03961",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

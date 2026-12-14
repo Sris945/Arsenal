@@ -1,0 +1,34 @@
+{
+  "id": "graphify",
+  "name": "Graphify",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "tool",
+  "url": "https://github.com/Graphify-Labs/graphify",
+  "links": [
+    "https://graphify.com",
+    "https://docs.graphify.com",
+    "https://pypi.org/project/graphifyy/"
+  ],
+  "what": "Turns folders of code, docs, PDFs, images and video into a queryable knowledge graph used by AI coding assistants via a CLI and skill.",
+  "why": "Reach for it to trace dependencies, paths between components or design notes in a codebase instead of grepping files; the README says code is parsed locally with tree-sitter.",
+  "cost": "open-source",
+  "license": "Apache-2.0 and MIT",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "vscode",
+    "mcp"
+  ],
+  "install": "uv tool install graphifyy && graphify install",
+  "pin": "0.9.126",
+  "tags": [
+    "knowledge-graph",
+    "code-search",
+    "claude-code",
+    "cli"
+  ],
+  "source": "https://github.com/Graphify-Labs/graphify",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "gpt-researcher",
+  "name": "GPT Researcher",
+  "cat": "agents",
+  "group": "Agents & orchestration",
+  "kind": "agent",
+  "url": "https://github.com/assafelovic/gpt-researcher",
+  "what": "Autonomous research agent that searches many sources and writes a cited report on a topic.",
+  "why": "Use it to get a first-pass, sourced research brief you can then verify and refine.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "self-host",
+    "api"
+  ],
+  "tags": [
+    "research",
+    "reports",
+    "web-search"
+  ],
+  "source": "https://github.com/assafelovic/gpt-researcher",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

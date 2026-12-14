@@ -1,0 +1,32 @@
+{
+  "id": "generative-agents-interactive-simulacra-paper",
+  "name": "Generative Agents: Interactive Simulacra of Human Behavior",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2304.03442",
+  "links": [
+    "https://arxiv.org/pdf/2304.03442"
+  ],
+  "what": "Introduces generative agents that extend an LLM with experience memory, reflection and retrieval-based planning, simulated in a sandbox of 25 agents.",
+  "why": "Gives an architecture pattern (observation, planning, reflection) for LLM agents with long-term memory; the paper ablations test whether each component matters for believable behavior.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Joon Sung Park",
+    "Joseph C. O'Brien",
+    "Carrie J. Cai",
+    "Meredith Ringel Morris",
+    "Percy Liang",
+    "Michael S. Bernstein"
+  ],
+  "year": 2023,
+  "tags": [
+    "llm-agents",
+    "agent-memory",
+    "simulation"
+  ],
+  "source": "https://arxiv.org/abs/2304.03442",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

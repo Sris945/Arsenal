@@ -1,0 +1,1031 @@
+{
+ "generated": "2026-12-14",
+ "items": [
+  {
+   "id": "react-js",
+   "name": "React JS",
+   "cat": "ui",
+   "url": "https://react.dev/",
+   "links": [
+    "https://react.dev/"
+   ],
+   "desc": "Component-based UI library by Meta. Core of most modern web stacks — used with Vite, Next.js, or standalone. Hook-based state, JSX, ecosystem of 50K+ packages.",
+   "tags": [
+    "javascript",
+    "components",
+    "hooks",
+    "jsx"
+   ],
+   "from": "snapshot",
+   "kind": "Web Development & UI",
+   "group": "Web stack & motion",
+   "what": "Component-based UI library by Meta.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "icon": "react",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "cat": "ui",
+   "url": "https://figma.com/",
+   "links": [
+    "https://figma.com/"
+   ],
+   "desc": "Industry-standard collaborative design tool. Components, auto-layout, prototyping, dev mode with CSS export. Free tier available. Now includes AI features (Make Designs, Rename Layers).",
+   "tags": [
+    "design",
+    "prototype",
+    "components",
+    "collab"
+   ],
+   "from": "snapshot",
+   "kind": "Web Development & UI",
+   "group": "Design tools",
+   "what": "A collaborative canvas for design, prototyping, whiteboarding and handing designs off to code.",
+   "why": "Reach for it when a design team needs shared design files, prototypes and developer handoff in one workspace.",
+   "cost": "unknown",
+   "license": null,
+   "status": "active",
+   "platforms": [],
+   "install": null,
+   "verified": "2026-12-01",
+   "icon": "figma",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "canva-google-stitch",
+   "name": "Canva + Google Stitch",
+   "cat": "ui",
+   "url": "https://canva.com/",
+   "links": [
+    "https://canva.com/",
+    "https://stitch.withgoogle.com/"
+   ],
+   "desc": "Canva: drag-drop design for social, presentations, docs. Huge template library. AI image + text generation built in. Google Stitch: Google's AI-powered UI design and prototyping tool (Workspace Labs).",
+   "tags": [
+    "templates",
+    "social-media",
+    "ai",
+    "design"
+   ],
+   "from": "snapshot",
+   "kind": "Web Development & UI",
+   "group": "Design tools",
+   "what": "Canva: drag-drop design for social, presentations, docs.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "replit",
+   "name": "Replit",
+   "cat": "build",
+   "url": "https://replit.com/",
+   "links": [
+    "https://replit.com/"
+   ],
+   "desc": "Browser-based IDE that runs any language. Replit Agent can build full apps from scratch. Instant deploy with replit.app domain. Good for quick prototypes and Python scripts without local setup.",
+   "tags": [
+    "cloud-ide",
+    "agent",
+    "deploy",
+    "python"
+   ],
+   "from": "snapshot",
+   "kind": "AI-Integrated Development (Vibe Coding)",
+   "group": "Vibe coding",
+   "what": "An AI platform for turning natural-language ideas into apps, sites, and tools with hosting and databases.",
+   "why": "Reach for it to build, host, and publish a project from a prompt, with built-in auth and databases.",
+   "cost": "freemium",
+   "price": "Core $20/mo ($18/mo billed annually); Pro $100/mo ($90/mo billed annually); Enterprise custom",
+   "status": "active",
+   "verified": "2026-12-01",
+   "icon": "replit-icon",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor",
+   "cat": "build",
+   "url": "https://cursor.com/",
+   "links": [
+    "https://cursor.com/"
+   ],
+   "desc": "VSCode fork with deep AI integration. Tab completion, multi-file edits (Composer), inline chat, codebase understanding. Supports Claude, GPT-4, Gemini as backends. Most popular AI IDE in the market right now.",
+   "tags": [
+    "ai",
+    "completion",
+    "composer",
+    "vscode-fork"
+   ],
+   "from": "snapshot",
+   "renamedTo": "Grok Build",
+   "kind": "IDEs & Coding Assistants",
+   "group": "Coding assistants",
+   "what": "AI coding agent for building software, with desktop, CLI, and cloud agents.",
+   "why": "Use it to hand coding tasks to agents that plan, build, and test changes in your codebase.",
+   "cost": "unknown",
+   "status": "renamed",
+   "platforms": [
+    "desktop",
+    "cli",
+    "mobile"
+   ],
+   "install": "curl https://cursor.com/install -fsS | bash",
+   "verified": "2026-12-01",
+   "icon": "cursor",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "cat": "build",
+   "url": "https://chatgpt.com/",
+   "links": [
+    "https://chatgpt.com/"
+   ],
+   "desc": "GPT-4o, o1, o3 models. Best for: structured reasoning, coding, long documents, custom GPTs, browsing, image gen (DALL-E). Still the most widely used AI assistant globally.",
+   "tags": [
+    "gpt-4o",
+    "o1",
+    "dall-e",
+    "gpts"
+   ],
+   "from": "snapshot",
+   "kind": "Chatbots & AI Assistants",
+   "group": "Chatbots",
+   "what": "AI chat assistant for answering questions, creating images, uploading files, web search, and deep research.",
+   "why": "Reach for it for general chat help, image creation, file-based questions, and deep research.",
+   "cost": "freemium",
+   "status": "unclear",
+   "platforms": [
+    "web"
+   ],
+   "verified": "2026-12-01",
+   "icon": "openai",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "cat": "build",
+   "url": "https://claude.ai/",
+   "links": [
+    "https://claude.ai/"
+   ],
+   "desc": "Claude Opus 4, Sonnet 4, Haiku 4.5. Best for: long documents, nuanced writing, coding, research, honest reasoning. The tool used to build this very page. Artifacts feature for rendering HTML/React inline.",
+   "tags": [
+    "opus-4",
+    "sonnet-4",
+    "artifacts",
+    "long-context"
+   ],
+   "from": "snapshot",
+   "kind": "Chatbots & AI Assistants",
+   "group": "Chatbots",
+   "what": "Claude Opus 4, Sonnet 4, Haiku 4.5.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "icon": "claude",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "cat": "build",
+   "url": "https://gemini.google.com/",
+   "links": [
+    "https://gemini.google.com/"
+   ],
+   "desc": "Gemini 2.5 Pro with 1M token context. Best for multimodal tasks (image+text), Google Workspace integration, long document analysis, code execution. Deep Search mode for research.",
+   "tags": [
+    "multimodal",
+    "1m-context",
+    "google",
+    "search"
+   ],
+   "from": "snapshot",
+   "kind": "Chatbots & AI Assistants",
+   "group": "Chatbots",
+   "what": "Gemini 2.5 Pro with 1M token context.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "icon": "gemini",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "cat": "build",
+   "url": "https://perplexity.ai/",
+   "links": [
+    "https://perplexity.ai/"
+   ],
+   "desc": "Real-time web search + citations in every answer. Best for current events, fact-checking, and academic research. Pro version adds GPT-4, Claude, Sonar models. Deep Research mode for multi-step investigation.",
+   "tags": [
+    "search",
+    "citations",
+    "real-time",
+    "research"
+   ],
+   "from": "snapshot",
+   "kind": "Chatbots & AI Assistants",
+   "group": "Chatbots",
+   "what": "Real-time web search + citations in every answer.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "icon": "perplexity",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "deepseek-grok-meta-ai",
+   "name": "DeepSeek + Grok + Meta AI",
+   "cat": "build",
+   "url": "https://deepseek.com/",
+   "links": [
+    "https://deepseek.com/",
+    "https://x.ai/grok",
+    "https://meta.ai/"
+   ],
+   "desc": "DeepSeek R1/V3: open-weights Chinese model matching GPT-4 at near-zero cost. Grok (X): real-time X/Twitter data access, image gen, less filtered. Meta AI: built into Instagram/WhatsApp, Llama models, good for casual queries.",
+   "tags": [
+    "deepseek",
+    "r1",
+    "grok",
+    "meta-ai",
+    "open-weights"
+   ],
+   "from": "snapshot",
+   "kind": "Chatbots & AI Assistants",
+   "group": "Chatbots",
+   "what": "DeepSeek offers a web chat app, a desktop Harness client, and an API open platform for its AI models.",
+   "why": "Reach for it to chat with DeepSeek models in a browser or desktop client, or to call the models through the API.",
+   "cost": "paid",
+   "price": "API per 1M tokens (CNY): deepseek-flash output 4元 off-peak, 8元 peak; input cache-miss 1元 off-peak, 2元 peak",
+   "status": "active",
+   "platforms": [
+    "web",
+    "desktop",
+    "api"
+   ],
+   "also": [
+    "Grok",
+    "Meta AI"
+   ],
+   "verified": "2026-12-01",
+   "icon": "deepseek",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "github-copilot-poe",
+   "name": "GitHub Copilot + Poe",
+   "cat": "build",
+   "url": "https://github.com/copilot",
+   "links": [
+    "https://github.com/copilot",
+    "https://poe.com/"
+   ],
+   "desc": "Copilot: inline code completion in VSCode + GitHub PRs. Copilot Workspace can turn issues into full PRs. Poe: model aggregator — access Claude, GPT, Gemini, custom bots, and community bots in one feed. Also: gpai for AI visualization.",
+   "tags": [
+    "copilot",
+    "poe",
+    "model-aggregator"
+   ],
+   "from": "snapshot",
+   "kind": "Chatbots & AI Assistants",
+   "group": "Chatbots",
+   "what": "Copilot: inline code completion in VSCode + GitHub PRs.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "icon": "github-copilot",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "gwen-bot-local",
+   "name": "Gwen Bot (Local)",
+   "cat": "build",
+   "url": null,
+   "links": [],
+   "desc": "Custom local debugging bot — likely built on Ollama/local LLM stack. Handles codebase-specific debugging queries without sending code to external APIs. Keeps sensitive project code private.",
+   "tags": [
+    "local",
+    "private",
+    "custom",
+    "ollama"
+   ],
+   "from": "snapshot",
+   "kind": "Debugging",
+   "group": "Debugging",
+   "what": "Custom local debugging bot — likely built on Ollama/local LLM stack.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: personal or off-topic, kept out of the public list."
+  },
+  {
+   "id": "make-integromat",
+   "name": "Make (Integromat)",
+   "cat": "build",
+   "url": "https://make.com/",
+   "links": [
+    "https://make.com/"
+   ],
+   "desc": "Visual drag-drop automation with 1,500+ app integrations. More powerful than Zapier for complex branching logic. Free tier: 1,000 ops/month. Handles webhooks, HTTP requests, data transformation natively.",
+   "tags": [
+    "1500+-apps",
+    "webhooks",
+    "no-code",
+    "branching"
+   ],
+   "from": "snapshot",
+   "kind": "AI Workflow Automation",
+   "group": "Automation",
+   "what": "Make is an AI workflow automation platform for building visual automations and AI agents across connected apps.",
+   "why": "Reach for it to build no-code automations between 3,500+ apps, or to run Make from Claude or ChatGPT via MCP.",
+   "cost": "freemium",
+   "price": "Free plan: 1000 credits per month; paid plan prices not shown in fetched text",
+   "status": "active",
+   "platforms": [
+    "api",
+    "mcp"
+   ],
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "zapier-uipath-power-automate",
+   "name": "Zapier + UiPath + Power Automate",
+   "cat": "build",
+   "url": "https://zapier.com/",
+   "links": [
+    "https://zapier.com/",
+    "https://uipath.com/"
+   ],
+   "desc": "Zapier: simple, reliable, 5,000+ integrations — best for non-technical clients. UiPath: enterprise RPA, records desktop actions, automates legacy desktop software. MS Power Automate: deep Office 365 + Azure integration. Google Opal: Google's experimental automation tool.",
+   "tags": [
+    "rpa",
+    "enterprise",
+    "zapier",
+    "power-automate"
+   ],
+   "from": "snapshot",
+   "kind": "AI Workflow Automation",
+   "group": "Automation",
+   "what": "Zapier is an automation platform for building AI workflows and agents across 10,000+ apps.",
+   "why": "Reach for it to connect AI tools to business apps without code, and to expose workflows through Zapier MCP.",
+   "cost": "freemium",
+   "status": "unclear",
+   "platforms": [
+    "mcp"
+   ],
+   "also": [
+    "UiPath",
+    "Power Automate"
+   ],
+   "verified": "2026-12-01",
+   "icon": "zapier",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "notion",
+   "name": "Notion",
+   "cat": "build",
+   "url": "https://www.notion.com/",
+   "links": [
+    "https://www.notion.com/"
+   ],
+   "desc": "Docs + databases + wikis in one tool. Notion AI for Q&A over your own notes. Relational databases, kanban boards, calendar views. Free for personal use. Best for team knowledge management and project tracking.",
+   "tags": [
+    "databases",
+    "wiki",
+    "ai-q&a",
+    "kanban"
+   ],
+   "from": "snapshot",
+   "kind": "Knowledge Base",
+   "group": "Workspace",
+   "what": "Notion is a workspace for docs, projects, and team knowledge, with AI agents that share context.",
+   "why": "Reach for it to keep team docs, projects, meetings, and connected-tool context in one place for people and agents.",
+   "cost": "freemium",
+   "price": "Plus $10/seat/month; Business $20/seat/month (Free $0 per seat/month)",
+   "status": "active",
+   "platforms": [
+    "web",
+    "desktop",
+    "mobile",
+    "mcp",
+    "api"
+   ],
+   "verified": "2026-12-01",
+   "icon": "notion",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "obsidian",
+   "name": "Obsidian",
+   "cat": "build",
+   "url": "https://obsidian.md/",
+   "links": [
+    "https://obsidian.md/"
+   ],
+   "desc": "Local Markdown notes with graph view showing connections between ideas. Files stored on your machine — no vendor lock-in. Plugin ecosystem (Dataview, Templater, Canvas). Ideal for building a personal PKM / second brain. Aligns with Sri's local-first philosophy.",
+   "tags": [
+    "local-first",
+    "markdown",
+    "graph-view",
+    "pkm"
+   ],
+   "from": "snapshot",
+   "kind": "Knowledge Base",
+   "group": "Workspace",
+   "what": "A free, local-first app for writing and linking plain-text Markdown notes, with optional sync and publishing.",
+   "why": "Reach for it to build a linked personal knowledge base of Markdown notes that stays on your device.",
+   "cost": "free",
+   "license": null,
+   "status": "active",
+   "platforms": [
+    "desktop",
+    "mobile",
+    "cli",
+    "api"
+   ],
+   "install": null,
+   "verified": "2026-12-01",
+   "icon": "obsidian",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "osiris-oss-palantir",
+   "name": "Osiris — OSS Palantir",
+   "cat": "security",
+   "url": null,
+   "links": [],
+   "desc": "Someone dropped open-source Palantir on Reddit, named Osiris. The reel shows a full network/graph visualization interface with green node clusters — a complete OSINT + data intelligence platform.",
+   "tags": [
+    "osint",
+    "graph-viz",
+    "intelligence",
+    "palantir-like"
+   ],
+   "from": "snapshot",
+   "kind": "OSINT + Data Intelligence",
+   "group": "Tools & OSINT",
+   "what": "Someone dropped open-source Palantir on Reddit, named Osiris.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "removedReason": "Approved 2026-12-07: several copies under different owners and dual-use reconnaissance features; no single trustworthy canonical link."
+  },
+  {
+   "id": "wpa3-deauth-attack-context",
+   "name": "WPA3 Deauth Attack Context",
+   "cat": "security",
+   "url": "https://en.wikipedia.org/wiki/IEEE_802.11w-2009",
+   "links": [
+    "https://en.wikipedia.org/wiki/IEEE_802.11w-2009"
+   ],
+   "desc": "Classic WPA2 deauth attacks are dead on modern networks. WPA3 uses 802.11w Management Frame Protection — deauth frames are now authenticated, making spoofing impossible. Also: use Archwiki for Hyprland/Arch, not ChatGPT.",
+   "tags": [
+    "wpa3",
+    "802.11w",
+    "deauth",
+    "networking"
+   ],
+   "from": "snapshot",
+   "kind": "Networking",
+   "group": "Networking & OS",
+   "what": "Classic WPA2 deauth attacks are dead on modern networks.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "removedReason": "Approved 2026-12-07: wireless attack topic, kept out of the public list."
+  },
+  {
+   "id": "wuzen-panel-android-apk-builder",
+   "name": "WUZEN Panel — Android APK Builder",
+   "cat": "security",
+   "url": "https://sidequesthk.com/",
+   "links": [
+    "https://sidequesthk.com/"
+   ],
+   "desc": "Browser-based no-code tool to generate custom branded Android APKs: configure, upload logo, hit Build, download APK. Source code available.",
+   "tags": [
+    "android",
+    "apk",
+    "no-code",
+    "browser"
+   ],
+   "note": "Source: @sidequesthk · 36.5K saves",
+   "from": "snapshot",
+   "kind": "Tool",
+   "group": "Tools & OSINT",
+   "what": "Browser-based no-code tool to generate custom branded Android APKs: configure, upload logo, hit Build, download APK.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "removedReason": "Approved 2026-12-01: sidequesthk.com does not resolve and the record has no canonical product URL."
+  },
+  {
+   "id": "us-patent-10-786-570-ferritin-nanoparticles",
+   "name": "US Patent 10,786,570 — Ferritin Nanoparticles",
+   "cat": "research",
+   "url": "https://patents.google.com/patent/US10786570B2/en",
+   "links": [
+    "https://patents.google.com/patent/US10786570B2/en"
+   ],
+   "desc": "Real patent: 'Ferritin Nanoparticle Compositions and Methods to Modulate Cell Activity.' Uses RF waves to excite nanoparticles → localized temperature increase → triggers cellular response via temperature-sensitive channels. The live card explicitly notes that its actual use is therapeutic research, not remote control.",
+   "tags": [
+    "nanoparticles",
+    "rockefeller",
+    "rf",
+    "therapeutic"
+   ],
+   "from": "snapshot",
+   "kind": "Patent",
+   "group": "Patents",
+   "what": "Real patent: 'Ferritin Nanoparticle Compositions and Methods to Modulate Cell Activity.' Uses RF waves to excite nanoparticles → localized temperature increase → triggers cellular response via tempera",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: personal or off-topic, kept out of the public list."
+  },
+  {
+   "id": "us-patent-2022-0002159-graphene-oxide-cloud-seeding",
+   "name": "US Patent 2022/0002159 — Graphene Oxide Cloud Seeding",
+   "cat": "research",
+   "url": "https://patents.google.com/patent/US20220002159A1/en",
+   "links": [
+    "https://patents.google.com/patent/US20220002159A1/en"
+   ],
+   "desc": "'3D Reduced Graphene Oxide Composite for Ice Nucleation.' Filed by Linda Zou, Xiao Dhaib. Lowers temperature threshold for ice crystal formation — used in cloud seeding operations.",
+   "tags": [
+    "cloud-seeding",
+    "graphene-oxide",
+    "ice-nucleation",
+    "geoengineering"
+   ],
+   "from": "snapshot",
+   "kind": "Patent",
+   "group": "Patents",
+   "what": "'3D Reduced Graphene Oxide Composite for Ice Nucleation.' Filed by Linda Zou, Xiao Dhaib.",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: personal or off-topic, kept out of the public list."
+  },
+  {
+   "id": "apple-airpods-biosignal-patent",
+   "name": "Apple AirPods Biosignal Patent",
+   "cat": "research",
+   "url": "https://patents.google.com/patent/US20230225659A1/en",
+   "links": [
+    "https://patents.google.com/patent/US20230225659A1/en"
+   ],
+   "desc": "'Biosignal Sensing Device Using Dynamic Selection of Electrodes.' Electrode array on a non-planar surface + switching circuit selects optimal electrodes for biosignal sensing.",
+   "tags": [
+    "airpods",
+    "biosignals",
+    "electrodes",
+    "wearable"
+   ],
+   "from": "snapshot",
+   "kind": "Patent",
+   "group": "Patents",
+   "what": "'Biosignal Sensing Device Using Dynamic Selection of Electrodes.' Electrode array on a non-planar surface + switching circuit selects optimal electrodes for biosignal sensing.",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: personal or off-topic, kept out of the public list."
+  },
+  {
+   "id": "blade-of-the-guardians-biao-ren",
+   "name": "Blade of the Guardians (Biao Ren)",
+   "cat": "saves",
+   "url": "https://myanimelist.net/",
+   "links": [
+    "https://myanimelist.net/"
+   ],
+   "desc": "2023 Chinese Donghua · Action/Historical/Martial Arts · 15 Episodes. Fluid fight choreography, ancient China bodyguard/assassin themes.",
+   "tags": [
+    "donghua",
+    "martial-arts",
+    "15-eps"
+   ],
+   "from": "snapshot",
+   "kind": "Anime",
+   "group": "Saves",
+   "what": "2023 Chinese Donghua · Action/Historical/Martial Arts · 15 Episodes.",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: personal or off-topic, kept out of the public list."
+  },
+  {
+   "id": "moewalls",
+   "name": "MoeWalls",
+   "cat": "saves",
+   "url": "https://moewalls.com/",
+   "links": [
+    "https://moewalls.com/"
+   ],
+   "desc": "Free animated/live anime desktop wallpapers. Includes wallpaper creator software. Library covers Gojo Satoru (JJK), Gojo Hollow Purple + thousands more.",
+   "tags": [
+    "wallpaper",
+    "anime",
+    "jjk",
+    "live-wallpaper"
+   ],
+   "note": "Source: @SiteSniper-w1b — 'Powerful Websites You Should Know Part 422.'",
+   "from": "snapshot",
+   "kind": "App",
+   "group": "Saves",
+   "what": "Free animated/live anime desktop wallpapers.",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: personal or off-topic, kept out of the public list."
+  },
+  {
+   "id": "mbti-result-intp-intj",
+   "name": "MBTI Result — INTP/INTJ",
+   "cat": "saves",
+   "url": "https://www.16personalities.com/",
+   "links": [
+    "https://www.16personalities.com/"
+   ],
+   "desc": "Assessment results shown in the original Arsenal page: Sensing 59% Intuition, Judging 53% Perceiving, Feeling 86% Thinking, Extrovert 73% Introvert. Strong T+I dominance → INTP or INTJ range.",
+   "tags": [
+    "intj",
+    "intp",
+    "mbti",
+    "assessment"
+   ],
+   "from": "snapshot",
+   "kind": "Personal",
+   "group": "Saves",
+   "what": "Assessment results shown in the original Arsenal page: Sensing 59% Intuition, Judging 53% Perceiving, Feeling 86% Thinking, Extrovert 73% Introvert.",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: personal or off-topic, kept out of the public list."
+  },
+  {
+   "id": "gaurav-s-viral-life-advice-thread",
+   "name": "@gaurav's Viral Life Advice Thread",
+   "cat": "saves",
+   "url": null,
+   "links": [],
+   "desc": "Dense life advice list saved as reel: quit brainrot, unfollow trolls, read essays, maintain todo list, read old books, turn on DND, train without music, plan 15 mins, organise desk, read ancient scripts, act fast, find bread, eat clean, journal, learn to code, read poetry, create art, 'iterate violently.'",
+   "tags": [
+    "life-advice",
+    "iterate-violently",
+    "habits"
+   ],
+   "note": "Via @meows.snow on Reels",
+   "from": "snapshot",
+   "kind": "Inspo",
+   "group": "Saves",
+   "what": "Dense life advice list saved as reel: quit brainrot, unfollow trolls, read essays, maintain todo list, read old books, turn on DND, train without music, plan 15 mins, organise desk, read ancient scrip",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: personal or off-topic, kept out of the public list."
+  },
+  {
+   "id": "zed",
+   "name": "Zed",
+   "cat": "build",
+   "url": "https://zed.dev/",
+   "links": [
+    "https://zed.dev/"
+   ],
+   "desc": "Fast, GPU-accelerated, Rust-based code editor with built-in agentic editing, parallel agent threads, external agents through Agent Client Protocol and MCP support. Can work with Claude Agent, Codex, OpenCode and multiple model providers.",
+   "tags": [
+    "zed",
+    "ide",
+    "rust",
+    "ai-coding",
+    "agents",
+    "acp",
+    "mcp",
+    "editor"
+   ],
+   "from": "added",
+   "kind": "IDE / AI Code Editor",
+   "group": "Coding assistants",
+   "what": "Zed is a fast, open-source code editor with multiplayer collaboration and optional AI features.",
+   "why": "Reach for it when you want a fast native editor with real-time collaboration, a CLI, and optional AI.",
+   "cost": "freemium",
+   "price": "Pro $10/month; Business $30/seat/month; Personal $0 forever",
+   "status": "active",
+   "platforms": [
+    "desktop",
+    "cli"
+   ],
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as too well known to add information beyond its homepage."
+  },
+  {
+   "id": "fancy-border-radius",
+   "name": "Fancy Border Radius",
+   "cat": "ui",
+   "url": "https://9elements.github.io/fancy-border-radius/",
+   "links": [
+    "https://9elements.github.io/fancy-border-radius/"
+   ],
+   "desc": "Visual eight-point border-radius generator that lets you manipulate shape geometry and copy the resulting CSS border-radius value.",
+   "tags": [
+    "css",
+    "border-radius",
+    "generator",
+    "shapes",
+    "frontend"
+   ],
+   "from": "added",
+   "kind": "CSS Generator",
+   "group": "CSS tools",
+   "what": "Interactive generator for organic border-radius blob shapes with custom width and height.",
+   "why": "Reach for it to craft irregular blob-like corner shapes and copy the border-radius value.",
+   "cost": "unknown",
+   "status": "unclear",
+   "platforms": [
+    "web"
+   ],
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "css-grid-generator",
+   "name": "CSS Grid Generator",
+   "cat": "ui",
+   "url": "https://cssgridgenerator.io/",
+   "links": [
+    "https://cssgridgenerator.io/"
+   ],
+   "desc": "Drag-and-drop CSS Grid generator for configuring columns, rows and gaps, positioning grid items and copying generated HTML and CSS.",
+   "tags": [
+    "css-grid",
+    "css",
+    "layout",
+    "generator",
+    "frontend",
+    "responsive"
+   ],
+   "from": "added",
+   "kind": "CSS Generator / Layout",
+   "group": "CSS tools",
+   "what": "Drag-and-drop tool that generates HTML and CSS for a CSS grid layout.",
+   "why": "Reach for it to lay out grid columns, rows and gaps visually, then copy the generated code.",
+   "cost": "unknown",
+   "status": "unclear",
+   "platforms": [
+    "web"
+   ],
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "glassmorphism-generator",
+   "name": "Glassmorphism Generator",
+   "cat": "ui",
+   "url": "https://hype4.academy/tools/glassmorphism-generator",
+   "links": [
+    "https://hype4.academy/tools/glassmorphism-generator"
+   ],
+   "desc": "Original Glassmorphism generator from Hype4.Academy for tuning blur, refraction and depth and copying the resulting CSS.",
+   "tags": [
+    "glassmorphism",
+    "css",
+    "blur",
+    "backdrop-filter",
+    "generator",
+    "ui"
+   ],
+   "from": "added",
+   "kind": "CSS Generator / Visual Effects",
+   "group": "CSS tools",
+   "what": "Web-based generator that outputs CSS for glassmorphism (frosted-glass) cards, with blur, refraction and depth settings.",
+   "why": "Reach for it to quickly get copy-paste CSS for a frosted-glass card with adjustable blur settings.",
+   "cost": "unknown",
+   "price": "Academy PRO membership $10/month per homepage; the generator's own pricing is not stated.",
+   "status": "unclear",
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "css-loaders",
+   "name": "CSS Loaders",
+   "cat": "ui",
+   "url": "https://css-loaders.com/dots-bars/",
+   "links": [
+    "https://css-loaders.com/dots-bars/"
+   ],
+   "desc": "Collection of 600+ single-element CSS loaders, including dots, bars and other loading patterns that can be copied into projects.",
+   "tags": [
+    "css",
+    "loaders",
+    "loading",
+    "animation",
+    "frontend",
+    "copy-paste"
+   ],
+   "from": "added",
+   "kind": "CSS Generator / Loaders",
+   "group": "CSS tools",
+   "what": "Collection of single-element CSS loaders in dots and bars styles, with click-to-copy CSS.",
+   "why": "Reach for it to copy a ready-made single-element CSS loader for a loading state.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "loadership",
+   "name": "Loadership",
+   "cat": "ui",
+   "url": "https://www.loadership.com/",
+   "links": [
+    "https://www.loadership.com/"
+   ],
+   "desc": "CSS-only loader configurator for customizing and copying HTML/CSS or SVG loading animations without dependencies or login.",
+   "tags": [
+    "css",
+    "loaders",
+    "generator",
+    "svg",
+    "animation",
+    "frontend"
+   ],
+   "from": "added",
+   "kind": "CSS Loader Generator",
+   "group": "CSS tools",
+   "what": "CSS-only loader configurator for customizing and copying HTML/CSS or SVG loading animations without dependencies or login.",
+   "cost": "unknown",
+   "status": "unclear",
+   "verified": null,
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "react-components",
+   "name": "React Components",
+   "cat": "ui",
+   "url": "https://reactcomponents.com/",
+   "links": [
+    "https://reactcomponents.com/"
+   ],
+   "desc": "Directory/resource for discovering reusable React components and frontend building blocks.",
+   "tags": [
+    "react",
+    "components",
+    "directory",
+    "frontend",
+    "ui"
+   ],
+   "from": "added",
+   "kind": "React Component Directory",
+   "group": "Component libraries",
+   "what": "Community site for sharing and browsing React UI components, operated by Tempo Labs.",
+   "why": "Reach for it to browse React component listings by category like Marketing, Application or E-commerce.",
+   "cost": "unknown",
+   "status": "active",
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "ui-colors",
+   "name": "UI Colors",
+   "cat": "ui",
+   "url": "https://uicolors.app/",
+   "links": [
+    "https://uicolors.app/"
+   ],
+   "desc": "Visual Tailwind CSS color and shade generator for building custom palettes and generating utility-ready color scales.",
+   "tags": [
+    "colors",
+    "tailwind",
+    "palette",
+    "generator",
+    "design-system",
+    "frontend"
+   ],
+   "from": "added",
+   "kind": "Color Palette / Tailwind Generator",
+   "group": "CSS tools",
+   "what": "Web app to generate and preview Tailwind CSS color palettes on sample components.",
+   "why": "Reach for it to pick Tailwind color scales and see them applied to cards, websites and dashboards before coding.",
+   "cost": "freemium",
+   "status": "unclear",
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "react-haiku",
+   "name": "React Haiku",
+   "cat": "ui",
+   "url": "https://www.reacthaiku.dev/",
+   "links": [
+    "https://www.reacthaiku.dev/"
+   ],
+   "desc": "Lightweight React hooks and utilities package with 46 hooks and 9 utilities in a bundle under 7 KB.",
+   "tags": [
+    "react",
+    "hooks",
+    "utilities",
+    "typescript",
+    "frontend",
+    "npm"
+   ],
+   "from": "added",
+   "kind": "React Hooks / Utilities",
+   "group": "Component libraries",
+   "what": "Lightweight React hooks and utility library with 46 hooks and 9 utilities.",
+   "why": "Reach for it to add ready-made React hooks like useDebounce, useClickOutside, or useHold to a project.",
+   "cost": "open-source",
+   "status": "unclear",
+   "install": "npm i react-haiku",
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "justd",
+   "name": "Justd",
+   "cat": "ui",
+   "url": "https://getjustd.com/",
+   "links": [
+    "https://getjustd.com/"
+   ],
+   "desc": "Accessible React component library built on React Aria Components with Tailwind CSS, designed for copy-paste customization and modern accessible interfaces.",
+   "tags": [
+    "react",
+    "react-aria",
+    "tailwind",
+    "accessibility",
+    "components",
+    "ui"
+   ],
+   "from": "added",
+   "kind": "React Component Library / Accessibility",
+   "group": "Component libraries",
+   "what": "Accessible React component library built on React Aria Components with Tailwind CSS, designed for copy-paste customization and modern accessible interfaces.",
+   "cost": "unknown",
+   "status": "shut-down",
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-01: getjustd.com now serves an unrelated film-streaming page; project not found elsewhere."
+  },
+  {
+   "id": "boxslider-phil-parsons-slider",
+   "name": "BoxSlider / Phil Parsons Slider",
+   "cat": "ui",
+   "url": "https://philparsons.co.uk/slider/",
+   "links": [
+    "https://philparsons.co.uk/slider/"
+   ],
+   "desc": "Lightweight JavaScript slider library with React and Web Components guides, multiple transition styles and a programmatic API.",
+   "tags": [
+    "slider",
+    "carousel",
+    "react",
+    "javascript",
+    "animation",
+    "frontend"
+   ],
+   "from": "added",
+   "kind": "Slider / Carousel",
+   "group": "Component libraries",
+   "what": "A super small carousel library with zero third-party dependencies and multiple slide effects.",
+   "why": "Reach for it when you need a tiny, accessible slider for React, Web Components or vanilla JavaScript.",
+   "cost": "unknown",
+   "status": "unclear",
+   "platforms": [
+    "web"
+   ],
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  },
+  {
+   "id": "splide",
+   "name": "Splide",
+   "cat": "ui",
+   "url": "https://splidejs.com/",
+   "links": [
+    "https://splidejs.com/"
+   ],
+   "desc": "Lightweight, flexible and accessible TypeScript slider/carousel library with multiple slides, thumbnails, vertical mode, breakpoints, drag/swipe, lazy loading and extensions.",
+   "tags": [
+    "splide",
+    "carousel",
+    "slider",
+    "typescript",
+    "accessibility",
+    "frontend"
+   ],
+   "from": "added",
+   "kind": "Slider / Carousel Library",
+   "group": "Component libraries",
+   "what": "A lightweight, flexible, accessible TypeScript slider and carousel with no dependencies.",
+   "why": "Reach for it when you need a dependency-free, accessible carousel with multiple slides, thumbnails or breakpoints.",
+   "cost": "open-source",
+   "license": "MIT",
+   "status": "unclear",
+   "platforms": [
+    "web"
+   ],
+   "verified": "2026-12-01",
+   "removedReason": "Approved 2026-12-04: pruned as a near-duplicate of a better entry."
+  }
+ ]
+}

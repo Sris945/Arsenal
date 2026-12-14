@@ -1,0 +1,26 @@
+{
+  "id": "observable-plot",
+  "name": "Observable Plot",
+  "cat": "ui",
+  "group": "Data visualization",
+  "kind": "library",
+  "url": "https://observablehq.github.io/plot/",
+  "links": [
+    "https://github.com/observablehq/plot",
+    "https://observablehq.com/@observablehq/plot-gallery"
+  ],
+  "what": "Free, open-source JavaScript library for visualizing tabular data, built around scales and layered marks in the grammar of graphics style.",
+  "why": "Use it for exploratory data analysis, where its README says it aims to be concise and expressive. A gallery of examples is linked from the README.",
+  "cost": "open-source",
+  "license": "ISC",
+  "status": "unclear",
+  "tags": [
+    "charts",
+    "javascript",
+    "data-visualization",
+    "grammar-of-graphics"
+  ],
+  "source": "https://github.com/observablehq/plot",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

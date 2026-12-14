@@ -1,0 +1,24 @@
+{
+  "id": "agent-os",
+  "name": "Agent OS",
+  "cat": "agents",
+  "group": "Skills & rules",
+  "kind": "framework",
+  "url": "https://github.com/buildermethods/agent-os",
+  "what": "System that captures your coding standards and product context so AI agents build to your conventions.",
+  "why": "Use it to stop re-explaining your stack and standards to every new agent session.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "standards",
+    "context",
+    "spec-driven"
+  ],
+  "source": "https://github.com/buildermethods/agent-os",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

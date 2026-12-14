@@ -1,0 +1,35 @@
+{
+  "id": "self-instruct-paper",
+  "name": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2212.10560",
+  "links": [
+    "https://arxiv.org/pdf/2212.10560"
+  ],
+  "what": "Framework that bootstraps a pretrained LM's own generated instructions, inputs and outputs, filtered, to finetune it for instruction following.",
+  "why": "Offers a nearly annotation-free way to build instruction-tuning data. On GPT3 it gave a 33% absolute gain on Super-NaturalInstructions, with a 5% gap to InstructGPT-001 in human evaluation.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Yizhong Wang",
+    "Yeganeh Kordi",
+    "Swaroop Mishra",
+    "Alisa Liu",
+    "Noah A. Smith",
+    "Daniel Khashabi",
+    "Hannaneh Hajishirzi"
+  ],
+  "year": 2022,
+  "venue": "ACL 2023",
+  "tags": [
+    "instruction-tuning",
+    "synthetic-data",
+    "alignment",
+    "self-generated"
+  ],
+  "source": "https://arxiv.org/abs/2212.10560",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

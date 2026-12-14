@@ -1,0 +1,30 @@
+{
+  "id": "continue",
+  "name": "Continue",
+  "cat": "build",
+  "group": "Coding assistants",
+  "kind": "agent",
+  "url": "https://continue.dev",
+  "links": [
+    "https://docs.continue.dev",
+    "https://github.com/continuedev/continue",
+    "https://www.npmjs.com/package/@continuedev/cli"
+  ],
+  "what": "Open-source coding agent available as a CLI, VS Code extension, and JetBrains plugin.",
+  "why": "Choose it for an open-source assistant in VS Code or the terminal. The README says the repo is no longer actively maintained and is read-only, so check that before adopting it.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "unclear",
+  "platforms": [
+    "cli",
+    "vscode"
+  ],
+  "tags": [
+    "ai-assistant",
+    "vscode",
+    "open-source"
+  ],
+  "source": "https://github.com/continuedev/continue",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

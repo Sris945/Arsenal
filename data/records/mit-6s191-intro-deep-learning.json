@@ -1,0 +1,25 @@
+{
+  "id": "mit-6s191-intro-deep-learning",
+  "name": "MIT 6.S191: Introduction to Deep Learning",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://introtodeeplearning.com",
+  "links": [
+    "https://github.com/MITDeepLearning/introtodeeplearning"
+  ],
+  "what": "MIT's introductory deep learning bootcamp led by Alexander Amini and Ava Amini; the 2027 edition runs Jan 4-8, 2027, with lectures and software labs.",
+  "why": "Suits beginners with basic calculus and linear algebra. The page calls it beginner friendly; 2027 videos are marked coming soon, and past editions are archived on the site.",
+  "cost": "free",
+  "license": "MIT license",
+  "status": "active",
+  "tags": [
+    "deep-learning",
+    "mit",
+    "bootcamp",
+    "labs"
+  ],
+  "source": "https://introtodeeplearning.com",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

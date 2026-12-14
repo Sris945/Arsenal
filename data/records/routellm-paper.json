@@ -1,0 +1,35 @@
+{
+  "id": "routellm-paper",
+  "name": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2406.18665",
+  "links": [
+    "https://arxiv.org/pdf/2406.18665"
+  ],
+  "what": "Proposes router models trained on human preference data that choose between a stronger and a weaker LLM at inference to balance cost and quality.",
+  "why": "Relevant for cost-aware serving. The abstract reports cost reductions of over 2 times in certain cases without hurting response quality, and routers that keep working when the model pair changes at test time.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Isaac Ong",
+    "Amjad Almahairi",
+    "Vincent Wu",
+    "Wei-Lin Chiang",
+    "Tianhao Wu",
+    "Joseph E. Gonzalez",
+    "M Waleed Kadous",
+    "Ion Stoica"
+  ],
+  "year": 2024,
+  "tags": [
+    "routing",
+    "cost",
+    "preference-data",
+    "inference"
+  ],
+  "source": "https://arxiv.org/abs/2406.18665",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

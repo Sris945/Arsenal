@@ -1,0 +1,28 @@
+{
+  "id": "probot",
+  "name": "Probot",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "framework",
+  "url": "https://probot.github.io/",
+  "links": [
+    "https://github.com/probot/probot",
+    "https://probot.github.io/apps/"
+  ],
+  "what": "Framework for building GitHub Apps that receive webhooks and use an authenticated GitHub API client.",
+  "why": "Reach for it to automate GitHub workflows by writing handlers for webhook events such as issues.opened in a GitHub App.",
+  "cost": "open-source",
+  "license": "ISC",
+  "status": "active",
+  "platforms": [
+    "api"
+  ],
+  "tags": [
+    "github-apps",
+    "webhooks",
+    "automation"
+  ],
+  "source": "https://probot.github.io/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

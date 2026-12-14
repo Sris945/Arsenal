@@ -1,0 +1,24 @@
+{
+  "id": "readwise",
+  "name": "Readwise",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "service",
+  "url": "https://readwise.io/",
+  "what": "Collects highlights from books, articles and Kindle and resurfaces them for spaced review.",
+  "why": "Use it so what you read does not disappear once you finish it.",
+  "cost": "paid",
+  "status": "active",
+  "platforms": [
+    "web",
+    "mobile"
+  ],
+  "tags": [
+    "highlights",
+    "reading",
+    "review"
+  ],
+  "source": "https://readwise.io/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

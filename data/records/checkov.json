@@ -1,0 +1,30 @@
+{
+  "id": "checkov",
+  "name": "Checkov",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://www.checkov.io/",
+  "links": [
+    "https://github.com/bridgecrewio/checkov"
+  ],
+  "what": "Static code analysis tool for infrastructure as code, plus software composition analysis for container images and open source packages.",
+  "why": "Use it to scan Terraform, CloudFormation, Kubernetes, Helm, Dockerfile and similar files for security and compliance misconfigurations before deploy. The README lists over 1000 built-in policies.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip3 install checkov",
+  "tags": [
+    "iac",
+    "terraform",
+    "kubernetes",
+    "static-analysis",
+    "compliance"
+  ],
+  "source": "https://github.com/bridgecrewio/checkov",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

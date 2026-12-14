@@ -1,0 +1,34 @@
+{
+  "id": "flowise",
+  "name": "Flowise",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "tool",
+  "url": "https://flowiseai.com",
+  "links": [
+    "https://flowiseai.com/sunset",
+    "https://docs.flowiseai.com",
+    "https://github.com/FlowiseAI/Flowise"
+  ],
+  "what": "Open source platform for building AI agents visually, with multi-agent Agentflow and single-agent Chatflow builders.",
+  "why": "Not a current choice: the Flowise repository is archived and read-only (2026-08-13), and its sunset page gave end of life as 2026-08-31 with npm packages and Docker images marked deprecated. The Apache 2.0 code stays readable.",
+  "cost": "open-source",
+  "price": "Cloud: Free $0/month, Starter $35/month, Pro $65/month",
+  "license": "Apache 2.0 (enterprise dir commercial)",
+  "status": "archived",
+  "platforms": [
+    "web",
+    "self-host",
+    "api"
+  ],
+    "tags": [
+    "visual-builder",
+    "agents",
+    "rag",
+    "low-code",
+    "chatbots"
+  ],
+  "source": "https://flowiseai.com/sunset",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

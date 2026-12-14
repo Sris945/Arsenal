@@ -1,0 +1,23 @@
+{
+  "id": "web-dev-learn",
+  "name": "web.dev Learn",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://web.dev/learn",
+  "what": "Free courses from the Chrome team on HTML, CSS, accessibility, performance, forms and more.",
+  "why": "Use it for authoritative, current lessons on modern web platform features.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "web",
+    "css",
+    "accessibility"
+  ],
+  "source": "https://web.dev/learn",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

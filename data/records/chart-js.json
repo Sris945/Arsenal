@@ -1,0 +1,24 @@
+{
+  "id": "chart-js",
+  "name": "Chart.js",
+  "cat": "ui",
+  "group": "Data visualization",
+  "kind": "library",
+  "url": "https://www.chartjs.org/",
+  "what": "Simple canvas-based charting library with eight chart types, responsive by default.",
+  "why": "Use it for quick, good-looking charts on any page without a framework.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "charts",
+    "canvas",
+    "javascript"
+  ],
+  "source": "https://www.chartjs.org/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

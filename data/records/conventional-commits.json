@@ -1,0 +1,26 @@
+{
+  "id": "conventional-commits",
+  "name": "Conventional Commits",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "spec",
+  "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+  "links": [
+    "https://github.com/conventional-commits/conventionalcommits.org",
+    "https://www.conventionalcommits.org/en/about"
+  ],
+  "what": "Conventional Commits 1.0.0, a specification for adding human and machine readable meaning to commit messages; it dovetails with SemVer.",
+  "why": "Suits teams that want structured commit history for generated changelogs and automatic version bumps. The page lists v1.0.0 as the latest version.",
+  "cost": "free",
+  "license": "CC BY 3.0",
+  "status": "unclear",
+  "tags": [
+    "git",
+    "commits",
+    "specification",
+    "semver"
+  ],
+  "source": "https://www.conventionalcommits.org/en/v1.0.0/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

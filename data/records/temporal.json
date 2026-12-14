@@ -1,0 +1,33 @@
+{
+  "id": "temporal",
+  "name": "Temporal",
+  "cat": "agents",
+  "group": "Workflow engines",
+  "kind": "tool",
+  "url": "https://temporal.io",
+  "links": [
+    "https://github.com/temporalio/temporal",
+    "https://docs.temporal.io",
+    "https://learn.temporal.io/courses/temporal_101/"
+  ],
+  "what": "Durable execution platform whose server runs application logic called Workflows and handles intermittent failures and retries.",
+  "why": "The README says it lets developers build scalable applications without sacrificing productivity or reliability. A local dev server starts with 'temporal server start-dev'.",
+  "cost": "open-source",
+  "license": "The MIT License",
+  "status": "unclear",
+  "platforms": [
+    "cli",
+    "web",
+    "self-host"
+  ],
+  "install": "brew install temporal",
+  "tags": [
+    "workflows",
+    "durable-execution",
+    "orchestration",
+    "go"
+  ],
+  "source": "https://github.com/temporalio/temporal",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

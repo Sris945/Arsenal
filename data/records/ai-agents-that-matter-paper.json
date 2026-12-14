@@ -1,0 +1,32 @@
+{
+  "id": "ai-agents-that-matter-paper",
+  "name": "AI Agents That Matter",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2407.01502",
+  "links": [
+    "https://arxiv.org/pdf/2407.01502"
+  ],
+  "what": "Analyzes shortcomings in current agent benchmarks and evaluation practices, including cost blindness, weak holdout sets and poor reproducibility.",
+  "why": "Useful for anyone evaluating agents: argues for jointly optimizing cost and accuracy, and for avoiding benchmark overfitting. It proposes steps to address these issues rather than a new agent.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Sayash Kapoor",
+    "Benedikt Stroebl",
+    "Zachary S. Siegel",
+    "Nitya Nadgir",
+    "Arvind Narayanan"
+  ],
+  "year": 2024,
+  "tags": [
+    "agents",
+    "benchmarks",
+    "evaluation",
+    "cost"
+  ],
+  "source": "https://arxiv.org/abs/2407.01502",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

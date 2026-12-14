@@ -1,0 +1,23 @@
+{
+  "id": "every-layout",
+  "name": "Every Layout",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "guide",
+  "url": "https://every-layout.dev/",
+  "what": "Paid CSS layout course and reference on robust layouts built from primitives such as the Stack and Sidebar; some chapters free.",
+  "why": "Use it to learn layouts that adapt without a pile of media queries.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "css",
+    "layout",
+    "responsive"
+  ],
+  "source": "https://every-layout.dev/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

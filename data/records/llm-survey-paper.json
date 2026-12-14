@@ -1,0 +1,40 @@
+{
+  "id": "llm-survey-paper",
+  "name": "A Survey of Large Language Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2303.18223",
+  "links": [
+    "https://arxiv.org/pdf/2303.18223"
+  ],
+  "what": "Survey of LLM advances covering pre-training, adaptation tuning, utilization and capacity evaluation, plus resources and open issues.",
+  "why": "Gives a broad map of LLM background, key findings and mainstream techniques, useful as an orientation. The abstract calls it ongoing work, so coverage may lag the newest models.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Wayne Xin Zhao",
+    "Kun Zhou",
+    "Junyi Li",
+    "Tianyi Tang",
+    "Xiaolei Wang",
+    "Yupeng Hou",
+    "Yingqian Min",
+    "Beichen Zhang",
+    "Junjie Zhang",
+    "Zican Dong",
+    "Yifan Du",
+    "Chen Yang"
+  ],
+  "year": 2023,
+  "venue": "Frontiers of Computer Science, 2026",
+  "tags": [
+    "survey",
+    "llm",
+    "pretraining",
+    "evaluation"
+  ],
+  "source": "https://arxiv.org/abs/2303.18223",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

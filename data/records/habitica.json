@@ -1,0 +1,24 @@
+{
+  "id": "habitica",
+  "name": "Habitica",
+  "cat": "life",
+  "group": "Systems",
+  "kind": "tool",
+  "url": "https://habitica.com/",
+  "what": "Habit and task tracker that turns your to-dos into a role-playing game with rewards.",
+  "why": "Use it if gamification helps you stick to habits and daily tasks.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web",
+    "mobile"
+  ],
+  "tags": [
+    "habits",
+    "gamification",
+    "tasks"
+  ],
+  "source": "https://habitica.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

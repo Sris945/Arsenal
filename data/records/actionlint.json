@@ -1,0 +1,32 @@
+{
+  "id": "actionlint",
+  "name": "actionlint",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://rhysd.github.io/actionlint/",
+  "links": [
+    "https://github.com/rhysd/actionlint"
+  ],
+  "what": "Static checker for GitHub Actions workflow files.",
+  "why": "Use it to check workflow syntax, expressions in ${{ }}, action inputs and outputs, and script injection risks. It can run locally, in CI, or in an online playground.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web",
+    "api"
+  ],
+  "install": "go install github.com/rhysd/actionlint/cmd/actionlint@latest",
+  "pin": "1.7.12",
+  "tags": [
+    "github-actions",
+    "linter",
+    "ci",
+    "workflow"
+  ],
+  "source": "https://github.com/rhysd/actionlint",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

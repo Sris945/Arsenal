@@ -1,0 +1,31 @@
+{
+  "id": "shellcheck",
+  "name": "ShellCheck",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://www.shellcheck.net",
+  "links": [
+    "https://github.com/koalaman/shellcheck",
+    "https://github.com/koalaman/shellcheck/wiki/Checks"
+  ],
+  "what": "Static analysis tool that gives warnings and suggestions for bash/sh shell scripts.",
+  "why": "Use it to catch typical shell syntax and semantic mistakes. You can paste a script on shellcheck.net, run shellcheck in a terminal, or add it to build or test suites.",
+  "cost": "open-source",
+  "license": "GNU General Public License, Version 3",
+  "status": "unclear",
+  "platforms": [
+    "web",
+    "cli"
+  ],
+  "install": "brew install shellcheck",
+  "tags": [
+    "shell",
+    "linter",
+    "static-analysis",
+    "bash"
+  ],
+  "source": "https://github.com/koalaman/shellcheck",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

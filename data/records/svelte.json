@@ -1,0 +1,24 @@
+{
+  "id": "svelte",
+  "name": "Svelte",
+  "cat": "ui",
+  "group": "Web stack & motion",
+  "kind": "framework",
+  "url": "https://svelte.dev/",
+  "what": "Compiler-based UI framework that turns components into small, fast vanilla JavaScript.",
+  "why": "Use it for apps where bundle size and simple reactive code matter more than ecosystem size.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "framework",
+    "compiler",
+    "reactive"
+  ],
+  "source": "https://svelte.dev/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

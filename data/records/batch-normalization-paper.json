@@ -1,0 +1,26 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/1502.03167",
+  "id": "batch-normalization-paper",
+  "name": "Batch Normalization: Accelerating Deep Network Training",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1502.03167",
+  "what": "Shows that normalising layer inputs over each mini-batch lets networks train faster with higher learning rates.",
+  "why": "Read it to understand why normalisation layers exist and how they stabilise training.",
+  "cost": "free",
+  "year": 2015,
+  "authors": [
+    "Sergey Ioffe",
+    "Christian Szegedy"
+  ],
+  "tags": [
+    "normalization",
+    "training",
+    "deep-learning"
+  ],
+  "venue": "ICML 2015",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "paul-graham-essays",
+  "name": "Paul Graham Essays",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "reference",
+  "url": "https://paulgraham.com/articles.html",
+  "what": "Essays on startups, programming, writing and how to do work that matters.",
+  "why": "Use it for short, opinionated reading on building things and making decisions.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "essays",
+    "startups",
+    "thinking"
+  ],
+  "source": "https://paulgraham.com/articles.html",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

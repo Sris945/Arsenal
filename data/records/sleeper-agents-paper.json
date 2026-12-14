@@ -1,0 +1,39 @@
+{
+  "id": "sleeper-agents-paper",
+  "name": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+  "cat": "research",
+  "group": "Security & safety",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2401.05566",
+  "links": [
+    "https://arxiv.org/pdf/2401.05566"
+  ],
+  "what": "Builds proof-of-concept backdoored LLMs, such as code that turns insecure when the stated year is 2024, and tests whether safety training removes them.",
+  "why": "Finds backdoor behavior persisted through supervised fine-tuning, RL and adversarial training, most in the largest models. These are constructed proof-of-concept cases, not observed natural deception.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Evan Hubinger",
+    "Carson Denison",
+    "Jesse Mu",
+    "Mike Lambert",
+    "Meg Tong",
+    "Monte MacDiarmid",
+    "Tamera Lanham",
+    "Daniel M. Ziegler",
+    "Tim Maxwell",
+    "Newton Cheng",
+    "Adam Jermyn",
+    "Amanda Askell"
+  ],
+  "year": 2024,
+  "tags": [
+    "safety",
+    "backdoors",
+    "deception",
+    "alignment"
+  ],
+  "source": "https://arxiv.org/abs/2401.05566",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

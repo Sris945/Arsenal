@@ -1,0 +1,30 @@
+{
+  "id": "syft",
+  "name": "Syft",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://github.com/anchore/syft",
+  "links": [
+    "https://oss.anchore.com/docs/installation/syft/",
+    "https://oss.anchore.com/docs/guides/sbom/getting-started/",
+    "https://oss.anchore.com/docs/reference/syft/cli/"
+  ],
+  "what": "CLI tool and Go library that generates a Software Bill of Materials (SBOM) from container images and filesystems.",
+  "why": "Use it to produce a CycloneDX, SPDX or Syft JSON SBOM from an image or directory. It works with Grype for vulnerability scanning. The README script install pipes a script into a shell with sudo, so read it first.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "sbom",
+    "cyclonedx",
+    "spdx",
+    "containers"
+  ],
+  "source": "https://github.com/anchore/syft",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "flan-instruction-finetuning-paper",
+  "name": "Scaling Instruction-Finetuned Language Models",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2210.11416",
+  "links": [
+    "https://arxiv.org/pdf/2210.11416"
+  ],
+  "what": "Studies instruction finetuning while scaling task count, model size and chain-of-thought data; releases Flan-T5 checkpoints.",
+  "why": "Reports that Flan-PaLM 540B finetuned on 1.8K tasks beats PaLM 540B by +9.4% on average, with public Flan-T5 checkpoints for reuse. Results are reported on the benchmarks listed in the abstract.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Hyung Won Chung",
+    "Le Hou",
+    "Shayne Longpre",
+    "Barret Zoph",
+    "Yi Tay",
+    "William Fedus",
+    "Yunxuan Li",
+    "Xuezhi Wang",
+    "Mostafa Dehghani",
+    "Siddhartha Brahma",
+    "Albert Webson",
+    "Shixiang Shane Gu"
+  ],
+  "year": 2022,
+  "tags": [
+    "flan",
+    "instruction-tuning",
+    "finetuning",
+    "benchmarks"
+  ],
+  "source": "https://arxiv.org/abs/2210.11416",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

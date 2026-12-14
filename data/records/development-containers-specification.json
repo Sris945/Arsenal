@@ -1,0 +1,28 @@
+{
+  "id": "development-containers-specification",
+  "name": "Development Containers specification",
+  "cat": "build",
+  "group": "Specs & standards",
+  "kind": "spec",
+  "url": "https://containers.dev/",
+  "links": [
+    "https://containers.dev/implementors/spec/",
+    "https://containers.dev/supporting",
+    "https://github.com/devcontainers/spec",
+    "https://github.com/devcontainers/cli"
+  ],
+  "what": "An open specification for enriching containers with development-specific content and settings, so a container can serve as a full-featured development environment.",
+  "why": "Use it when you want a container to act as the coding environment, or to reuse the same setup for CI and testing. The site says dev containers can run locally or remotely, with a range of supporting tools and editors.",
+  "cost": "free",
+  "license": "CC-BY-4.0",
+  "status": "unclear",
+  "tags": [
+    "devcontainer",
+    "containers",
+    "spec",
+    "environments"
+  ],
+  "source": "https://containers.dev/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

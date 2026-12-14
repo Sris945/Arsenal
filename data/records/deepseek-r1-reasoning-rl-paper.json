@@ -1,0 +1,39 @@
+{
+  "id": "deepseek-r1-reasoning-rl-paper",
+  "name": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via RL",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2501.12948",
+  "links": [
+    "https://arxiv.org/pdf/2501.12948"
+  ],
+  "what": "Shows LLM reasoning can be incentivized through pure reinforcement learning without human-labeled reasoning trajectories, with self-reflection and verification patterns emerging.",
+  "why": "Relevant if you train reasoning models with RL: it describes emergent reasoning from RL alone and says the patterns can be used to improve smaller models.",
+  "cost": "free",
+  "status": "active",
+  "venue": "Nature volume 645, pages 633-638 (2025)",
+  "authors": [
+    "DeepSeek-AI",
+    "Daya Guo",
+    "Dejian Yang",
+    "Haowei Zhang",
+    "Junxiao Song",
+    "Peiyi Wang",
+    "Qihao Zhu",
+    "Runxin Xu",
+    "Ruoyu Zhang",
+    "Shirong Ma",
+    "Xiao Bi",
+    "Xiaokang Zhang"
+  ],
+  "year": 2025,
+  "tags": [
+    "reasoning",
+    "reinforcement-learning",
+    "llm"
+  ],
+  "source": "https://arxiv.org/abs/2501.12948",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

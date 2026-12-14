@@ -1,0 +1,23 @@
+{
+  "id": "refactoring-guru",
+  "name": "Refactoring.Guru",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://refactoring.guru/",
+  "what": "Illustrated guide to code smells, refactoring techniques and design patterns with examples in many languages.",
+  "why": "Use it when you sense a design problem and want the name of the pattern and a clean fix.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "design-patterns",
+    "refactoring",
+    "clean-code"
+  ],
+  "source": "https://refactoring.guru/",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

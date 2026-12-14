@@ -1,0 +1,26 @@
+{
+  "id": "joplin",
+  "name": "Joplin",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "tool",
+  "url": "https://joplinapp.org/",
+  "what": "Open-source note app using Markdown with end-to-end encrypted sync to the storage you choose.",
+  "why": "Use it for plain Markdown notes synced across devices without a vendor lock-in.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "mobile",
+    "cli"
+  ],
+  "tags": [
+    "notes",
+    "markdown",
+    "sync"
+  ],
+  "source": "https://joplinapp.org/",
+  "license": "AGPL-3.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

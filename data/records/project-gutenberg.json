@@ -1,0 +1,28 @@
+{
+  "id": "project-gutenberg",
+  "name": "Project Gutenberg",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "service",
+  "url": "https://www.gutenberg.org/",
+  "links": [
+    "https://www.gutenberg.org/help/reading_options.html",
+    "https://www.gutenberg.org/ebooks/feeds.html"
+  ],
+  "what": "Library of 79,824 free eBooks, run by volunteers, that can be read with a regular web browser or eBook reader.",
+  "why": "Suits readers who want free books with no fees or registration. The site also offers audiobook links and feeds of new eBooks.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "ebooks",
+    "books",
+    "reading",
+    "free"
+  ],
+  "source": "https://www.gutenberg.org/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "transformers",
+  "name": "Transformers",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "library",
+  "url": "https://github.com/huggingface/transformers",
+  "links": [
+    "https://huggingface.co/docs/transformers/index",
+    "https://huggingface.co/docs/transformers/installation",
+    "https://huggingface.co/docs/transformers/quicktour"
+  ],
+  "what": "Model-definition framework for machine learning models in text, vision, audio, video and multimodal tasks, for inference and training.",
+  "why": "The README says each model is defined once in PyTorch and used for both inference and training. It also lists a pipeline API, a chat CLI, and an OpenAI-compatible serve command.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "api"
+  ],
+  "install": "uv pip install \"transformers[torch]\"",
+  "tags": [
+    "transformers",
+    "pytorch",
+    "llm",
+    "inference",
+    "training"
+  ],
+  "source": "https://github.com/huggingface/transformers",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

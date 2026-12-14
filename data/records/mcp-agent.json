@@ -1,0 +1,34 @@
+{
+  "id": "mcp-agent",
+  "name": "mcp-agent",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://docs.mcp-agent.com",
+  "links": [
+    "https://github.com/lastmile-ai/mcp-agent",
+    "https://github.com/lastmile-ai/mcp-agent/tree/main/examples",
+    "https://pypi.org/project/mcp-agent/"
+  ],
+  "what": "Python framework for building agents with Model Context Protocol servers, using composable patterns and optional Temporal-backed durable execution.",
+  "why": "Use it to connect LLMs to MCP servers and to implement the patterns from Anthropic's Building Effective Agents. Its README says apps can also be exposed as MCP servers.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "unclear",
+  "platforms": [
+    "cli",
+    "mcp",
+    "api"
+  ],
+  "install": "pip install mcp-agent",
+  "tags": [
+    "mcp",
+    "agents",
+    "python",
+    "workflows",
+    "temporal"
+  ],
+  "source": "https://raw.githubusercontent.com/lastmile-ai/mcp-agent/main/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

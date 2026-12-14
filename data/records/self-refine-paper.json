@@ -1,0 +1,39 @@
+{
+  "id": "self-refine-paper",
+  "name": "Self-Refine: Iterative Refinement with Self-Feedback",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2303.17651",
+  "links": [
+    "https://arxiv.org/pdf/2303.17651"
+  ],
+  "what": "Self-Refine has one LLM generate an output, give feedback on it, and refine it iteratively, with no extra training data or RL.",
+  "why": "A simple test-time method to try on your own pipelines. Across 7 tasks with GPT-3.5, ChatGPT and GPT-4, it improved task performance by about 20% absolute on average over one-step generation.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Aman Madaan",
+    "Niket Tandon",
+    "Prakhar Gupta",
+    "Skyler Hallinan",
+    "Luyu Gao",
+    "Sarah Wiegreffe",
+    "Uri Alon",
+    "Nouha Dziri",
+    "Shrimai Prabhumoye",
+    "Yiming Yang",
+    "Shashank Gupta",
+    "Bodhisattwa Prasad Majumder"
+  ],
+  "year": 2023,
+  "tags": [
+    "self-refine",
+    "feedback",
+    "prompting",
+    "reasoning"
+  ],
+  "source": "https://arxiv.org/abs/2303.17651",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

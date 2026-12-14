@@ -1,0 +1,24 @@
+{
+  "id": "gsap",
+  "name": "GSAP",
+  "cat": "ui",
+  "group": "Animation",
+  "kind": "library",
+  "url": "https://gsap.com/",
+  "what": "Professional JavaScript animation library for timelines, scroll-triggered effects and SVG, framework-agnostic.",
+  "why": "Use it when CSS transitions run out: sequenced timelines, scroll scrubbing and complex choreography.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "animation",
+    "scroll",
+    "timeline"
+  ],
+  "source": "https://gsap.com/",
+  "license": "Standard no-charge licence",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

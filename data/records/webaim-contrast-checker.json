@@ -1,0 +1,23 @@
+{
+  "id": "webaim-contrast-checker",
+  "name": "WebAIM Contrast Checker",
+  "cat": "ui",
+  "group": "CSS tools",
+  "kind": "tool",
+  "url": "https://webaim.org/resources/contrastchecker/",
+  "what": "Checks the contrast ratio between two colours against WCAG AA and AAA requirements.",
+  "why": "Use it to confirm text and button colours are readable before you ship.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "accessibility",
+    "contrast",
+    "wcag"
+  ],
+  "source": "https://webaim.org/resources/contrastchecker/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

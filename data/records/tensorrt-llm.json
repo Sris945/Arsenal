@@ -1,0 +1,25 @@
+{
+  "status": "active",
+  "source": "https://github.com/NVIDIA/TensorRT-LLM",
+  "id": "tensorrt-llm",
+  "name": "TensorRT-LLM",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "library",
+  "url": "https://github.com/NVIDIA/TensorRT-LLM",
+  "what": "NVIDIA library that optimises LLM inference on NVIDIA GPUs with quantisation, batching and fused kernels.",
+  "why": "Use it when you need the lowest latency or highest throughput on NVIDIA hardware.",
+  "cost": "open-source",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "tags": [
+    "nvidia",
+    "inference",
+    "gpu"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

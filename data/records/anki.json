@@ -1,0 +1,30 @@
+{
+  "id": "anki",
+  "name": "Anki",
+  "cat": "life",
+  "group": "Learning how to learn",
+  "kind": "tool",
+  "url": "https://apps.ankiweb.net/",
+  "links": [
+    "https://docs.ankiweb.net/",
+    "https://github.com/ankitects/anki",
+    "https://ankiweb.net/"
+  ],
+  "what": "Flashcard program that schedules reviews based on your recall ratings, with decks, media support, add-ons and AnkiWeb sync.",
+  "why": "Suits people who want to memorize material with spaced reviews. Offers customizable card layouts and handles very large decks.",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "mobile"
+  ],
+  "tags": [
+    "flashcards",
+    "spaced-repetition",
+    "memory",
+    "study"
+  ],
+  "source": "https://apps.ankiweb.net/",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

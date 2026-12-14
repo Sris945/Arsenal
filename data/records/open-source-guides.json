@@ -1,0 +1,26 @@
+{
+  "id": "open-source-guides",
+  "name": "Open Source Guides",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://opensource.guide/",
+  "links": [
+    "https://github.com/github/opensource.guide",
+    "https://opensource.guide/how-to-contribute/",
+    "https://opensource.guide/starting-a-project/"
+  ],
+  "what": "Guides on launching and growing open source projects, covering contributing, community, maintainer practices, security, legal and funding.",
+  "why": "Suits people who want to contribute to open source or start and maintain a project. Its guides cover starting a project and building communities.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "open-source",
+    "maintainers",
+    "community",
+    "contributing"
+  ],
+  "source": "https://opensource.guide/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "squoosh",
+  "name": "Squoosh",
+  "cat": "ui",
+  "group": "Tooling",
+  "kind": "tool",
+  "url": "https://squoosh.app/",
+  "what": "Browser-based image compressor from Google Chrome Labs, with side-by-side previews of formats like AVIF and WebP.",
+  "why": "Use it to pick the smallest image format that still looks right, with no upload to a server.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "images",
+    "compression",
+    "avif"
+  ],
+  "source": "https://squoosh.app/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

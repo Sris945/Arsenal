@@ -1,0 +1,21 @@
+{
+  "id": "anthropic-prompt-eng-interactive-tutorial",
+  "name": "Anthropic's Prompt Engineering Interactive Tutorial",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+  "what": "Anthropic's GitHub course of 9 chapters with exercises plus an appendix on prompt chaining, tool use and search and retrieval.",
+  "why": "Suits beginners to advanced users writing prompts for Claude, with exercises and answer key. Dated: the README says it uses Claude 3 Haiku, and no update date is shown.",
+  "cost": "free",
+  "status": "stale",
+  "tags": [
+    "prompt-engineering",
+    "claude",
+    "tutorial",
+    "exercises"
+  ],
+  "source": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

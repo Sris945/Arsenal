@@ -1,0 +1,25 @@
+{
+  "id": "text-generation-webui",
+  "name": "textgen (formerly Text Generation WebUI)",
+  "cat": "ai",
+  "group": "Chat interfaces",
+  "kind": "tool",
+  "url": "https://github.com/oobabooga/textgen",
+  "what": "Open-source desktop app for running LLMs locally, with text, vision and tool-calling and an OpenAI/Anthropic-compatible API.",
+  "why": "Use it to try many local models from one private interface; the project was renamed from Text Generation WebUI.",
+  "cost": "open-source",
+  "status": "renamed",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "local-llm",
+    "desktop",
+    "api"
+  ],
+  "source": "https://github.com/oobabooga/textgen",
+  "license": "AGPL-3.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

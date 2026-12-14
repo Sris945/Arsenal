@@ -1,0 +1,39 @@
+{
+  "id": "deepseek-v3-paper",
+  "name": "DeepSeek-V3 Technical Report",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2412.19437",
+  "links": [
+    "https://arxiv.org/pdf/2412.19437"
+  ],
+  "what": "Presents DeepSeek-V3, a Mixture-of-Experts LLM with 671B total and 37B activated parameters, pre-trained on 14.8T tokens.",
+  "why": "Describes MLA, DeepSeekMoE, auxiliary-loss-free load balancing and multi-token prediction. The abstract states it needed 2.788M H800 GPU hours and is comparable to leading closed-source models.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "DeepSeek-AI",
+    "Aixin Liu",
+    "Bei Feng",
+    "Bing Xue",
+    "Bingxuan Wang",
+    "Bochao Wu",
+    "Chengda Lu",
+    "Chenggang Zhao",
+    "Chengqi Deng",
+    "Chenyu Zhang",
+    "Chong Ruan",
+    "Damai Dai"
+  ],
+  "year": 2024,
+  "tags": [
+    "moe",
+    "llm",
+    "technical-report",
+    "open-weights"
+  ],
+  "source": "https://arxiv.org/abs/2412.19437",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

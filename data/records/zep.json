@@ -1,0 +1,24 @@
+{
+  "id": "zep",
+  "name": "Zep",
+  "cat": "agents",
+  "group": "Agent memory",
+  "kind": "service",
+  "url": "https://www.getzep.com/",
+  "what": "Memory layer for agents that builds a temporal knowledge graph from conversations and business data.",
+  "why": "Use it when an agent must remember users and facts across sessions and keep them current over time.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "memory",
+    "knowledge-graph",
+    "agents"
+  ],
+  "source": "https://www.getzep.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "jq",
+  "name": "jq",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://jqlang.org/",
+  "what": "Lightweight command-line JSON processor for slicing, filtering and transforming JSON.",
+  "why": "Use it to inspect API responses and reshape JSON in shell pipelines.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "json",
+    "cli",
+    "shell"
+  ],
+  "source": "https://jqlang.org/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

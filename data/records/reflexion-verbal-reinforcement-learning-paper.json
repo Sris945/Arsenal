@@ -1,0 +1,32 @@
+{
+  "id": "reflexion-verbal-reinforcement-learning-paper",
+  "name": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2303.11366",
+  "links": [
+    "https://arxiv.org/pdf/2303.11366"
+  ],
+  "what": "Lets language agents improve across trials by writing verbal reflections into an episodic memory buffer, without updating model weights.",
+  "why": "Shows a low-cost way to learn from task feedback; the abstract reports 91% pass@1 on HumanEval versus 80% for GPT-4, with ablations on feedback types.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Noah Shinn",
+    "Federico Cassano",
+    "Edward Berman",
+    "Ashwin Gopinath",
+    "Karthik Narasimhan",
+    "Shunyu Yao"
+  ],
+  "year": 2023,
+  "tags": [
+    "reflexion",
+    "agents",
+    "reinforcement-learning"
+  ],
+  "source": "https://arxiv.org/abs/2303.11366",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

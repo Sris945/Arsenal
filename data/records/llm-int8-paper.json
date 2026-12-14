@@ -1,0 +1,28 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2208.07339",
+  "id": "llm-int8-paper",
+  "name": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2208.07339",
+  "what": "A quantisation method that keeps outlier features in higher precision so large models run in 8-bit with little quality loss.",
+  "why": "Read it to understand quantisation of large models and why outlier features matter.",
+  "cost": "free",
+  "year": 2022,
+  "authors": [
+    "Tim Dettmers",
+    "Mike Lewis",
+    "Younes Belkada",
+    "Luke Zettlemoyer"
+  ],
+  "tags": [
+    "quantization",
+    "int8",
+    "inference"
+  ],
+  "venue": "NeurIPS 2022",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

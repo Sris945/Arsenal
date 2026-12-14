@@ -1,0 +1,31 @@
+{
+  "id": "agno",
+  "name": "Agno",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://docs.agno.com",
+  "links": [
+    "https://github.com/agno-agi/agno",
+    "https://os.agno.com"
+  ],
+  "what": "Agent platform for building agents, teams and workflows and running them as services on AgentOS with a built-in API and MCP server.",
+  "why": "Reach for it to build agents with tools, memory and knowledge, then serve them over a REST API or MCP. The README says the platform runs in your own cloud.",
+  "cost": "open-source",
+  "license": "Apache License",
+  "status": "active",
+  "platforms": [
+    "api",
+    "mcp",
+    "self-host"
+  ],
+  "tags": [
+    "agents",
+    "multi-agent",
+    "workflows",
+    "python"
+  ],
+  "source": "https://github.com/agno-agi/agno",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

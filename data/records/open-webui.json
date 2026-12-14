@@ -1,0 +1,33 @@
+{
+  "id": "open-webui",
+  "name": "Open WebUI",
+  "cat": "ai",
+  "group": "Chat interfaces",
+  "kind": "tool",
+  "url": "https://docs.openwebui.com/",
+  "links": [
+    "https://github.com/open-webui/open-webui",
+    "https://github.com/open-webui/desktop",
+    "https://docs.openwebui.com/getting-started/quick-start/"
+  ],
+  "what": "Self-hosted platform built to run entirely offline, connecting local models through Ollama or OpenAI-compatible APIs.",
+  "why": "Reach for it to get a browser chat UI over local Ollama models or OpenAI-compatible APIs, self-hosted and able to run offline.",
+  "cost": "source-available",
+  "license": "Open WebUI License",
+  "status": "active",
+  "platforms": [
+    "web",
+    "desktop",
+    "self-host"
+  ],
+  "install": "pip install open-webui",
+  "tags": [
+    "chat-ui",
+    "self-hosted",
+    "ollama",
+    "openai-compatible"
+  ],
+  "source": "https://raw.githubusercontent.com/open-webui/open-webui/main/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

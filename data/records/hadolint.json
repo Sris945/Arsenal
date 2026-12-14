@@ -1,0 +1,30 @@
+{
+  "id": "hadolint",
+  "name": "Hadolint",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/hadolint/hadolint",
+  "links": [
+    "https://hadolint.github.io/hadolint"
+  ],
+  "what": "Dockerfile linter written in Haskell that validates inline bash in RUN instructions.",
+  "why": "Use it to lint a Dockerfile against best-practice rules before building an image. It runs from a prebuilt binary, from a container image, or in the online version.",
+  "cost": "open-source",
+  "license": "GNU General Public License, Version 3",
+  "status": "unclear",
+  "platforms": [
+    "cli",
+    "web"
+  ],
+  "install": "brew install hadolint",
+  "tags": [
+    "dockerfile",
+    "linter",
+    "docker",
+    "static-analysis"
+  ],
+  "source": "https://github.com/hadolint/hadolint",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

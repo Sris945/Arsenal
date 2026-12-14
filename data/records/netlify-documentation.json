@@ -1,0 +1,26 @@
+{
+  "id": "netlify-documentation",
+  "name": "Netlify documentation",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "doc",
+  "url": "https://docs.netlify.com",
+  "links": [
+    "https://cli.netlify.com",
+    "https://open-api.netlify.com",
+    "https://www.netlify.com/changelog/"
+  ],
+  "what": "Official Netlify docs covering builds, deploys, serverless and edge functions, domains, caching, and CLI and API references.",
+  "why": "Suits developers deploying and running sites or apps on Netlify; the docs cover build configuration, functions, data and storage, security, and the Netlify API and CLI.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "netlify",
+    "hosting",
+    "deployment",
+    "docs"
+  ],
+  "source": "https://docs.netlify.com",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

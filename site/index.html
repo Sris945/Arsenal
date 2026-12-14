@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sri's Arsenal: a checked catalogue of developer tools, AI platforms and agent skills</title>
+<meta name="description" content="Over 120 tools, libraries, agent skills and references for building with AI, each with its price, status and the date it was last checked.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0a0d14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e9edf3" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="Sri's Arsenal: a checked catalogue of developer tools, AI platforms and agent skills">
+<meta property="og:description" content="Over 120 tools, libraries, agent skills and references for building with AI, each with its price, status and the date it was last checked.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ssarsenal.netlify.app/">
+<meta property="og:image" content="https://ssarsenal.netlify.app/share.jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sri's Arsenal: a wall of tool logos lit by a spotlight, with the headline Tools, models and agent skills worth keeping.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ssarsenal.netlify.app/share.jpeg">
+<link rel="canonical" href="https://ssarsenal.netlify.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+
+<div class="stick">
+<header class="bar">
+  <div class="wrap bar__row">
+    <a class="brand" href="./" aria-label="Sri's Arsenal, back to the top">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#3a86f0"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm)"/><path d="M16 7.5 7 12.2l9 4.7 9-4.7-9-4.7Z" fill="#0a0d14"/><path d="m7 16.6 9 4.7 9-4.7M7 21l9 4.7 9-4.7" fill="none" stroke="#0a0d14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand__t"><span class="brand__n">Sri's Arsenal</span><span class="brand__s">knowledge base</span></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#tiles">Collections</a>
+      <a href="#results">Browse</a>
+    </nav>
+    <div class="search" role="search">
+      <svg class="search__ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <label class="sr" for="q">Search tools, tags, prices</label>
+      <input id="q" type="search" placeholder="Search tools, tags, prices" autocomplete="off" enterkeyhint="search" aria-keyshortcuts="Control+K Meta+K">
+      <kbd class="kbd hide-s" aria-hidden="true">Ctrl K</kbd>
+    </div>
+    <button class="btn btn--secondary btn--icon" id="theme" type="button">Theme</button>
+    <button class="btn btn--primary" id="add" type="button" aria-label="Add item">Add<span class="hide-s"> item</span></button>
+  </div>
+</header>
+<div class="chipbar"><div class="wrap chiprow">
+  <div class="chipscroll">
+    <button class="chipnav chipnav--l" type="button" data-dir="l" tabindex="-1" aria-hidden="true">‹</button>
+    <div class="chips" id="chips" role="group" aria-label="Filter by collection"></div>
+    <button class="chipnav chipnav--r" type="button" data-dir="r" tabindex="-1" aria-hidden="true">›</button>
+  </div>
+  <div class="filters">
+    <label class="sel">Cost
+      <select id="cost"><option value="">Any</option></select>
+    </label>
+    <label class="check"><input type="checkbox" id="verified"> Checked only</label>
+    <button class="btn btn--secondary btn--sm" id="clear" type="button" hidden>Clear</button>
+  </div>
+</div></div>
+</div>
+
+<main id="top">
+  <section class="hero" data-fx="spotlight-cone" data-fx-seed="7" data-fx-params='{"calmX":0.3,"calmY":0.5}'>
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <p class="eyebrow">Sri's Arsenal · 2026</p>
+        <div data-moment="liquid-type"><h1 class="mo-lt__type">Tools, models and agent skills worth <em>keeping</em>.</h1></div>
+        <p class="lead">Everything here is something I have saved, tried or plan to try. Each card says what it costs, whether it is still maintained, and when I last checked.</p>
+        <div class="stats" id="facts" role="list"></div>
+      </div>
+      <div class="wall" id="wall" role="group" aria-label="Some of the tools in the catalogue"></div>
+    </div>
+  </section>
+
+  <section class="row" aria-label="A few of the tools in the catalogue">
+    <div class="wrap">
+      <div data-moment="marquee-row" data-moment-opts='{"speed":42}'><ul class="mo-mq__track" id="mq"></ul></div>
+    </div>
+  </section>
+
+  <section class="wrap browse" aria-labelledby="browse-h">
+    <div class="browse__head"><h2 id="browse-h">Browse by shelf</h2><p>Pick a collection to jump straight to it.</p></div>
+    <div class="bento" id="tiles" role="group" aria-label="Browse by collection"></div>
+  </section>
+
+  <section class="band" aria-label="Filters">
+    <div class="wrap toolbar">
+      <p class="count" id="count" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <div class="wrap" id="results"></div>
+  <noscript><div class="wrap"><p class="alert">This catalogue needs JavaScript to list its items.</p></div></noscript>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__big">Keep the good stuff. <span>Check it twice.</span></p>
+    <div class="foot__cols">
+      <p>Built from my own notes. Prices and status come from each tool's own site and, for open-source projects, from GitHub. Cards marked “Unverified” could not be read automatically and still need a manual check.</p>
+      <div>
+        <p id="updated"></p>
+        <p>Product names and logos are trademarks of their owners and are shown only to identify the tools. Icon sources and licences are listed in <a href="icons/icons-credits.json">icons-credits.json</a>.</p>
+      </div>
+    </div>
+    <div class="foot__row">
+      <button class="btn btn--secondary" id="export" type="button">Export my additions</button>
+      <button class="btn btn--secondary" id="import" type="button">Import additions</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>
+    <p class="status" id="footStatus" role="status"></p>
+    <a class="link" href="#top">Back to top</a>
+  </div>
+</footer>
+
+<dialog id="drawer" class="drawer" aria-labelledby="d-title"></dialog>
+
+<dialog id="addDlg" aria-labelledby="a-title">
+  <form id="addForm" class="dlg" novalidate>
+    <div class="dlg__head">
+      <h2 id="a-title">Add an item</h2>
+      <button class="btn btn--secondary btn--icon" type="button" data-close aria-label="Close this form">×</button>
+    </div>
+    <div class="field"><label for="f-name">Name (required)</label>
+      <input id="f-name" name="name" type="text" maxlength="80" autocomplete="off" aria-required="true" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+    <div class="field"><label for="f-cat">Collection</label>
+      <select id="f-cat" name="cat"></select></div>
+    <div class="field"><label for="f-url">Link (optional)</label>
+      <input id="f-url" name="url" type="url" inputmode="url" maxlength="500" autocomplete="off" placeholder="https://" aria-describedby="e-url"><p class="err" id="e-url"></p></div>
+    <div class="field"><label for="f-desc">What it is and why you are keeping it (required)</label>
+      <textarea id="f-desc" name="desc" maxlength="600" aria-required="true" aria-describedby="e-desc"></textarea><p class="err" id="e-desc"></p></div>
+    <div class="field"><label for="f-tags">Tags, separated by spaces</label>
+      <input id="f-tags" name="tags" type="text" maxlength="120" autocomplete="off"></div>
+    <div class="field"><label for="f-note">Note or source (optional)</label>
+      <input id="f-note" name="note" type="text" maxlength="200" autocomplete="off"></div>
+    <p class="status" id="addStatus" role="status"></p>
+    <div class="dlg__foot">
+      <button class="btn btn--secondary" type="button" data-close>Cancel</button>
+      <button class="btn btn--primary" type="submit">Save to my additions</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

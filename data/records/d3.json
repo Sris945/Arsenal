@@ -1,0 +1,24 @@
+{
+  "id": "d3",
+  "name": "D3",
+  "cat": "ui",
+  "group": "Data visualization",
+  "kind": "library",
+  "url": "https://d3js.org/",
+  "what": "Low-level JavaScript library for binding data to the DOM and building custom charts from scales, shapes and layouts.",
+  "why": "Use it when stock chart types do not fit and you need full control of the visual.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "charts",
+    "svg",
+    "data"
+  ],
+  "source": "https://d3js.org/",
+  "license": "ISC",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

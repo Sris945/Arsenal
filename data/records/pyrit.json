@@ -1,0 +1,25 @@
+{
+  "id": "pyrit",
+  "name": "PyRIT",
+  "cat": "security",
+  "group": "AI red-teaming & guardrails",
+  "kind": "framework",
+  "url": "https://github.com/microsoft/PyRIT",
+  "links": [
+    "https://microsoft.github.io/PyRIT/"
+  ],
+  "what": "Open-source toolkit from the Microsoft AI Red Team for finding security and safety weaknesses in generative AI systems, with a CLI scanner, a GUI and a Python framework.",
+  "why": "Use it for automated scans, adaptive multi-turn attacks and human-led testing of models or apps. The old Azure/PyRIT repo is archived and points to microsoft/PyRIT.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "tags": [
+    "ai-red-teaming",
+    "generative-ai",
+    "python",
+    "security-testing"
+  ],
+  "source": "https://github.com/microsoft/PyRIT",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

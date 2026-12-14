@@ -1,0 +1,30 @@
+{
+  "id": "gemini-cli",
+  "name": "Gemini CLI",
+  "cat": "build",
+  "group": "Coding assistants",
+  "kind": "agent",
+  "url": "https://geminicli.com",
+  "links": [
+    "https://geminicli.com/docs/",
+    "https://github.com/google-gemini/gemini-cli",
+    "https://www.npmjs.com/package/@google/gemini-cli"
+  ],
+  "what": "Open-source terminal agent maintained for enterprise Gemini Code Assist workflows on Google Cloud.",
+  "why": "Relevant when your organization has Gemini Code Assist Standard/Enterprise or Code Assist for GitHub. The README says individual free access moved to Antigravity CLI on June 18, 2026.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "npm install -g @google/gemini-cli",
+  "tags": [
+    "terminal",
+    "gemini",
+    "google"
+  ],
+  "source": "https://github.com/google-gemini/gemini-cli",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

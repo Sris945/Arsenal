@@ -1,0 +1,24 @@
+{
+  "id": "hemingway-editor",
+  "name": "Hemingway Editor",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "tool",
+  "url": "https://hemingwayapp.com/",
+  "what": "Writing tool that highlights long sentences, adverbs, passive voice and hard-to-read passages.",
+  "why": "Use it to tighten a draft before sending, especially emails and docs.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web",
+    "desktop"
+  ],
+  "tags": [
+    "writing",
+    "editing",
+    "readability"
+  ],
+  "source": "https://hemingwayapp.com/",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

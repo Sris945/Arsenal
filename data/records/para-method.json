@@ -1,0 +1,23 @@
+{
+  "id": "para-method",
+  "name": "PARA Method",
+  "cat": "life",
+  "group": "Systems",
+  "kind": "guide",
+  "url": "https://fortelabs.com/blog/para/",
+  "what": "Tiago Forte organising system that files everything under Projects, Areas, Resources or Archives.",
+  "why": "Use it to decide where any note or file goes, and to keep your active work visible.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "organising",
+    "notes",
+    "productivity"
+  ],
+  "source": "https://fortelabs.com/blog/para/",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

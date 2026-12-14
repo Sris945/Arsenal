@@ -1,0 +1,30 @@
+{
+  "id": "trufflehog",
+  "name": "TruffleHog",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://github.com/trufflesecurity/trufflehog",
+  "links": [
+    "https://trufflesecurity.com"
+  ],
+  "what": "Secrets scanner that finds, classifies and verifies leaked credentials in git repos, filesystems, Docker images, cloud storage and more.",
+  "why": "Reach for it to scan repos or CI runs for leaked credentials and check whether each one is still live. The README says it can output only verified results (--results=verified).",
+  "cost": "open-source",
+  "license": "GNU Affero General Public License v3",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "brew install trufflehog",
+  "tags": [
+    "secrets",
+    "credentials",
+    "scanning",
+    "git",
+    "ci"
+  ],
+  "source": "https://github.com/trufflesecurity/trufflehog",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

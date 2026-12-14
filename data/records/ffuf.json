@@ -1,0 +1,24 @@
+{
+  "id": "ffuf",
+  "name": "ffuf",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://github.com/ffuf/ffuf",
+  "what": "Fast web fuzzer written in Go for discovering hidden directories, files, parameters and virtual hosts.",
+  "why": "Use it to find unlinked paths and parameters on an app you are allowed to test.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "fuzzing",
+    "web",
+    "content-discovery"
+  ],
+  "source": "https://github.com/ffuf/ffuf",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

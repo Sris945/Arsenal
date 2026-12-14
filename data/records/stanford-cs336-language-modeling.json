@@ -1,0 +1,25 @@
+{
+  "id": "stanford-cs336-language-modeling",
+  "name": "Stanford CS336: Language Modeling from Scratch",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://cs336.stanford.edu/",
+  "links": [
+    "https://github.com/stanford-cs336/assignment1-basics/tree/main"
+  ],
+  "what": "Stanford course taught by Tatsunori Hashimoto and Percy Liang, Spring 2026, on building a language model end to end; lectures are on YouTube, assignments on GitHub.",
+  "why": "Suits strong Python and PyTorch users who want a very implementation-heavy course covering tokenizers, GPUs and Triton, scaling laws, data and RL alignment. The page says it is a 5-unit class.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "llm",
+    "stanford",
+    "pretraining",
+    "systems",
+    "course"
+  ],
+  "source": "https://cs336.stanford.edu/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

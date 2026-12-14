@@ -1,0 +1,30 @@
+{
+  "id": "gitleaks",
+  "name": "gitleaks",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://github.com/gitleaks/gitleaks",
+  "links": [
+    "https://gitleaks.io",
+    "https://github.com/gitleaks/gitleaks-action"
+  ],
+  "what": "Tool for detecting secrets such as passwords, API keys and tokens in git repositories, files and stdin.",
+  "why": "Use it as a pre-commit hook or CI step to catch hardcoded secrets; the maintainer says it is feature complete (security fixes only) and points to Betterleaks.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "brew install gitleaks",
+  "tags": [
+    "secret-scanning",
+    "git",
+    "pre-commit",
+    "devsecops"
+  ],
+  "source": "https://github.com/gitleaks/gitleaks",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

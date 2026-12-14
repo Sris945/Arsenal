@@ -1,0 +1,39 @@
+{
+  "id": "webarena-paper",
+  "name": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2307.13854",
+  "links": [
+    "https://arxiv.org/pdf/2307.13854"
+  ],
+  "what": "A reproducible web environment with functional sites (e-commerce, forums, code collaboration, CMS) and a benchmark of long-horizon tasks for agents.",
+  "why": "Use it to measure web agents on functional correctness. The abstract reports the best GPT-4 agent reached 14.41% end-to-end success against 78.24% for humans, so it shows how large the gap was.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Shuyan Zhou",
+    "Frank F. Xu",
+    "Hao Zhu",
+    "Xuhui Zhou",
+    "Robert Lo",
+    "Abishek Sridhar",
+    "Xianyi Cheng",
+    "Tianyue Ou",
+    "Yonatan Bisk",
+    "Daniel Fried",
+    "Uri Alon",
+    "Graham Neubig"
+  ],
+  "year": 2023,
+  "tags": [
+    "benchmark",
+    "web-agents",
+    "environment",
+    "evaluation"
+  ],
+  "source": "https://arxiv.org/abs/2307.13854",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

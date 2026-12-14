@@ -1,0 +1,32 @@
+{
+  "id": "mastra",
+  "name": "Mastra",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://mastra.ai",
+  "links": [
+    "https://github.com/mastra-ai/mastra",
+    "https://mastra.ai/docs",
+    "https://mastra.ai/models"
+  ],
+  "what": "Modern TypeScript framework for AI-powered applications and agents, with agents, graph-based workflows and MCP servers.",
+  "why": "Use it for TypeScript agents with model routing to many providers, .then()/.branch()/.parallel() workflows, suspend-and-resume human approval, and built-in evals and observability.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "install": "npm create mastra@latest",
+  "platforms": [
+    "self-host",
+    "mcp"
+  ],
+  "tags": [
+    "typescript",
+    "agents",
+    "workflows",
+    "llm"
+  ],
+  "source": "https://github.com/mastra-ai/mastra",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

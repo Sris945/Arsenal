@@ -1,0 +1,26 @@
+{
+  "id": "diataxis",
+  "name": "Diátaxis documentation framework",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "guide",
+  "url": "https://diataxis.fr/",
+  "links": [
+    "https://diataxis.fr/start-here/",
+    "https://diataxis.fr/application/",
+    "https://diataxis.fr/news/"
+  ],
+  "what": "Framework that organises documentation into four forms: tutorials, how-to guides, technical reference and explanation.",
+  "why": "Suits documentation authors and maintainers who want a structured way to decide what to write and how to organise it.",
+  "status": "unclear",
+  "tags": [
+    "documentation",
+    "framework",
+    "technical-writing",
+    "information-architecture"
+  ],
+  "source": "https://diataxis.fr/",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "active",
+  "source": "https://fs.blog/feynman-technique/",
+  "id": "feynman-technique",
+  "name": "The Feynman Technique (Farnam Street)",
+  "cat": "life",
+  "group": "Learning how to learn",
+  "kind": "guide",
+  "url": "https://fs.blog/feynman-technique/",
+  "what": "Explains a four-step learning method: map what you know, explain the idea simply, review and refine the gaps, then test and archive your explanation.",
+  "why": "Use it to test whether you truly understand something before you rely on it.",
+  "cost": "free",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "learning",
+    "understanding",
+    "method"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "voyager-open-ended-embodied-agent-llms-paper",
+  "name": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.16291",
+  "links": [
+    "https://arxiv.org/pdf/2305.16291"
+  ],
+  "what": "LLM-powered lifelong learning agent in Minecraft that builds a growing skill library of executable code and refines programs using environment feedback.",
+  "why": "Shows a concrete agent pattern: store reusable executable skills and improve code with environment feedback and self-verification, using black-box GPT-4 queries without fine-tuning.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Guanzhi Wang",
+    "Yuqi Xie",
+    "Yunfan Jiang",
+    "Ajay Mandlekar",
+    "Chaowei Xiao",
+    "Yuke Zhu",
+    "Linxi Fan",
+    "Anima Anandkumar"
+  ],
+  "year": 2023,
+  "tags": [
+    "llm-agents",
+    "embodied-agents",
+    "code-generation"
+  ],
+  "source": "https://arxiv.org/abs/2305.16291",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

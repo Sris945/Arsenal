@@ -1,0 +1,23 @@
+{
+  "id": "land-book",
+  "name": "Land-book",
+  "cat": "ui",
+  "group": "Inspiration & research",
+  "kind": "reference",
+  "url": "https://land-book.com/",
+  "what": "Gallery of landing pages and web designs, filterable by style and category.",
+  "why": "Use it to collect landing-page layouts and styles for a reference board.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "landing-page",
+    "inspiration",
+    "gallery"
+  ],
+  "source": "https://land-book.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

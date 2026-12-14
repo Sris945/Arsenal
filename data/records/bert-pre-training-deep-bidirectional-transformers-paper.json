@@ -1,0 +1,31 @@
+{
+  "id": "bert-pre-training-deep-bidirectional-transformers-paper",
+  "name": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1810.04805",
+  "links": [
+    "https://arxiv.org/pdf/1810.04805"
+  ],
+  "what": "Pre-trains deep bidirectional Transformer representations on unlabeled text, then adds one output layer to fine-tune for many NLP tasks.",
+  "why": "Core reference for encoder models and the pretrain-then-fine-tune pattern; the abstract reports state-of-the-art GLUE, MultiNLI and SQuAD results at publication.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Jacob Devlin",
+    "Ming-Wei Chang",
+    "Kenton Lee",
+    "Kristina Toutanova"
+  ],
+  "year": 2018,
+  "tags": [
+    "bert",
+    "transformers",
+    "pretraining",
+    "nlp"
+  ],
+  "source": "https://arxiv.org/abs/1810.04805",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

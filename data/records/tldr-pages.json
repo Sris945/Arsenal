@@ -1,0 +1,27 @@
+{
+  "id": "tldr-pages",
+  "name": "tldr pages",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "reference",
+  "url": "https://tldr.sh",
+  "links": [
+    "https://github.com/tldr-pages/tldr",
+    "https://tldr.inbrowser.app"
+  ],
+  "what": "Collection of community-maintained help pages for command-line tools, a simpler complement to traditional man pages.",
+  "why": "Use it when you need practical examples for commands like tar instead of the full man page. You can read it through an official client or the web client at tldr.inbrowser.app.",
+  "license": "CC-BY",
+  "status": "unclear",
+  "install": "pipx install tldr",
+  "tags": [
+    "cheatsheet",
+    "command-line",
+    "man-pages",
+    "documentation"
+  ],
+  "source": "https://github.com/tldr-pages/tldr",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

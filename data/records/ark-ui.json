@@ -1,0 +1,27 @@
+{
+  "id": "ark-ui",
+  "name": "Ark UI",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://ark-ui.com",
+  "links": [
+    "https://github.com/chakra-ui/ark"
+  ],
+  "what": "Headless component library of unstyled, accessible UI components built on Zag.js state machines, for React, Solid, Vue and Svelte.",
+  "why": "Use it to build a design system with the same component API across React, Solid, Vue and Svelte, using any styling approach such as Tailwind or vanilla CSS.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "install": "npm install @ark-ui/react",
+  "tags": [
+    "headless",
+    "accessibility",
+    "react",
+    "vue",
+    "svelte"
+  ],
+  "source": "https://github.com/chakra-ui/ark",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

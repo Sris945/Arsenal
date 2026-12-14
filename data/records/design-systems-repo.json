@@ -1,0 +1,23 @@
+{
+  "id": "design-systems-repo",
+  "name": "Design Systems Repo",
+  "cat": "ui",
+  "group": "Inspiration & research",
+  "kind": "reference",
+  "url": "https://designsystemsrepo.com/",
+  "what": "Collection of design system examples, articles, tools and talks, with links to public design system docs.",
+  "why": "Use it to study how other teams structure tokens, components and guidelines.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "design-systems",
+    "catalog",
+    "reference"
+  ],
+  "source": "https://designsystemsrepo.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

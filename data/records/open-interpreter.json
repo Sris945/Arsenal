@@ -1,0 +1,31 @@
+{
+  "id": "open-interpreter",
+  "name": "Open Interpreter",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "tool",
+  "url": "https://www.openinterpreter.com",
+  "links": [
+    "https://github.com/openinterpreter/openinterpreter",
+    "https://www.openinterpreter.com/docs/terminal"
+  ],
+  "what": "Terminal coding agent, a fork of OpenAI's Codex written in Rust, aimed at low-cost open models. It supports MCP, ACP and AGENTS.md.",
+  "why": "Reach for it to run a terminal coding agent against open or low-cost models with switchable harnesses. The README says this is the new Rust version and the original Python project is a community-maintained fork. The official install pipes a script into a shell.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "mcp"
+  ],
+  "install": "curl -fsSL https://www.openinterpreter.com/install | sh",
+  "tags": [
+    "coding-agent",
+    "terminal",
+    "rust",
+    "open-models"
+  ],
+  "source": "https://github.com/openinterpreter/openinterpreter",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

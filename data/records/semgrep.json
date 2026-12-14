@@ -1,0 +1,31 @@
+{
+  "id": "semgrep",
+  "name": "Semgrep",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://semgrep.dev/",
+  "links": [
+    "https://docs.semgrep.dev",
+    "https://semgrep.dev/pricing/"
+  ],
+  "what": "AI-assisted application security platform offering SAST, SCA and secrets detection, with CLI, CI/CD, IDE and PR integrations.",
+  "why": "Use it to find and triage code vulnerabilities and hardcoded secrets in pull requests, CI pipelines and IDEs.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "vscode",
+    "mcp",
+    "api"
+  ],
+  "tags": [
+    "sast",
+    "code-security",
+    "secrets-detection",
+    "sca"
+  ],
+  "source": "https://semgrep.dev/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

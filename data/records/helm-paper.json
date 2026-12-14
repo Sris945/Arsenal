@@ -1,0 +1,40 @@
+{
+  "id": "helm-paper",
+  "name": "Holistic Evaluation of Language Models",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2211.09110",
+  "links": [
+    "https://arxiv.org/pdf/2211.09110"
+  ],
+  "what": "Taxonomizes LM scenarios and metrics, then benchmarks 30 models on 42 scenarios across seven metrics including accuracy, calibration, robustness, fairness, bias, toxicity and efficiency.",
+  "why": "Gives a multi-metric template for comparing models beyond accuracy, with trade-offs exposed; the abstract notes raw prompts, completions and a modular toolkit are released.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Percy Liang",
+    "Rishi Bommasani",
+    "Tony Lee",
+    "Dimitris Tsipras",
+    "Dilara Soylu",
+    "Michihiro Yasunaga",
+    "Yian Zhang",
+    "Deepak Narayanan",
+    "Yuhuai Wu",
+    "Ananya Kumar",
+    "Benjamin Newman",
+    "Binhang Yuan"
+  ],
+  "year": 2022,
+  "venue": "Transactions on Machine Learning Research (TMLR), 2023",
+  "tags": [
+    "holistic-evaluation",
+    "benchmark",
+    "llm-eval",
+    "transparency"
+  ],
+  "source": "https://arxiv.org/abs/2211.09110",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

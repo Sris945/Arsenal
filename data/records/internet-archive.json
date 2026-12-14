@@ -1,0 +1,23 @@
+{
+  "status": "active",
+  "source": "https://archive.org/",
+  "id": "internet-archive",
+  "name": "Internet Archive",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "reference",
+  "url": "https://archive.org/",
+  "what": "Non-profit digital library of books, websites, audio and video, including the Wayback Machine.",
+  "why": "Use it to read free books and to see old versions of web pages.",
+  "cost": "free",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "library",
+    "archive",
+    "books"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

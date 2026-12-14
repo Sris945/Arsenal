@@ -1,0 +1,33 @@
+{
+  "id": "github-actions",
+  "name": "GitHub Actions",
+  "cat": "build",
+  "group": "CI & workflow",
+  "kind": "service",
+  "url": "https://docs.github.com/en/actions",
+  "links": [
+    "https://docs.github.com/en/actions/get-started/quickstart",
+    "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+    "https://docs.github.com/en/actions/concepts/billing-and-usage",
+    "https://docs.github.com/en/actions/reference/limits"
+  ],
+  "what": "GitHub's built-in automation for CI/CD and other workflows, defined as YAML files in your repository.",
+  "why": "Reach for it to run CI/CD workflows triggered by repository events, on GitHub-hosted or self-hosted runners.",
+  "cost": "freemium",
+  "price": "Free on standard GitHub-hosted runners in public repos",
+  "status": "active",
+  "platforms": [
+    "web",
+    "cli",
+    "api"
+  ],
+  "tags": [
+    "ci-cd",
+    "workflow-automation",
+    "github",
+    "yaml"
+  ],
+  "source": "https://docs.github.com/en/actions/concepts/billing-and-usage",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

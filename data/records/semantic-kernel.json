@@ -1,0 +1,32 @@
+{
+  "id": "semantic-kernel",
+  "name": "Semantic Kernel",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://learn.microsoft.com/en-us/semantic-kernel/",
+  "links": [
+    "https://github.com/microsoft/semantic-kernel",
+    "https://github.com/microsoft/agent-framework",
+    "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel"
+  ],
+  "what": "Model-agnostic SDK for building, orchestrating and deploying AI agents and multi-agent systems, for Python, .NET and Java.",
+  "why": "Reach for it to build agents with plugins or MCP tools in Python, .NET or Java. The README says Semantic Kernel is now Microsoft Agent Framework and links a migration guide.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "unclear",
+  "platforms": [
+    "api"
+  ],
+  "install": "pip install semantic-kernel",
+  "tags": [
+    "agents",
+    "sdk",
+    "multi-agent",
+    "dotnet",
+    "python"
+  ],
+  "source": "https://github.com/microsoft/semantic-kernel",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

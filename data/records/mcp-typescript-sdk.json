@@ -1,0 +1,33 @@
+{
+  "id": "mcp-typescript-sdk",
+  "name": "MCP TypeScript SDK",
+  "cat": "agents",
+  "group": "Agent protocols & standards",
+  "kind": "library",
+  "url": "https://ts.sdk.modelcontextprotocol.io/v2/",
+  "links": [
+    "https://github.com/modelcontextprotocol/typescript-sdk",
+    "https://ts.sdk.modelcontextprotocol.io/v2/migration/upgrade-to-v2",
+    "https://modelcontextprotocol.io/docs"
+  ],
+  "what": "Official TypeScript SDK for the Model Context Protocol with server and client packages; runs on Node.js, Bun and Deno.",
+  "why": "Use it to build MCP servers or clients in TypeScript or JavaScript. The main branch is v2 (@modelcontextprotocol/server and /client). v1.x is on its own branch and gets fixes for at least six months after v2's 2026-07-27 release.",
+  "cost": "open-source",
+  "license": "Apache License 2.0 and MIT License",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "api"
+  ],
+  "install": "npm install @modelcontextprotocol/server",
+  "tags": [
+    "mcp",
+    "typescript",
+    "sdk",
+    "server",
+    "client"
+  ],
+  "source": "https://github.com/modelcontextprotocol/typescript-sdk",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

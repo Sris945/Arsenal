@@ -1,0 +1,24 @@
+{
+  "id": "how-we-built-multi-agent-research-system",
+  "name": "How we built our multi-agent research system",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "links": [
+    "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+  ],
+  "what": "Anthropic engineering article, published Jun 13, 2025, on the orchestrator-worker multi-agent architecture behind Claude's Research feature, with lessons from production.",
+  "why": "Read when designing a multi-agent system; it covers delegating to subagents, LLM-as-judge evaluation, stateful error handling and deployment challenges.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "multi-agent",
+    "orchestrator-worker",
+    "agent-evals",
+    "ai-agents"
+  ],
+  "source": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "shadcn-mcp",
+  "name": "shadcn MCP Server",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://ui.shadcn.com/docs/mcp",
+  "what": "Official MCP server that lets AI assistants browse, search and install shadcn/ui components from registries.",
+  "why": "Use it so an agent adds real shadcn components instead of guessing their code.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "mcp"
+  ],
+  "tags": [
+    "mcp",
+    "shadcn",
+    "components"
+  ],
+  "source": "https://ui.shadcn.com/docs/mcp",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

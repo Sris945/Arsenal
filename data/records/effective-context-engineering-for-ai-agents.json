@@ -1,0 +1,25 @@
+{
+  "id": "effective-context-engineering-for-ai-agents",
+  "name": "Effective context engineering for AI agents",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "links": [
+    "https://www.anthropic.com/engineering/multi-agent-research-system",
+    "https://www.anthropic.com/research/writing-tools-for-agents"
+  ],
+  "what": "Anthropic engineering article, published Sep 29, 2025, on curating the smallest set of high-signal tokens for agents: prompts, tools, retrieval, compaction, notes and sub-agents.",
+  "why": "Read when designing an agent's context window for long-running tasks; it covers context rot, compaction, structured note-taking and multi-agent architectures.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "context-engineering",
+    "ai-agents",
+    "context-window",
+    "agent-design"
+  ],
+  "source": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

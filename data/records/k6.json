@@ -1,0 +1,32 @@
+{
+  "id": "k6",
+  "name": "Grafana k6",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "tool",
+  "url": "https://k6.io/",
+  "links": [
+    "https://github.com/grafana/k6",
+    "https://grafana.com/docs/k6/latest/",
+    "https://grafana.com/docs/k6/latest/set-up/install-k6/"
+  ],
+  "what": "Open-source load testing tool using Go and JavaScript; scripts run on the CLI, in CI, or across Kubernetes.",
+  "why": "Reach for it to load test services with thresholds that codify SLOs, keeping tests as version-controlled code that runs in CI.",
+  "cost": "open-source",
+  "license": "AGPL-3.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "install": "brew install k6",
+  "tags": [
+    "load-testing",
+    "performance",
+    "javascript",
+    "go"
+  ],
+  "source": "https://grafana.com/docs/k6/latest/set-up/install-k6/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

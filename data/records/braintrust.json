@@ -1,0 +1,24 @@
+{
+  "id": "braintrust",
+  "name": "Braintrust",
+  "cat": "agents",
+  "group": "Agent observability",
+  "kind": "service",
+  "url": "https://www.braintrust.dev/",
+  "what": "Evaluation and observability platform for AI products, with experiments, scoring and production logging.",
+  "why": "Use it to compare prompt or model changes against a dataset before shipping.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "evals",
+    "logging",
+    "experiments"
+  ],
+  "source": "https://www.braintrust.dev/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

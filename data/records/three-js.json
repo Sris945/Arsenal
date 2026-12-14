@@ -1,0 +1,24 @@
+{
+  "id": "three-js",
+  "name": "three.js",
+  "cat": "ui",
+  "group": "Animation",
+  "kind": "library",
+  "url": "https://threejs.org/",
+  "what": "JavaScript 3D library that wraps WebGL for scenes, cameras, lights, materials and loaders.",
+  "why": "Reach for it for 3D product views, hero scenes or any WebGL work without writing raw shaders.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "3d",
+    "webgl",
+    "graphics"
+  ],
+  "source": "https://threejs.org/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

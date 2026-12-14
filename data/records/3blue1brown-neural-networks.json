@@ -1,0 +1,23 @@
+{
+  "id": "3blue1brown-neural-networks",
+  "name": "3Blue1Brown Neural Networks",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://www.3blue1brown.com/topics/neural-networks",
+  "what": "Visual video series explaining neural networks, gradient descent, backpropagation and transformers.",
+  "why": "Use it to build intuition before touching the maths or the code.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "neural-networks",
+    "visual",
+    "intuition"
+  ],
+  "source": "https://www.3blue1brown.com/topics/neural-networks",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "bun",
+  "name": "Bun",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://bun.sh/",
+  "what": "All-in-one JavaScript runtime, bundler, test runner and package manager written in Zig.",
+  "why": "Use it to run TypeScript directly and speed up installs, tests and scripts.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "runtime",
+    "bundler",
+    "javascript"
+  ],
+  "source": "https://bun.sh/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

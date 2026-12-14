@@ -1,0 +1,38 @@
+{
+  "id": "llama-open-efficient-foundation-language-models-paper",
+  "name": "LLaMA: Open and Efficient Foundation Language Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2302.13971",
+  "links": [
+    "https://arxiv.org/pdf/2302.13971"
+  ],
+  "what": "Introduces LLaMA, foundation language models from 7B to 65B parameters trained on publicly available data; LLaMA-13B beats GPT-3 (175B) on most benchmarks.",
+  "why": "Shows competitive models can be trained on publicly available datasets alone, and the authors released all models to researchers; a common base for open-weight LLM work.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Hugo Touvron",
+    "Thibaut Lavril",
+    "Gautier Izacard",
+    "Xavier Martinet",
+    "Marie-Anne Lachaux",
+    "Timothée Lacroix",
+    "Baptiste Rozière",
+    "Naman Goyal",
+    "Eric Hambro",
+    "Faisal Azhar",
+    "Aurelien Rodriguez",
+    "Armand Joulin"
+  ],
+  "year": 2023,
+  "tags": [
+    "foundation-models",
+    "llm",
+    "open-weights"
+  ],
+  "source": "https://export.arxiv.org/abs/2302.13971",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

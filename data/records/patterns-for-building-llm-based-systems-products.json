@@ -1,0 +1,24 @@
+{
+  "id": "patterns-for-building-llm-based-systems-products",
+  "name": "Patterns for Building LLM-based Systems & Products",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://eugeneyan.com/writing/llm-patterns/",
+  "links": [
+    "https://eugeneyan.com/writing/llm-problems"
+  ],
+  "what": "Seven patterns for LLM systems: evals, RAG, fine-tuning, caching, guardrails, defensive UX, and collecting user feedback. Author Eugene Yan; published 2023-07-30.",
+  "why": "Read to choose which LLM patterns to adopt, organized by performance vs. cost/risk. Dated July 2023; the page does not mark itself outdated.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "llm-patterns",
+    "rag",
+    "guardrails",
+    "caching"
+  ],
+  "source": "https://eugeneyan.com/writing/llm-patterns/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

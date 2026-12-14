@@ -1,0 +1,29 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2205.11916",
+  "id": "zero-shot-reasoners-paper",
+  "name": "Large Language Models are Zero-Shot Reasoners",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2205.11916",
+  "what": "Shows that adding \"Let us think step by step\" to a prompt elicits multi-step reasoning without any examples.",
+  "why": "Read it for the simplest chain-of-thought trick and its measured effect.",
+  "cost": "free",
+  "year": 2022,
+  "authors": [
+    "Takeshi Kojima",
+    "Shixiang Shane Gu",
+    "Machel Reid",
+    "Yutaka Matsuo",
+    "Yusuke Iwasawa"
+  ],
+  "tags": [
+    "prompting",
+    "reasoning",
+    "chain-of-thought"
+  ],
+  "venue": "NeurIPS 2022",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

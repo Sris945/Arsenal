@@ -1,0 +1,21 @@
+{
+  "id": "karpathy-neural-networks-zero-to-hero",
+  "name": "Neural Networks: Zero to Hero",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://karpathy.ai/zero-to-hero.html",
+  "what": "Video course by Andrej Karpathy building neural networks from scratch in code, from backpropagation through makemore, GPT and a GPT tokenizer.",
+  "why": "Suits learners with solid Python and intro-level math who want to understand backpropagation and language models by building them; each lecture is a spelled-out video.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "neural-networks",
+    "backpropagation",
+    "gpt",
+    "video-course"
+  ],
+  "source": "https://karpathy.ai/zero-to-hero.html",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

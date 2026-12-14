@@ -1,0 +1,31 @@
+{
+  "id": "direnv",
+  "name": "direnv",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://direnv.net",
+  "links": [
+    "https://github.com/direnv/direnv",
+    "https://github.com/direnv/direnv/blob/master/docs/installation.md",
+    "https://github.com/direnv/direnv/blob/master/docs/hook.md"
+  ],
+  "what": "Shell extension that loads and unloads environment variables depending on the current directory, using .envrc files, with hooks for bash, zsh, tcsh and fish.",
+  "why": "Use it to give each project its own environment variables without cluttering ~/.profile. The README lists loading 12factor app variables, per-project isolated environments and deployment secrets as use cases.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "environment",
+    "shell",
+    "envrc",
+    "bash",
+    "zsh"
+  ],
+  "source": "https://github.com/direnv/direnv",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

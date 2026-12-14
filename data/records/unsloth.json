@@ -1,0 +1,34 @@
+{
+  "id": "unsloth",
+  "name": "Unsloth",
+  "cat": "ai",
+  "group": "Fine-tuning",
+  "kind": "library",
+  "url": "https://github.com/unslothai/unsloth",
+  "links": [
+    "https://unsloth.ai/docs",
+    "https://unsloth.ai/download"
+  ],
+  "what": "Runs and trains LLMs and diffusion models locally, as a desktop app, a Studio web UI, or a code-based Core Python package.",
+  "why": "Use it to fine-tune models with LoRA, QLoRA, GRPO or DPO. The README claims 2x faster training with 70% less VRAM. Studio UI and CLI files are AGPL-3.0, and server-side tools are on by default when exposed.",
+  "cost": "open-source",
+  "license": "Apache-2.0 (Studio/CLI parts AGPL-3.0)",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "web",
+    "cli",
+    "api",
+    "self-host"
+  ],
+  "install": "uv pip install unsloth --torch-backend=auto",
+  "tags": [
+    "fine-tuning",
+    "llm",
+    "lora",
+    "reinforcement-learning"
+  ],
+  "source": "https://github.com/unslothai/unsloth",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

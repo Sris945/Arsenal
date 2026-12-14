@@ -1,0 +1,24 @@
+{
+  "id": "fireworks-ai",
+  "name": "Fireworks AI",
+  "cat": "ai",
+  "group": "Hosting & APIs",
+  "kind": "service",
+  "url": "https://fireworks.ai/",
+  "what": "Hosted inference platform for open models with fast serving, fine-tuning and an OpenAI-compatible API.",
+  "why": "Use it to call open models in production without running GPUs yourself.",
+  "cost": "paid",
+  "status": "active",
+  "platforms": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "inference",
+    "hosted",
+    "open-models"
+  ],
+  "source": "https://fireworks.ai/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

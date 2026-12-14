@@ -1,0 +1,32 @@
+{
+  "id": "cline",
+  "name": "Cline",
+  "cat": "build",
+  "group": "Coding assistants",
+  "kind": "agent",
+  "url": "https://cline.bot",
+  "links": [
+    "https://docs.cline.bot",
+    "https://github.com/cline/cline",
+    "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev"
+  ],
+  "what": "The open source coding agent in your IDE, terminal, & desktop, per the official README.",
+  "why": "Use it for an autonomous agent in VS Code or JetBrains where every file edit and terminal command needs your approval. The CLI also runs headless for CI/CD.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "vscode",
+    "cli",
+    "desktop"
+  ],
+  "install": "npm i -g cline",
+  "tags": [
+    "ai-agent",
+    "vscode",
+    "open-source"
+  ],
+  "source": "https://github.com/cline/cline",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

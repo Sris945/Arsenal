@@ -1,0 +1,24 @@
+{
+  "id": "nikto",
+  "name": "Nikto",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://github.com/sullo/nikto",
+  "what": "Web server scanner that checks for dangerous files, outdated server software and common misconfigurations.",
+  "why": "Use it as a quick first pass over a web server you are allowed to test.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "web",
+    "scanner",
+    "misconfiguration"
+  ],
+  "source": "https://github.com/sullo/nikto",
+  "license": "GPL-3.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

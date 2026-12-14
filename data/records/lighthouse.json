@@ -1,0 +1,25 @@
+{
+  "id": "lighthouse",
+  "name": "Lighthouse",
+  "cat": "ui",
+  "group": "Tooling",
+  "kind": "tool",
+  "url": "https://developer.chrome.com/docs/lighthouse/overview",
+  "what": "Automated Chrome tool that audits pages for performance, accessibility, SEO and best practices.",
+  "why": "Use it to get a quick, scored audit of a page before shipping.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web"
+  ],
+  "tags": [
+    "audit",
+    "performance",
+    "accessibility"
+  ],
+  "source": "https://developer.chrome.com/docs/lighthouse/overview",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

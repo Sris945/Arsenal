@@ -1,0 +1,28 @@
+{
+  "id": "together-ai",
+  "name": "Together AI",
+  "cat": "ai",
+  "group": "Hosting & APIs",
+  "kind": "service",
+  "url": "https://www.together.ai/",
+  "links": [
+    "https://api.together.ai/",
+    "https://www.together.ai/models",
+    "https://www.together.ai/post-training"
+  ],
+  "what": "Full-stack AI cloud for serverless and dedicated model inference, fine-tuning and GPU clusters.",
+  "why": "Reach for it to run open-source models on serverless or dedicated endpoints, or to post-train them with RL or SFT on managed infrastructure.",
+  "status": "active",
+  "platforms": [
+    "api"
+  ],
+  "tags": [
+    "inference-api",
+    "fine-tuning",
+    "gpu-clusters"
+  ],
+  "source": "https://www.together.ai/",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

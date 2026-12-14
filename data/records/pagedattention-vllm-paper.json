@@ -1,0 +1,37 @@
+{
+  "id": "pagedattention-vllm-paper",
+  "name": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2309.06180",
+  "links": [
+    "https://arxiv.org/pdf/2309.06180"
+  ],
+  "what": "Introduces PagedAttention, which manages LLM KV-cache memory like OS virtual memory paging, and builds the vLLM serving system on it.",
+  "why": "Explains how KV-cache fragmentation and duplication limit batch size in LLM serving; the abstract reports 2-4x throughput gains at similar latency.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Woosuk Kwon",
+    "Zhuohan Li",
+    "Siyuan Zhuang",
+    "Ying Sheng",
+    "Lianmin Zheng",
+    "Cody Hao Yu",
+    "Joseph E. Gonzalez",
+    "Hao Zhang",
+    "Ion Stoica"
+  ],
+  "year": 2023,
+  "venue": "SOSP 2023",
+  "tags": [
+    "llm-serving",
+    "kv-cache",
+    "inference",
+    "memory"
+  ],
+  "source": "https://arxiv.org/abs/2309.06180",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

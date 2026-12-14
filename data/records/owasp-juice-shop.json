@@ -1,0 +1,25 @@
+{
+  "id": "owasp-juice-shop",
+  "name": "OWASP Juice Shop",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://owasp.org/www-project-juice-shop/",
+  "what": "Deliberately insecure web app covering the OWASP Top 10, built for training, demos and capture-the-flag practice.",
+  "why": "Use it as a safe target to practise web attacks and to demo scanners to a team.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "training",
+    "owasp",
+    "ctf"
+  ],
+  "source": "https://owasp.org/www-project-juice-shop/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

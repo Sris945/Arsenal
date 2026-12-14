@@ -1,0 +1,24 @@
+{
+  "id": "recharts",
+  "name": "Recharts",
+  "cat": "ui",
+  "group": "Data visualization",
+  "kind": "library",
+  "url": "https://recharts.org/",
+  "what": "Composable React chart library built on D3 and SVG, with declarative chart components.",
+  "why": "Use it for dashboards in a React app when you want standard charts quickly.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "react",
+    "charts",
+    "dashboard"
+  ],
+  "source": "https://recharts.org/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

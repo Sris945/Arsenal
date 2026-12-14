@@ -1,0 +1,32 @@
+{
+  "id": "mise",
+  "name": "mise",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://mise.jdx.dev/",
+  "links": [
+    "https://mise.jdx.dev/getting-started.html",
+    "https://mise.jdx.dev/tasks/",
+    "https://mise.jdx.dev/registry.html",
+    "https://github.com/jdx/mise"
+  ],
+  "what": "Command-line tool that installs and selects per-project tool versions, sets environment variables, and runs tasks from a mise.toml file.",
+  "why": "Use it to pin Node.js or other tool versions per project. A mise.toml can run code, so read a third-party project's config first. The documented install pipes a script into a shell, so read it first.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "curl -fsSL https://mise.run | sh",
+  "tags": [
+    "version-manager",
+    "task-runner",
+    "env",
+    "cli"
+  ],
+  "source": "https://mise.jdx.dev/getting-started.html",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

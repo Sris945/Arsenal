@@ -1,0 +1,32 @@
+{
+  "id": "lats-paper",
+  "name": "Language Agent Tree Search (LATS)",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.04406",
+  "links": [
+    "https://arxiv.org/pdf/2310.04406"
+  ],
+  "what": "LATS integrates Monte Carlo Tree Search with LM value functions and self-reflection to unify reasoning, acting and planning in agents.",
+  "why": "Shows a search-based agent framework using external environment feedback, tested on programming, QA, web navigation and math. Reports 92.7% pass@1 on HumanEval with GPT-4 and 75.9 on WebShop with GPT-3.5.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Andy Zhou",
+    "Kai Yan",
+    "Michal Shlapentokh-Rothman",
+    "Haohan Wang",
+    "Yu-Xiong Wang"
+  ],
+  "year": 2023,
+  "tags": [
+    "agents",
+    "tree-search",
+    "mcts",
+    "planning"
+  ],
+  "source": "https://arxiv.org/abs/2310.04406",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

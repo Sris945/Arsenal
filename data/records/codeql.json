@@ -1,0 +1,30 @@
+{
+  "id": "codeql",
+  "name": "CodeQL",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://codeql.github.com/",
+  "links": [
+    "https://codeql.github.com/docs/codeql-cli/",
+    "https://github.com/github/codeql"
+  ],
+  "what": "Semantic code analysis engine that lets you write queries against code as if it were data to find vulnerability variants.",
+  "why": "Use it to write or run queries that find a class of vulnerability across a codebase; the page says it is free for research and open source, and other uses need sales contact.",
+  "cost": "freemium",
+  "license": "GitHub CodeQL Terms",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "vscode"
+  ],
+  "tags": [
+    "sast",
+    "semantic-analysis",
+    "code-scanning",
+    "vulnerability-queries"
+  ],
+  "source": "https://codeql.github.com/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

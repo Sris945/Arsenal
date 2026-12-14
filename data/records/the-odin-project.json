@@ -1,0 +1,23 @@
+{
+  "id": "the-odin-project",
+  "name": "The Odin Project",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://www.theodinproject.com/",
+  "what": "Free open-source full-stack web development curriculum built around projects.",
+  "why": "Use it for a structured path from HTML to a full-stack JavaScript or Ruby on Rails app.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "web-dev",
+    "curriculum",
+    "projects"
+  ],
+  "source": "https://www.theodinproject.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

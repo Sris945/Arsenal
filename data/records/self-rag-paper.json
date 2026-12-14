@@ -1,0 +1,32 @@
+{
+  "id": "self-rag-paper",
+  "name": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.11511",
+  "links": [
+    "https://arxiv.org/pdf/2310.11511"
+  ],
+  "what": "Trains one LM to retrieve passages on demand and to critique its passages and own output using special reflection tokens, making its behavior controllable at inference time.",
+  "why": "Targets fixed-count retrieval that can add irrelevant passages; the abstract reports gains in factuality and citation accuracy for long-form generation over ChatGPT and retrieval-augmented Llama2-chat.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Akari Asai",
+    "Zeqiu Wu",
+    "Yizhong Wang",
+    "Avirup Sil",
+    "Hannaneh Hajishirzi"
+  ],
+  "year": 2023,
+  "tags": [
+    "rag",
+    "self-reflection",
+    "retrieval",
+    "factuality"
+  ],
+  "source": "https://arxiv.org/abs/2310.11511",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "lazygit",
+  "name": "lazygit",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/jesseduffield/lazygit",
+  "what": "Simple terminal UI for git commands.",
+  "why": "Use it to stage hunks or single lines, run interactive rebases, cherry-pick, and bisect from a terminal UI, per the README feature list.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "platforms": [
+    "cli"
+  ],
+  "install": "brew install lazygit",
+  "tags": [
+    "git",
+    "terminal",
+    "tui",
+    "rebase"
+  ],
+  "source": "https://github.com/jesseduffield/lazygit",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

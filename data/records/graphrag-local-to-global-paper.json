@@ -1,0 +1,37 @@
+{
+  "id": "graphrag-local-to-global-paper",
+  "name": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2404.16130",
+  "links": [
+    "https://arxiv.org/pdf/2404.16130"
+  ],
+  "what": "GraphRAG builds an LLM-derived entity graph and community summaries to answer global questions over a private text corpus.",
+  "why": "Addresses global sensemaking questions where conventional RAG fails. Shown to improve answer comprehensiveness and diversity over a RAG baseline on datasets in the 1 million token range.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Darren Edge",
+    "Ha Trinh",
+    "Newman Cheng",
+    "Joshua Bradley",
+    "Alex Chao",
+    "Apurva Mody",
+    "Steven Truitt",
+    "Dasha Metropolitansky",
+    "Robert Osazuwa Ness",
+    "Jonathan Larson"
+  ],
+  "year": 2024,
+  "tags": [
+    "graphrag",
+    "rag",
+    "summarization",
+    "knowledge-graph"
+  ],
+  "source": "https://arxiv.org/abs/2404.16130",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "memgpt-llms-as-operating-systems-paper",
+  "name": "MemGPT: Towards LLMs as Operating Systems",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.08560",
+  "links": [
+    "https://arxiv.org/pdf/2310.08560"
+  ],
+  "what": "Proposes virtual context management, inspired by OS memory tiers, so LLMs can work beyond a limited context window; releases MemGPT code and experiment data.",
+  "why": "Useful if your agent must handle documents or conversations longer than the model context window, such as long-document analysis or multi-session chat memory.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Charles Packer",
+    "Sarah Wooders",
+    "Kevin Lin",
+    "Vivian Fang",
+    "Shishir G. Patil",
+    "Ion Stoica",
+    "Joseph E. Gonzalez"
+  ],
+  "year": 2023,
+  "tags": [
+    "llm-memory",
+    "context-management",
+    "agents"
+  ],
+  "source": "https://arxiv.org/abs/2310.08560",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

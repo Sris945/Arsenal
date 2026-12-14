@@ -1,0 +1,33 @@
+{
+  "id": "universal-adversarial-attacks-paper",
+  "name": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+  "cat": "research",
+  "group": "Security & safety",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2307.15043",
+  "links": [
+    "https://arxiv.org/pdf/2307.15043"
+  ],
+  "what": "Automatically finds adversarial suffixes, via greedy and gradient-based search, that make aligned LLMs produce objectionable content and transfer across models.",
+  "why": "Shows that alignment can be bypassed by automated attacks. Suffixes trained on Vicuna-7B/13B transferred to ChatGPT, Bard, Claude and open models. Useful for red-teaming and defense work.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Andy Zou",
+    "Zifan Wang",
+    "Nicholas Carlini",
+    "Milad Nasr",
+    "J. Zico Kolter",
+    "Matt Fredrikson"
+  ],
+  "year": 2023,
+  "tags": [
+    "jailbreaks",
+    "adversarial",
+    "alignment",
+    "red-teaming"
+  ],
+  "source": "https://arxiv.org/abs/2307.15043",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

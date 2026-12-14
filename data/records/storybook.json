@@ -1,0 +1,32 @@
+{
+  "id": "storybook",
+  "name": "Storybook",
+  "cat": "ui",
+  "group": "Tooling",
+  "kind": "tool",
+  "url": "https://storybook.js.org",
+  "links": [
+    "https://storybook.js.org/docs",
+    "https://github.com/storybookjs/storybook",
+    "https://storybook.js.org/addons"
+  ],
+  "what": "A frontend workshop for building UI components and pages in isolation, used for UI development, testing, and documentation.",
+  "why": "Reach for it to build, test and document UI components in isolation, and to let AI agents reuse components and run story tests.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web",
+    "mcp"
+  ],
+  "install": "npm create storybook@latest",
+  "tags": [
+    "ui-components",
+    "component-testing",
+    "design-system"
+  ],
+  "source": "https://raw.githubusercontent.com/storybookjs/storybook/next/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "svgomg",
+  "name": "SVGOMG",
+  "cat": "ui",
+  "group": "Tooling",
+  "kind": "tool",
+  "url": "https://jakearchibald.github.io/svgomg/",
+  "what": "Web GUI for SVGO that optimises SVG files and shows the size saved and a live preview.",
+  "why": "Use it to shrink an SVG before putting it on a page, with control over what is removed.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "svg",
+    "optimize",
+    "web"
+  ],
+  "source": "https://jakearchibald.github.io/svgomg/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

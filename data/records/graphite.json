@@ -1,0 +1,32 @@
+{
+  "id": "graphite",
+  "name": "Graphite",
+  "cat": "build",
+  "group": "Code review",
+  "kind": "tool",
+  "url": "https://graphite.com/",
+  "links": [
+    "https://graphite.com/pricing",
+    "https://graphite.com/docs",
+    "https://graphite.com/features/ai-reviews"
+  ],
+  "what": "AI code review platform for stacked pull requests, with AI reviews, a merge queue, a CLI and a PR inbox, synced with GitHub.",
+  "why": "Reach for it to split large changes into stacked, sequenced PRs and get AI review and a stack-aware merge queue.",
+  "cost": "freemium",
+  "price": "Starter $20, Team $40 per user/month (annual billing)",
+  "status": "active",
+  "platforms": [
+    "web",
+    "cli",
+    "vscode",
+    "mcp"
+  ],
+  "tags": [
+    "stacked-prs",
+    "code-review",
+    "merge-queue"
+  ],
+  "source": "https://graphite.com/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

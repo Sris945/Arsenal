@@ -1,0 +1,30 @@
+{
+  "id": "codex-cli",
+  "name": "Codex CLI",
+  "cat": "build",
+  "group": "Coding assistants",
+  "kind": "agent",
+  "url": "https://developers.openai.com/codex",
+  "links": [
+    "https://github.com/openai/codex",
+    "https://developers.openai.com/codex/ide",
+    "https://github.com/openai/codex/blob/main/docs/install.md"
+  ],
+  "what": "Coding agent from OpenAI that runs locally on your computer; licensed under Apache-2.0.",
+  "why": "Reach for it to run OpenAI's coding agent in the terminal, signing in with a ChatGPT plan or an API key.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "npm install -g @openai/codex",
+  "tags": [
+    "terminal",
+    "openai",
+    "coding-agent"
+  ],
+  "source": "https://github.com/openai/codex",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

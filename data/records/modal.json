@@ -1,0 +1,29 @@
+{
+  "id": "modal",
+  "name": "Modal",
+  "cat": "ai",
+  "group": "Hosting & APIs",
+  "kind": "service",
+  "url": "https://modal.com/",
+  "links": [
+    "https://modal.com/pricing",
+    "https://modal.com/docs/guide",
+    "https://modal.com/products/inference"
+  ],
+  "what": "Serverless cloud for AI workloads that runs inference, training and sandboxes on GPUs and CPUs, billed only while code runs.",
+  "why": "Reach for it to run GPU inference, fine-tuning or sandboxed agent code without managing infrastructure, turning functions into HTTPS endpoints.",
+  "cost": "freemium",
+  "price": "$30 / month free compute",
+  "status": "active",
+  "platforms": [
+    "api"
+  ],
+  "tags": [
+    "serverless-gpu",
+    "ai-inference",
+    "sandboxes"
+  ],
+  "source": "https://modal.com/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "language-models-few-shot-learners-paper",
+  "name": "Language Models are Few-Shot Learners",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2005.14165",
+  "links": [
+    "https://arxiv.org/pdf/2005.14165"
+  ],
+  "what": "Shows that scaling a 175B-parameter autoregressive LM lets it perform new tasks from a few text examples, with no gradient updates.",
+  "why": "Defines the few-shot prompting setting most LLM applications still use; the abstract also reports where it struggles and where its web-corpus training raises method issues.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Tom B. Brown",
+    "Benjamin Mann",
+    "Nick Ryder",
+    "Melanie Subbiah",
+    "Jared Kaplan",
+    "Prafulla Dhariwal",
+    "Arvind Neelakantan",
+    "Pranav Shyam",
+    "Girish Sastry",
+    "Amanda Askell",
+    "Sandhini Agarwal",
+    "Ariel Herbert-Voss"
+  ],
+  "year": 2020,
+  "tags": [
+    "language-models",
+    "few-shot",
+    "prompting"
+  ],
+  "source": "https://arxiv.org/abs/2005.14165",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

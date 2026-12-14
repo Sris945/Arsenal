@@ -1,0 +1,30 @@
+{
+  "id": "mcp-inspector",
+  "name": "MCP Inspector",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "tool",
+  "url": "https://github.com/modelcontextprotocol/inspector",
+  "links": [
+    "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
+    "https://github.com/modelcontextprotocol/inspector/blob/main/docs/cli-smoke-testing.md"
+  ],
+  "what": "Developer tool for inspecting and testing MCP servers through a web UI, a CLI, or a terminal TUI.",
+  "why": "Reach for it to connect to a stdio or Streamable HTTP MCP server, browse and call its tools, or script smoke tests in CI with its CLI mode.",
+  "cost": "open-source",
+  "license": "MIT / Apache-2.0 (transitioning)",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web"
+  ],
+  "install": "npx @modelcontextprotocol/inspector",
+  "tags": [
+    "mcp",
+    "debugging",
+    "testing"
+  ],
+  "source": "https://github.com/modelcontextprotocol/inspector",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

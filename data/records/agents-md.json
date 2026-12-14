@@ -1,0 +1,27 @@
+{
+  "id": "agents-md",
+  "name": "AGENTS.md",
+  "cat": "agents",
+  "group": "Agent protocols & standards",
+  "kind": "spec",
+  "url": "https://agents.md",
+  "links": [
+    "https://github.com/agentsmd/agents.md",
+    "https://aaif.io"
+  ],
+  "what": "Simple open format for guiding coding agents: a Markdown file in a repository holding build, test and style instructions, described as a README for agents.",
+  "why": "Add one when you want a single instruction file that many coding agents read. It has no required fields. The closest AGENTS.md to the edited file wins, and explicit user prompts override it.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "tags": [
+    "agents-md",
+    "spec",
+    "coding-agents",
+    "instructions",
+    "markdown"
+  ],
+  "source": "https://agents.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

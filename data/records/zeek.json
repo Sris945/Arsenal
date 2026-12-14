@@ -1,0 +1,25 @@
+{
+  "id": "zeek",
+  "name": "Zeek",
+  "cat": "security",
+  "group": "Networking & OS",
+  "kind": "tool",
+  "url": "https://zeek.org/",
+  "what": "Network analysis framework that turns traffic into rich, structured logs for security monitoring and forensics.",
+  "why": "Use it when you need a searchable record of what happened on the network, not just alerts.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "tags": [
+    "network",
+    "logging",
+    "forensics"
+  ],
+  "source": "https://zeek.org/",
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "active",
+  "source": "https://www.duolingo.com/",
+  "id": "duolingo",
+  "name": "Duolingo",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "tool",
+  "url": "https://www.duolingo.com/",
+  "what": "Language-learning app with short, game-like daily lessons across dozens of languages.",
+  "why": "Use it to build a daily habit of practising a language in a few minutes.",
+  "cost": "freemium",
+  "platforms": [
+    "web",
+    "mobile"
+  ],
+  "tags": [
+    "language",
+    "habit",
+    "mobile"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

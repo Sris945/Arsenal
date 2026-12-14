@@ -1,0 +1,36 @@
+{
+  "id": "localai",
+  "name": "LocalAI",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "tool",
+  "url": "https://github.com/mudler/LocalAI",
+  "links": [
+    "https://localai.io/",
+    "https://localai.io/docs/start/quickstart/",
+    "https://localai.io/docs/start/install/"
+  ],
+  "what": "Runs open models for chat, images, speech and video on your own machines, with an API that speaks the OpenAI and Anthropic formats.",
+  "why": "Use it to self-host one API for text, vision, speech, image and embedding models on CPU or GPU. The name and logo are not MIT-licensed. The documented install pipes a script into a shell, so read it first.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "self-host",
+    "api",
+    "web",
+    "desktop"
+  ],
+  "install": "curl -sSL https://localai.io/install.sh | sh",
+  "pin": "5.0.0",
+  "tags": [
+    "openai-compatible",
+    "self-hosted",
+    "llm",
+    "local-inference",
+    "mcp"
+  ],
+  "source": "https://github.com/mudler/LocalAI",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

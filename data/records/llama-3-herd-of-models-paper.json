@@ -1,0 +1,38 @@
+{
+  "id": "llama-3-herd-of-models-paper",
+  "name": "The Llama 3 Herd of Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2407.21783",
+  "links": [
+    "https://arxiv.org/pdf/2407.21783"
+  ],
+  "what": "Introduces Llama 3, a model family with multilingual, coding, reasoning, and tool-use support; the largest is a 405B dense Transformer with a 128K-token context window.",
+  "why": "A detailed reference for how a current open-weights model family is built and released, including pre-training, post-training, and the Llama Guard 3 safety model.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Aaron Grattafiori",
+    "Abhimanyu Dubey",
+    "Abhinav Jauhri",
+    "Abhinav Pandey",
+    "Abhishek Kadian",
+    "Ahmad Al-Dahle",
+    "Aiesha Letman",
+    "Akhil Mathur",
+    "Alan Schelten",
+    "Alex Vaughan",
+    "Amy Yang",
+    "Angela Fan"
+  ],
+  "year": 2024,
+  "tags": [
+    "foundation-models",
+    "open-weights",
+    "llm"
+  ],
+  "source": "https://arxiv.org/abs/2407.21783",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

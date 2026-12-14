@@ -1,0 +1,23 @@
+{
+  "id": "standard-ebooks",
+  "name": "Standard Ebooks",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "reference",
+  "url": "https://standardebooks.org/",
+  "what": "Volunteer project that publishes carefully formatted, typographically polished public-domain ebooks.",
+  "why": "Use it to get well-made free editions of classic books.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "ebooks",
+    "classics",
+    "public-domain"
+  ],
+  "source": "https://standardebooks.org/",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

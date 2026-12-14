@@ -1,0 +1,32 @@
+{
+  "id": "axolotl",
+  "name": "Axolotl",
+  "cat": "ai",
+  "group": "Fine-tuning",
+  "kind": "framework",
+  "url": "https://github.com/axolotl-ai-cloud/axolotl",
+  "links": [
+    "https://docs.axolotl.ai",
+    "https://docs.axolotl.ai/docs/installation.html"
+  ],
+  "what": "Free and open-source tool for post-training and fine-tuning LLMs, driven by a single YAML configuration file.",
+  "why": "Use it for full fine-tuning, LoRA, QLoRA, DPO or GRPO runs, including multi-GPU and multi-node. Requires an NVIDIA GPU (Ampere or newer for bf16 and Flash Attention) or an AMD GPU, plus Python 3.12 or later.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "install": "uv pip install axolotl[deepspeed]",
+  "tags": [
+    "fine-tuning",
+    "llm",
+    "lora",
+    "yaml",
+    "multi-gpu"
+  ],
+  "source": "https://github.com/axolotl-ai-cloud/axolotl",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

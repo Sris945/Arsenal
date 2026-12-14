@@ -1,0 +1,33 @@
+{
+  "id": "openssf-scorecard",
+  "name": "OpenSSF Scorecard",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://github.com/ossf/scorecard",
+  "links": [
+    "https://scorecard.dev",
+    "https://api.scorecard.dev",
+    "https://github.com/ossf/scorecard-action"
+  ],
+  "what": "Automated tool that runs security checks on open source projects and scores each check from 0 to 10.",
+  "why": "Use it to check the security practices of your own project or of a dependency. It runs as a CLI, a GitHub Action, a REST API or an MCP server.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "api",
+    "mcp"
+  ],
+  "install": "brew install scorecard",
+  "tags": [
+    "supply-chain",
+    "scoring",
+    "open-source",
+    "github-action"
+  ],
+  "source": "https://github.com/ossf/scorecard",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "dspy",
+  "name": "DSPy",
+  "cat": "agents",
+  "group": "LLM programming",
+  "kind": "framework",
+  "url": "https://dspy.ai",
+  "links": [
+    "https://github.com/stanfordnlp/dspy"
+  ],
+  "what": "Python framework for building AI systems from structured signatures instead of prompts, with optimizers that tune prompts against a metric.",
+  "why": "Reach for it to write modular Python programs (signatures, modules such as ReAct) and optimize them with tools such as GEPA, instead of hand-writing prompts.",
+  "status": "active",
+  "install": "pip install dspy",
+  "pin": "3.5.0",
+  "tags": [
+    "llm",
+    "prompt-optimization",
+    "python",
+    "agents"
+  ],
+  "source": "https://dspy.ai",
+  "cost": "unknown",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "browserbase",
+  "name": "Browserbase",
+  "cat": "agents",
+  "group": "Browser & web agents",
+  "kind": "service",
+  "url": "https://www.browserbase.com/",
+  "what": "Hosted headless browsers for agents and scrapers, with session recording, stealth and proxies.",
+  "why": "Use it to run agent browsing in the cloud instead of managing Chrome yourself.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "headless",
+    "browser",
+    "cloud"
+  ],
+  "source": "https://www.browserbase.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

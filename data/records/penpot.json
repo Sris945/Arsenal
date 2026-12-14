@@ -1,0 +1,25 @@
+{
+  "status": "active",
+  "source": "https://penpot.app/",
+  "id": "penpot",
+  "name": "Penpot",
+  "cat": "ui",
+  "group": "Design tools",
+  "kind": "tool",
+  "url": "https://penpot.app/",
+  "what": "Open-source design and prototyping tool that works in the browser and can be self-hosted.",
+  "why": "Use it as a free Figma alternative when you want open standards or want to host it yourself.",
+  "cost": "open-source",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "design",
+    "prototyping",
+    "self-host"
+  ],
+  "license": "MPL-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

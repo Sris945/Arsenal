@@ -1,0 +1,25 @@
+{
+  "id": "weaviate",
+  "name": "Weaviate",
+  "cat": "ai",
+  "group": "Vector databases",
+  "kind": "tool",
+  "url": "https://weaviate.io/",
+  "what": "Open-source vector database with hybrid search, built-in vectorizer modules and multi-tenancy.",
+  "why": "Use it when you want vector plus keyword search in one self-hosted or managed service.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "self-host",
+    "api"
+  ],
+  "tags": [
+    "vector-db",
+    "hybrid-search",
+    "rag"
+  ],
+  "source": "https://weaviate.io/",
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

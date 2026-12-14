@@ -1,0 +1,32 @@
+{
+  "id": "sglang",
+  "name": "SGLang",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "framework",
+  "url": "https://github.com/sgl-project/sglang",
+  "links": [
+    "https://docs.sglang.io/",
+    "https://cookbook.sglang.io/",
+    "https://docs.sglang.io/docs/get-started/quickstart"
+  ],
+  "what": "Open-source inference framework for large language, vision-language and diffusion models, aimed at agentic workloads, large-scale serving and RL rollouts.",
+  "why": "Use it to serve LLMs on NVIDIA, AMD, Google TPU, Intel, Apple Silicon or Huawei Ascend hardware. The README install command needs the --prerelease=allow flag. The Cookbook gives launch commands per model and hardware.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "active",
+  "platforms": [
+    "self-host"
+  ],
+  "install": "uv pip install --prerelease=allow sglang",
+  "tags": [
+    "llm",
+    "serving",
+    "inference",
+    "multimodal",
+    "gpu"
+  ],
+  "source": "https://github.com/sgl-project/sglang",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

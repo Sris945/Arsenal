@@ -1,0 +1,30 @@
+{
+  "id": "trivy",
+  "name": "Trivy",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://github.com/aquasecurity/trivy",
+  "links": [
+    "https://trivy.dev/docs/latest/",
+    "https://github.com/aquasecurity/trivy-action"
+  ],
+  "what": "Scanner for vulnerabilities, misconfigurations, secrets and SBOM in container images, filesystems, git repositories and Kubernetes.",
+  "why": "Use it to scan container images, filesystems and IaC for CVEs, misconfigurations and leaked secrets before deployment.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "brew install trivy",
+  "tags": [
+    "container-security",
+    "vulnerability-scanner",
+    "iac",
+    "sbom"
+  ],
+  "source": "https://github.com/aquasecurity/trivy",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

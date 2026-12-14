@@ -1,0 +1,24 @@
+{
+  "status": "active",
+  "source": "https://vuejs.org/",
+  "id": "vue",
+  "name": "Vue.js",
+  "cat": "ui",
+  "group": "Web stack & motion",
+  "kind": "framework",
+  "url": "https://vuejs.org/",
+  "what": "Progressive JavaScript framework with a reactive template system and a gentle learning curve.",
+  "why": "Use it for apps where approachable templates and a strong official toolchain matter.",
+  "cost": "open-source",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "framework",
+    "reactive",
+    "frontend"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wireshark",
+  "name": "Wireshark",
+  "cat": "security",
+  "group": "Networking & OS",
+  "kind": "tool",
+  "url": "https://www.wireshark.org/",
+  "what": "Packet analyzer that captures live traffic or reads capture files and decodes hundreds of protocols.",
+  "why": "Use it when a connection misbehaves and you need to see the actual packets, not guess.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "cli"
+  ],
+  "tags": [
+    "packets",
+    "network",
+    "debugging"
+  ],
+  "source": "https://www.wireshark.org/",
+  "license": "GPL-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

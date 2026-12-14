@@ -1,0 +1,30 @@
+{
+  "id": "replicate",
+  "name": "Replicate",
+  "cat": "ai",
+  "group": "Hosting & APIs",
+  "kind": "service",
+  "url": "https://replicate.com/",
+  "links": [
+    "https://replicate.com/explore",
+    "https://replicate.com/docs",
+    "https://replicate.com/pricing",
+    "https://github.com/replicate/cog"
+  ],
+  "what": "Platform to run, fine-tune and deploy open-source machine learning models through a cloud API, with one line of code.",
+  "why": "Reach for it to call hosted image, video, speech and LLM models via API, or to deploy your own model packaged with the open-source Cog tool.",
+  "cost": "paid",
+  "price": "CPU $0.000100/sec; Nvidia T4 GPU $0.000225/sec",
+  "status": "active",
+  "platforms": [
+    "api"
+  ],
+  "tags": [
+    "model-hosting",
+    "ml-api",
+    "fine-tuning"
+  ],
+  "source": "https://replicate.com/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

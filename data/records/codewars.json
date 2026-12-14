@@ -1,0 +1,23 @@
+{
+  "id": "codewars",
+  "name": "Codewars",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "course",
+  "url": "https://www.codewars.com/",
+  "what": "Community platform for improving programming skill by solving small challenges called kata, in many languages.",
+  "why": "Use it for regular, bite-sized coding practice and to see other people's solutions.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "coding-practice",
+    "kata",
+    "challenges"
+  ],
+  "source": "https://www.codewars.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

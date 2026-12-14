@@ -1,0 +1,24 @@
+{
+  "id": "wazuh",
+  "name": "Wazuh",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://wazuh.com/",
+  "what": "Open-source security platform combining SIEM, XDR, intrusion detection, vulnerability detection and compliance checks.",
+  "why": "Use it to monitor endpoints and servers and centralise alerts without a commercial SIEM.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "self-host"
+  ],
+  "tags": [
+    "siem",
+    "xdr",
+    "monitoring"
+  ],
+  "source": "https://wazuh.com/",
+  "license": "GPL-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

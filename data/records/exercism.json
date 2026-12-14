@@ -1,0 +1,30 @@
+{
+  "id": "exercism",
+  "name": "Exercism",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "service",
+  "url": "https://exercism.org/",
+  "links": [
+    "https://exercism.org/tracks",
+    "https://exercism.org/docs",
+    "https://github.com/exercism"
+  ],
+  "what": "Coding practice site with exercises in 85 programming languages, human mentoring, automated analysis, and a CLI or in-browser editor.",
+  "why": "Suits programmers who want to practice a language and get mentor feedback on their code. Runs as a not-for-profit and states it is free.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web",
+    "cli"
+  ],
+  "tags": [
+    "coding",
+    "practice",
+    "mentoring",
+    "programming-languages"
+  ],
+  "source": "https://exercism.org/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

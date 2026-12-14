@@ -1,0 +1,40 @@
+{
+  "id": "rag-knowledge-intensive-nlp-paper",
+  "name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2005.11401",
+  "links": [
+    "https://arxiv.org/pdf/2005.11401"
+  ],
+  "what": "Proposes RAG models that pair a pre-trained seq2seq generator with a dense vector index of Wikipedia accessed by a neural retriever; sets state of the art on three open-domain QA tasks.",
+  "why": "This is the origin of the RAG pattern; the abstract explains how non-parametric memory helps with provenance and updating knowledge, which is useful background for grounded LLM systems.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Patrick Lewis",
+    "Ethan Perez",
+    "Aleksandra Piktus",
+    "Fabio Petroni",
+    "Vladimir Karpukhin",
+    "Naman Goyal",
+    "Heinrich Küttler",
+    "Mike Lewis",
+    "Wen-tau Yih",
+    "Tim Rocktäschel",
+    "Sebastian Riedel",
+    "Douwe Kiela"
+  ],
+  "year": 2020,
+  "venue": "NeurIPS 2020",
+  "tags": [
+    "rag",
+    "retrieval",
+    "nlp",
+    "knowledge"
+  ],
+  "source": "https://arxiv.org/abs/2005.11401",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

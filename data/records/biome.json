@@ -1,0 +1,24 @@
+{
+  "id": "biome",
+  "name": "Biome",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://biomejs.dev/",
+  "what": "One fast toolchain that formats and lints JavaScript, TypeScript, JSON and CSS.",
+  "why": "Use it to replace ESLint plus Prettier with a single tool and config.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "linter",
+    "formatter",
+    "javascript"
+  ],
+  "source": "https://biomejs.dev/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

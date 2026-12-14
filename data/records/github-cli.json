@@ -1,0 +1,32 @@
+{
+  "id": "github-cli",
+  "name": "GitHub CLI",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://cli.github.com",
+  "links": [
+    "https://github.com/cli/cli",
+    "https://cli.github.com/manual/",
+    "https://github.com/cli/cli/blob/trunk/docs/install_linux.md",
+    "https://github.com/cli/cli/blob/trunk/docs/install_windows.md"
+  ],
+  "what": "GitHub's official command line tool (gh), which brings pull requests, issues and other GitHub concepts to the terminal. Supports macOS, Windows and Linux.",
+  "why": "Use it to work with GitHub pull requests and issues from the terminal next to git. The README says GitHub-hosted runners have it pre-installed.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "github",
+    "cli",
+    "pull-requests",
+    "issues",
+    "git"
+  ],
+  "source": "https://github.com/cli/cli",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

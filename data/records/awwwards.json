@@ -1,0 +1,23 @@
+{
+  "id": "awwwards",
+  "name": "Awwwards",
+  "cat": "ui",
+  "group": "Inspiration & research",
+  "kind": "reference",
+  "url": "https://www.awwwards.com/",
+  "what": "Showcase and awards site for notable web design, with sites, collections and developer credits.",
+  "why": "Use it for visual inspiration and to see what high-end web design looks like.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "inspiration",
+    "websites",
+    "awards"
+  ],
+  "source": "https://www.awwwards.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

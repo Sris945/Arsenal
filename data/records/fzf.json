@@ -1,0 +1,24 @@
+{
+  "id": "fzf",
+  "name": "fzf",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/junegunn/fzf",
+  "what": "General-purpose command-line fuzzy finder for files, history, processes and anything else in a list.",
+  "why": "Use it to find files and past commands instantly from the terminal.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "fuzzy-finder",
+    "shell",
+    "cli"
+  ],
+  "source": "https://github.com/junegunn/fzf",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "heroui",
+  "name": "HeroUI",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://www.heroui.com/",
+  "what": "Free, accessible components for React and React Native.",
+  "why": "Use it for a full, good-looking component set with accessibility handled for you.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "react",
+    "tailwind",
+    "accessible"
+  ],
+  "source": "https://www.heroui.com/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lobechat",
+  "name": "LobeHub (formerly LobeChat)",
+  "cat": "ai",
+  "group": "Chat interfaces",
+  "kind": "tool",
+  "url": "https://github.com/lobehub/lobehub",
+  "what": "Open-source platform formerly known as LobeChat, now positioned as LobeHub: agents on your team with multi-provider chat and self-hosting.",
+  "why": "Use it for a self-hostable chat and agent workspace over many model providers; check the current docs, as the product has changed.",
+  "cost": "open-source",
+  "status": "renamed",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "chat-ui",
+    "agents",
+    "self-host"
+  ],
+  "source": "https://github.com/lobehub/lobehub",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

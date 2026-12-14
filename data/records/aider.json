@@ -1,0 +1,30 @@
+{
+  "id": "aider",
+  "name": "Aider",
+  "cat": "build",
+  "group": "Coding assistants",
+  "kind": "tool",
+  "url": "https://aider.chat/",
+  "links": [
+    "https://aider.chat/docs/install.html",
+    "https://aider.chat/docs/usage.html",
+    "https://github.com/Aider-AI/aider"
+  ],
+  "what": "Terminal AI pair-programming tool that lets you work with LLMs on new or existing codebases.",
+  "why": "Reach for it to pair-program with LLMs from the terminal. It maps your whole codebase and automatically commits changes with sensible commit messages.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "python -m pip install aider-install",
+  "tags": [
+    "terminal",
+    "pair-programming",
+    "ai-coding"
+  ],
+  "source": "https://github.com/Aider-AI/aider",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

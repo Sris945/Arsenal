@@ -1,0 +1,28 @@
+{
+  "id": "langchain",
+  "name": "LangChain",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "framework",
+  "url": "https://github.com/langchain-ai/langchain",
+  "links": [
+    "https://docs.langchain.com/oss/python/langchain/overview",
+    "https://reference.langchain.com/python",
+    "https://github.com/langchain-ai/langchainjs"
+  ],
+  "what": "Framework for building agents and LLM-powered applications, with a standard interface for models, embeddings and vector stores.",
+  "why": "Reach for it to build LLM apps and agents from interoperable components, and to swap model providers without rewriting application code.",
+  "cost": "open-source",
+  "license": "MIT",
+  "install": "uv add langchain",
+  "status": "active",
+  "tags": [
+    "llm-framework",
+    "agents",
+    "python",
+    "rag"
+  ],
+  "source": "https://github.com/langchain-ai/langchain",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

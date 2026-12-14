@@ -1,0 +1,33 @@
+{
+  "id": "qodo",
+  "name": "Qodo",
+  "cat": "build",
+  "group": "Code review",
+  "kind": "tool",
+  "url": "https://www.qodo.ai/",
+  "links": [
+    "https://github.com/The-PR-Agent/pr-agent",
+    "https://docs.qodo.ai/",
+    "https://www.qodo.ai/pricing/",
+    "https://www.qodo.ai/solutions/open-source/"
+  ],
+  "what": "AI code review and governance platform that reviews every pull request with cross-repo codebase context and enforces coding standards.",
+  "why": "Reach for it to review PRs across multiple repos and enforce standards. Its open-source PR-Agent is a separate, MIT-licensed community project.",
+  "cost": "freemium",
+  "price": "$30/month Pro Team credit pack (about 19 PR reviews)",
+  "status": "active",
+  "platforms": [
+    "web",
+    "cli",
+    "mcp",
+    "self-host"
+  ],
+  "tags": [
+    "ai-code-review",
+    "pull-requests",
+    "governance"
+  ],
+  "source": "https://www.qodo.ai/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

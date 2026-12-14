@@ -1,0 +1,25 @@
+{
+  "id": "deeplearning-ai-short-courses",
+  "name": "DeepLearning.AI short courses",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://deeplearning.ai/short-courses",
+  "links": [
+    "https://www.deeplearning.ai/courses",
+    "https://www.deeplearning.ai/membership"
+  ],
+  "what": "Catalog of DeepLearning.AI short courses and longer courses on prompting, agents, RAG, coding with AI and other AI topics.",
+  "why": "Suits learners at beginner to intermediate level who want short, hands-on AI courses taught by industry instructors; the catalog lists course length and level for each course.",
+  "cost": "freemium",
+  "status": "active",
+  "tags": [
+    "ai-courses",
+    "genai",
+    "agents",
+    "short-courses"
+  ],
+  "source": "https://deeplearning.ai/short-courses",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

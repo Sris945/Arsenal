@@ -1,0 +1,31 @@
+{
+  "id": "docker-mcp-catalog-and-toolkit",
+  "name": "Docker MCP Catalog and Toolkit",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "tool",
+  "url": "https://docs.docker.com/ai/mcp-catalog-and-toolkit",
+  "links": [
+    "https://docs.docker.com/ai/mcp-catalog-and-toolkit/get-started/",
+    "https://docs.docker.com/ai/mcp-catalog-and-toolkit/faqs/",
+    "https://docs.docker.com/reference/cli/docker/mcp/"
+  ],
+  "what": "The Docker MCP Catalog of 300+ verified containerized MCP servers, plus an MCP Toolkit and Gateway for managing profiles and clients centrally.",
+  "why": "Reach for it to run MCP servers from verified container images and connect many AI clients to one profile. The docs say running MCP servers locally means running untrusted code on your machine.",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "cli",
+    "mcp"
+  ],
+  "tags": [
+    "containers",
+    "mcp-catalog",
+    "gateway",
+    "docker"
+  ],
+  "source": "https://docs.docker.com/ai/mcp-catalog-and-toolkit",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

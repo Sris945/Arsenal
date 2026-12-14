@@ -1,0 +1,29 @@
+{
+  "id": "cosign",
+  "name": "cosign",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://github.com/sigstore/cosign",
+  "links": [
+    "https://docs.sigstore.dev/cosign/system_config/installation/"
+  ],
+  "what": "Sigstore tool for signing OCI containers and other artifacts and verifying those signatures, including keyless signing with Fulcio and Rekor.",
+  "why": "Use it to sign container images or blobs and to verify a signature against an expected identity before you trust an artifact. The README shows cosign sign and cosign verify with --certificate-identity.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "signing",
+    "containers",
+    "sigstore",
+    "supply-chain",
+    "oci"
+  ],
+  "source": "https://github.com/sigstore/cosign",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

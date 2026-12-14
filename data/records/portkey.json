@@ -1,0 +1,24 @@
+{
+  "id": "portkey",
+  "name": "Portkey",
+  "cat": "ai",
+  "group": "Gateways & routing",
+  "kind": "service",
+  "url": "https://portkey.ai/",
+  "what": "AI gateway with an open-source core that adds routing, fallbacks, caching, guardrails and observability across LLM providers.",
+  "why": "Use it to put one reliable layer between your app and several model providers.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "gateway",
+    "routing",
+    "observability"
+  ],
+  "source": "https://portkey.ai/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

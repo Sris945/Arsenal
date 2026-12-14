@@ -1,0 +1,23 @@
+{
+  "id": "laws-of-ux",
+  "name": "Laws of UX",
+  "cat": "ui",
+  "group": "Inspiration & research",
+  "kind": "reference",
+  "url": "https://lawsofux.com/",
+  "what": "Collection of psychology principles that shape UX, such as Hick's Law and Fitts's Law, each explained briefly.",
+  "why": "Use it to justify a design decision with a named, well-understood principle.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "ux",
+    "psychology",
+    "principles"
+  ],
+  "source": "https://lawsofux.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "llm-powered-autonomous-agents",
+  "name": "LLM Powered Autonomous Agents",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+  "links": [
+    "https://lilianweng.github.io/"
+  ],
+  "what": "Overview of LLM-powered agents covering planning, memory, and tool use, plus case studies and challenges. Author Lilian Weng; dated June 23, 2023.",
+  "why": "Read when designing an LLM agent loop: it walks through planning, self-reflection, memory types, and tool-use approaches such as ReAct, MRKL, and Toolformer.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "agents",
+    "planning",
+    "memory",
+    "tool-use"
+  ],
+  "source": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

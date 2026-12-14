@@ -1,0 +1,34 @@
+{
+  "id": "goose",
+  "name": "goose",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "agent",
+  "url": "https://goose-docs.ai/",
+  "links": [
+    "https://github.com/aaif-goose/goose",
+    "https://goose-docs.ai/docs/quickstart",
+    "https://goose-docs.ai/docs/getting-started/installation"
+  ],
+  "what": "Open source, extensible AI agent for coding, research, writing, automation and data analysis, with a desktop app and CLI. It connects tools through MCP and works with many model providers.",
+  "why": "Use it as a local general-purpose agent with your choice of model provider or local models. It is now part of the Agentic AI Foundation, and the repo also holds the alpha oi-kit. The documented CLI install pipes a script into a shell, so read it first.",
+  "cost": "open-source",
+  "license": "Apache License, Version 2.0",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "cli",
+    "mcp"
+  ],
+  "install": "curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash",
+  "tags": [
+    "agent",
+    "mcp",
+    "cli",
+    "desktop",
+    "open-source"
+  ],
+  "source": "https://github.com/aaif-goose/goose",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

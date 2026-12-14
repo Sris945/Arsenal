@@ -1,0 +1,24 @@
+{
+  "id": "tanstack-table",
+  "name": "TanStack Table",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://tanstack.com/table",
+  "what": "Headless table library for sorting, filtering, grouping and pagination, usable with React, Vue, Solid and more.",
+  "why": "Use it when you need a powerful data table and want full control of the markup.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "table",
+    "headless",
+    "data-grid"
+  ],
+  "source": "https://tanstack.com/table",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

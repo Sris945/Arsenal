@@ -1,0 +1,29 @@
+{
+  "id": "monkeytype",
+  "name": "Monkeytype",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "tool",
+  "url": "https://github.com/monkeytypegame/monkeytype",
+  "links": [
+    "https://monkeytype.com/"
+  ],
+  "what": "Minimalistic, customizable typing test with many test modes, themes and an account system to save typing speed history.",
+  "why": "Suits people who want to measure and track typing speed and accuracy, with live feedback on typos, speed and accuracy, per its README.",
+  "cost": "open-source",
+  "license": "GPL-3.0",
+  "status": "unclear",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "typing",
+    "typing-test",
+    "wpm",
+    "open-source"
+  ],
+  "source": "https://github.com/monkeytypegame/monkeytype",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

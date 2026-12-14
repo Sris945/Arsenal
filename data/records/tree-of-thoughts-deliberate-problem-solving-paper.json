@@ -1,0 +1,34 @@
+{
+  "id": "tree-of-thoughts-deliberate-problem-solving-paper",
+  "name": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.10601",
+  "links": [
+    "https://arxiv.org/pdf/2305.10601"
+  ],
+  "what": "Generalizes chain-of-thought into a tree of intermediate text thoughts, with self-evaluation, lookahead and backtracking during problem solving.",
+  "why": "Useful when a task needs search or planning; the abstract reports Game of 24 success rising to 74% versus 4% for GPT-4 with chain-of-thought prompting.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Shunyu Yao",
+    "Dian Yu",
+    "Jeffrey Zhao",
+    "Izhak Shafran",
+    "Thomas L. Griffiths",
+    "Yuan Cao",
+    "Karthik Narasimhan"
+  ],
+  "year": 2023,
+  "venue": "NeurIPS 2023",
+  "tags": [
+    "tree-of-thoughts",
+    "planning",
+    "prompting"
+  ],
+  "source": "https://arxiv.org/abs/2305.10601",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

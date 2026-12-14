@@ -1,0 +1,36 @@
+{
+  "id": "crawl4ai",
+  "name": "Crawl4AI",
+  "cat": "agents",
+  "group": "Browser & web agents",
+  "kind": "library",
+  "url": "https://crawl4ai.com",
+  "links": [
+    "https://github.com/unclecode/crawl4ai",
+    "https://docs.crawl4ai.com"
+  ],
+  "what": "Web crawler and scraper that turns pages into Markdown or structured JSON for LLMs, usable as a Python library, CLI, Docker server or hosted Crawl4AI Cloud API.",
+  "why": "Use it to feed web content into RAG or agents, self-hosted or via the cloud API. The LICENSE file is Apache 2.0 text plus an extra attribution requirement, so check it before redistributing.",
+  "cost": "open-source",
+  "price": "Cloud: 1,000 free credits a month; plans from $10",
+  "license": "Apache 2.0 + attribution requirement",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "api",
+    "mcp",
+    "self-host"
+  ],
+  "install": "pip install -U crawl4ai",
+  "pin": "v0.9.6",
+  "tags": [
+    "crawler",
+    "scraping",
+    "markdown",
+    "rag",
+    "python"
+  ],
+  "source": "https://github.com/unclecode/crawl4ai",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

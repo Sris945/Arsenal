@@ -1,0 +1,24 @@
+{
+  "id": "ghidra",
+  "name": "Ghidra",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://ghidra-sre.org/",
+  "what": "Software reverse-engineering suite with a disassembler, decompiler and scripting, released by the NSA.",
+  "why": "Reach for it to understand a binary you have no source for, such as malware samples or firmware.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "desktop"
+  ],
+  "tags": [
+    "reverse-engineering",
+    "decompiler",
+    "malware"
+  ],
+  "source": "https://ghidra-sre.org/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

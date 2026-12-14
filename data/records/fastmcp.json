@@ -1,0 +1,33 @@
+{
+  "id": "fastmcp",
+  "name": "FastMCP",
+  "cat": "agents",
+  "group": "Agent protocols & standards",
+  "kind": "framework",
+  "url": "https://gofastmcp.com",
+  "links": [
+    "https://github.com/PrefectHQ/fastmcp",
+    "https://gofastmcp.com/getting-started/installation",
+    "https://pypi.org/project/fastmcp"
+  ],
+  "what": "Python framework for building Model Context Protocol (MCP) servers, clients and interactive apps; tools are declared as ordinary Python functions.",
+  "why": "Reach for it to expose Python functions as MCP tools or to connect to MCP servers from Python. The repo is now under PrefectHQ. FastMCP Gateway is a separate enterprise product from the same team.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "api"
+  ],
+  "install": "uv add fastmcp",
+  "tags": [
+    "mcp",
+    "python",
+    "framework",
+    "server",
+    "client"
+  ],
+  "source": "https://github.com/PrefectHQ/fastmcp",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

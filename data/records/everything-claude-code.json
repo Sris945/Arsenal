@@ -1,0 +1,33 @@
+{
+  "id": "everything-claude-code",
+  "name": "Everything Claude Code (ECC)",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "plugin",
+  "url": "https://github.com/affaan-m/ECC",
+  "links": [
+    "https://ecc.tools",
+    "https://www.npmjs.com/package/ecc-universal",
+    "https://www.npmjs.com/package/ecc-agentshield"
+  ],
+  "what": "Claude Code plugin (ecc@ecc) and toolkit of agents, skills, commands, hooks and rules for multiple AI coding harnesses; MIT licensed.",
+  "why": "Reach for it when you want a preconfigured set of agents, skills, hooks and rules for Claude Code instead of building them by hand. It is large, so check what it loads before enabling it.",
+  "cost": "open-source",
+  "price": "Open-source toolkit $0; GitHub App Pro $19/active seat/month",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "npx ecc-universal@2.2.3 setup",
+  "pin": "2.2.3",
+  "tags": [
+    "claude-code",
+    "plugin",
+    "agents",
+    "skills"
+  ],
+  "source": "https://github.com/affaan-m/everything-claude-code",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

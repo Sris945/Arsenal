@@ -1,0 +1,30 @@
+{
+  "id": "weights-and-biases",
+  "name": "Weights & Biases",
+  "cat": "ai",
+  "group": "Evaluation & tracking",
+  "kind": "service",
+  "url": "https://wandb.ai/",
+  "links": [
+    "https://docs.wandb.ai/",
+    "https://wandb.ai/site/pricing",
+    "https://wandb.ai/site/weave/"
+  ],
+  "what": "AI developer platform for experiment tracking, evaluations and tracing; the page says Weights & Biases is now part of CoreWeave Forge.",
+  "why": "Reach for it to log training runs and metrics, and to trace and evaluate LLM app behavior, with dashboards and an SDK.",
+  "status": "active",
+  "platforms": [
+    "web",
+    "mobile",
+    "api"
+  ],
+  "tags": [
+    "experiment-tracking",
+    "mlops",
+    "llm-evaluation"
+  ],
+  "source": "https://wandb.ai/",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

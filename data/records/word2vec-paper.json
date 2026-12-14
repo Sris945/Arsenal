@@ -1,0 +1,27 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/1301.3781",
+  "id": "word2vec-paper",
+  "name": "Efficient Estimation of Word Representations in Vector Space",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1301.3781",
+  "what": "Introduces the word2vec models that learn dense word vectors from large text corpora, with analogy-style structure.",
+  "why": "Read it for the origin of word embeddings, the idea behind modern embedding models.",
+  "cost": "free",
+  "year": 2013,
+  "authors": [
+    "Tomas Mikolov",
+    "Kai Chen",
+    "Greg Corrado",
+    "Jeffrey Dean"
+  ],
+  "tags": [
+    "embeddings",
+    "nlp",
+    "word-vectors"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

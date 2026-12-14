@@ -1,0 +1,24 @@
+{
+  "id": "linear-mcp",
+  "name": "Linear MCP",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://linear.app/docs/mcp",
+  "what": "The Linear hosted remote MCP server reads and changes Linear issues, projects, comments and documents.",
+  "why": "Use it to let an AI client triage or update Linear work. Read-only access is available via https://mcp.linear.app/mcp/readonly or by requesting only the read OAuth scope.",
+  "status": "active",
+  "platforms": [
+    "mcp"
+  ],
+  "install": "claude mcp add --transport http linear-server https://mcp.linear.app/mcp",
+  "tags": [
+    "issue-tracking",
+    "project-management",
+    "mcp-server"
+  ],
+  "source": "https://linear.app/docs/mcp",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

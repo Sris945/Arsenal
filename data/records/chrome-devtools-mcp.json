@@ -1,0 +1,24 @@
+{
+  "id": "chrome-devtools-mcp",
+  "name": "Chrome DevTools MCP",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "what": "MCP server that lets coding agents drive Chrome DevTools: inspect pages, read the console, take screenshots and trace performance.",
+  "why": "Use it so an agent can see and debug the real rendered page, not just the code.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "mcp"
+  ],
+  "tags": [
+    "mcp",
+    "devtools",
+    "debugging"
+  ],
+  "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

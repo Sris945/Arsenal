@@ -1,0 +1,24 @@
+{
+  "id": "made-with-ml",
+  "name": "Made With ML",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://madewithml.com",
+  "links": [
+    "https://github.com/GokuMohandas/Made-With-ML"
+  ],
+  "what": "Goku Mohandas's MLOps course, now part of Anyscale, on designing, developing, deploying and iterating production ML; the page footer shows 2025 and the citation 2023.",
+  "why": "Suits developers who know Python and ML basics and want to learn production ML and MLOps. Lessons are self-paced; a live cohort is offered but its price is not stated. Page dates suggest content is not recent.",
+  "cost": "free",
+  "status": "unclear",
+  "tags": [
+    "mlops",
+    "production-ml",
+    "course",
+    "python"
+  ],
+  "source": "https://madewithml.com",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

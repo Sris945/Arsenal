@@ -1,0 +1,24 @@
+{
+  "id": "tabler-icons",
+  "name": "Tabler Icons",
+  "cat": "ui",
+  "group": "Icons & assets",
+  "kind": "library",
+  "url": "https://tabler.io/icons",
+  "what": "Large free set of consistent stroke SVG icons with React, Vue and font packages.",
+  "why": "Use it when you need breadth, thousands of icons in one consistent style.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "icons",
+    "svg",
+    "react"
+  ],
+  "source": "https://tabler.io/icons",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

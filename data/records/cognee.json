@@ -1,0 +1,35 @@
+{
+  "id": "cognee",
+  "name": "Cognee",
+  "cat": "agents",
+  "group": "Agent memory",
+  "kind": "library",
+  "url": "https://www.cognee.ai",
+  "links": [
+    "https://github.com/topoteretes/cognee",
+    "https://docs.cognee.ai/",
+    "https://docs.cognee.ai/cognee-cloud/overview"
+  ],
+  "what": "Open-source AI memory platform that turns documents, code and conversations into a knowledge graph for agents, with remember, recall, improve and forget operations.",
+  "why": "Reach for it to give agents persistent long-term memory across sessions. The README says it runs locally with no API key, and it offers Python, CLI, MCP and REST interfaces plus a managed Cognee Cloud.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "api",
+    "mcp",
+    "self-host"
+  ],
+  "install": "uv pip install \"cognee[gliner]\"",
+  "pin": "v1.6.1",
+  "tags": [
+    "agent-memory",
+    "knowledge-graph",
+    "graph-rag",
+    "python"
+  ],
+  "source": "https://github.com/topoteretes/cognee",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

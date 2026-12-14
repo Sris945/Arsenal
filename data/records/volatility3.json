@@ -1,0 +1,24 @@
+{
+  "id": "volatility3",
+  "name": "Volatility 3",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://github.com/volatilityfoundation/volatility3",
+  "what": "Memory forensics framework for extracting processes, network connections and artefacts from RAM images.",
+  "why": "Use it in incident response to analyse what was running on a compromised machine.",
+  "cost": "source-available",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "forensics",
+    "memory",
+    "incident-response"
+  ],
+  "source": "https://github.com/volatilityfoundation/volatility3",
+  "license": "Volatility Software License",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "autogen",
+  "name": "AutoGen",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://microsoft.github.io/autogen/",
+  "links": [
+    "https://github.com/microsoft/autogen",
+    "https://github.com/microsoft/agent-framework",
+    "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/"
+  ],
+  "what": "Microsoft's multi-agent framework, now archived and no longer maintained; Microsoft Agent Framework is its successor.",
+  "why": "Not recommended for new projects. The README points new users to Microsoft Agent Framework and existing users to a migration guide.",
+  "cost": "open-source",
+  "license": "MIT (code), CC-BY-4.0 (docs)",
+  "status": "archived",
+  "tags": [
+    "multi-agent",
+    "archived",
+    "python",
+    "microsoft"
+  ],
+  "source": "https://github.com/microsoft/autogen",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

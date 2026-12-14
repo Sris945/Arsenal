@@ -1,0 +1,33 @@
+{
+  "id": "dagger",
+  "name": "Dagger",
+  "cat": "build",
+  "group": "CI & workflow",
+  "kind": "tool",
+  "url": "https://dagger.io/",
+  "links": [
+    "https://docs.dagger.io",
+    "https://github.com/dagger/dagger",
+    "https://dagger.io/pricing"
+  ],
+  "what": "Programmable CI engine that builds, tests and ships code as pipelines written in real languages and run in containers.",
+  "why": "Reach for it to run the same pipelines on a laptop, in CI and in agent loops, without proprietary YAML. Its caching is incremental by default.",
+  "cost": "open-source",
+  "price": "Cloud billed on usage, minimum $20 individuals, $200 teams",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web",
+    "self-host"
+  ],
+  "install": "brew install dagger/tap/dagger",
+  "tags": [
+    "ci-cd",
+    "pipelines-as-code",
+    "containers"
+  ],
+  "source": "https://github.com/dagger/dagger",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

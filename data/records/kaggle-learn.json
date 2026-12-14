@@ -1,0 +1,23 @@
+{
+  "id": "kaggle-learn",
+  "name": "Kaggle Learn",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://www.kaggle.com/learn",
+  "what": "Short, free, hands-on courses on Python, pandas, machine learning and more, run in notebooks.",
+  "why": "Use it for quick practical ML and data skills with exercises that run in the browser.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "data-science",
+    "ml",
+    "notebooks"
+  ],
+  "source": "https://www.kaggle.com/learn",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

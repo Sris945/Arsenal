@@ -1,0 +1,23 @@
+{
+  "id": "awesome-claude-skills",
+  "name": "Awesome Claude Skills",
+  "cat": "agents",
+  "group": "Ecosystem lists",
+  "kind": "reference",
+  "url": "https://github.com/travisvn/awesome-claude-skills",
+  "what": "Curated list of Claude skills, resources and tools for customising Claude workflows.",
+  "why": "Use it to find a skill that already does what you need before writing your own.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "skills",
+    "list",
+    "claude"
+  ],
+  "source": "https://github.com/travisvn/awesome-claude-skills",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "stagehand",
+  "name": "Stagehand",
+  "cat": "agents",
+  "group": "Browser & web agents",
+  "kind": "library",
+  "url": "https://stagehand.dev",
+  "links": [
+    "https://github.com/browserbase/stagehand",
+    "https://docs.stagehand.dev"
+  ],
+  "what": "SDK for browser agents in TypeScript, Python and Go, with Playwright-style methods plus act, observe and extract for natural-language browser actions and data extraction.",
+  "why": "Use it to automate sites with LLM-driven act and extract calls. Local runs need Chrome installed; Browserbase cloud browsers, the Model Gateway and the hosted MCP server need a Browserbase API key.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "mcp",
+    "api"
+  ],
+  "install": "pnpm add @browserbasehq/stagehand 'zod@~4.4.3'",
+  "tags": [
+    "browser",
+    "automation",
+    "sdk",
+    "typescript",
+    "playwright"
+  ],
+  "source": "https://github.com/browserbase/stagehand",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

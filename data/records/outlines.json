@@ -1,0 +1,25 @@
+{
+  "id": "outlines",
+  "name": "Outlines",
+  "cat": "agents",
+  "group": "LLM programming",
+  "kind": "library",
+  "url": "https://dottxt-ai.github.io/outlines/latest/",
+  "links": [
+    "https://github.com/dottxt-ai/outlines"
+  ],
+  "what": "Python library that constrains LLM output during generation to a JSON Schema, regular expression or context-free grammar.",
+  "why": "Reach for it when you need output that matches a schema, regex or grammar across models such as OpenAI, Ollama and vLLM. The docs say it is a low-abstraction library with no agent framework needed.",
+  "status": "active",
+  "install": "pip install outlines",
+  "tags": [
+    "structured-generation",
+    "json-schema",
+    "regex",
+    "python"
+  ],
+  "source": "https://dottxt-ai.github.io/outlines/latest/",
+  "cost": "unknown",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

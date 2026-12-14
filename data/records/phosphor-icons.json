@@ -1,0 +1,32 @@
+{
+  "id": "phosphor-icons",
+  "name": "Phosphor Icons",
+  "cat": "ui",
+  "group": "Icons & assets",
+  "kind": "library",
+  "url": "https://phosphoricons.com",
+  "links": [
+    "https://github.com/phosphor-icons/homepage",
+    "https://github.com/phosphor-icons/web",
+    "https://github.com/phosphor-icons/react",
+    "https://github.com/phosphor-icons/vue"
+  ],
+  "what": "Flexible icon family with 6 weights (Thin, Light, Regular, Bold, Fill, Duotone), available for web, React, Vue, Flutter and Elm.",
+  "why": "The README says it suits interfaces, diagrams and presentations. It is available as a webfont, React components and Vue components, with a license of MIT © Phosphor Icons.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "icons",
+    "svg",
+    "icon-font",
+    "react",
+    "vue"
+  ],
+  "source": "https://github.com/phosphor-icons/homepage",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

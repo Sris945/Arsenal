@@ -1,0 +1,24 @@
+{
+  "id": "lottie-web",
+  "name": "lottie-web",
+  "cat": "ui",
+  "group": "Animation",
+  "kind": "library",
+  "url": "https://github.com/airbnb/lottie-web",
+  "what": "Renders After Effects animations exported as JSON as SVG or canvas in the browser.",
+  "why": "Use it to ship designer-made vector animations without video files.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "animation",
+    "svg",
+    "after-effects"
+  ],
+  "source": "https://github.com/airbnb/lottie-web",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

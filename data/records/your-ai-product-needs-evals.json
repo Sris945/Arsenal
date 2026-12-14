@@ -1,0 +1,21 @@
+{
+  "id": "your-ai-product-needs-evals",
+  "name": "Your AI Product Needs Evals",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://hamel.dev/blog/posts/evals/",
+  "what": "Guide to building domain-specific LLM evals: unit tests, human and model eval, A/B testing, and debugging. Author Hamel Husain; published March 29, 2024.",
+  "why": "Read before writing an eval suite for an LLM product; it uses a real estate assistant case study to show three eval levels and how to review traces.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "llm-evals",
+    "testing",
+    "monitoring",
+    "debugging"
+  ],
+  "source": "https://hamel.dev/blog/posts/evals/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "claude-agent-sdk",
+  "name": "Claude Agent SDK",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "library",
+  "url": "https://platform.claude.com/docs/en/agent-sdk/python",
+  "links": [
+    "https://github.com/anthropics/claude-agent-sdk-python",
+    "https://platform.claude.com/docs/en/agent-sdk/permissions",
+    "https://platform.claude.com/docs/en/agent-sdk/hooks"
+  ],
+  "what": "Python SDK for Claude Agent, exposing query() and ClaudeSDKClient, with in-process custom tools and hooks.",
+  "why": "Reach for it to run Claude Code-style agents from Python with the Claude Code CLI bundled, custom Python tools as in-process MCP servers, and hooks; the README covers migration from the Claude Code SDK.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "install": "pip install claude-agent-sdk",
+  "tags": [
+    "agents",
+    "claude",
+    "anthropic",
+    "python"
+  ],
+  "source": "https://github.com/anthropics/claude-agent-sdk-python",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

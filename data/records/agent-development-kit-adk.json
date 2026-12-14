@@ -1,0 +1,32 @@
+{
+  "id": "agent-development-kit-adk",
+  "name": "Agent Development Kit (ADK)",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://google.github.io/adk-docs/",
+  "links": [
+    "https://github.com/google/adk-python",
+    "https://adk.dev/"
+  ],
+  "what": "Open-source, code-first Python framework from Google for building, evaluating and deploying AI agents, with a graph-based workflow runtime.",
+  "why": "Use it to define agents and multi-agent workflows in Python, run them with adk run or adk web, and deploy to Docker or Cloud Run. The README says it is optimized for Gemini but model-agnostic.",
+  "cost": "open-source",
+  "license": "Apache License",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web"
+  ],
+  "install": "pip install google-adk",
+  "tags": [
+    "agents",
+    "google",
+    "multi-agent",
+    "python",
+    "workflows"
+  ],
+  "source": "https://github.com/google/adk-python",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

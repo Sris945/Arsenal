@@ -1,0 +1,24 @@
+{
+  "id": "ant-design",
+  "name": "Ant Design",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://ant.design/",
+  "what": "Enterprise-grade React UI library and design language with a large set of data-heavy components.",
+  "why": "Use it for admin panels and internal tools that need tables, forms and charts.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "react",
+    "enterprise",
+    "admin"
+  ],
+  "source": "https://ant.design/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

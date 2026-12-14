@@ -1,0 +1,23 @@
+{
+  "id": "tryhackme",
+  "name": "TryHackMe",
+  "cat": "security",
+  "group": "Training & CTF",
+  "kind": "course",
+  "url": "https://tryhackme.com/",
+  "what": "Browser-based learning platform with guided security rooms and virtual machines for hands-on practice.",
+  "why": "Use it as a gentle on-ramp into security with guided paths, no lab setup needed.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "training",
+    "labs",
+    "beginner"
+  ],
+  "source": "https://tryhackme.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

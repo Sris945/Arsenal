@@ -1,0 +1,24 @@
+{
+  "id": "tailwind-css",
+  "name": "Tailwind CSS",
+  "cat": "ui",
+  "group": "CSS & styling",
+  "kind": "framework",
+  "url": "https://tailwindcss.com",
+  "links": [
+    "https://github.com/tailwindlabs/tailwindcss",
+    "https://www.npmjs.com/package/tailwindcss"
+  ],
+  "what": "A utility-first CSS framework for rapidly building custom user interfaces.",
+  "why": "Reach for it when building custom user interfaces quickly with a utility-first CSS framework rather than writing bespoke stylesheets.",
+  "status": "active",
+  "tags": [
+    "css",
+    "utility-first",
+    "css-framework"
+  ],
+  "source": "https://raw.githubusercontent.com/tailwindlabs/tailwindcss/main/README.md",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

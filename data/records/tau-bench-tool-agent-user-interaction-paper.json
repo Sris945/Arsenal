@@ -1,0 +1,30 @@
+{
+  "id": "tau-bench-tool-agent-user-interaction-paper",
+  "name": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2406.12045",
+  "links": [
+    "https://arxiv.org/pdf/2406.12045"
+  ],
+  "what": "Benchmark of simulated user conversations with domain API tools and policy rules; the abstract reports gpt-4o succeeds on under 50% of tasks and is inconsistent across trials.",
+  "why": "Useful for testing customer-facing agents on rule-following and multi-turn user interaction; its pass^k metric measures reliability over repeated trials, not just one run.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Shunyu Yao",
+    "Noah Shinn",
+    "Pedram Razavi",
+    "Karthik Narasimhan"
+  ],
+  "year": 2024,
+  "tags": [
+    "agent-benchmark",
+    "tool-use",
+    "evaluation"
+  ],
+  "source": "https://arxiv.org/abs/2406.12045",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

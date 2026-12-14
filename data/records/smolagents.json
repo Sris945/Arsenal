@@ -1,0 +1,30 @@
+{
+  "id": "smolagents",
+  "name": "smolagents",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "library",
+  "url": "https://huggingface.co/docs/smolagents",
+  "links": [
+    "https://github.com/huggingface/smolagents",
+    "https://huggingface.co/blog/smolagents"
+  ],
+  "what": "Hugging Face's lightweight library for agents that write their actions as Python code, via CodeAgent and ToolCallingAgent.",
+  "why": "Use it for a small, model-agnostic agent library with sandboxed code execution (E2B, Blaxel, Modal or Docker), Hub sharing of tools and agents, and a smolagent CLI.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "install": "pip install \"smolagents[toolkit]\"",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "agents",
+    "code-agents",
+    "python",
+    "hugging-face"
+  ],
+  "source": "https://github.com/huggingface/smolagents",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

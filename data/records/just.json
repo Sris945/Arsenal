@@ -1,0 +1,30 @@
+{
+  "id": "just",
+  "name": "just",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/casey/just",
+  "links": [
+    "https://just.systems/man/en/",
+    "https://github.com/casey/just/releases"
+  ],
+  "what": "Command runner that saves and runs project-specific commands, called recipes, defined in a file named justfile.",
+  "why": "Use it for project commands without make's build-system complexity. Caveats from the docs: each recipe line runs in a fresh shell, and Windows needs sh or a configured shell.",
+  "cost": "free",
+  "license": "CC0 1.0 Universal",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "cargo install just",
+  "tags": [
+    "command-runner",
+    "justfile",
+    "make-alternative",
+    "cli"
+  ],
+  "source": "https://raw.githubusercontent.com/casey/just/master/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "figma-community",
+  "name": "Figma Community",
+  "cat": "ui",
+  "group": "Design tools",
+  "kind": "reference",
+  "url": "https://www.figma.com/community",
+  "what": "Public library of free Figma files, UI kits, templates, plugins and widgets shared by designers.",
+  "why": "Use it to start from a UI kit or template and to find plugins that speed up design work.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "templates",
+    "ui-kits",
+    "plugins"
+  ],
+  "source": "https://www.figma.com/community",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

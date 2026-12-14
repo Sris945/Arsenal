@@ -1,0 +1,53 @@
+# Sri's Arsenal
+
+A catalogue of tools, models, agent skills, papers and references worth keeping. Each entry says what it is, when to reach for it, what it costs, whether it is still maintained, and when it was last checked.
+
+**600 entries** in 9 collections: Build, UI & Design, AI platforms, Agents & skills, Research, Security, Learning, Life and Saves.
+
+## How it works
+
+- One JSON file per entry in `data/records/`. These are the source of truth.
+- `node scripts/build-data.mjs` validates every record and merges them into `data/arsenal.json`.
+- `site/` is a static site (HTML, CSS and JavaScript, no framework) that loads that JSON. Search, collection filters and links are kept in the URL hash, so any view can be shared.
+
+```
+node scripts/build-data.mjs     # validate and build data/arsenal.json
+node site/filter.test.mjs       # unit tests for the filter logic
+node scripts/check-links.mjs    # check every link (slow; writes data/linkcheck.json)
+```
+
+## Entry format
+
+See `scripts/validate-record.mjs` for the full rules. A minimal entry:
+
+```json
+{
+  "id": "act",
+  "name": "act",
+  "cat": "build",
+  "group": "CI & workflow",
+  "kind": "tool",
+  "url": "https://github.com/nektos/act",
+  "what": "One line: what it is (20-200 characters).",
+  "why": "When you would reach for it (20-300 characters).",
+  "cost": "open-source",
+  "status": "active",
+  "tags": ["github-actions", "local-testing"],
+  "source": "https://github.com/nektos/act",
+  "verified": "2026-12-04"
+}
+```
+
+## Trust levels
+
+- `reviewed`: the maintainer checked the entry against its source.
+- `listed`: it passed the automated checks (valid format, link responds). Costs, licences and descriptions may still be wrong, so check before relying on them.
+- `flagged`: a known risk.
+
+## Contributing
+
+Pull requests that add or fix an entry are welcome; contribution guidelines and automated checks are coming. Until then, open an issue with the link and a one-line description.
+
+## Licence
+
+Not yet chosen.

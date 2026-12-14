@@ -1,0 +1,36 @@
+{
+  "id": "langfuse",
+  "name": "Langfuse",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "service",
+  "url": "https://langfuse.com/",
+  "links": [
+    "https://github.com/langfuse/langfuse",
+    "https://langfuse.com/docs",
+    "https://langfuse.com/pricing",
+    "https://langfuse.com/self-hosting"
+  ],
+  "what": "Open-source AI engineering platform for LLM tracing, evals, and prompt management, on Cloud or self-hosted.",
+  "why": "Reach for it to trace LLM and agent calls, run evals and experiments on datasets, and manage prompts, either on Langfuse Cloud or self-hosted.",
+  "cost": "open-source",
+  "price": "Hobby free; Core $29/month; Pro $199/month; self-hosting free",
+  "license": "MIT (except ee folders)",
+  "status": "active",
+  "platforms": [
+    "web",
+    "api",
+    "cli",
+    "mcp",
+    "self-host"
+  ],
+  "tags": [
+    "llm-observability",
+    "evals",
+    "tracing",
+    "prompt-management"
+  ],
+  "source": "https://langfuse.com/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

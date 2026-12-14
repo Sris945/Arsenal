@@ -1,0 +1,30 @@
+{
+  "id": "gorilla-llm-massive-apis-paper",
+  "name": "Gorilla: Large Language Model Connected with Massive APIs",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.15334",
+  "links": [
+    "https://arxiv.org/pdf/2305.15334"
+  ],
+  "what": "A LLaMA-based model finetuned to write API calls that the abstract says surpasses GPT-4 on that task; paired with a document retriever and the APIBench dataset.",
+  "why": "Relevant when wiring LLMs to real APIs: it covers reducing hallucinated API calls and keeping calls current when documentation changes via a retriever.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Shishir G. Patil",
+    "Tianjun Zhang",
+    "Xin Wang",
+    "Joseph E. Gonzalez"
+  ],
+  "year": 2023,
+  "tags": [
+    "tool-use",
+    "api-calls",
+    "retrieval"
+  ],
+  "source": "https://arxiv.org/abs/2305.15334",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

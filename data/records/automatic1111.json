@@ -1,0 +1,25 @@
+{
+  "status": "active",
+  "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "id": "automatic1111",
+  "name": "Stable Diffusion WebUI (AUTOMATIC1111)",
+  "cat": "ai",
+  "group": "Platforms & self-hosting",
+  "kind": "tool",
+  "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "what": "Browser UI for running Stable Diffusion locally, with extensions for img2img, inpainting and upscaling.",
+  "why": "Use it to generate and edit images on your own GPU with a large extension ecosystem.",
+  "cost": "open-source",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "image-generation",
+    "stable-diffusion",
+    "local"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "textbooks-are-all-you-need-paper",
+  "name": "Textbooks Are All You Need",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2306.11644",
+  "links": [
+    "https://arxiv.org/pdf/2306.11644"
+  ],
+  "what": "Introduces phi-1, a 1.3B-parameter code model trained on textbook-quality web data and GPT-3.5 synthetic textbooks, scoring 50.6% on HumanEval.",
+  "why": "Shows how data quality can let a small code model reach 50.6% pass@1 on HumanEval and 55.5% on MBPP. The abstract covers code models only.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Suriya Gunasekar",
+    "Yi Zhang",
+    "Jyoti Aneja",
+    "Caio César Teodoro Mendes",
+    "Allie Del Giorno",
+    "Sivakanth Gopi",
+    "Mojan Javaheripi",
+    "Piero Kauffmann",
+    "Gustavo de Rosa",
+    "Olli Saarikivi",
+    "Adil Salim",
+    "Shital Shah"
+  ],
+  "year": 2023,
+  "tags": [
+    "phi-1",
+    "code",
+    "synthetic-data",
+    "small-models"
+  ],
+  "source": "https://arxiv.org/abs/2306.11644",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

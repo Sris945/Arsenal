@@ -1,0 +1,30 @@
+{
+  "id": "inspect",
+  "name": "Inspect",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://inspect.aisi.org.uk/",
+  "links": [
+    "https://github.com/UKGovernmentBEIS/inspect_ai",
+    "https://inspect.aisi.org.uk/evals/"
+  ],
+  "what": "Open-source framework from the UK AI Security Institute for large language model evaluations, with datasets, solvers and scorers.",
+  "why": "Reach for it to write and run LLM evals and agent evaluations, with 200+ pre-built benchmarks and a web viewer for inspecting results.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip install inspect-ai",
+  "tags": [
+    "llm-evals",
+    "benchmarks",
+    "agent-evaluation",
+    "python"
+  ],
+  "source": "https://inspect.aisi.org.uk/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

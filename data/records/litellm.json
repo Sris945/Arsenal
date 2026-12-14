@@ -1,0 +1,32 @@
+{
+  "id": "litellm",
+  "name": "LiteLLM",
+  "cat": "ai",
+  "group": "Gateways & routing",
+  "kind": "tool",
+  "url": "https://github.com/BerriAI/litellm",
+  "links": [
+    "https://docs.litellm.ai/docs/simple_proxy",
+    "https://docs.litellm.ai/docs/providers",
+    "https://www.litellm.ai/ai-gateway"
+  ],
+  "what": "Open source AI Gateway and Python SDK that calls 100+ LLM providers through a single OpenAI-format interface.",
+  "why": "Reach for it to route calls to many LLM providers through one OpenAI-compatible endpoint, with virtual keys, spend tracking and load balancing.",
+  "install": "uv add litellm",
+  "platforms": [
+    "self-host",
+    "api",
+    "cli"
+  ],
+  "status": "active",
+  "tags": [
+    "llm-gateway",
+    "openai-compatible",
+    "llm-proxy",
+    "python-sdk"
+  ],
+  "source": "https://github.com/BerriAI/litellm",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

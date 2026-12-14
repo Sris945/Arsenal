@@ -1,0 +1,26 @@
+{
+  "id": "hugging-face-llm-course",
+  "name": "Hugging Face LLM Course",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://huggingface.co/learn/llm-course",
+  "links": [
+    "https://github.com/huggingface/course",
+    "https://github.com/huggingface/notebooks"
+  ],
+  "what": "Free course on large language models and NLP using Hugging Face libraries (Transformers, Datasets, Tokenizers, Accelerate) and the Hub.",
+  "why": "Suits learners with good Python who have some intro deep learning background; covers Transformers, fine-tuning, datasets and LLM techniques in chapters, with code runnable in Colab.",
+  "cost": "free",
+  "license": "Apache-2.0",
+  "status": "active",
+  "tags": [
+    "llm",
+    "nlp",
+    "transformers",
+    "hugging-face"
+  ],
+  "source": "https://huggingface.co/learn/llm-course",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

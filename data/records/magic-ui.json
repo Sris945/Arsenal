@@ -1,0 +1,24 @@
+{
+  "id": "magic-ui",
+  "name": "Magic UI",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://magicui.design/",
+  "what": "Animated React, Tailwind and Motion components for landing pages, such as marquees, beams and text effects.",
+  "why": "Use it to add polished motion to a marketing page without writing the animations.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "animation",
+    "components",
+    "landing-page"
+  ],
+  "source": "https://magicui.design/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

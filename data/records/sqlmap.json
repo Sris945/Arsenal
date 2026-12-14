@@ -1,0 +1,24 @@
+{
+  "id": "sqlmap",
+  "name": "sqlmap",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://sqlmap.org/",
+  "what": "Penetration-testing tool that automates detecting and exploiting SQL injection flaws in web applications.",
+  "why": "Use it on authorised tests to confirm whether an injectable parameter is really exploitable.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "sql-injection",
+    "pentest",
+    "web"
+  ],
+  "source": "https://sqlmap.org/",
+  "license": "GPL-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

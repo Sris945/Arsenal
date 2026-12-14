@@ -1,0 +1,33 @@
+{
+  "id": "caddy",
+  "name": "Caddy",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://caddyserver.com",
+  "links": [
+    "https://github.com/caddyserver/caddy",
+    "https://caddyserver.com/docs/",
+    "https://caddyserver.com/docs/install",
+    "https://caddyserver.com/docs/getting-started"
+  ],
+  "what": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS, configured with a Caddyfile, native JSON or a JSON API.",
+  "why": "Use it when you want a web server or reverse proxy that uses TLS by default. The README says it uses ZeroSSL and Let's Encrypt for public names and a local CA for internal names and IPs.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "tags": [
+    "web-server",
+    "https",
+    "reverse-proxy",
+    "tls",
+    "go"
+  ],
+  "source": "https://github.com/caddyserver/caddy",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

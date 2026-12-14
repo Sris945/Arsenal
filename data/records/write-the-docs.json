@@ -1,0 +1,26 @@
+{
+  "id": "write-the-docs",
+  "name": "Write the Docs",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "guide",
+  "url": "https://www.writethedocs.org/",
+  "links": [
+    "https://www.writethedocs.org/guide/",
+    "https://www.writethedocs.org/slack/",
+    "https://www.writethedocs.org/newsletter/"
+  ],
+  "what": "Global community for people who care about documentation, with Slack, meetups, conferences, a newsletter and a software documentation guide.",
+  "why": "Suits tech writers, developers and others who write docs and want peers, talks and learning resources. The site lists conferences through 2027.",
+  "status": "active",
+  "tags": [
+    "documentation",
+    "community",
+    "technical-writing",
+    "conference"
+  ],
+  "source": "https://www.writethedocs.org/",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

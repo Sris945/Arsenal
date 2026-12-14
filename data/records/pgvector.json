@@ -1,0 +1,29 @@
+{
+  "id": "pgvector",
+  "name": "pgvector",
+  "cat": "ai",
+  "group": "Vector databases",
+  "kind": "library",
+  "url": "https://github.com/pgvector/pgvector",
+  "links": [
+    "https://github.com/pgvector/pgvector/blob/master/CHANGELOG.md",
+    "https://hub.docker.com/r/pgvector/pgvector"
+  ],
+  "what": "Postgres extension for vector similarity search with exact and approximate nearest neighbor search, HNSW and IVFFlat indexes.",
+  "why": "The README says to store your vectors with the rest of your data in Postgres. It supports several distance functions and vector types, and works with any language that has a Postgres client.",
+  "status": "active",
+  "platforms": [
+    "self-host"
+  ],
+  "pin": "0.8.7",
+  "tags": [
+    "postgres",
+    "vector-search",
+    "extension",
+    "hnsw"
+  ],
+  "source": "https://raw.githubusercontent.com/pgvector/pgvector/master/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

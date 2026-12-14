@@ -1,0 +1,24 @@
+{
+  "id": "motion-primitives",
+  "name": "Motion-Primitives",
+  "cat": "ui",
+  "group": "Animation",
+  "kind": "library",
+  "url": "https://motion-primitives.com/",
+  "what": "Collection of animated UI components built with Motion and Tailwind, installable as code you own.",
+  "why": "Use it to add refined micro-interactions and text effects without writing them from scratch.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "animation",
+    "components",
+    "motion"
+  ],
+  "source": "https://motion-primitives.com/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

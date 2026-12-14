@@ -1,0 +1,24 @@
+{
+  "id": "bmad-method",
+  "name": "BMAD-METHOD",
+  "cat": "agents",
+  "group": "Agents & orchestration",
+  "kind": "framework",
+  "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+  "what": "Agile AI-driven development method with specialised agents for analyst, architect, product owner and developer roles.",
+  "why": "Use it to run a whole project through planning, design and build with role-based agents.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "agile",
+    "multi-agent",
+    "methodology"
+  ],
+  "source": "https://github.com/bmad-code-org/BMAD-METHOD",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

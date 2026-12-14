@@ -1,0 +1,22 @@
+{
+  "id": "who-physical-activity-sedentary-guidelines",
+  "name": "WHO guidelines on physical activity and sedentary behaviour",
+  "cat": "life",
+  "group": "Health & ergonomics",
+  "kind": "guide",
+  "url": "https://www.who.int/publications/i/item/9789240015128",
+  "what": "WHO guideline dated 25 November 2020 with public health recommendations on physical activity and sedentary behaviour for children, adolescents, adults and older adults.",
+  "why": "WHO says it covers the amount of physical activity (frequency, intensity, duration) and includes subgroups such as pregnant and postpartum women and people with chronic conditions or disability.",
+  "license": "CC BY-NC-SA 3.0 IGO",
+  "status": "unclear",
+  "tags": [
+    "physical-activity",
+    "sedentary",
+    "who",
+    "guidelines"
+  ],
+  "source": "https://www.who.int/publications/i/item/9789240015128",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

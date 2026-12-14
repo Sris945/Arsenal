@@ -1,0 +1,25 @@
+{
+  "id": "daytona",
+  "name": "Daytona",
+  "cat": "agents",
+  "group": "Sandboxes",
+  "kind": "tool",
+  "url": "https://www.daytona.io/",
+  "what": "Secure, fast sandboxes for running AI-generated code, with an SDK to create and drive them.",
+  "why": "Use it to execute untrusted agent code in isolation rather than on your own machine.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "api",
+    "self-host"
+  ],
+  "tags": [
+    "sandbox",
+    "code-execution",
+    "isolation"
+  ],
+  "source": "https://www.daytona.io/",
+  "license": "AGPL-3.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

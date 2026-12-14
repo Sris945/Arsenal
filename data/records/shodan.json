@@ -1,0 +1,24 @@
+{
+  "id": "shodan",
+  "name": "Shodan",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "service",
+  "url": "https://www.shodan.io/",
+  "what": "Search engine for internet-connected devices that indexes banners, open ports and exposed services.",
+  "why": "Use it to see what your own organisation has exposed to the internet.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "osint",
+    "exposure",
+    "recon"
+  ],
+  "source": "https://www.shodan.io/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

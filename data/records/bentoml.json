@@ -1,0 +1,25 @@
+{
+  "id": "bentoml",
+  "name": "BentoML",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "framework",
+  "url": "https://github.com/bentoml/BentoML",
+  "what": "Python framework for packaging models into API services and containers, with adaptive batching.",
+  "why": "Use it to turn a model script into a deployable service with little glue code.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "api"
+  ],
+  "tags": [
+    "serving",
+    "deployment",
+    "python"
+  ],
+  "source": "https://github.com/bentoml/BentoML",
+  "license": "Apache-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "overthewire",
+  "name": "OverTheWire",
+  "cat": "security",
+  "group": "Training & CTF",
+  "kind": "course",
+  "url": "https://overthewire.org/wargames/",
+  "what": "Free wargames that teach security concepts through SSH-based puzzles, starting with the Bandit game.",
+  "why": "Use it to learn the Linux command line and basic security by solving levels.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "wargames",
+    "ctf",
+    "linux"
+  ],
+  "source": "https://overthewire.org/wargames/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

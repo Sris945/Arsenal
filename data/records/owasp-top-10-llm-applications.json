@@ -1,0 +1,24 @@
+{
+  "id": "owasp-top-10-llm-applications",
+  "name": "OWASP Top 10 for LLM Applications",
+  "cat": "security",
+  "group": "Standards & frameworks",
+  "kind": "reference",
+  "url": "https://genai.owasp.org/llm-top-10/",
+  "links": [
+    "https://genai.owasp.org/resources/"
+  ],
+  "what": "Community-driven OWASP list of top risks for LLM applications; the project site lists a 2026 edition alongside the 2025 one.",
+  "why": "Use it to scope security reviews and threat models for applications built on large language models.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "llm-security",
+    "owasp",
+    "genai",
+    "ai-risk"
+  ],
+  "source": "https://genai.owasp.org/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

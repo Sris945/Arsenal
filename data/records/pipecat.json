@@ -1,0 +1,34 @@
+{
+  "id": "pipecat",
+  "name": "Pipecat",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://docs.pipecat.ai",
+  "links": [
+    "https://github.com/pipecat-ai/pipecat",
+    "https://docs.pipecat.ai/getting-started/quickstart",
+    "https://github.com/pipecat-ai/pipecat-examples"
+  ],
+  "what": "Open-source Python framework for building real-time voice and multimodal conversational agents, including multi-agent systems.",
+  "why": "Use it to build voice assistants or phone agents that combine speech recognition, an LLM and text-to-speech over transports such as WebSockets or WebRTC. Its README lists the supported services.",
+  "cost": "open-source",
+  "license": "BSD 2-Clause License",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "api",
+    "self-host"
+  ],
+  "install": "pip install pipecat-ai",
+  "tags": [
+    "voice",
+    "multimodal",
+    "agents",
+    "real-time",
+    "python"
+  ],
+  "source": "https://raw.githubusercontent.com/pipecat-ai/pipecat/main/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "composio",
+  "name": "Composio",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "service",
+  "url": "https://composio.dev",
+  "links": [
+    "https://docs.composio.dev",
+    "https://docs.composio.dev/docs/quickstart",
+    "https://composio.dev/pricing/platform"
+  ],
+  "what": "Platform that gives AI agents tool discovery, per-user authentication and execution across 1,500+ apps through Python and TypeScript SDKs, a REST API, a CLI and MCP.",
+  "why": "Use it to connect agents to SaaS apps without building OAuth per app. The pricing page says the Hobby plan is hard-capped at 20K tool calls a month on Composio-managed apps.",
+  "cost": "freemium",
+  "price": "Platform: Hobby $0, Pro $29/mo; Enterprise custom",
+  "status": "active",
+  "platforms": [
+    "api",
+    "mcp",
+    "cli"
+  ],
+  "install": "pip install python-dotenv composio composio-openai-agents openai-agents",
+  "tags": [
+    "tools",
+    "integrations",
+    "mcp",
+    "oauth",
+    "agents"
+  ],
+  "source": "https://docs.composio.dev/docs/quickstart",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

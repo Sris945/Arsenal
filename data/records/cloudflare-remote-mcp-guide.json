@@ -1,0 +1,29 @@
+{
+  "id": "cloudflare-remote-mcp-guide",
+  "name": "Remote MCP servers on Cloudflare Workers",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "guide",
+  "url": "https://developers.cloudflare.com/agents/model-context-protocol/",
+  "links": [
+    "https://developers.cloudflare.com/agents/model-context-protocol/guides/remote-mcp-server/"
+  ],
+  "what": "Cloudflare docs for building and deploying remote MCP servers on Workers, using Streamable HTTP transport and optional OAuth authentication.",
+  "why": "Use it to deploy your own MCP server on Cloudflare. The guide notes an unauthenticated deployment accepts any client, so add OAuth where access must be limited.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "cli"
+  ],
+  "install": "npm create cloudflare@latest -- remote-mcp-server-authless --template=cloudflare/ai/demos/remote-mcp-authless",
+  "tags": [
+    "workers",
+    "deployment",
+    "remote-mcp",
+    "cloudflare"
+  ],
+  "source": "https://developers.cloudflare.com/agents/model-context-protocol/guides/remote-mcp-server/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "metasploit",
+  "name": "Metasploit Framework",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://www.metasploit.com/",
+  "what": "Penetration-testing framework with a large library of exploits, payloads and auxiliary modules.",
+  "why": "Use it on authorised tests to validate that a vulnerability is really exploitable.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "pentest",
+    "exploits",
+    "framework"
+  ],
+  "source": "https://www.metasploit.com/",
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

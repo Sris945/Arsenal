@@ -1,0 +1,39 @@
+{
+  "id": "osworld-paper",
+  "name": "OSWorld: Benchmarking Multimodal Agents in Real Computer Environments",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2404.07972",
+  "links": [
+    "https://arxiv.org/pdf/2404.07972"
+  ],
+  "what": "OSWorld is a real computer environment (Ubuntu, Windows, macOS) for multimodal agents, with a benchmark of 369 tasks and execution-based evaluation scripts.",
+  "why": "A benchmark for computer-use agents on real apps and workflows. The abstract reports the best model at 12.24% success against 72.36% for humans, mainly failing at GUI grounding and operational knowledge.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Tianbao Xie",
+    "Danyang Zhang",
+    "Jixuan Chen",
+    "Xiaochuan Li",
+    "Siheng Zhao",
+    "Ruisheng Cao",
+    "Toh Jing Hua",
+    "Zhoujun Cheng",
+    "Dongchan Shin",
+    "Fangyu Lei",
+    "Yitao Liu",
+    "Yiheng Xu"
+  ],
+  "year": 2024,
+  "tags": [
+    "benchmark",
+    "computer-use",
+    "multimodal",
+    "agents"
+  ],
+  "source": "https://arxiv.org/abs/2404.07972",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

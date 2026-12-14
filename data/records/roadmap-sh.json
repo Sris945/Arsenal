@@ -1,0 +1,23 @@
+{
+  "id": "roadmap-sh",
+  "name": "roadmap.sh",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "guide",
+  "url": "https://roadmap.sh/",
+  "what": "Community-made visual roadmaps for roles and technologies such as frontend, backend, DevOps and AI engineer.",
+  "why": "Use it to see what to learn next and in what order for a role or stack.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "roadmap",
+    "career",
+    "skills"
+  ],
+  "source": "https://roadmap.sh/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

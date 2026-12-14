@@ -1,0 +1,39 @@
+{
+  "id": "toolllm-paper",
+  "name": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2307.16789",
+  "links": [
+    "https://arxiv.org/pdf/2307.16789"
+  ],
+  "what": "ToolLLM is a tool-use framework with ToolBench (16,464 RapidAPI APIs), a DFS-based decision tree reasoning method, ToolEval, and a fine-tuned ToolLLaMA.",
+  "why": "Covers data construction, training and evaluation for open-source tool use. ToolLLaMA is reported comparable to ChatGPT and generalizes to unseen APIs. ToolBench data was generated automatically with ChatGPT.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Yujia Qin",
+    "Shihao Liang",
+    "Yining Ye",
+    "Kunlun Zhu",
+    "Lan Yan",
+    "Yaxi Lu",
+    "Yankai Lin",
+    "Xin Cong",
+    "Xiangru Tang",
+    "Bill Qian",
+    "Sihan Zhao",
+    "Lauren Hong"
+  ],
+  "year": 2023,
+  "tags": [
+    "tool-use",
+    "apis",
+    "dataset",
+    "fine-tuning"
+  ],
+  "source": "https://arxiv.org/abs/2307.16789",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

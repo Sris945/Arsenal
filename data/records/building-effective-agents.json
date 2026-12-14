@@ -1,0 +1,25 @@
+{
+  "id": "building-effective-agents",
+  "name": "Building effective agents",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "guide",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "links": [
+    "https://platform.claude.com/docs/en/managed-agents/overview",
+    "https://platform.claude.com/cookbook/patterns-agents-basic-workflows"
+  ],
+  "what": "Anthropic engineering article describing agent patterns: prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer, and autonomous agents.",
+  "why": "Read it to choose between simple workflows and autonomous agents; the page notes that much of its tooling guidance has changed since December 2024.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "ai-agents",
+    "agent-patterns",
+    "workflows",
+    "llm"
+  ],
+  "source": "https://www.anthropic.com/engineering/building-effective-agents",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

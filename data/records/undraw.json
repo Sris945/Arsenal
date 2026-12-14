@@ -1,0 +1,23 @@
+{
+  "status": "active",
+  "source": "https://undraw.co/",
+  "id": "undraw",
+  "name": "unDraw",
+  "cat": "ui",
+  "group": "Icons & assets",
+  "kind": "reference",
+  "url": "https://undraw.co/",
+  "what": "Library of free, open-licence SVG illustrations whose colours you can change to match your brand.",
+  "why": "Use it to add consistent spot illustrations to a landing page or app without a designer.",
+  "cost": "free",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "illustrations",
+    "svg",
+    "assets"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

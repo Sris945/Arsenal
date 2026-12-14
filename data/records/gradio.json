@@ -1,0 +1,33 @@
+{
+  "id": "gradio",
+  "name": "Gradio",
+  "cat": "ai",
+  "group": "Chat interfaces",
+  "kind": "library",
+  "url": "https://gradio.app",
+  "links": [
+    "https://github.com/gradio-app/gradio",
+    "https://gradio.app/docs/",
+    "https://gradio.app/guides/",
+    "https://gradio.app/getting_started/"
+  ],
+  "what": "Python package for building a demo or web application for a machine learning model, an API, or any Python function.",
+  "why": "The README says no JavaScript, CSS or web hosting experience is needed. It also provides gr.ChatInterface for chatbot UIs and a share=True option that creates a public URL.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "install": "pip install --upgrade gradio",
+  "tags": [
+    "python",
+    "machine-learning",
+    "demo",
+    "chatbot",
+    "ui"
+  ],
+  "source": "https://github.com/gradio-app/gradio",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

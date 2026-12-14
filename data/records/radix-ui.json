@@ -1,0 +1,28 @@
+{
+  "id": "radix-ui",
+  "name": "Radix UI",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://www.radix-ui.com/primitives",
+  "links": [
+    "https://github.com/radix-ui/primitives",
+    "https://www.radix-ui.com/primitives/docs/overview/introduction"
+  ],
+  "what": "Unstyled, accessible, open source React primitives for building high-quality web apps and design systems.",
+  "why": "Reach for it when building a design system that needs accessible dialogs, dropdowns, popovers and similar components without imposed styles.",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "react",
+    "unstyled",
+    "accessible",
+    "primitives"
+  ],
+  "source": "https://www.radix-ui.com/primitives",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

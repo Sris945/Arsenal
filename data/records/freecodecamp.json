@@ -1,0 +1,23 @@
+{
+  "id": "freecodecamp",
+  "name": "freeCodeCamp",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://www.freecodecamp.org/",
+  "what": "Nonprofit with free interactive coding lessons, certifications and a large library of tutorials.",
+  "why": "Use it for hands-on practice in web development, data and security fundamentals.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "coding",
+    "certification",
+    "tutorials"
+  ],
+  "source": "https://www.freecodecamp.org/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

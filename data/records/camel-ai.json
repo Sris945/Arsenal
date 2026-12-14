@@ -1,0 +1,24 @@
+{
+  "id": "camel-ai",
+  "name": "CAMEL",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://github.com/camel-ai/camel",
+  "what": "Multi-agent framework and research community for role-playing agents and large-scale agent simulations.",
+  "why": "Use it to explore multi-agent collaboration patterns and study how agent societies behave.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "multi-agent",
+    "role-play",
+    "research"
+  ],
+  "source": "https://github.com/camel-ai/camel",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

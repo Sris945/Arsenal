@@ -1,0 +1,39 @@
+{
+  "id": "evaluating-large-language-models-trained-on-code-paper",
+  "name": "Evaluating Large Language Models Trained on Code",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2107.03374",
+  "links": [
+    "https://arxiv.org/pdf/2107.03374"
+  ],
+  "what": "Introduces Codex, a GPT model fine-tuned on public GitHub code, and HumanEval, a benchmark that checks functional correctness of Python code written from docstrings.",
+  "why": "Explains how HumanEval scores are measured and reports that repeated sampling can greatly raise solve rates; it also covers the model limitations and the broader impacts of code generation.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Mark Chen",
+    "Jerry Tworek",
+    "Heewoo Jun",
+    "Qiming Yuan",
+    "Henrique Ponde de Oliveira Pinto",
+    "Jared Kaplan",
+    "Harri Edwards",
+    "Yuri Burda",
+    "Nicholas Joseph",
+    "Greg Brockman",
+    "Alex Ray",
+    "Raul Puri"
+  ],
+  "year": 2021,
+  "tags": [
+    "code-generation",
+    "llm",
+    "benchmark",
+    "codex"
+  ],
+  "source": "https://arxiv.org/abs/2107.03374",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

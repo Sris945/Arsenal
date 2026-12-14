@@ -1,0 +1,33 @@
+{
+  "id": "e2b",
+  "name": "E2B",
+  "cat": "agents",
+  "group": "Sandboxes",
+  "kind": "service",
+  "url": "https://e2b.dev",
+  "links": [
+    "https://github.com/e2b-dev/E2B",
+    "https://e2b.dev/docs",
+    "https://e2b.dev/pricing"
+  ],
+  "what": "Cloud infrastructure for running AI-generated code in isolated sandboxes, controlled through JavaScript and Python SDKs, with Code Interpreter and Desktop SDKs.",
+  "why": "Use it to execute untrusted LLM-written code or give agents a sandboxed computer. The pricing page says sandboxes are CPU-only with no GPUs, and Hobby sessions last up to 1 hour.",
+  "cost": "freemium",
+  "price": "Hobby $0 (one-time $100 credits); Pro $150/mo plus usage",
+  "license": "Apache License, Version 2.0",
+  "status": "active",
+  "platforms": [
+    "api",
+    "self-host"
+  ],
+  "install": "pip install e2b",
+  "tags": [
+    "sandbox",
+    "code-execution",
+    "agents",
+    "cloud"
+  ],
+  "source": "https://e2b.dev/pricing",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

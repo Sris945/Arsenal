@@ -1,0 +1,39 @@
+{
+  "id": "instructgpt-paper",
+  "name": "Training language models to follow instructions with human feedback",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2203.02155",
+  "links": [
+    "https://arxiv.org/pdf/2203.02155"
+  ],
+  "what": "Fine-tunes GPT-3 with supervised learning on demonstrations, then with reinforcement learning on human rankings of outputs, producing InstructGPT.",
+  "why": "Documents the supervised-fine-tuning plus RLHF recipe behind instruction-following models; the abstract reports a 1.3B InstructGPT preferred over 175B GPT-3 in human evaluations.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Long Ouyang",
+    "Jeff Wu",
+    "Xu Jiang",
+    "Diogo Almeida",
+    "Carroll L. Wainwright",
+    "Pamela Mishkin",
+    "Chong Zhang",
+    "Sandhini Agarwal",
+    "Katarina Slama",
+    "Alex Ray",
+    "John Schulman",
+    "Jacob Hilton"
+  ],
+  "year": 2022,
+  "tags": [
+    "rlhf",
+    "instruction-tuning",
+    "alignment",
+    "human-feedback"
+  ],
+  "source": "https://arxiv.org/abs/2203.02155",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

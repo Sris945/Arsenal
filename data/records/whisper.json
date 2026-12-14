@@ -1,0 +1,30 @@
+{
+  "id": "whisper",
+  "name": "Whisper",
+  "cat": "ai",
+  "group": "Speech",
+  "kind": "library",
+  "url": "https://github.com/openai/whisper",
+  "links": [
+    "https://openai.com/blog/whisper",
+    "https://arxiv.org/abs/2212.04356"
+  ],
+  "what": "General-purpose speech recognition model that does multilingual speech recognition, speech translation and language identification.",
+  "why": "The README shows a whisper command-line tool and a Python transcribe() API. It states the code and model weights are released under the MIT License.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip install -U openai-whisper",
+  "tags": [
+    "speech-recognition",
+    "transcription",
+    "translation",
+    "python"
+  ],
+  "source": "https://github.com/openai/whisper",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,15 @@
+{
+  "chatgpt": { "url": "https://chatgpt.com/" },
+  "antigravity-awesome-skills": { "url": "https://github.com/sickn33/antigravity-awesome-skills" },
+  "personaplex-7b": { "url": "https://github.com/NVIDIA/PersonaPlex" },
+  "agency-agents": { "url": "https://github.com/msitarzewski/agency-agents" },
+  "windows-11-godmode": { "url": "https://en.wikipedia.org/wiki/Windows_Master_Control_Panel_shortcut" },
+  "cursor": { "url": "https://cursor.com/", "renamedTo": "Grok Build" },
+  "kling-ai-magiclight-ai": { "url": "https://kling.ai/" },
+  "notion": { "url": "https://www.notion.com/" },
+  "ollama": { "url": "https://ollama.com/" },
+  "v0-by-vercel": { "url": "https://v0.app/" },
+  "wispr-flow": { "url": "https://wisprflow.ai/" },
+  "comfyui": { "url": "https://github.com/Comfy-Org/ComfyUI" },
+  "image-to-code": { "url": "https://github.com/Leonxlnx/imagegen-skills", "note": "Moved: image-to-code now lives in Leonxlnx/imagegen-skills (taste-skill 2.1.1+). Grouped under the Taste Skill ecosystem." }
+}

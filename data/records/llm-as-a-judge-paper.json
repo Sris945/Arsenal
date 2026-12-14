@@ -1,0 +1,40 @@
+{
+  "id": "llm-as-a-judge-paper",
+  "name": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2306.05685",
+  "links": [
+    "https://arxiv.org/pdf/2306.05685"
+  ],
+  "what": "Studies strong LLMs as judges of chat assistants, introduces the MT-Bench question set and Chatbot Arena, and reports over 80% judge-human agreement.",
+  "why": "Covers judge biases (position, verbosity, self-enhancement) and mitigations; a developer building automated evals should weigh the stated limits as well as the agreement results.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Lianmin Zheng",
+    "Wei-Lin Chiang",
+    "Ying Sheng",
+    "Siyuan Zhuang",
+    "Zhanghao Wu",
+    "Yonghao Zhuang",
+    "Zi Lin",
+    "Zhuohan Li",
+    "Dacheng Li",
+    "Eric P. Xing",
+    "Hao Zhang",
+    "Joseph E. Gonzalez"
+  ],
+  "year": 2023,
+  "venue": "NeurIPS 2023 Datasets and Benchmarks Track",
+  "tags": [
+    "llm-as-judge",
+    "evaluation",
+    "chatbot-arena",
+    "benchmark"
+  ],
+  "source": "https://arxiv.org/abs/2306.05685",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "nmap",
+  "name": "Nmap",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://nmap.org/",
+  "what": "Network scanner that discovers hosts, open ports, services and OS fingerprints, with a scripting engine for deeper checks.",
+  "why": "Reach for it first when mapping what is exposed on a host or subnet you are allowed to test.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "desktop"
+  ],
+  "tags": [
+    "port-scan",
+    "recon",
+    "network"
+  ],
+  "source": "https://nmap.org/",
+  "license": "Nmap Public Source License",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

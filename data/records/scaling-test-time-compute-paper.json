@@ -1,0 +1,31 @@
+{
+  "id": "scaling-test-time-compute-paper",
+  "name": "Scaling LLM Test-Time Compute Optimally (vs. Scaling Model Parameters)",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2408.03314",
+  "links": [
+    "https://arxiv.org/pdf/2408.03314"
+  ],
+  "what": "Studies how scaling inference-time compute (verifier search, adaptive response updates) improves LLM performance on hard prompts.",
+  "why": "Proposes a compute-optimal strategy that allocates test-time compute per prompt, with over 4x efficiency versus best-of-N. A smaller model can beat a 14x larger one, but only where it already has non-trivial success rates.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Charlie Snell",
+    "Jaehoon Lee",
+    "Kelvin Xu",
+    "Aviral Kumar"
+  ],
+  "year": 2024,
+  "tags": [
+    "test-time-compute",
+    "scaling",
+    "verifiers",
+    "inference"
+  ],
+  "source": "https://arxiv.org/abs/2408.03314",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

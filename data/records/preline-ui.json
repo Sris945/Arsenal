@@ -1,0 +1,24 @@
+{
+  "id": "preline-ui",
+  "name": "Preline UI",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://preline.co/",
+  "what": "Open-source set of Tailwind CSS components and templates with optional JavaScript plugins.",
+  "why": "Use it to assemble pages from ready-made Tailwind sections and components.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "tailwind",
+    "components",
+    "templates"
+  ],
+  "source": "https://preline.co/",
+  "license": "Preline License",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

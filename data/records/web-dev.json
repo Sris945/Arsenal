@@ -1,0 +1,26 @@
+{
+  "id": "web-dev",
+  "name": "web.dev",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "guide",
+  "url": "https://web.dev/",
+  "links": [
+    "https://web.dev/learn",
+    "https://web.dev/baseline",
+    "https://web.dev/performance"
+  ],
+  "what": "Google Chrome team site with articles, courses, and guides on HTML, CSS, JavaScript, performance, accessibility, and Baseline.",
+  "why": "Use it to work through beginner HTML, CSS, and JavaScript courses, or to look up Core Web Vitals and Baseline browser support guidance.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "web-development",
+    "core-web-vitals",
+    "web-performance",
+    "accessibility"
+  ],
+  "source": "https://web.dev/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

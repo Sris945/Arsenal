@@ -1,0 +1,25 @@
+{
+  "id": "mlflow",
+  "name": "MLflow",
+  "cat": "ai",
+  "group": "Evaluation & tracking",
+  "kind": "tool",
+  "url": "https://mlflow.org/",
+  "what": "Open-source platform for tracking experiments, packaging models, a model registry and LLM tracing and evaluation.",
+  "why": "Use it to keep a record of runs and models so results can be reproduced and compared.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "self-host",
+    "api"
+  ],
+  "tags": [
+    "experiments",
+    "registry",
+    "mlops"
+  ],
+  "source": "https://mlflow.org/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

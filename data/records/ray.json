@@ -1,0 +1,25 @@
+{
+  "status": "active",
+  "source": "https://www.ray.io/",
+  "id": "ray",
+  "name": "Ray",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "framework",
+  "url": "https://www.ray.io/",
+  "what": "Distributed Python framework for scaling training, tuning and model serving across a cluster.",
+  "why": "Use it to scale an ML job or a serving workload from a laptop to many machines.",
+  "cost": "open-source",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "tags": [
+    "distributed",
+    "serving",
+    "python"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

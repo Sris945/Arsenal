@@ -1,0 +1,26 @@
+{
+  "id": "opentelemetry-genai-semconv",
+  "name": "OpenTelemetry GenAI semantic conventions",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "spec",
+  "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+  "links": [
+    "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+    "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/CHANGELOG.md"
+  ],
+  "what": "Semantic conventions for generative AI spans, metrics and events, including MCP and provider-specific (e.g. OpenAI) conventions.",
+  "why": "Reach for it when instrumenting LLM calls or agent tools so traces and metrics use standard attribute names across observability backends.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "tags": [
+    "opentelemetry",
+    "genai",
+    "tracing",
+    "semantic-conventions"
+  ],
+  "source": "https://github.com/open-telemetry/semantic-conventions-genai",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

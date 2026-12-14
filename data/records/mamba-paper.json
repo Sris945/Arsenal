@@ -1,0 +1,29 @@
+{
+  "id": "mamba-paper",
+  "name": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2312.00752",
+  "links": [
+    "https://arxiv.org/pdf/2312.00752"
+  ],
+  "what": "Introduces selective state space models whose parameters depend on the input, plus a hardware-aware parallel algorithm and an attention-free block design.",
+  "why": "Offers a linear-time-in-length alternative to Transformers; the abstract reports about 5x higher inference throughput and a 3B model matching Transformers twice its size.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Albert Gu",
+    "Tri Dao"
+  ],
+  "year": 2023,
+  "tags": [
+    "state-space-models",
+    "sequence-modeling",
+    "linear-time",
+    "llm"
+  ],
+  "source": "https://arxiv.org/abs/2312.00752",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

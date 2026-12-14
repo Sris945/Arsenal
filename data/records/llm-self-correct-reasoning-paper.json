@@ -1,0 +1,35 @@
+{
+  "id": "llm-self-correct-reasoning-paper",
+  "name": "Large Language Models Cannot Self-Correct Reasoning Yet",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.01798",
+  "links": [
+    "https://arxiv.org/pdf/2310.01798"
+  ],
+  "what": "Examines intrinsic self-correction in LLMs and finds they struggle to correct reasoning without external feedback, sometimes getting worse.",
+  "why": "A caution for developers relying on self-refine loops: the abstract reports that reasoning performance can degrade after self-correction without external feedback. It also gives suggestions for practice.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Jie Huang",
+    "Xinyun Chen",
+    "Swaroop Mishra",
+    "Huaixiu Steven Zheng",
+    "Adams Wei Yu",
+    "Xinying Song",
+    "Denny Zhou"
+  ],
+  "year": 2023,
+  "venue": "ICLR 2024",
+  "tags": [
+    "self-correction",
+    "reasoning",
+    "evaluation",
+    "llm"
+  ],
+  "source": "https://arxiv.org/abs/2310.01798",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "vercel-agent-skills",
+  "name": "Vercel Agent Skills",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "skill",
+  "url": "https://github.com/vercel-labs/agent-skills",
+  "what": "Vercel collection of agent skills, including React best practices and web interface guideline checks.",
+  "why": "Use it to make a coding agent follow current React and web-quality rules when building UI.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "skills",
+    "react",
+    "best-practices"
+  ],
+  "source": "https://github.com/vercel-labs/agent-skills",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "graphiti",
+  "name": "Graphiti",
+  "cat": "agents",
+  "group": "Agent memory",
+  "kind": "library",
+  "url": "https://github.com/getzep/graphiti",
+  "links": [
+    "https://help.getzep.com/graphiti",
+    "https://www.getzep.com"
+  ],
+  "what": "Python framework for building and querying temporal context graphs for AI agents, where facts carry validity windows and trace back to source episodes.",
+  "why": "Use it when agents need memory over changing data and you will run the graph database yourself (Neo4j, FalkorDB or Neptune). The reference MCP and REST servers have no auth and are not for production.",
+  "cost": "open-source",
+  "license": "Apache License, Version 2.0",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "api",
+    "self-host"
+  ],
+  "install": "pip install graphiti-core",
+  "tags": [
+    "knowledge-graph",
+    "memory",
+    "temporal",
+    "rag"
+  ],
+  "source": "https://github.com/getzep/graphiti",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "typeracer",
+  "name": "TypeRacer",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "tool",
+  "url": "https://play.typeracer.com/",
+  "what": "Online typing game where you race others while typing real text passages.",
+  "why": "Use it to build typing speed and accuracy with a competitive nudge.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "typing",
+    "speed",
+    "practice"
+  ],
+  "source": "https://play.typeracer.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

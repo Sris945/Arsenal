@@ -1,0 +1,27 @@
+{
+  "id": "missing-semester-of-your-cs-education",
+  "name": "The Missing Semester of Your CS Education",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://missing.csail.mit.edu/",
+  "links": [
+    "https://missing.csail.mit.edu/2026/",
+    "https://missing.csail.mit.edu/about/",
+    "https://missing.csail.mit.edu/license/"
+  ],
+  "what": "MIT course on command-line, text editor, version control, and other developer tooling skills; the 2026 lectures include agentic coding.",
+  "why": "Use it to learn shell, editor, git, and debugging skills that most CS programs do not teach, one lecture per topic.",
+  "cost": "free",
+  "license": "CC BY-NC-SA",
+  "status": "active",
+  "tags": [
+    "command-line",
+    "developer-tools",
+    "version-control",
+    "mit-course"
+  ],
+  "source": "https://missing.csail.mit.edu/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

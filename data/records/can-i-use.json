@@ -1,0 +1,23 @@
+{
+  "id": "can-i-use",
+  "name": "Can I use",
+  "cat": "ui",
+  "group": "CSS tools",
+  "kind": "reference",
+  "url": "https://caniuse.com/",
+  "what": "Browser-support tables for web platform features across browsers and versions.",
+  "why": "Use it before relying on a CSS or JavaScript feature to see who can run it.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "browser-support",
+    "css",
+    "compatibility"
+  ],
+  "source": "https://caniuse.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

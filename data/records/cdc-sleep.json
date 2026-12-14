@@ -1,0 +1,26 @@
+{
+  "id": "cdc-sleep",
+  "name": "CDC Sleep",
+  "cat": "life",
+  "group": "Health & ergonomics",
+  "kind": "guide",
+  "url": "https://www.cdc.gov/sleep/",
+  "links": [
+    "https://www.cdc.gov/sleep/about/index.html",
+    "https://www.cdc.gov/sleep/data-research/facts-stats/index.html",
+    "https://www.cdc.gov/sleep/resources/index.html"
+  ],
+  "what": "CDC topic hub on sleep with general information about sleep and sleep health, data on short sleep duration, and a list of non-CDC resources.",
+  "why": "CDC says it shares information to raise awareness of sleep health and its public health effect. The sleep facts cover adults, children and high school students.",
+  "cost": "free",
+  "status": "unclear",
+  "tags": [
+    "sleep",
+    "sleep-health",
+    "cdc",
+    "public-health"
+  ],
+  "source": "https://www.cdc.gov/sleep/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

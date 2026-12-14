@@ -1,0 +1,23 @@
+{
+  "id": "cs50",
+  "name": "CS50",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://cs50.harvard.edu/x/",
+  "what": "Harvard introduction to computer science and programming, free, with lectures, problem sets and a certificate option.",
+  "why": "Use it as a solid first course in programming, from C to Python and the web.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "cs-fundamentals",
+    "harvard",
+    "programming"
+  ],
+  "source": "https://cs50.harvard.edu/x/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

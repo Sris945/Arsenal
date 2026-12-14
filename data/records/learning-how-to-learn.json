@@ -1,0 +1,21 @@
+{
+  "id": "learning-how-to-learn",
+  "name": "Learning How to Learn",
+  "cat": "life",
+  "group": "Learning how to learn",
+  "kind": "course",
+  "url": "https://www.coursera.org/learn/learning-how-to-learn",
+  "what": "Coursera course by Barbara Oakley and Terrence Sejnowski on learning techniques: focused and diffuse modes, chunking, memory and procrastination.",
+  "why": "Suits beginners wanting practical study techniques; no prior experience is required. It runs in 4 modules, about 2 weeks at 10 hours a week.",
+  "status": "active",
+  "tags": [
+    "learning",
+    "study-skills",
+    "memory",
+    "course"
+  ],
+  "source": "https://www.coursera.org/learn/learning-how-to-learn",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

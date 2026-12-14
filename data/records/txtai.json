@@ -1,0 +1,33 @@
+{
+  "id": "txtai",
+  "name": "txtai",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "library",
+  "url": "https://neuml.github.io/txtai",
+  "links": [
+    "https://github.com/neuml/txtai",
+    "https://neuml.github.io/txtai/install"
+  ],
+  "what": "All-in-one AI framework for semantic search, LLM orchestration and language model workflows, built around an embeddings database.",
+  "why": "Reach for it to build semantic search, RAG pipelines, workflows or agents in Python. The README lists web and MCP APIs and says it can run locally or in containers.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "active",
+  "platforms": [
+    "api",
+    "mcp",
+    "self-host"
+  ],
+  "install": "pip install txtai",
+  "tags": [
+    "embeddings",
+    "rag",
+    "semantic-search",
+    "workflows",
+    "agents"
+  ],
+  "source": "https://github.com/neuml/txtai",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

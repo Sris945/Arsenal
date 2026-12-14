@@ -1,0 +1,33 @@
+{
+  "id": "bruno",
+  "name": "Bruno",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://www.usebruno.com",
+  "links": [
+    "https://github.com/usebruno/bruno",
+    "https://docs.usebruno.com",
+    "https://www.usebruno.com/downloads",
+    "https://www.usebruno.com/pricing"
+  ],
+  "what": "Open-source API client for exploring and testing APIs that stores collections as files in a folder on your filesystem, with a CLI for running them.",
+  "why": "Use it when you want API collections kept in a folder and shared through Git or another version control system. The README says it is offline-only with no cloud-sync plans, and the Bruno CLI runs collections in CI/CD pipelines.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "cli"
+  ],
+  "tags": [
+    "api-client",
+    "api-testing",
+    "git",
+    "rest",
+    "graphql"
+  ],
+  "source": "https://github.com/usebruno/bruno",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

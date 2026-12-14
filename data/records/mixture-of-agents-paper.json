@@ -1,0 +1,32 @@
+{
+  "id": "mixture-of-agents-paper",
+  "name": "Mixture-of-Agents Enhances Large Language Model Capabilities",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2406.04692",
+  "links": [
+    "https://arxiv.org/pdf/2406.04692"
+  ],
+  "what": "Layered Mixture-of-Agents architecture in which each LLM agent uses the previous layer's outputs as auxiliary information.",
+  "why": "Shows a way to combine several LLMs, including open-source ones, into one stronger system. The abstract reports 65.1% on AlpacaEval 2.0 versus 57.5% for GPT-4 Omni.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Junlin Wang",
+    "Jue Wang",
+    "Ben Athiwaratkun",
+    "Ce Zhang",
+    "James Zou"
+  ],
+  "year": 2024,
+  "tags": [
+    "multi-agent",
+    "llm-ensembles",
+    "alpacaeval",
+    "mt-bench"
+  ],
+  "source": "https://arxiv.org/abs/2406.04692",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

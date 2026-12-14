@@ -1,0 +1,24 @@
+{
+  "id": "superpowers",
+  "name": "Superpowers",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "skill",
+  "url": "https://github.com/obra/superpowers",
+  "what": "Skills framework for coding agents that adds a workflow of brainstorming, planning, test-driven development and review.",
+  "why": "Use it to give a coding agent a disciplined, repeatable development process instead of ad-hoc prompting.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "skills",
+    "workflow",
+    "tdd"
+  ],
+  "source": "https://github.com/obra/superpowers",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

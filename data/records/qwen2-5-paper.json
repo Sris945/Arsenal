@@ -1,0 +1,39 @@
+{
+  "id": "qwen2-5-paper",
+  "name": "Qwen2.5 Technical Report",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2412.15115",
+  "links": [
+    "https://arxiv.org/pdf/2412.15115"
+  ],
+  "what": "Introduces the Qwen2.5 LLM series, pre-trained on 18T tokens, with open-weight and hosted MoE variants and post-training via SFT and RL.",
+  "why": "Documents the data scale (18T tokens) and post-training recipe behind the series. The abstract reports Qwen2.5-72B-Instruct competitive with Llama-3-405B-Instruct, which is about 5 times larger.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Qwen",
+    "An Yang",
+    "Baosong Yang",
+    "Beichen Zhang",
+    "Binyuan Hui",
+    "Bo Zheng",
+    "Bowen Yu",
+    "Chengyuan Li",
+    "Dayiheng Liu",
+    "Fei Huang",
+    "Haoran Wei",
+    "Huan Lin"
+  ],
+  "year": 2024,
+  "tags": [
+    "llm",
+    "technical-report",
+    "open-weights",
+    "pretraining"
+  ],
+  "source": "https://arxiv.org/abs/2412.15115",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

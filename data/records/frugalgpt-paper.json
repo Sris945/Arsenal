@@ -1,0 +1,30 @@
+{
+  "id": "frugalgpt-paper",
+  "name": "FrugalGPT: Using LLMs While Reducing Cost and Improving Performance",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.05176",
+  "links": [
+    "https://arxiv.org/pdf/2305.05176"
+  ],
+  "what": "Reviews LLM API pricing and outlines three cost-cutting strategies (prompt adaptation, LLM approximation, LLM cascade), proposing FrugalGPT as a cascade.",
+  "why": "Practical guidance on lowering inference spend. The abstract reports FrugalGPT matching GPT-4 with up to 98% cost reduction, or improving accuracy over GPT-4 by 4% at the same cost.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Lingjiao Chen",
+    "Matei Zaharia",
+    "James Zou"
+  ],
+  "year": 2023,
+  "tags": [
+    "cost",
+    "llm-cascade",
+    "routing",
+    "inference"
+  ],
+  "source": "https://arxiv.org/abs/2305.05176",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ripgrep",
+  "name": "ripgrep",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/BurntSushi/ripgrep",
+  "what": "Line-oriented search tool that recursively searches directories for a regex, respecting gitignore.",
+  "why": "Use it as a much faster grep for code searches in large repos.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "search",
+    "grep",
+    "cli"
+  ],
+  "source": "https://github.com/BurntSushi/ripgrep",
+  "license": "MIT OR Unlicense",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

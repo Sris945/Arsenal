@@ -1,0 +1,24 @@
+{
+  "id": "the-algorithms",
+  "name": "The Algorithms",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "reference",
+  "url": "https://github.com/TheAlgorithms/Python",
+  "what": "Open-source collection of algorithm and data-structure implementations in Python and many other languages.",
+  "why": "Use it to read clear reference implementations of classic algorithms.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "algorithms",
+    "data-structures",
+    "python"
+  ],
+  "source": "https://github.com/TheAlgorithms/Python",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

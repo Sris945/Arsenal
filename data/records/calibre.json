@@ -1,0 +1,24 @@
+{
+  "id": "calibre",
+  "name": "Calibre",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "tool",
+  "url": "https://calibre-ebook.com/",
+  "what": "Ebook manager that organises libraries, converts between formats and syncs to e-readers.",
+  "why": "Use it to keep your ebooks in one library and convert them for any device.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "desktop"
+  ],
+  "tags": [
+    "ebooks",
+    "library",
+    "convert"
+  ],
+  "source": "https://calibre-ebook.com/",
+  "license": "GPL-3.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

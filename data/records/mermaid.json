@@ -1,0 +1,33 @@
+{
+  "id": "mermaid",
+  "name": "Mermaid",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://mermaid.js.org/",
+  "links": [
+    "https://mermaid.js.org/intro/getting-started.html",
+    "https://mermaid.live/",
+    "https://github.com/mermaid-js/mermaid",
+    "https://github.com/mermaid-js/mermaid-cli"
+  ],
+  "what": "JavaScript diagramming and charting library that renders Markdown-inspired text definitions into diagrams such as flowcharts and sequence diagrams.",
+  "why": "Use it to keep diagrams as editable text in docs. The docs warn that sanitizing untrusted user diagram text is hard to guarantee, and the sandboxed security level blocks some interactivity.",
+  "cost": "open-source",
+  "license": "The MIT License (MIT)",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "install": "npm i mermaid",
+  "pin": "12.4.1",
+  "tags": [
+    "diagrams",
+    "javascript",
+    "markdown",
+    "charts"
+  ],
+  "source": "https://mermaid.js.org/intro/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

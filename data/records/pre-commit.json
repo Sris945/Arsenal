@@ -1,0 +1,30 @@
+{
+  "id": "pre-commit",
+  "name": "pre-commit",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://pre-commit.com/",
+  "links": [
+    "https://pre-commit.com/hooks.html",
+    "https://github.com/pre-commit/pre-commit"
+  ],
+  "what": "Framework for managing and maintaining multi-language pre-commit hooks, configured in .pre-commit-config.yaml.",
+  "why": "Use it to run shared linters and formatters on every git commit without per-project setup. The docs advise against enabling it globally because it can run hooks in untrusted repos.",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip install pre-commit",
+  "pin": "4.7.0",
+  "tags": [
+    "git-hooks",
+    "linting",
+    "python",
+    "cli"
+  ],
+  "source": "https://pre-commit.com/",
+  "cost": "unknown",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

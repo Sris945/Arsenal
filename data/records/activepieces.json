@@ -1,0 +1,33 @@
+{
+  "id": "activepieces",
+  "name": "Activepieces",
+  "cat": "agents",
+  "group": "Workflow engines",
+  "kind": "tool",
+  "url": "https://www.activepieces.com",
+  "links": [
+    "https://github.com/activepieces/activepieces",
+    "https://www.activepieces.com/docs",
+    "https://www.activepieces.com/pricing"
+  ],
+  "what": "Open-source AI automation and workflow platform with a no-code builder and a TypeScript pieces framework; pieces are also available as MCP servers.",
+  "why": "The README calls it an open source replacement for Zapier. Reach for it to build flows in a no-code builder, or to write your own TypeScript pieces and use them with LLMs through MCP.",
+  "cost": "open-source",
+  "license": "MIT Expat",
+  "status": "unclear",
+  "platforms": [
+    "web",
+    "self-host",
+    "mcp"
+  ],
+  "tags": [
+    "automation",
+    "workflows",
+    "no-code",
+    "mcp",
+    "typescript"
+  ],
+  "source": "https://github.com/activepieces/activepieces",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

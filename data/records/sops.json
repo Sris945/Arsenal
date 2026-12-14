@@ -1,0 +1,27 @@
+{
+  "id": "sops",
+  "name": "SOPS",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://getsops.io",
+  "links": [
+    "https://github.com/getsops/sops",
+    "https://getsops.io/docs/",
+    "https://getsops.io/docs/installation/"
+  ],
+  "what": "Editor of encrypted files supporting YAML, JSON, ENV, INI and BINARY formats, using AWS KMS, GCP KMS, Azure Key Vault, HuaweiCloud KMS, age and PGP.",
+  "why": "Use it to keep secrets in encrypted files in these formats and edit them with your chosen key backend. Install instructions are on its docs Installation page.",
+  "cost": "open-source",
+  "license": "Mozilla Public License Version 2.0",
+  "status": "active",
+  "tags": [
+    "secrets",
+    "encryption",
+    "age",
+    "kms"
+  ],
+  "source": "https://github.com/getsops/sops",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

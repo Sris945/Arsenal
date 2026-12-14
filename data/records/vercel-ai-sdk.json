@@ -1,0 +1,24 @@
+{
+  "id": "vercel-ai-sdk",
+  "name": "Vercel AI SDK",
+  "cat": "agents",
+  "group": "LLM programming",
+  "kind": "library",
+  "url": "https://ai-sdk.dev/",
+  "what": "TypeScript toolkit with one API for text, structured output, tool calls and streaming across many model providers.",
+  "why": "Use it to build chat and agent features in a TypeScript or Next.js app without locking to one provider.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "api"
+  ],
+  "tags": [
+    "typescript",
+    "streaming",
+    "tool-calling"
+  ],
+  "source": "https://ai-sdk.dev/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

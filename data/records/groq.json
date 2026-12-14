@@ -1,0 +1,26 @@
+{
+  "id": "groq",
+  "name": "Groq",
+  "cat": "ai",
+  "group": "Hosting & APIs",
+  "kind": "service",
+  "url": "https://groq.com/",
+  "links": [
+    "https://console.groq.com/home"
+  ],
+  "what": "Groq is the inference cloud built for speed, security, and reliability, and says it invented the LPU chip it runs on.",
+  "why": "Reach for it when you need fast LLM inference through a hosted cloud API; the page states SOC 2 Type II compliance.",
+  "status": "active",
+  "platforms": [
+    "api"
+  ],
+  "tags": [
+    "inference-api",
+    "fast-inference",
+    "llm-hosting"
+  ],
+  "source": "https://groq.com/",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

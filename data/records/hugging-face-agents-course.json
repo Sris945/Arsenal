@@ -1,0 +1,25 @@
+{
+  "id": "hugging-face-agents-course",
+  "name": "The Hugging Face Agents Course",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://huggingface.co/learn/agents-course",
+  "links": [
+    "https://huggingface.co/learn/agents-course/en/unit1/introduction",
+    "https://github.com/huggingface/agents-course"
+  ],
+  "what": "Free course in four units taking learners from agent basics to a final benchmarked assignment, covering the smolagents, LlamaIndex and LangGraph frameworks.",
+  "why": "Suits developers with basic Python and LLM knowledge who want a guided path to building agents, with framework units and a final project that tests and certifies an agent.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "ai-agents",
+    "llm",
+    "course",
+    "hugging-face"
+  ],
+  "source": "https://raw.githubusercontent.com/huggingface/agents-course/main/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

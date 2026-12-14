@@ -1,0 +1,32 @@
+{
+  "id": "marp",
+  "name": "Marp",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://marp.app/",
+  "links": [
+    "https://github.com/marp-team/marp",
+    "https://github.com/marp-team/marp-cli",
+    "https://github.com/marp-team/marp-vscode",
+    "https://github.com/marp-team/awesome-marp"
+  ],
+  "what": "Ecosystem for writing presentations in plain Markdown, including the Marpit framework, Marp Core, Marp CLI and a VS Code extension.",
+  "why": "Use it to write slide decks as Markdown. Marp CLI converts to HTML, PDF, PPTX and images, and Marp for VS Code previews decks. Marp Web, React and Vue are listed as outdated or inactive.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "platforms": [
+    "cli",
+    "vscode"
+  ],
+  "tags": [
+    "markdown",
+    "presentations",
+    "slides",
+    "cli"
+  ],
+  "source": "https://raw.githubusercontent.com/marp-team/marp/main/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

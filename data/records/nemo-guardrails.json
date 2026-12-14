@@ -1,0 +1,27 @@
+{
+  "id": "nemo-guardrails",
+  "name": "NeMo Guardrails",
+  "cat": "security",
+  "group": "AI red-teaming & guardrails",
+  "kind": "framework",
+  "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+  "links": [
+    "https://docs.nvidia.com/nemo/guardrails/latest/index.html"
+  ],
+  "what": "Open-source library for applying programmable safety and security controls to LLM and agentic applications, with checks on inputs, outputs, retrieved content and tool calls.",
+  "why": "Use it to add policy checks such as jailbreak detection, PII masking and tool-call validation. Caveats: v0.25.0 deprecates LLMRails, and it sends anonymous telemetry, which you can opt out of.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "install": "pip install nemoguardrails",
+  "tags": [
+    "llm",
+    "guardrails",
+    "agents",
+    "safety",
+    "python"
+  ],
+  "source": "https://github.com/NVIDIA-NeMo/Guardrails",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

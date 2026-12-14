@@ -1,0 +1,25 @@
+{
+  "id": "suricata",
+  "name": "Suricata",
+  "cat": "security",
+  "group": "Networking & OS",
+  "kind": "tool",
+  "url": "https://suricata.io/",
+  "what": "Open-source network threat detection engine that does intrusion detection, prevention and network security monitoring.",
+  "why": "Use it to inspect network traffic against rules and log what it sees.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "tags": [
+    "ids",
+    "network",
+    "monitoring"
+  ],
+  "source": "https://suricata.io/",
+  "license": "GPL-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "wshobson-agents",
+  "name": "wshobson/agents",
+  "cat": "agents",
+  "group": "Ecosystem lists",
+  "kind": "reference",
+  "url": "https://github.com/wshobson/agents",
+  "what": "Large collection of specialised subagents, skills and commands for Claude Code, grouped as plugins.",
+  "why": "Use it as a source of ready-made subagents for review, architecture, testing and more.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "subagents",
+    "plugins",
+    "claude-code"
+  ],
+  "source": "https://github.com/wshobson/agents",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "agent-skills-specification",
+  "name": "Agent Skills specification",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "spec",
+  "url": "https://agentskills.io/",
+  "what": "Lightweight open format where a skill is a folder with a SKILL.md file holding name, description, and instructions for AI agents.",
+  "why": "Use it when writing a SKILL.md-based skill that agents load on demand, or to check the full format specification.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "agent-skills",
+    "skill-md",
+    "ai-agents",
+    "open-standard"
+  ],
+  "source": "https://agentskills.io/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "claude-code-github-action",
+  "name": "Claude Code GitHub Action",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "tool",
+  "url": "https://github.com/anthropics/claude-code-action",
+  "links": [
+    "https://github.com/marketplace/actions/claude-code-action-official",
+    "https://github.com/anthropics/claude-code-action/blob/main/docs/security.md",
+    "https://github.com/anthropics/claude-code-action/blob/main/docs/setup.md"
+  ],
+  "what": "General-purpose Claude Code GitHub Action for PRs and issues that answers questions and implements code changes, triggered by @claude mentions, issue assignments or explicit prompts.",
+  "why": "Use it to run Claude on PRs and issues for review, fixes or automation. It runs on your own GitHub runner. The quickstart needs repo admin and covers only direct Anthropic API users. Read the security docs.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "install": "/install-github-app",
+  "tags": [
+    "github-actions",
+    "claude-code",
+    "code-review",
+    "automation",
+    "ci"
+  ],
+  "source": "https://github.com/anthropics/claude-code-action",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

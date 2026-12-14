@@ -1,0 +1,26 @@
+{
+  "id": "pagefind",
+  "name": "Pagefind",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://pagefind.app/",
+  "links": [
+    "https://github.com/CloudCannon/pagefind"
+  ],
+  "what": "Fully static search library that indexes built HTML and runs search in the browser without hosting any infrastructure.",
+  "why": "Reach for it to add full-text search to a static site or docs build with no search server, using a chunked index that loads only what a query needs.",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "static-search",
+    "search-index",
+    "static-sites"
+  ],
+  "source": "https://pagefind.app/",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

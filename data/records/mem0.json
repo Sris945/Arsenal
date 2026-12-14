@@ -1,0 +1,33 @@
+{
+  "id": "mem0",
+  "name": "Mem0",
+  "cat": "agents",
+  "group": "Agent memory",
+  "kind": "library",
+  "url": "https://mem0.ai",
+  "links": [
+    "https://github.com/mem0ai/mem0",
+    "https://docs.mem0.ai",
+    "https://app.mem0.ai"
+  ],
+  "what": "Memory layer for AI agents and assistants that stores and retrieves user, session and agent memories, as a Python/npm library, self-hosted server or cloud platform.",
+  "why": "Reach for it to add persistent memory to a chatbot or agent. The library needs an LLM and an embedder. The README says the cloud platform has proprietary optimizations not in the open-source SDK.",
+  "cost": "open-source",
+  "license": "Apache 2.0",
+  "status": "active",
+  "platforms": [
+    "api",
+    "cli",
+    "self-host"
+  ],
+  "install": "pip install mem0ai",
+  "tags": [
+    "memory",
+    "agents",
+    "llm",
+    "rag"
+  ],
+  "source": "https://github.com/mem0ai/mem0",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

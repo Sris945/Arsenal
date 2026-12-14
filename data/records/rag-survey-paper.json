@@ -1,0 +1,37 @@
+{
+  "id": "rag-survey-paper",
+  "name": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2312.10997",
+  "links": [
+    "https://arxiv.org/pdf/2312.10997"
+  ],
+  "what": "Surveys RAG paradigms (Naive, Advanced, Modular), their retrieval, generation and augmentation components, evaluation benchmarks, and open research challenges.",
+  "why": "Gives a structured map of RAG design choices and open problems for developers; the arXiv comment marks it as ongoing work, so check the latest version for updates.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Yunfan Gao",
+    "Yun Xiong",
+    "Xinyu Gao",
+    "Kangxiang Jia",
+    "Jinliu Pan",
+    "Yuxi Bi",
+    "Yi Dai",
+    "Jiawei Sun",
+    "Meng Wang",
+    "Haofen Wang"
+  ],
+  "year": 2023,
+  "tags": [
+    "rag",
+    "survey",
+    "llm",
+    "retrieval"
+  ],
+  "source": "https://arxiv.org/abs/2312.10997",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

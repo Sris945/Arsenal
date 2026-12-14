@@ -1,0 +1,35 @@
+{
+  "id": "swe-bench-paper",
+  "name": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.06770",
+  "links": [
+    "https://arxiv.org/pdf/2310.06770"
+  ],
+  "what": "Introduces SWE-bench, 2,294 software engineering problems drawn from real GitHub issues and pull requests in 12 popular Python repositories; models must edit the codebase to resolve them.",
+  "why": "Shows that resolving real repository issues needs coordinated multi-file changes and execution; the abstract reports the best model at publication solved only 1.96% of issues.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Carlos E. Jimenez",
+    "John Yang",
+    "Alexander Wettig",
+    "Shunyu Yao",
+    "Kexin Pei",
+    "Ofir Press",
+    "Karthik Narasimhan"
+  ],
+  "year": 2023,
+  "venue": "ICLR 2024",
+  "tags": [
+    "swe-bench",
+    "software-engineering",
+    "evaluation",
+    "agents"
+  ],
+  "source": "https://arxiv.org/abs/2310.06770",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

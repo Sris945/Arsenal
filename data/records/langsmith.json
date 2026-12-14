@@ -1,0 +1,24 @@
+{
+  "id": "langsmith",
+  "name": "LangSmith",
+  "cat": "agents",
+  "group": "Agent observability",
+  "kind": "service",
+  "url": "https://www.langchain.com/langsmith",
+  "what": "Tracing, evaluation and monitoring platform for LLM apps and agents, usable with or without LangChain.",
+  "why": "Use it to see every step of an agent run and to turn bad traces into eval cases.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "tracing",
+    "evaluation",
+    "monitoring"
+  ],
+  "source": "https://www.langchain.com/langsmith",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

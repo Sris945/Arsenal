@@ -1,0 +1,26 @@
+{
+  "id": "owasp-zap",
+  "name": "OWASP ZAP (ZAP by Checkmarx)",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://www.zaproxy.org",
+  "links": [
+    "https://github.com/zaproxy/zaproxy",
+    "https://www.zaproxy.org/download/"
+  ],
+  "what": "Web app scanner called Zed Attack Proxy (ZAP) by Checkmarx; the README describes it as free and open source.",
+  "why": "The README says it can help you automatically find security vulnerabilities in your web applications while you are developing and testing them. It also says pentesters use it for manual testing.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "unclear",
+  "tags": [
+    "dast",
+    "web-security",
+    "scanner",
+    "appsec"
+  ],
+  "source": "https://github.com/zaproxy/zaproxy",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

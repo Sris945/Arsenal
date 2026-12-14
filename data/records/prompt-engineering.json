@@ -1,0 +1,21 @@
+{
+  "id": "prompt-engineering",
+  "name": "Prompt Engineering",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+  "what": "Covers zero- and few-shot prompting, chain-of-thought, self-consistency, automatic prompt design, and tool-augmented LMs. Author Lilian Weng; dated March 15, 2023.",
+  "why": "Read to get the core prompting techniques and their research basis. The page is dated March 2023 and does not mark itself outdated.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "prompting",
+    "chain-of-thought",
+    "few-shot",
+    "llm"
+  ],
+  "source": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

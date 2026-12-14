@@ -1,0 +1,23 @@
+{
+  "status": "active",
+  "source": "https://projecteuler.net/",
+  "id": "project-euler",
+  "name": "Project Euler",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "course",
+  "url": "https://projecteuler.net/",
+  "what": "Series of mathematical and programming problems that reward efficient algorithms.",
+  "why": "Use it to sharpen problem solving and learn a new language through small puzzles.",
+  "cost": "free",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "puzzles",
+    "algorithms",
+    "maths"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

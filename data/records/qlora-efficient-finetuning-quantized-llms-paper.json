@@ -1,0 +1,30 @@
+{
+  "id": "qlora-efficient-finetuning-quantized-llms-paper",
+  "name": "QLoRA: Efficient Finetuning of Quantized LLMs",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.14314",
+  "links": [
+    "https://arxiv.org/pdf/2305.14314"
+  ],
+  "what": "Backpropagates through a frozen 4-bit quantized model into LoRA adapters, enabling finetuning of a 65B-parameter model on a single 48GB GPU.",
+  "why": "Gives a memory-saving recipe (4-bit NormalFloat data type, double quantization, paged optimizers) for finetuning large models on one GPU while keeping 16-bit task performance.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Tim Dettmers",
+    "Artidoro Pagnoni",
+    "Ari Holtzman",
+    "Luke Zettlemoyer"
+  ],
+  "year": 2023,
+  "tags": [
+    "quantization",
+    "fine-tuning",
+    "4-bit"
+  ],
+  "source": "https://arxiv.org/abs/2305.14314",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

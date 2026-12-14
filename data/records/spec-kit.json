@@ -1,0 +1,24 @@
+{
+  "id": "spec-kit",
+  "name": "GitHub Spec Kit",
+  "cat": "build",
+  "group": "Specs & standards",
+  "kind": "tool",
+  "url": "https://github.com/github/spec-kit",
+  "what": "GitHub toolkit for spec-driven development: write a specification first, then plan, task and implement with AI agents.",
+  "why": "Use it to make intent explicit before an agent writes code, and keep specs and code in sync.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "spec-driven",
+    "specs",
+    "agents"
+  ],
+  "source": "https://github.com/github/spec-kit",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

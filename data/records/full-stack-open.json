@@ -1,0 +1,23 @@
+{
+  "id": "full-stack-open",
+  "name": "Full Stack Open",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://fullstackopen.com/en/",
+  "what": "University of Helsinki free course on modern web development with React, Node.js, GraphQL and TypeScript.",
+  "why": "Use it for a thorough, project-based path into full-stack JavaScript.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "full-stack",
+    "react",
+    "nodejs"
+  ],
+  "source": "https://fullstackopen.com/en/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

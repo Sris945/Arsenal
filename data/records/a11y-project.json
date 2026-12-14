@@ -1,0 +1,24 @@
+{
+  "id": "a11y-project",
+  "name": "The A11Y Project",
+  "cat": "ui",
+  "group": "Inspiration & research",
+  "kind": "guide",
+  "url": "https://www.a11yproject.com/",
+  "what": "Community-driven resource with checklists, patterns and articles on making web content accessible.",
+  "why": "Use it as a practical reference when auditing or building accessible interfaces.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "accessibility",
+    "checklist",
+    "patterns"
+  ],
+  "source": "https://www.a11yproject.com/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

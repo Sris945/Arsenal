@@ -1,0 +1,26 @@
+{
+  "id": "claude-documentation",
+  "name": "Claude documentation",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "doc",
+  "url": "https://platform.claude.com/docs/en/home",
+  "links": [
+    "https://platform.claude.com/docs/en/get-started",
+    "https://platform.claude.com/docs/en/api/overview",
+    "https://platform.claude.com/docs/en/about-claude/pricing"
+  ],
+  "what": "Anthropic docs for building with Claude via the Messages API and Claude Managed Agents, including SDK guides and the API reference.",
+  "why": "Use it to make your first Claude API call, install an SDK, choose a model, or look up endpoints, headers, and rate limits.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "claude-api",
+    "messages-api",
+    "sdk",
+    "api-reference"
+  ],
+  "source": "https://platform.claude.com/docs/en/home",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

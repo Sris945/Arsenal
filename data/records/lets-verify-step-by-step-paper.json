@@ -1,0 +1,36 @@
+{
+  "id": "lets-verify-step-by-step-paper",
+  "name": "Let's Verify Step by Step",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.20050",
+  "links": [
+    "https://arxiv.org/pdf/2305.20050"
+  ],
+  "what": "Finds process supervision (feedback per reasoning step) significantly outperforms outcome supervision on MATH, reaching 78% on a representative test subset; releases PRM800K.",
+  "why": "Useful for reward-model design: it compares step-level and outcome-level feedback and releases PRM800K, the 800,000-label step-level dataset used to train the best reward model.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Hunter Lightman",
+    "Vineet Kosaraju",
+    "Yura Burda",
+    "Harri Edwards",
+    "Bowen Baker",
+    "Teddy Lee",
+    "Jan Leike",
+    "John Schulman",
+    "Ilya Sutskever",
+    "Karl Cobbe"
+  ],
+  "year": 2023,
+  "tags": [
+    "reward-models",
+    "process-supervision",
+    "math-reasoning"
+  ],
+  "source": "https://arxiv.org/abs/2305.20050",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

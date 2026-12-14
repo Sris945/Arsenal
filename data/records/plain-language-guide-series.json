@@ -1,0 +1,26 @@
+{
+  "id": "plain-language-guide-series",
+  "name": "Plain language guide series (Digital.gov)",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "guide",
+  "url": "https://digital.gov/guides/plain-language",
+  "links": [
+    "https://digital.gov/guides/plain-language/principles",
+    "https://digital.gov/guides/plain-language/writing",
+    "https://github.com/gsa/plainlanguage.gov"
+  ],
+  "what": "US GSA Digital.gov guide series on plain language, adapted from PlainLanguage.gov, which now redirects here (HTTP 301).",
+  "why": "Suits web managers and content strategists writing for the public. It covers principles, writing, design and testing for understanding.",
+  "status": "active",
+  "tags": [
+    "plain-language",
+    "writing",
+    "government",
+    "content"
+  ],
+  "source": "https://digital.gov/guides/plain-language",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

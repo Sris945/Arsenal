@@ -1,0 +1,24 @@
+{
+  "id": "chakra-ui",
+  "name": "Chakra UI",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://chakra-ui.com/",
+  "what": "Accessible React component system with a style-props API and built-in theming and dark mode.",
+  "why": "Use it to build consistent, accessible React interfaces quickly.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "react",
+    "accessible",
+    "theming"
+  ],
+  "source": "https://chakra-ui.com/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

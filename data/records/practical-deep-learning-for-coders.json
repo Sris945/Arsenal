@@ -1,0 +1,25 @@
+{
+  "id": "practical-deep-learning-for-coders",
+  "name": "Practical Deep Learning for Coders",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://course.fast.ai",
+  "links": [
+    "https://github.com/fastai/course22",
+    "https://docs.fast.ai"
+  ],
+  "what": "Free course for coders with some programming experience on practical deep learning with PyTorch and fastai; the page describes the 2022 part 1 lessons.",
+  "why": "Suits coders with about a year of programming experience who want to apply deep learning to real problems, using free notebook platforms and a companion book.",
+  "cost": "free",
+  "status": "stale",
+  "tags": [
+    "deep-learning",
+    "fastai",
+    "pytorch",
+    "course"
+  ],
+  "source": "https://course.fast.ai/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

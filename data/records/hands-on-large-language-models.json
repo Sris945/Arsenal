@@ -1,0 +1,26 @@
+{
+  "id": "hands-on-large-language-models",
+  "name": "Hands-On Large Language Models (book code repo)",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "reference",
+  "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+  "links": [
+    "https://www.llm-book.com/",
+    "https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/"
+  ],
+  "what": "Official code repo for the O'Reilly book by Jay Alammar and Maarten Grootendorst, with Colab notebooks for 12 chapters; the book citation is dated 2024.",
+  "why": "Suits readers of the book who want runnable examples on tokens, RAG, embeddings and fine-tuning, plus bonus visual guides. No commit dates were visible on the page.",
+  "cost": "free",
+  "license": "Apache-2.0",
+  "status": "unclear",
+  "tags": [
+    "llm",
+    "book",
+    "notebooks",
+    "oreilly"
+  ],
+  "source": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

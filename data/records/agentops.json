@@ -1,0 +1,32 @@
+{
+  "id": "agentops",
+  "name": "AgentOps",
+  "cat": "agents",
+  "group": "Agent observability",
+  "kind": "tool",
+  "url": "https://agentops.ai",
+  "links": [
+    "https://github.com/AgentOps-AI/agentops",
+    "https://docs.agentops.ai/introduction"
+  ],
+  "what": "Python SDK and dashboard for AI agent monitoring and LLM cost tracking, with integrations for CrewAI, LangChain, OpenAI Agents SDK, AG2 and others.",
+  "why": "Reach for it to get session replays, step-by-step agent execution graphs and LLM spend tracking. The README says the app can be self-hosted and is open source under the MIT license.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "platforms": [
+    "web",
+    "api",
+    "self-host"
+  ],
+  "install": "pip install agentops",
+  "tags": [
+    "observability",
+    "agents",
+    "monitoring",
+    "cost-tracking"
+  ],
+  "source": "https://github.com/AgentOps-AI/agentops",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

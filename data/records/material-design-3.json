@@ -1,0 +1,23 @@
+{
+  "id": "material-design-3",
+  "name": "Material Design 3",
+  "cat": "ui",
+  "group": "Design tools",
+  "kind": "reference",
+  "url": "https://m3.material.io/",
+  "what": "Google's design system documentation, with components, colour, typography and motion guidance.",
+  "why": "Use it as a reference for Android and web UI patterns and accessible components.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "design-system",
+    "google",
+    "guidelines"
+  ],
+  "source": "https://m3.material.io/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

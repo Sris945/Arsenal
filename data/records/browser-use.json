@@ -1,0 +1,37 @@
+{
+  "id": "browser-use",
+  "name": "browser-use",
+  "cat": "agents",
+  "group": "Browser & web agents",
+  "kind": "library",
+  "url": "https://browser-use.com",
+  "links": [
+    "https://github.com/browser-use/browser-use",
+    "https://docs.browser-use.com",
+    "https://cloud.browser-use.com"
+  ],
+  "what": "Open-source browser agent: a model completes tasks in a real browser by writing Python in a persistent REPL against Chrome DevTools Protocol, as a Python library, CLI and MCP server.",
+  "why": "Use it to let an LLM drive a browser from your code or coding agent. It defaults to a Browser Use Cloud browser and model, which need an API key. The README says to pin the exact version because releases can break APIs.",
+  "cost": "open-source",
+  "price": "Library free (MIT); cloud browser $0.06 per browser-hour",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "mcp",
+    "api",
+    "self-host"
+  ],
+  "install": "uv add 'browser-use==1.0.11'",
+  "pin": "1.0.11",
+  "tags": [
+    "browser",
+    "agents",
+    "automation",
+    "cdp",
+    "python"
+  ],
+  "source": "https://github.com/browser-use/browser-use",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

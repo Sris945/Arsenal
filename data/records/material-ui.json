@@ -1,0 +1,24 @@
+{
+  "id": "material-ui",
+  "name": "MUI (Material UI)",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://mui.com/",
+  "what": "React component library that implements Google Material Design, with a data grid and theming system.",
+  "why": "Use it for a mature React component set that follows Material Design.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "react",
+    "material-design",
+    "components"
+  ],
+  "source": "https://mui.com/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

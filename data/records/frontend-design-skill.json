@@ -1,0 +1,24 @@
+{
+  "id": "frontend-design-skill",
+  "name": "Frontend Design (Anthropic skill)",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "skill",
+  "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "what": "Anthropic skill that guides Claude to produce distinctive, production-grade front-end interfaces instead of generic layouts.",
+  "why": "Use it when you want Claude to build UI with deliberate typography, colour and layout choices.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "skills",
+    "ui",
+    "design"
+  ],
+  "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "verified": "2026-12-14",
+  "trust": "listed",
+  "license": "Apache-2.0"
+}

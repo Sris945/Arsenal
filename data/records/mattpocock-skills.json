@@ -1,0 +1,31 @@
+{
+  "id": "mattpocock-skills",
+  "name": "Matt Pocock's skills",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "skill",
+  "url": "https://github.com/mattpocock/skills",
+  "links": [
+    "https://aihero.dev/skills",
+    "https://skills.sh/mattpocock/skills"
+  ],
+  "what": "Matt Pocock's agent skills for real engineering, including wayfinder, to-spec, to-tickets, tdd and grill-me, installable as a Claude Code plugin.",
+  "why": "Reach for it to add structured workflows such as grilling sessions, spec writing, ticket breakdown and red-green-refactor TDD to Claude Code or other coding agents.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "vscode"
+  ],
+  "install": "claude plugin install mattpocock-skills@claude-plugins-official",
+  "tags": [
+    "claude-code",
+    "agent-skills",
+    "tdd",
+    "engineering-workflow"
+  ],
+  "source": "https://github.com/mattpocock/skills",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

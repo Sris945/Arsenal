@@ -1,0 +1,31 @@
+{
+  "id": "speculative-decoding-paper",
+  "name": "Fast Inference from Transformers via Speculative Decoding",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2211.17192",
+  "links": [
+    "https://arxiv.org/pdf/2211.17192"
+  ],
+  "what": "Introduces speculative decoding, which samples from autoregressive models faster by computing several tokens in parallel without changing the output distribution.",
+  "why": "Core technique for faster LLM serving. It needs no retraining or architecture changes. The abstract demonstrates it only on T5-XXL, with a 2X-3X speedup and identical outputs.",
+  "cost": "free",
+  "status": "active",
+  "venue": "ICML 2023 Oral",
+  "authors": [
+    "Yaniv Leviathan",
+    "Matan Kalman",
+    "Yossi Matias"
+  ],
+  "year": 2022,
+  "tags": [
+    "speculative-decoding",
+    "inference",
+    "latency",
+    "transformers"
+  ],
+  "source": "https://arxiv.org/abs/2211.17192",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "crewai",
+  "name": "CrewAI",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://docs.crewai.com",
+  "links": [
+    "https://github.com/crewAIInc/crewAI",
+    "https://crewai.com",
+    "https://docs.crewai.com/en/installation"
+  ],
+  "what": "Open-source Python framework for multi-agent workflows, with Crews of role-based agents and event-driven Flows.",
+  "why": "Reach for it to coordinate specialized agents with defined roles, goals, tools and tasks, and to combine them with deterministic Flows in ordinary Python.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "install": "uv tool install crewai",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "multi-agent",
+    "orchestration",
+    "python",
+    "agents"
+  ],
+  "source": "https://github.com/crewAIInc/crewAI",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "openapi-specification",
+  "name": "OpenAPI Specification",
+  "cat": "build",
+  "group": "Specs & standards",
+  "kind": "spec",
+  "url": "https://spec.openapis.org/oas/",
+  "links": [
+    "https://spec.openapis.org/",
+    "https://spec.openapis.org/oas/latest.html",
+    "https://learn.openapis.org",
+    "https://tools.openapis.org/"
+  ],
+  "what": "The OpenAPI Initiative's specification, published at spec.openapis.org with versions 2.0, 3.0.x, 3.1.x and 3.2.x and their schema iterations.",
+  "why": "Reach for it when you need the authoritative text or schemas for a given OpenAPI version. The publications site links to Learn OpenAPI for examples and to a community list of tools.",
+  "cost": "free",
+  "license": "Apache 2.0 License",
+  "status": "active",
+  "pin": "v3.2.1",
+  "tags": [
+    "openapi",
+    "api",
+    "spec",
+    "rest"
+  ],
+  "source": "https://spec.openapis.org/oas/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

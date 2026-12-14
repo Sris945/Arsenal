@@ -1,0 +1,31 @@
+{
+  "id": "anthropics-skills",
+  "name": "Anthropic Agent Skills",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "skill",
+  "url": "https://github.com/anthropics/skills",
+  "links": [
+    "https://agentskills.io",
+    "https://support.claude.com/en/articles/12512176-what-are-skills",
+    "https://docs.claude.com/en/api/skills-guide"
+  ],
+  "what": "Anthropic's public repository of Agent Skills for Claude: folders with SKILL.md instructions, plus Claude Code plugin marketplace entries.",
+  "why": "Reach for it to browse example skills or to add the document-skills and example-skills plugins to Claude Code from the marketplace.",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web",
+    "api"
+  ],
+  "install": "/plugin marketplace add anthropics/skills",
+  "tags": [
+    "agent-skills",
+    "claude-code",
+    "plugin-marketplace"
+  ],
+  "source": "https://github.com/anthropics/skills",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

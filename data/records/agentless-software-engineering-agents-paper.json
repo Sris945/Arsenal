@@ -1,0 +1,30 @@
+{
+  "id": "agentless-software-engineering-agents-paper",
+  "name": "Agentless: Demystifying LLM-based Software Engineering Agents",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2407.01489",
+  "links": [
+    "https://arxiv.org/pdf/2407.01489"
+  ],
+  "what": "Uses a fixed three-phase localization, repair, and patch validation pipeline without agent-controlled actions; reports 32.00% on SWE-bench Lite at $0.70 cost.",
+  "why": "A useful simple baseline for coding-agent work: the abstract argues a fixed pipeline can match or beat complex autonomous agents on SWE-bench Lite at lower cost.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Chunqiu Steven Xia",
+    "Yinlin Deng",
+    "Soren Dunn",
+    "Lingming Zhang"
+  ],
+  "year": 2024,
+  "tags": [
+    "software-engineering",
+    "llm-agents",
+    "program-repair"
+  ],
+  "source": "https://arxiv.org/abs/2407.01489",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

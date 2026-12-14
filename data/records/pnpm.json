@@ -1,0 +1,24 @@
+{
+  "id": "pnpm",
+  "name": "pnpm",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://pnpm.io/",
+  "what": "Fast, disk-efficient Node package manager that uses a content-addressable store and strict dependencies.",
+  "why": "Use it for monorepos and to save install time and disk space over npm.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "node",
+    "package-manager",
+    "monorepo"
+  ],
+  "source": "https://pnpm.io/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

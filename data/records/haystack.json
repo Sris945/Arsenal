@@ -1,0 +1,35 @@
+{
+  "id": "haystack",
+  "name": "Haystack",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://haystack.deepset.ai",
+  "links": [
+    "https://docs.haystack.deepset.ai/docs",
+    "https://github.com/deepset-ai/haystack",
+    "https://haystack.deepset.ai/release-notes",
+    "https://haystack.deepset.ai/tutorials"
+  ],
+  "what": "Open-source AI orchestration framework for building production-ready LLM-powered agents, RAG pipelines and other applications.",
+  "why": "Use it to build RAG pipelines or agents from composable components. The site says it connects to OpenAI, Anthropic, Mistral, Hugging Face, Weaviate, Pinecone, Elasticsearch and more.",
+  "cost": "open-source",
+  "license": "Apache License, Version 2.0",
+  "status": "active",
+  "platforms": [
+    "api",
+    "self-host"
+  ],
+  "install": "pip install haystack-ai",
+  "pin": "3.5.0",
+  "tags": [
+    "rag",
+    "agents",
+    "pipelines",
+    "llm",
+    "orchestration"
+  ],
+  "source": "https://haystack.deepset.ai",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

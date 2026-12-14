@@ -1,0 +1,24 @@
+{
+  "id": "google-machine-learning-crash-course",
+  "name": "Machine Learning Crash Course (Google)",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://developers.google.com/machine-learning/crash-course",
+  "links": [
+    "https://support.google.com/machinelearningeducation"
+  ],
+  "what": "Google's fast-paced ML intro with animated videos, interactive visualizations and hands-on exercises; relied on since 2018 and refreshed to cover recent AI advances.",
+  "why": "Suits newcomers wanting self-contained modules from regression to neural networks, embeddings, an Intro to LLMs module, production ML and fairness. No update date is shown on the page.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "machine-learning",
+    "google",
+    "course",
+    "llm"
+  ],
+  "source": "https://developers.google.com/machine-learning/crash-course",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

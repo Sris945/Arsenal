@@ -1,0 +1,31 @@
+{
+  "id": "open-props",
+  "name": "Open Props",
+  "cat": "ui",
+  "group": "CSS & styling",
+  "kind": "library",
+  "url": "https://open-props.style/",
+  "links": [
+    "https://github.com/argyleink/open-props",
+    "https://www.npmjs.com/package/open-props"
+  ],
+  "what": "Library of CSS custom properties (design tokens) for colors, sizes, shadows, easings, animations, gradients and more.",
+  "why": "The site calls it expertly crafted web design tokens that are useful in any framework. It ships as CSS, PostCSS, JSON or JavaScript, from a CDN or NPM.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "install": "npm install open-props",
+  "pin": "v1.7.23",
+  "tags": [
+    "css",
+    "design-tokens",
+    "custom-properties",
+    "theming"
+  ],
+  "source": "https://open-props.style/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

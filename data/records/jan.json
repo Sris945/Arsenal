@@ -1,0 +1,33 @@
+{
+  "id": "jan",
+  "name": "Jan",
+  "cat": "ai",
+  "group": "Chat interfaces",
+  "kind": "tool",
+  "url": "https://github.com/janhq/jan",
+  "links": [
+    "https://jan.ai/docs",
+    "https://jan.ai/changelog",
+    "https://jan.ai/docs/desktop/troubleshooting"
+  ],
+  "what": "Open-source ChatGPT alternative that runs offline on your computer, downloading and running LLMs from HuggingFace in a desktop app.",
+  "why": "Use it for a local desktop chat app with optional cloud providers, MCP and a local OpenAI-compatible server on localhost:1337. The README lists macOS 13.6+ with 8GB RAM for 3B models, 16GB for 7B and 32GB for 13B.",
+  "cost": "open-source",
+  "license": "Apache License, Version 2.0",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "api",
+    "mcp"
+  ],
+  "tags": [
+    "chat",
+    "offline",
+    "desktop",
+    "llama-cpp",
+    "privacy"
+  ],
+  "source": "https://github.com/janhq/jan",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

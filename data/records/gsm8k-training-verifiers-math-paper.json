@@ -1,0 +1,38 @@
+{
+  "id": "gsm8k-training-verifiers-math-paper",
+  "name": "Training Verifiers to Solve Math Word Problems",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2110.14168",
+  "links": [
+    "https://arxiv.org/pdf/2110.14168"
+  ],
+  "what": "Introduces GSM8K, 8.5K grade school math word problems, and trains verifiers that rank sampled candidate solutions, significantly improving test performance.",
+  "why": "A standard reference for verifier-based reranking of sampled solutions and for the GSM8K math-reasoning benchmark; the abstract reports verification scales better with data than finetuning.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Karl Cobbe",
+    "Vineet Kosaraju",
+    "Mohammad Bavarian",
+    "Mark Chen",
+    "Heewoo Jun",
+    "Lukasz Kaiser",
+    "Matthias Plappert",
+    "Jerry Tworek",
+    "Jacob Hilton",
+    "Reiichiro Nakano",
+    "Christopher Hesse",
+    "John Schulman"
+  ],
+  "year": 2021,
+  "tags": [
+    "verifiers",
+    "math-reasoning",
+    "dataset"
+  ],
+  "source": "https://arxiv.org/abs/2110.14168",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

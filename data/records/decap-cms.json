@@ -1,0 +1,29 @@
+{
+  "id": "decap-cms",
+  "name": "Decap CMS",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://www.decapcms.org/",
+  "links": [
+    "https://github.com/decaporg/decap-cms",
+    "https://decapcms.org/docs/intro/"
+  ],
+  "what": "Open-source git-based CMS: a single-page admin UI at /admin that edits content stored in a Git repository for static sites.",
+  "why": "Reach for it to give editors a web UI over YAML/Markdown content in a Git repo on a static site, without a hosted database.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "cms",
+    "git-based",
+    "static-sites"
+  ],
+  "source": "https://raw.githubusercontent.com/decaporg/decap-cms/master/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

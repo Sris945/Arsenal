@@ -1,0 +1,25 @@
+{
+  "id": "claude-code-templates",
+  "name": "Claude Code Templates",
+  "cat": "agents",
+  "group": "Ecosystem lists",
+  "kind": "tool",
+  "url": "https://github.com/davila7/claude-code-templates",
+  "what": "CLI and catalogue for browsing and installing Claude Code agents, commands, hooks, MCPs and settings.",
+  "why": "Use it to install proven Claude Code configurations in one command.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web"
+  ],
+  "tags": [
+    "claude-code",
+    "templates",
+    "catalog"
+  ],
+  "source": "https://github.com/davila7/claude-code-templates",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

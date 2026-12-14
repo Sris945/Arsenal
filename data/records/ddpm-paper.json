@@ -1,0 +1,27 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2006.11239",
+  "id": "ddpm-paper",
+  "name": "Denoising Diffusion Probabilistic Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2006.11239",
+  "what": "Shows that diffusion models, which learn to reverse a gradual noising process, can generate high-quality images.",
+  "why": "Read it to understand the foundation of modern image and video diffusion models.",
+  "cost": "free",
+  "year": 2020,
+  "authors": [
+    "Jonathan Ho",
+    "Ajay Jain",
+    "Pieter Abbeel"
+  ],
+  "tags": [
+    "diffusion",
+    "generative",
+    "images"
+  ],
+  "venue": "NeurIPS 2020",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

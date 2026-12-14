@@ -1,0 +1,24 @@
+{
+  "id": "whisper-cpp",
+  "name": "whisper.cpp",
+  "cat": "ai",
+  "group": "Speech",
+  "kind": "library",
+  "url": "https://github.com/ggml-org/whisper.cpp",
+  "what": "C/C++ port of OpenAI Whisper that runs speech recognition locally on CPU and Apple Silicon.",
+  "why": "Use it to transcribe audio on your own machine without sending it to a cloud API.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "asr",
+    "speech",
+    "local"
+  ],
+  "source": "https://github.com/ggml-org/whisper.cpp",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "grype",
+  "name": "Grype",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://github.com/anchore/grype",
+  "links": [
+    "https://oss.anchore.com/docs/installation/grype/",
+    "https://oss.anchore.com/docs/guides/vulnerability/getting-started/",
+    "https://oss.anchore.com/docs/reference/grype/cli/"
+  ],
+  "what": "Vulnerability scanner for container images and filesystems. It can also scan SBOMs.",
+  "why": "Use it to scan an image, a directory or a Syft SBOM for known vulnerabilities. The README script install pipes a script into a shell with sudo, so use the install options in the docs or read the script first.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "vulnerability-scanner",
+    "containers",
+    "sbom",
+    "vex"
+  ],
+  "source": "https://github.com/anchore/grype",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

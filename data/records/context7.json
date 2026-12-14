@@ -1,0 +1,32 @@
+{
+  "id": "context7",
+  "name": "Context7",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://github.com/upstash/context7",
+  "links": [
+    "https://context7.com",
+    "https://www.npmjs.com/package/@upstash/context7-mcp",
+    "https://context7.com/docs/clients/cli"
+  ],
+  "what": "Upstash's Context7 MCP server and platform that gives coding agents current, version-specific library docs and code examples.",
+  "why": "Reach for it when a coding agent needs up-to-date library docs instead of outdated training data. The README suggests adding 'use context7' to a prompt.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "install": "npx ctx7 setup",
+  "tags": [
+    "mcp",
+    "library-docs",
+    "coding-agents"
+  ],
+  "source": "https://github.com/upstash/context7",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

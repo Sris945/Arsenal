@@ -1,0 +1,26 @@
+{
+  "id": "google-developer-documentation-style-guide",
+  "name": "Google Developer Documentation Style Guide",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "reference",
+  "url": "https://developers.google.com/style",
+  "links": [
+    "https://developers.google.com/style/highlights",
+    "https://developers.google.com/style/tone",
+    "https://developers.google.com/style/word-list"
+  ],
+  "what": "Editorial guidelines for clear, consistent technical documentation aimed at software developers and other technical practitioners.",
+  "why": "Suits technical writers and developers who need a reference for style questions. It includes a word list, voice and tone, and text formatting guidance.",
+  "status": "unclear",
+  "tags": [
+    "style-guide",
+    "documentation",
+    "technical-writing",
+    "reference"
+  ],
+  "source": "https://developers.google.com/style",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

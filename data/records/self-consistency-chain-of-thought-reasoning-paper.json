@@ -1,0 +1,35 @@
+{
+  "id": "self-consistency-chain-of-thought-reasoning-paper",
+  "name": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2203.11171",
+  "links": [
+    "https://arxiv.org/pdf/2203.11171"
+  ],
+  "what": "Replaces greedy decoding in chain-of-thought with sampling several reasoning paths and selecting the most consistent final answer.",
+  "why": "A simple decoding change the abstract reports improves accuracy on GSM8K, SVAMP, AQuA and other benchmarks; it requires sampling several reasoning paths per question.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Xuezhi Wang",
+    "Jason Wei",
+    "Dale Schuurmans",
+    "Quoc Le",
+    "Ed Chi",
+    "Sharan Narang",
+    "Aakanksha Chowdhery",
+    "Denny Zhou"
+  ],
+  "year": 2022,
+  "venue": "ICLR 2023",
+  "tags": [
+    "self-consistency",
+    "chain-of-thought",
+    "decoding"
+  ],
+  "source": "https://arxiv.org/abs/2203.11171",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "owasp-asvs",
+  "name": "OWASP Application Security Verification Standard (ASVS)",
+  "cat": "security",
+  "group": "Standards & frameworks",
+  "kind": "spec",
+  "url": "https://asvs.owasp.org/",
+  "links": [
+    "https://github.com/OWASP/ASVS",
+    "https://asvs.owasp.org/downloads/"
+  ],
+  "what": "A framework of security requirements for designing, developing and testing modern web applications and web services.",
+  "why": "Use it as a checklist of technical security controls when building or testing a web application. The site also names procurement as a use, for specifying security verification requirements in contracts.",
+  "cost": "free",
+  "license": "CC BY-SA 4.0",
+  "status": "active",
+  "tags": [
+    "appsec",
+    "requirements",
+    "owasp",
+    "verification"
+  ],
+  "source": "https://asvs.owasp.org/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

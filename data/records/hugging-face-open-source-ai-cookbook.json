@@ -1,0 +1,24 @@
+{
+  "id": "hugging-face-open-source-ai-cookbook",
+  "name": "Open-Source AI Cookbook (Hugging Face Cookbook)",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "reference",
+  "url": "https://huggingface.co/learn/cookbook",
+  "links": [
+    "https://github.com/huggingface/cookbook"
+  ],
+  "what": "Hugging Face Learn's Open-Source AI Cookbook: community notebooks on building AI applications and solving ML tasks with open-source tools and models.",
+  "why": "Suits practitioners wanting runnable recipes. The page lists recently added notebooks on GRPO, SFT, DSPy and function calling, and invites community contributions.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "notebooks",
+    "recipes",
+    "open-source-ai",
+    "fine-tuning"
+  ],
+  "source": "https://huggingface.co/learn/cookbook",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

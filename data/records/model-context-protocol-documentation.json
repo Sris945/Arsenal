@@ -1,0 +1,21 @@
+{
+  "id": "model-context-protocol-documentation",
+  "name": "Model Context Protocol documentation",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "spec",
+  "url": "https://modelcontextprotocol.io/",
+  "what": "Open-source standard for connecting AI applications to external systems such as data sources, tools, and workflows.",
+  "why": "Use it to learn MCP architecture, build MCP servers or clients, or review security best practices for connecting AI apps to tools.",
+  "cost": "open-source",
+  "status": "active",
+  "tags": [
+    "mcp",
+    "ai-tools",
+    "protocol",
+    "open-standard"
+  ],
+  "source": "https://modelcontextprotocol.io/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

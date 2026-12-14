@@ -1,0 +1,33 @@
+{
+  "id": "dpo-paper",
+  "name": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.18290",
+  "links": [
+    "https://arxiv.org/pdf/2305.18290"
+  ],
+  "what": "Reparameterizes the RLHF objective so the policy is trained directly with a simple classification loss on preference pairs, without sampling from the LM.",
+  "why": "A simpler, more stable alternative to PPO-based RLHF; the abstract says it matches or beats PPO on sentiment control, summarization, and single-turn dialogue.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Rafael Rafailov",
+    "Archit Sharma",
+    "Eric Mitchell",
+    "Stefano Ermon",
+    "Christopher D. Manning",
+    "Chelsea Finn"
+  ],
+  "year": 2023,
+  "tags": [
+    "dpo",
+    "preference-optimization",
+    "alignment",
+    "rlhf"
+  ],
+  "source": "https://arxiv.org/abs/2305.18290",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

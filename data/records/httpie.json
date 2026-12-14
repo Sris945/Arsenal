@@ -1,0 +1,25 @@
+{
+  "id": "httpie",
+  "name": "HTTPie",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://httpie.io/",
+  "what": "Human-friendly command-line HTTP client with readable syntax and coloured JSON output.",
+  "why": "Use it to test APIs from the terminal with less typing than curl.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "desktop"
+  ],
+  "tags": [
+    "http",
+    "api-testing",
+    "cli"
+  ],
+  "source": "https://httpie.io/",
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

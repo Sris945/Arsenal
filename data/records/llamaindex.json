@@ -1,0 +1,28 @@
+{
+  "id": "llamaindex",
+  "name": "LlamaIndex",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "framework",
+  "url": "https://github.com/run-llama/llama_index",
+  "links": [
+    "https://developers.llamaindex.ai/python/framework/",
+    "https://pypi.org/project/llama-index/",
+    "https://developers.llamaindex.ai/python/cloud/llamaparse/"
+  ],
+  "what": "Open-source data framework for building LLM and RAG apps over your data; the README says its primary focus has shifted to LlamaParse.",
+  "why": "Reach for it to ingest, index and query private data with LLMs, using connectors, indices and retrievers plus 300+ integration packages.",
+  "cost": "open-source",
+  "license": "MIT",
+  "install": "pip install llama-index-core",
+  "status": "active",
+  "tags": [
+    "llm-framework",
+    "rag",
+    "data-framework",
+    "python"
+  ],
+  "source": "https://github.com/run-llama/llama_index",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

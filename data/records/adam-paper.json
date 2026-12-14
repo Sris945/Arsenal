@@ -1,0 +1,26 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/1412.6980",
+  "id": "adam-paper",
+  "name": "Adam: A Method for Stochastic Optimization",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1412.6980",
+  "what": "Introduces Adam, a first-order optimiser that adapts per-parameter learning rates from running estimates of gradient moments.",
+  "why": "Read it to understand the default optimiser behind most deep learning training and what its hyperparameters do.",
+  "cost": "free",
+  "year": 2014,
+  "authors": [
+    "Diederik P. Kingma",
+    "Jimmy Ba"
+  ],
+  "tags": [
+    "optimizer",
+    "training",
+    "deep-learning"
+  ],
+  "venue": "ICLR 2015",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

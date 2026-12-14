@@ -1,0 +1,35 @@
+{
+  "id": "mmlu-paper",
+  "name": "Measuring Massive Multitask Language Understanding",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2009.03300",
+  "links": [
+    "https://arxiv.org/pdf/2009.03300"
+  ],
+  "what": "Proposes a 57-task test covering subjects from elementary math and US history to law, to measure a text model's multitask accuracy.",
+  "why": "A widely cited knowledge and reasoning benchmark; the abstract notes most early models were near chance and no model reached expert level on every task.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Dan Hendrycks",
+    "Collin Burns",
+    "Steven Basart",
+    "Andy Zou",
+    "Mantas Mazeika",
+    "Dawn Song",
+    "Jacob Steinhardt"
+  ],
+  "year": 2020,
+  "venue": "ICLR 2021",
+  "tags": [
+    "benchmark",
+    "multitask",
+    "evaluation",
+    "knowledge"
+  ],
+  "source": "https://arxiv.org/abs/2009.03300",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

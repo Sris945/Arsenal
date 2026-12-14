@@ -1,0 +1,28 @@
+{
+  "id": "official-mcp-registry",
+  "name": "Official MCP Registry",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "service",
+  "url": "https://github.com/modelcontextprotocol/registry",
+  "links": [
+    "https://registry.modelcontextprotocol.io/docs",
+    "https://github.com/modelcontextprotocol/registry/tree/main/docs"
+  ],
+  "what": "Community-driven registry of published MCP servers, described as an app store that MCP clients can list from.",
+  "why": "Use it to find or publish MCP servers. The README says publishing does not happen through a pull request and uses the mcp-publisher CLI; the API is in a v0.1 freeze.",
+  "status": "active",
+  "platforms": [
+    "api",
+    "self-host"
+  ],
+  "tags": [
+    "mcp-registry",
+    "mcp-servers",
+    "api"
+  ],
+  "source": "https://github.com/modelcontextprotocol/registry",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

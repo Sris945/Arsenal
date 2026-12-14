@@ -1,0 +1,36 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2010.11929",
+  "id": "vision-transformer-paper",
+  "name": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2010.11929",
+  "what": "Applies a standard Transformer directly to sequences of image patches and matches convolutional networks at scale.",
+  "why": "Read it to see how Transformers moved from text into vision.",
+  "cost": "free",
+  "year": 2020,
+  "authors": [
+    "Alexey Dosovitskiy",
+    "Lucas Beyer",
+    "Alexander Kolesnikov",
+    "Dirk Weissenborn",
+    "Xiaohua Zhai",
+    "Thomas Unterthiner",
+    "Mostafa Dehghani",
+    "Matthias Minderer",
+    "Georg Heigold",
+    "Sylvain Gelly",
+    "Jakob Uszkoreit",
+    "Neil Houlsby"
+  ],
+  "tags": [
+    "vit",
+    "transformers",
+    "vision"
+  ],
+  "venue": "ICLR 2021",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

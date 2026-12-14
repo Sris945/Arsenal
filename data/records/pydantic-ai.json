@@ -1,0 +1,28 @@
+{
+  "id": "pydantic-ai",
+  "name": "Pydantic AI",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://pydantic.dev/docs/ai/",
+  "links": [
+    "https://github.com/pydantic/pydantic-ai",
+    "https://pydantic.dev/pydantic-ai",
+    "https://pydantic.dev/docs/ai/overview/install/"
+  ],
+  "what": "Python AI SDK from the Pydantic team: a typed agent loop with structured outputs, typed tools and models swapped by string.",
+  "why": "Reach for it when you want validated, typed agent outputs and dependency injection, with models from many providers swappable by a string and OpenTelemetry instrumentation.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "install": "uv add pydantic-ai",
+  "tags": [
+    "python",
+    "agents",
+    "typed",
+    "llm"
+  ],
+  "source": "https://github.com/pydantic/pydantic-ai",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ui-ux-pro-max-skill",
+  "name": "UI UX Pro Max Skill",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "what": "Design-intelligence skill that gives coding agents UI styles, palettes, font pairings and UX guidelines to draw on.",
+  "why": "Use it to steer an agent toward a coherent visual style rather than default templates.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "skills",
+    "ui",
+    "ux"
+  ],
+  "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

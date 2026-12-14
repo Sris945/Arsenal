@@ -1,0 +1,25 @@
+{
+  "id": "skyvern",
+  "name": "Skyvern",
+  "cat": "agents",
+  "group": "Browser & web agents",
+  "kind": "agent",
+  "url": "https://www.skyvern.com/",
+  "what": "Automates browser workflows with LLMs and computer vision instead of brittle selectors.",
+  "why": "Use it to automate sites with no API where scripted selectors keep breaking.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "api",
+    "self-host"
+  ],
+  "tags": [
+    "browser",
+    "automation",
+    "vision"
+  ],
+  "source": "https://www.skyvern.com/",
+  "license": "AGPL-3.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

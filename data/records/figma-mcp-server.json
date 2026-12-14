@@ -1,0 +1,28 @@
+{
+  "id": "figma-mcp-server",
+  "name": "Figma MCP server",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server",
+  "links": [
+    "https://www.figma.com/mcp-catalog"
+  ],
+  "what": "The Figma remote MCP server connects an MCP client to Figma, letting it read components and variables and write to Figma Design, FigJam and Slides.",
+  "why": "Reach for it to generate UI code that matches Figma components and variables, or to create content on a Figma canvas. Starter plans and View or Collab seats get up to 20 tool calls a month.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "desktop"
+  ],
+  "tags": [
+    "design",
+    "figma",
+    "code-generation",
+    "mcp-server"
+  ],
+  "source": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

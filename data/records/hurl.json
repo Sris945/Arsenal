@@ -1,0 +1,32 @@
+{
+  "id": "hurl",
+  "name": "Hurl",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://hurl.dev",
+  "links": [
+    "https://github.com/Orange-OpenSource/hurl",
+    "https://hurl.dev/docs/installation.html",
+    "https://hurl.dev/docs/tutorial/your-first-hurl-file.html"
+  ],
+  "what": "Command line tool that runs HTTP requests defined in a simple plain text format, can chain requests and capture values, and can test HTTP responses.",
+  "why": "Use it to script and assert on HTTP, REST, SOAP and GraphQL requests from plain text files. The README says it integrates with CI/CD and produces text, JUnit, TAP and HTML reports.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "brew install hurl",
+  "tags": [
+    "http",
+    "api-testing",
+    "cli",
+    "curl",
+    "ci"
+  ],
+  "source": "https://github.com/Orange-OpenSource/hurl",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

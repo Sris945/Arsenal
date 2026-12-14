@@ -1,0 +1,23 @@
+{
+  "id": "farnam-street-mental-models",
+  "name": "Mental Models (Farnam Street)",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "guide",
+  "url": "https://fs.blog/mental-models/",
+  "what": "Reference catalogue of mental models from physics, biology and economics, each with an explanation.",
+  "why": "Use it to widen your toolkit for decisions and to spot your own blind spots.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "mental-models",
+    "decisions",
+    "thinking"
+  ],
+  "source": "https://fs.blog/mental-models/",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

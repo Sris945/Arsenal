@@ -1,0 +1,26 @@
+{
+  "id": "software-engineering-at-google",
+  "name": "Software Engineering at Google",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "reference",
+  "url": "https://abseil.io/resources/swe-book",
+  "links": [
+    "https://abseil.io/resources/swe-book/html/toc.html",
+    "https://www.oreilly.com/library/view/software-engineering-at/9781492082781/"
+  ],
+  "what": "Book curated by Titus Winters, Tom Manshreck and Hyrum Wright on Google's engineering practices; free HTML edition on abseil.io.",
+  "why": "Suits engineers who want practices for keeping a codebase sustainable and healthy. The page says it is not about programming per se.",
+  "cost": "free",
+  "license": "CC BY-NC-ND 4.0",
+  "status": "unclear",
+  "tags": [
+    "book",
+    "engineering-practices",
+    "codebase",
+    "google"
+  ],
+  "source": "https://abseil.io/resources/swe-book",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,2018 @@
+{
+ "ollama/ollama": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 188708,
+  "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+  "homepage": "https://ollama.com",
+  "fetched": "2026-12-01"
+ },
+ "n8n-io/n8n": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 212704,
+  "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "homepage": "https://n8n.io",
+  "fetched": "2026-12-01"
+ },
+ "langflow-ai/langflow": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 157053,
+  "desc": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+  "homepage": "http://www.langflow.org",
+  "fetched": "2026-12-01"
+ },
+ "langgenius/dify": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 162217,
+  "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+  "homepage": "https://dify.ai",
+  "fetched": "2026-12-01"
+ },
+ "comfyanonymous/comfyui": {
+  "license": "GPL-3.0",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 149444,
+  "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+  "homepage": "https://www.comfy.org/",
+  "fetched": "2026-12-01"
+ },
+ "mintplex-labs/anything-llm": {
+  "license": "MIT",
+  "pushed": "2026-11-24",
+  "archived": false,
+  "stars": 68814,
+  "desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+  "homepage": "https://anythingllm.com",
+  "fetched": "2026-12-01"
+ },
+ "danny-avila/librechat": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 47719,
+  "desc": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active",
+  "homepage": "https://librechat.ai/",
+  "fetched": "2026-12-01"
+ },
+ "itzcrazykns/perplexica": {
+  "license": "MIT",
+  "pushed": "2026-09-01",
+  "archived": false,
+  "stars": 38374,
+  "desc": "Vane is an AI-powered answering engine.",
+  "homepage": null,
+  "fetched": "2026-12-01"
+ },
+ "karpathy/autoresearch": {
+  "license": null,
+  "pushed": "2026-03-26",
+  "archived": false,
+  "stars": 100862,
+  "desc": "AI agents running research on single-GPU nanochat training automatically",
+  "homepage": null,
+  "fetched": "2026-12-01"
+ },
+ "danielmiessler/seclists": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 75067,
+  "desc": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
+  "homepage": "https://www.owasp.org/index.php/OWASP_Internet_of_Things_Project",
+  "fetched": "2026-12-01"
+ },
+ "fareedkhan-dev/train-llm-from-scratch": {
+  "license": "MIT",
+  "pushed": "2026-11-16",
+  "archived": false,
+  "stars": 13347,
+  "desc": "A straightforward method for training your LLM, from downloading data to generating text.",
+  "homepage": "https://fareedkhan-dev.github.io/train-llm-from-scratch/",
+  "fetched": "2026-12-01"
+ },
+ "deonmenezes/mantishack": {
+  "license": "Apache-2.0",
+  "pushed": "2026-10-03",
+  "archived": false,
+  "stars": 507,
+  "desc": "Mantis Hack",
+  "homepage": "https://mantishack.com",
+  "fetched": "2026-12-01"
+ },
+ "leonxlnx/taste-skill": {
+  "license": "MIT",
+  "pushed": "2026-11-26",
+  "archived": false,
+  "stars": 123893,
+  "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+  "homepage": "https://tasteskill.dev",
+  "fetched": "2026-12-01"
+ },
+ "vercel-labs/agent-skills": {
+  "license": null,
+  "pushed": "2026-11-20",
+  "archived": false,
+  "stars": 35277,
+  "desc": "Vercel's official collection of agent skills",
+  "homepage": "https://skills.sh/vercel-labs/agent-skills",
+  "fetched": "2026-12-01"
+ },
+ "bergside/awesome-design-skills": {
+  "license": "MIT",
+  "pushed": "2026-06-28",
+  "archived": false,
+  "stars": 3855,
+  "desc": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools",
+  "homepage": "https://www.typeui.sh/design-skills",
+  "fetched": "2026-12-01"
+ },
+ "leonxlnx/imagegen-skills": {
+  "license": "MIT",
+  "pushed": "2026-10-19",
+  "archived": false,
+  "stars": 125,
+  "desc": "Design image-generation skills for coding agents: website comps, mobile app screens, brand kits, and image-to-code.",
+  "homepage": null,
+  "fetched": "2026-12-01"
+ },
+ "microsoft/playwright-cli": {
+  "license": "Apache-2.0",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "stars": 15583,
+  "desc": "CLI for common Playwright actions. Record and generate Playwright code, inspect selectors and take screenshots.",
+  "homepage": "https://playwright.dev",
+  "fetched": "2026-12-01"
+ },
+ "microsoft/qlib": {
+  "license": "MIT",
+  "pushed": "2026-11-04",
+  "archived": false,
+  "stars": 50742,
+  "desc": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
+  "homepage": "https://qlib.readthedocs.io/en/latest/",
+  "fetched": "2026-12-01"
+ },
+ "nousresearch/hermes-agent": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 267422,
+  "desc": "The agent that grows with you",
+  "homepage": "https://hermes-agent.nousresearch.com",
+  "fetched": "2026-12-01"
+ },
+ "shubhamsaboo/awesome-llm-apps": {
+  "license": "Apache-2.0",
+  "pushed": "2026-11-29",
+  "archived": false,
+  "stars": 146477,
+  "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+  "homepage": "https://www.theunwindai.com",
+  "fetched": "2026-12-01"
+ },
+ "hesreallyhim/awesome-claude-code": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 59143,
+  "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+  "homepage": null,
+  "fetched": "2026-12-01"
+ },
+ "openbmb/pilotdeck": {
+  "license": "AGPL-3.0",
+  "pushed": "2026-11-27",
+  "archived": false,
+  "stars": 5052,
+  "desc": "Task-oriented AI Agent productivity platform",
+  "homepage": "https://pilotdeck.openbmb.cn",
+  "fetched": "2026-12-01"
+ },
+ "mempalace/mempalace": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 60773,
+  "desc": "The best-benchmarked open-source AI memory system. And it's free.",
+  "homepage": "http://mempalaceofficial.com/",
+  "fetched": "2026-12-01"
+ },
+ "comfy-org/comfyui": {
+  "license": "GPL-3.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 149897,
+  "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+  "homepage": "https://www.comfy.org/",
+  "fetched": "2026-12-04"
+ },
+ "nektos/act": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 72875,
+  "desc": "Run your GitHub Actions locally 🚀",
+  "homepage": "https://nektosact.com",
+  "fetched": "2026-12-04"
+ },
+ "aider-ai/aider": {
+  "license": "Apache-2.0",
+  "pushed": "2026-05-22",
+  "archived": false,
+  "stars": 50364,
+  "desc": "aider is AI pair programming in your terminal",
+  "homepage": "https://aider.chat/",
+  "fetched": "2026-12-04"
+ },
+ "anthropics/skills": {
+  "license": null,
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 204232,
+  "desc": "Public repository for Agent Skills",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "microsoft/autogen": {
+  "license": "CC-BY-4.0",
+  "pushed": "2026-11-12",
+  "archived": true,
+  "stars": 61966,
+  "desc": "A programming framework for agentic AI",
+  "homepage": "https://microsoft.github.io/autogen/",
+  "fetched": "2026-12-04"
+ },
+ "microsoft/agent-framework": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 155,
+  "desc": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+  "homepage": "https://aka.ms/agent-framework",
+  "fetched": "2026-12-04"
+ },
+ "anthropics/claude-agent-sdk-python": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 8707,
+  "desc": null,
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "cline/cline": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 72057,
+  "desc": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+  "homepage": "https://cline.bot",
+  "fetched": "2026-12-04"
+ },
+ "openai/codex": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 137303,
+  "desc": "Lightweight coding agent that runs in your terminal",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "upstash/context7": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 65860,
+  "desc": "Context7 Platform -- Up-to-date docs for AI agents",
+  "homepage": "https://context7.com",
+  "fetched": "2026-12-04"
+ },
+ "continuedev/continue": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 36621,
+  "desc": "open-source coding agent",
+  "homepage": "https://continue.dev",
+  "fetched": "2026-12-04"
+ },
+ "crewaiinc/crewai": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 61497,
+  "desc": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+  "homepage": "https://crewai.com",
+  "fetched": "2026-12-04"
+ },
+ "dagger/dagger": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 16674,
+  "desc": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
+  "homepage": "https://dagger.io",
+  "fetched": "2026-12-04"
+ },
+ "affaan-m/ecc": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 316239,
+  "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+  "homepage": "https://ecc.tools",
+  "fetched": "2026-12-04"
+ },
+ "google-gemini/gemini-cli": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 109587,
+  "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+  "homepage": "https://geminicli.com",
+  "fetched": "2026-12-04"
+ },
+ "github/github-mcp-server": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 34960,
+  "desc": "GitHub's official MCP Server",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "graphify-labs/graphify": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 156889,
+  "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+  "homepage": "graphify.com",
+  "fetched": "2026-12-04"
+ },
+ "grafana/k6": {
+  "license": "AGPL-3.0",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 32470,
+  "desc": "A modern load testing tool, using Go and JavaScript",
+  "homepage": "https://grafana.com/oss/k6/",
+  "fetched": "2026-12-04"
+ },
+ "langfuse/langfuse": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 38209,
+  "desc": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+  "homepage": "https://langfuse.com",
+  "fetched": "2026-12-04"
+ },
+ "langchain-ai/langgraph": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 45815,
+  "desc": "Build resilient agents.",
+  "homepage": "https://docs.langchain.com/oss/python/langgraph/",
+  "fetched": "2026-12-04"
+ },
+ "langchain-ai/langgraphjs": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 3443,
+  "desc": "Framework to build resilient language agents as graphs.",
+  "homepage": "https://docs.langchain.com/oss/javascript/langgraph/",
+  "fetched": "2026-12-04"
+ },
+ "mastra-ai/mastra": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 30008,
+  "desc": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+  "homepage": "https://mastra.ai",
+  "fetched": "2026-12-04"
+ },
+ "mattpocock/skills": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 338925,
+  "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+  "homepage": "https://aihero.dev/skills",
+  "fetched": "2026-12-04"
+ },
+ "modelcontextprotocol/inspector": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 11424,
+  "desc": "Deterministic testing tools for MCP servers",
+  "homepage": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
+  "fetched": "2026-12-04"
+ },
+ "modelcontextprotocol/servers": {
+  "license": "NOASSERTION",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "stars": 92524,
+  "desc": "Model Context Protocol Reference Servers",
+  "homepage": "https://modelcontextprotocol.io",
+  "fetched": "2026-12-04"
+ },
+ "modelcontextprotocol/registry": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 7533,
+  "desc": "A community driven registry service for Model Context Protocol (MCP) servers.",
+  "homepage": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+  "fetched": "2026-12-04"
+ },
+ "openai/openai-agents-python": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 31031,
+  "desc": "A lightweight, powerful framework for multi-agent workflows",
+  "homepage": "https://openai.github.io/openai-agents-python/",
+  "fetched": "2026-12-04"
+ },
+ "openai/openai-agents-js": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 4061,
+  "desc": "A lightweight, powerful framework for multi-agent workflows and voice agents",
+  "homepage": "https://openai.github.io/openai-agents-js/",
+  "fetched": "2026-12-04"
+ },
+ "anomalyco/opencode": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 230982,
+  "desc": "The open source coding agent.",
+  "homepage": "https://opencode.ai",
+  "fetched": "2026-12-04"
+ },
+ "openhands/openhands": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 94869,
+  "desc": "🙌 OpenHands: AI-Driven Development",
+  "homepage": "https://openhands.dev",
+  "fetched": "2026-12-04"
+ },
+ "openhands/software-agent-sdk": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 1445,
+  "desc": "A clean, modular SDK for building AI agents with OpenHands V1.",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "microsoft/playwright-mcp": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 40504,
+  "desc": "Playwright MCP server",
+  "homepage": "https://www.npmjs.com/package/@playwright/mcp",
+  "fetched": "2026-12-04"
+ },
+ "dietrichgebert/ponytail": {
+  "license": "MIT",
+  "pushed": "2026-11-22",
+  "archived": false,
+  "stars": 204564,
+  "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "homepage": "https://ponytail.dev",
+  "fetched": "2026-12-04"
+ },
+ "promptfoo/promptfoo": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 28000,
+  "desc": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+  "homepage": "https://promptfoo.dev",
+  "fetched": "2026-12-04"
+ },
+ "pydantic/pydantic-ai": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 21540,
+  "desc": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+  "homepage": "https://pydantic.dev/pydantic-ai",
+  "fetched": "2026-12-04"
+ },
+ "pytest-dev/pytest": {
+  "license": "MIT",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "stars": 14873,
+  "desc": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
+  "homepage": "https://pytest.org",
+  "fetched": "2026-12-04"
+ },
+ "the-pr-agent/pr-agent": {
+  "license": "MIT",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "stars": 16867,
+  "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
+  "homepage": "https://www.pr-agent.ai",
+  "fetched": "2026-12-04"
+ },
+ "renovatebot/renovate": {
+  "license": "AGPL-3.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 23392,
+  "desc": "Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io",
+  "homepage": "https://mend.io/renovate",
+  "fetched": "2026-12-04"
+ },
+ "roocodeinc/roo-code": {
+  "license": "Apache-2.0",
+  "pushed": "2026-05-15",
+  "archived": true,
+  "stars": 24231,
+  "desc": "Roo Code gives you a whole dev team of AI agents in your code editor.",
+  "homepage": "https://roocode.com",
+  "fetched": "2026-12-04"
+ },
+ "huggingface/smolagents": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 30661,
+  "desc": "🤗 smolagents: a barebones library for agents that think in code.",
+  "homepage": "https://huggingface.co/docs/smolagents",
+  "fetched": "2026-12-04"
+ },
+ "sourcery-ai/sourcery": {
+  "license": "MIT",
+  "pushed": "2026-11-10",
+  "archived": false,
+  "stars": 1894,
+  "desc": "Instant AI code reviews",
+  "homepage": "https://sourcery.ai",
+  "fetched": "2026-12-04"
+ },
+ "supabase/mcp": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 3033,
+  "desc": "Connect Supabase to your AI assistants",
+  "homepage": "https://supabase.com/mcp",
+  "fetched": "2026-12-04"
+ },
+ "vitest-dev/vitest": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 17653,
+  "desc": "Next generation testing framework powered by Vite.",
+  "homepage": "https://vitest.dev",
+  "fetched": "2026-12-04"
+ },
+ "github/codeql": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 10451,
+  "desc": "CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security",
+  "homepage": "https://codeql.github.com",
+  "fetched": "2026-12-04"
+ },
+ "exa-labs/exa-mcp-server": {
+  "license": "MIT",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "stars": 5296,
+  "desc": "Exa MCP for web search and web crawling!",
+  "homepage": "https://exa.ai/docs/reference/exa-mcp",
+  "fetched": "2026-12-04"
+ },
+ "firecrawl/firecrawl-mcp-server": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 7990,
+  "desc": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
+  "homepage": "https://firecrawl.dev",
+  "fetched": "2026-12-04"
+ },
+ "gitleaks/gitleaks": {
+  "license": "MIT",
+  "pushed": "2026-11-25",
+  "archived": false,
+  "stars": 31541,
+  "desc": "Find secrets with Gitleaks 🔑",
+  "homepage": "https://gitleaks.io",
+  "fetched": "2026-12-04"
+ },
+ "gitleaks/gitleaks-action": {
+  "license": "NOASSERTION",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "stars": 694,
+  "desc": "Protect your secrets using Gitleaks-Action",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "huggingface/course": {
+  "license": "Apache-2.0",
+  "pushed": "2026-11-17",
+  "archived": false,
+  "stars": 4412,
+  "desc": "The Hugging Face course on Transformers",
+  "homepage": "https://huggingface.co/course",
+  "fetched": "2026-12-04"
+ },
+ "huggingface/notebooks": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 4675,
+  "desc": "Notebooks using the Hugging Face libraries 🤗",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "langchain-ai/langchain": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 150381,
+  "desc": "The agent engineering platform.",
+  "homepage": "https://docs.langchain.com/langchain/",
+  "fetched": "2026-12-04"
+ },
+ "langchain-ai/langchainjs": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 18381,
+  "desc": "The agent engineering platform",
+  "homepage": "https://docs.langchain.com/langchain/",
+  "fetched": "2026-12-04"
+ },
+ "anthropics/anthropic-cookbook": {
+  "license": "MIT",
+  "pushed": "2026-11-20",
+  "archived": false,
+  "stars": 55649,
+  "desc": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "arize-ai/phoenix": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 12538,
+  "desc": "AI Observability & Evaluation",
+  "homepage": "https://arize.com/docs/phoenix",
+  "fetched": "2026-12-04"
+ },
+ "decaporg/decap-cms": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 19511,
+  "desc": "A Git-based CMS for static site generators (formerly Netlify CMS)",
+  "homepage": "https://decapcms.org",
+  "fetched": "2026-12-04"
+ },
+ "confident-ai/deepeval": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 19895,
+  "desc": "The LLM Evaluation Framework",
+  "homepage": "https://deepeval.com",
+  "fetched": "2026-12-04"
+ },
+ "facebook/docusaurus": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 66846,
+  "desc": "Easy to maintain open source documentation websites.",
+  "homepage": "https://docusaurus.io",
+  "fetched": "2026-12-04"
+ },
+ "giscus/giscus": {
+  "license": "MIT",
+  "pushed": "2026-05-26",
+  "archived": false,
+  "stars": 12253,
+  "desc": "A commenting system powered by GitHub Discussions. :octocat: :speech_balloon: :gem:",
+  "homepage": "https://giscus.app",
+  "fetched": "2026-12-04"
+ },
+ "huggingface/agents-course": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 35846,
+  "desc": "This repository contains the Hugging Face Agents Course. ",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "ukgovernmentbeis/inspect_ai": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 3415,
+  "desc": "Inspect: A framework for large language model evaluations",
+  "homepage": "https://inspect.aisi.org.uk/",
+  "fetched": "2026-12-04"
+ },
+ "berriai/litellm": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 64484,
+  "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+  "homepage": "https://docs.litellm.ai/docs/",
+  "fetched": "2026-12-04"
+ },
+ "ggml-org/llama.cpp": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 137241,
+  "desc": "LLM inference in C/C++",
+  "homepage": "https://llama.app",
+  "fetched": "2026-12-04"
+ },
+ "run-llama/llama_index": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 53137,
+  "desc": "LlamaIndex is the document processing platform for AI",
+  "homepage": "https://developers.llamaindex.ai",
+  "fetched": "2026-12-04"
+ },
+ "eleutherai/lm-evaluation-harness": {
+  "license": "MIT",
+  "pushed": "2026-11-04",
+  "archived": false,
+  "stars": 14586,
+  "desc": "A framework for few-shot evaluation of language models.",
+  "homepage": "https://www.eleuther.ai",
+  "fetched": "2026-12-04"
+ },
+ "lucide-icons/lucide": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 26273,
+  "desc": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. ",
+  "homepage": "https://lucide.dev",
+  "fetched": "2026-12-04"
+ },
+ "mitre-atlas/atlas-data": {
+  "license": "NOASSERTION",
+  "pushed": "2026-11-27",
+  "archived": false,
+  "stars": 212,
+  "desc": "ATLAS tactics, techniques, and case studies data",
+  "homepage": "https://atlas.mitre.org",
+  "fetched": "2026-12-04"
+ },
+ "mitre-attack/attack-stix-data": {
+  "license": "NOASSERTION",
+  "pushed": "2026-11-05",
+  "archived": false,
+  "stars": 741,
+  "desc": "STIX data representing MITRE ATT&CK",
+  "homepage": "https://attack.mitre.org/",
+  "fetched": "2026-12-04"
+ },
+ "open-webui/open-webui": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 160209,
+  "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+  "homepage": "https://openwebui.com",
+  "fetched": "2026-12-04"
+ },
+ "open-webui/desktop": {
+  "license": "AGPL-3.0",
+  "pushed": "2026-11-02",
+  "archived": false,
+  "stars": 3304,
+  "desc": "Open WebUI Desktop 🌐",
+  "homepage": "https://openwebui.com",
+  "fetched": "2026-12-04"
+ },
+ "openai/openai-cookbook": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 77635,
+  "desc": "Examples and guides for using the OpenAI API",
+  "homepage": "https://cookbook.openai.com",
+  "fetched": "2026-12-04"
+ },
+ "open-telemetry/semantic-conventions-genai": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 583,
+  "desc": null,
+  "homepage": "https://opentelemetry.io",
+  "fetched": "2026-12-04"
+ },
+ "google/osv-scanner": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 11707,
+  "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+  "homepage": "https://google.github.io/osv-scanner/",
+  "fetched": "2026-12-04"
+ },
+ "owasp/cheatsheetseries": {
+  "license": "CC-BY-SA-4.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 34320,
+  "desc": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
+  "homepage": "https://cheatsheetseries.owasp.org",
+  "fetched": "2026-12-04"
+ },
+ "cloudcannon/pagefind": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 5598,
+  "desc": "Static low-bandwidth search at scale",
+  "homepage": "https://pagefind.app",
+  "fetched": "2026-12-04"
+ },
+ "fastai/course22": {
+  "license": null,
+  "pushed": "2024-10-08",
+  "archived": false,
+  "stars": 3770,
+  "desc": "The fast.ai course notebooks",
+  "homepage": "https://course.fast.ai",
+  "fetched": "2026-12-04"
+ },
+ "probot/probot": {
+  "license": "ISC",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "stars": 9651,
+  "desc": "🤖 A framework for building GitHub Apps to automate and improve your workflow",
+  "homepage": "https://probot.github.io",
+  "fetched": "2026-12-04"
+ },
+ "dair-ai/prompt-engineering-guide": {
+  "license": "MIT",
+  "pushed": "2026-03-11",
+  "archived": false,
+  "stars": 80556,
+  "desc": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+  "homepage": "https://www.promptingguide.ai/",
+  "fetched": "2026-12-04"
+ },
+ "radix-ui/primitives": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 19802,
+  "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
+  "homepage": "https://radix-ui.com/primitives",
+  "fetched": "2026-12-04"
+ },
+ "replicate/cog": {
+  "license": "Apache-2.0",
+  "pushed": "2026-11-24",
+  "archived": false,
+  "stars": 9499,
+  "desc": "Containers for machine learning",
+  "homepage": "https://cog.run",
+  "fetched": "2026-12-04"
+ },
+ "withastro/starlight": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 9703,
+  "desc": "🌟 Build beautiful, accessible, high-performance documentation websites with Astro",
+  "homepage": "https://starlight.astro.build",
+  "fetched": "2026-12-04"
+ },
+ "storybookjs/storybook": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 91878,
+  "desc": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
+  "homepage": "https://storybook.js.org",
+  "fetched": "2026-12-04"
+ },
+ "tailwindlabs/tailwindcss": {
+  "license": "MIT",
+  "pushed": "2026-11-27",
+  "archived": false,
+  "stars": 99139,
+  "desc": "A utility-first CSS framework for rapid UI development.",
+  "homepage": "https://tailwindcss.com/",
+  "fetched": "2026-12-04"
+ },
+ "aquasecurity/trivy": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 40023,
+  "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+  "homepage": "https://trivy.dev",
+  "fetched": "2026-12-04"
+ },
+ "aquasecurity/trivy-action": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 1485,
+  "desc": "Runs Trivy as GitHub action to scan your Docker container image for vulnerabilities",
+  "homepage": null,
+  "fetched": "2026-12-04"
+ },
+ "vllm-project/vllm": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 98192,
+  "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+  "homepage": "https://vllm.ai",
+  "fetched": "2026-12-04"
+ },
+ "a2aproject/a2a": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 26861,
+  "desc": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
+  "homepage": "https://a2a-protocol.org/",
+  "fetched": "2026-12-07"
+ },
+ "google/adk-python": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 22581,
+  "desc": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+  "homepage": "https://google.github.io/adk-docs/",
+  "fetched": "2026-12-07"
+ },
+ "agentsmd/agents.md": {
+  "license": "MIT",
+  "pushed": "2026-09-10",
+  "archived": false,
+  "stars": 25892,
+  "desc": "AGENTS.md — a simple, open format for guiding coding agents",
+  "homepage": "https://agents.md",
+  "fetched": "2026-12-07"
+ },
+ "agno-agi/agno": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 43415,
+  "desc": "The self-managing agent platform",
+  "homepage": "https://docs.agno.com",
+  "fetched": "2026-12-07"
+ },
+ "anthropics/prompt-eng-interactive-tutorial": {
+  "license": null,
+  "pushed": "2026-08-28",
+  "archived": false,
+  "stars": 40282,
+  "desc": "Anthropic's Interactive Prompt Engineering Tutorial",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "axolotl-ai-cloud/axolotl": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 12779,
+  "desc": "Go ahead and axolotl questions",
+  "homepage": "https://docs.axolotl.ai",
+  "fetched": "2026-12-07"
+ },
+ "boundaryml/baml": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 9648,
+  "desc": "The programming language for agents",
+  "homepage": "https://boundaryml.com/explore",
+  "fetched": "2026-12-07"
+ },
+ "browser-use/browser-use": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 122928,
+  "desc": "Browser Use: open source browser agent infrastructure",
+  "homepage": "https://browser-use.com",
+  "fetched": "2026-12-07"
+ },
+ "usebruno/bruno": {
+  "license": "MIT",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "stars": 48763,
+  "desc": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+  "homepage": "https://www.usebruno.com/",
+  "fetched": "2026-12-07"
+ },
+ "caddyserver/caddy": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "stars": 80061,
+  "desc": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+  "homepage": "https://caddyserver.com",
+  "fetched": "2026-12-07"
+ },
+ "anthropics/claude-code-action": {
+  "license": "MIT",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "stars": 10229,
+  "desc": null,
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "conventional-commits/conventionalcommits.org": {
+  "license": "MIT",
+  "pushed": "2026-03-11",
+  "archived": false,
+  "stars": 9408,
+  "desc": "The conventional commits specification",
+  "homepage": "https://conventionalcommits.org",
+  "fetched": "2026-12-07"
+ },
+ "unclecode/crawl4ai": {
+  "license": "Apache-2.0",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "stars": 88590,
+  "desc": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+  "homepage": "https://crawl4ai.com/signin/?ref=github-about",
+  "fetched": "2026-12-07"
+ },
+ "saadeghi/daisyui": {
+  "license": "MIT",
+  "pushed": "2026-11-26",
+  "archived": false,
+  "stars": 43130,
+  "desc": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+  "homepage": "https://daisyui.com",
+  "fetched": "2026-12-07"
+ },
+ "devcontainers/spec": {
+  "license": "CC-BY-4.0",
+  "pushed": "2026-03-20",
+  "archived": false,
+  "stars": 5871,
+  "desc": "Development Containers: Use a container as a full-featured development environment.",
+  "homepage": "https://containers.dev",
+  "fetched": "2026-12-07"
+ },
+ "devcontainers/cli": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 3056,
+  "desc": "A reference implementation for the specification that can create and configure a dev container from a devcontainer.json.",
+  "homepage": "https://containers.dev",
+  "fetched": "2026-12-07"
+ },
+ "huggingface/diffusers": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 35050,
+  "desc": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
+  "homepage": "https://huggingface.co/docs/diffusers",
+  "fetched": "2026-12-07"
+ },
+ "direnv/direnv": {
+  "license": "MIT",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "stars": 15572,
+  "desc": "unclutter your .profile",
+  "homepage": "http://direnv.net",
+  "fetched": "2026-12-07"
+ },
+ "stanfordnlp/dspy": {
+  "license": "MIT",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 39403,
+  "desc": "DSPy: The framework for programming—not prompting—language models",
+  "homepage": "https://dspy.ai",
+  "fetched": "2026-12-07"
+ },
+ "e2b-dev/e2b": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 15155,
+  "desc": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+  "homepage": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=e2b",
+  "fetched": "2026-12-07"
+ },
+ "excalidraw/excalidraw": {
+  "license": "MIT",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 137034,
+  "desc": "Virtual whiteboard for sketching hand-drawn like diagrams",
+  "homepage": "https://excalidraw.com",
+  "fetched": "2026-12-07"
+ },
+ "systran/faster-whisper": {
+  "license": "MIT",
+  "pushed": "2026-11-25",
+  "archived": false,
+  "stars": 27305,
+  "desc": "Faster Whisper transcription with CTranslate2",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "prefecthq/fastmcp": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 28887,
+  "desc": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+  "homepage": "https://gofastmcp.com",
+  "fetched": "2026-12-07"
+ },
+ "flowiseai/flowise": {
+  "license": "NOASSERTION",
+  "pushed": "2026-08-13",
+  "archived": true,
+  "stars": 55606,
+  "desc": "Build AI Agents, Visually",
+  "homepage": "https://flowiseai.com",
+  "fetched": "2026-12-07"
+ },
+ "nvidia/garak": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 10337,
+  "desc": "the LLM vulnerability scanner",
+  "homepage": "https://discord.gg/uVch4puUCs",
+  "fetched": "2026-12-07"
+ },
+ "microsoft/generative-ai-for-beginners": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 124991,
+  "desc": "21 Lessons, Get Started Building with Generative AI ",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "microsoft/generative-ai-for-beginners-dotnet": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 3291,
+  "desc": "Five lessons, learn how to really apply AI to your .NET Applications",
+  "homepage": "https://aka.ms/genainet",
+  "fetched": "2026-12-07"
+ },
+ "cli/cli": {
+  "license": "MIT",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 47561,
+  "desc": "GitHub’s official command line tool",
+  "homepage": "https://cli.github.com",
+  "fetched": "2026-12-07"
+ },
+ "aaif-goose/goose": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 57380,
+  "desc": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+  "homepage": "https://goose-docs.ai/",
+  "fetched": "2026-12-07"
+ },
+ "gradio-app/gradio": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 44256,
+  "desc": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!",
+  "homepage": "http://www.gradio.app",
+  "fetched": "2026-12-07"
+ },
+ "getzep/graphiti": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 33365,
+  "desc": "Build Real-Time Knowledge Graphs for AI Agents",
+  "homepage": "https://help.getzep.com/graphiti",
+  "fetched": "2026-12-07"
+ },
+ "anchore/grype": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 13421,
+  "desc": "A vulnerability scanner for container images and filesystems",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "guardrails-ai/guardrails": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 7671,
+  "desc": "Adding guardrails to large language models.",
+  "homepage": "https://www.guardrailsai.com/docs",
+  "fetched": "2026-12-07"
+ },
+ "handsonllm/hands-on-large-language-models": {
+  "license": "Apache-2.0",
+  "pushed": "2026-04-24",
+  "archived": false,
+  "stars": 30597,
+  "desc": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
+  "homepage": "https://www.llm-book.com/",
+  "fetched": "2026-12-07"
+ },
+ "deepset-ai/haystack": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 27177,
+  "desc": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+  "homepage": "https://haystack.deepset.ai",
+  "fetched": "2026-12-07"
+ },
+ "orange-opensource/hurl": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 19495,
+  "desc": "Hurl, run and test HTTP requests with plain text.",
+  "homepage": "https://hurl.dev",
+  "fetched": "2026-12-07"
+ },
+ "567-labs/instructor": {
+  "license": "MIT",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 14171,
+  "desc": "structured outputs for llms ",
+  "homepage": "https://python.useinstructor.com/",
+  "fetched": "2026-12-07"
+ },
+ "janhq/jan": {
+  "license": "NOASSERTION",
+  "pushed": "2026-11-23",
+  "archived": false,
+  "stars": 46494,
+  "desc": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+  "homepage": "https://jan.ai/",
+  "fetched": "2026-12-07"
+ },
+ "casey/just": {
+  "license": "CC0-1.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 37060,
+  "desc": "🤖 Just a command runner",
+  "homepage": "https://just.systems",
+  "fetched": "2026-12-07"
+ },
+ "letta-ai/letta-code": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 3973,
+  "desc": "Agents that self-improve with experience",
+  "homepage": "https://www.letta.com/agent",
+  "fetched": "2026-12-07"
+ },
+ "letta-ai/letta": {
+  "license": "Apache-2.0",
+  "pushed": "2026-10-18",
+  "archived": false,
+  "stars": 25667,
+  "desc": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+  "homepage": "https://docs.letta.com/",
+  "fetched": "2026-12-07"
+ },
+ "protectai/llm-guard": {
+  "license": "MIT",
+  "pushed": "2026-07-08",
+  "archived": true,
+  "stars": 3225,
+  "desc": "The Security Toolkit for LLM Interactions",
+  "homepage": "https://protectai.github.io/llm-guard/",
+  "fetched": "2026-12-07"
+ },
+ "mudler/localai": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 50733,
+  "desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+  "homepage": "https://localai.io",
+  "fetched": "2026-12-07"
+ },
+ "marp-team/marp": {
+  "license": "MIT",
+  "pushed": "2026-11-07",
+  "archived": false,
+  "stars": 12824,
+  "desc": "The entrance repository of Markdown presentation ecosystem",
+  "homepage": "https://marp.app/",
+  "fetched": "2026-12-07"
+ },
+ "marp-team/marp-cli": {
+  "license": "MIT",
+  "pushed": "2026-09-08",
+  "archived": false,
+  "stars": 3964,
+  "desc": "A CLI interface for Marp and Marpit based converters",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "marp-team/marp-vscode": {
+  "license": "MIT",
+  "pushed": "2026-08-11",
+  "archived": false,
+  "stars": 2106,
+  "desc": "Marp for VS Code: Create slide deck written in Marp Markdown on VS Code",
+  "homepage": "https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode",
+  "fetched": "2026-12-07"
+ },
+ "marp-team/awesome-marp": {
+  "license": "CC0-1.0",
+  "pushed": "2026-04-25",
+  "archived": false,
+  "stars": 532,
+  "desc": "A curated list of awesome things related to Marp",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "lastmile-ai/mcp-agent": {
+  "license": "Apache-2.0",
+  "pushed": "2026-01-25",
+  "archived": false,
+  "stars": 8599,
+  "desc": "Build effective agents using Model Context Protocol and simple workflow patterns",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "modelcontextprotocol/python-sdk": {
+  "license": "MIT",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 25082,
+  "desc": "The official Python SDK for Model Context Protocol servers and clients",
+  "homepage": "https://py.sdk.modelcontextprotocol.io/",
+  "fetched": "2026-12-07"
+ },
+ "modelcontextprotocol/typescript-sdk": {
+  "license": "NOASSERTION",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "stars": 13882,
+  "desc": "The official TypeScript SDK for Model Context Protocol servers and clients",
+  "homepage": "https://ts.sdk.modelcontextprotocol.io/v2",
+  "fetched": "2026-12-07"
+ },
+ "mem0ai/mem0": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 70149,
+  "desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+  "homepage": "https://mem0.ai",
+  "fetched": "2026-12-07"
+ },
+ "mermaid-js/mermaid": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 91371,
+  "desc": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+  "homepage": "https://mermaid.ai/open-source/",
+  "fetched": "2026-12-07"
+ },
+ "mermaid-js/mermaid-cli": {
+  "license": "MIT",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 5218,
+  "desc": "Command line tool for the Mermaid library",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "jdx/mise": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 36842,
+  "desc": "dev tools, env vars, task runner",
+  "homepage": "https://mise.jdx.dev",
+  "fetched": "2026-12-07"
+ },
+ "ml-explore/mlx": {
+  "license": "MIT",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 29408,
+  "desc": "MLX: An array framework for Apple silicon",
+  "homepage": "https://ml-explore.github.io/mlx/",
+  "fetched": "2026-12-07"
+ },
+ "ml-explore/mlx-examples": {
+  "license": "MIT",
+  "pushed": "2026-04-06",
+  "archived": false,
+  "stars": 9095,
+  "desc": "Examples in the MLX framework",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "nvidia-nemo/guardrails": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 7656,
+  "desc": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
+  "homepage": "https://docs.nvidia.com/nemo/guardrails/latest/index.html",
+  "fetched": "2026-12-07"
+ },
+ "argyleink/open-props": {
+  "license": "MIT",
+  "pushed": "2026-10-11",
+  "archived": false,
+  "stars": 5594,
+  "desc": "CSS custom properties to help accelerate adaptive and consistent design.",
+  "homepage": "https://open-props.style",
+  "fetched": "2026-12-07"
+ },
+ "rhysd/actionlint": {
+  "license": "MIT",
+  "pushed": "2026-07-16",
+  "archived": false,
+  "stars": 4467,
+  "desc": ":octocat: Static checker for GitHub Actions workflow files",
+  "homepage": "https://rhysd.github.io/actionlint/",
+  "fetched": "2026-12-07"
+ },
+ "activepieces/activepieces": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 25927,
+  "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+  "homepage": "https://www.activepieces.com",
+  "fetched": "2026-12-07"
+ },
+ "agentops-ai/agentops": {
+  "license": "MIT",
+  "pushed": "2026-06-25",
+  "archived": false,
+  "stars": 5992,
+  "desc": "Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI",
+  "homepage": "https://agentops.ai",
+  "fetched": "2026-12-07"
+ },
+ "ankitects/anki": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 33318,
+  "desc": "Anki is a smart spaced repetition flashcard program",
+  "homepage": "https://apps.ankiweb.net",
+  "fetched": "2026-12-07"
+ },
+ "chakra-ui/ark": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 5502,
+  "desc": "Unstyled, accessible UI components for your design System. Works in React, Vue, Solid, and Svelte.",
+  "homepage": "https://ark-ui.com",
+  "fetched": "2026-12-07"
+ },
+ "bridgecrewio/checkov": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "stars": 9206,
+  "desc": "Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew.",
+  "homepage": "https://www.checkov.io/",
+  "fetched": "2026-12-07"
+ },
+ "chroma-core/chroma": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 29839,
+  "desc": "Search infrastructure for AI",
+  "homepage": "https://www.trychroma.com/",
+  "fetched": "2026-12-07"
+ },
+ "topoteretes/cognee": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 33875,
+  "desc": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
+  "homepage": "https://www.cognee.ai",
+  "fetched": "2026-12-07"
+ },
+ "sigstore/cosign": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 6508,
+  "desc": "Code signing and transparency for containers and binaries",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "hadolint/hadolint": {
+  "license": "GPL-3.0",
+  "pushed": "2026-10-19",
+  "archived": false,
+  "stars": 12568,
+  "desc": "Dockerfile linter, validate inline bash, written in Haskell",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "tailwindlabs/headlessui": {
+  "license": "MIT",
+  "pushed": "2026-04-13",
+  "archived": false,
+  "stars": 28847,
+  "desc": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
+  "homepage": "https://headlessui.com",
+  "fetched": "2026-12-07"
+ },
+ "helicone/helicone": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 6308,
+  "desc": "🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓",
+  "homepage": "https://www.helicone.ai",
+  "fetched": "2026-12-07"
+ },
+ "huggingface/cookbook": {
+  "license": "Apache-2.0",
+  "pushed": "2026-11-17",
+  "archived": false,
+  "stars": 2789,
+  "desc": "Open-source AI cookbook",
+  "homepage": "https://huggingface.co/learn/cookbook",
+  "fetched": "2026-12-07"
+ },
+ "inngest/inngest": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 6105,
+  "desc": "The leading workflow orchestration platform.  Run stateful step functions and AI workflows on serverless, servers, or the edge.",
+  "homepage": "https://www.inngest.com/docs",
+  "fetched": "2026-12-07"
+ },
+ "aradzie/keybr.com": {
+  "license": "AGPL-3.0",
+  "pushed": "2026-09-28",
+  "archived": false,
+  "stars": 4890,
+  "desc": "The smartest way to learn touch typing and improve your typing speed.",
+  "homepage": "https://www.keybr.com/",
+  "fetched": "2026-12-07"
+ },
+ "lancedb/lancedb": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 12050,
+  "desc": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
+  "homepage": "https://lancedb.com/docs",
+  "fetched": "2026-12-07"
+ },
+ "jesseduffield/lazygit": {
+  "license": "MIT",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "stars": 84387,
+  "desc": "simple terminal UI for git commands",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "lichess-org/lila": {
+  "license": "AGPL-3.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 19093,
+  "desc": "♞ lichess.org: the forever free, adless and open source chess server ♞",
+  "homepage": "https://lichess.org",
+  "fetched": "2026-12-07"
+ },
+ "rasbt/llms-from-scratch": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "stars": 109663,
+  "desc": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+  "homepage": "https://amzn.to/4fqvn0D",
+  "fetched": "2026-12-07"
+ },
+ "gokumohandas/made-with-ml": {
+  "license": "MIT",
+  "pushed": "2026-03-04",
+  "archived": false,
+  "stars": 50367,
+  "desc": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+  "homepage": "https://madewithml.com",
+  "fetched": "2026-12-07"
+ },
+ "milvus-io/milvus": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 46822,
+  "desc": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+  "homepage": "https://milvus.io",
+  "fetched": "2026-12-07"
+ },
+ "mitdeeplearning/introtodeeplearning": {
+  "license": "MIT",
+  "pushed": "2026-01-04",
+  "archived": false,
+  "stars": 8910,
+  "desc": "Lab Materials for MIT 6.S191: Introduction to Deep Learning",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "monkeytypegame/monkeytype": {
+  "license": "GPL-3.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 21144,
+  "desc": "The most customizable typing website with a minimalistic design and a ton of features. Test yourself in various modes, track your progress and improve your speed.",
+  "homepage": "https://monkeytype.com/",
+  "fetched": "2026-12-07"
+ },
+ "karpathy/nanogpt": {
+  "license": "MIT",
+  "pushed": "2025-11-12",
+  "archived": false,
+  "stars": 65407,
+  "desc": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "karpathy/nanochat": {
+  "license": "MIT",
+  "pushed": "2026-09-07",
+  "archived": false,
+  "stars": 61154,
+  "desc": "The best ChatGPT that $100 can buy.",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "observablehq/plot": {
+  "license": "ISC",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "stars": 5452,
+  "desc": "A concise API for exploratory data visualization implementing a layered grammar of graphics",
+  "homepage": "https://observablehq.github.io/plot/",
+  "fetched": "2026-12-07"
+ },
+ "openinterpreter/openinterpreter": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 69034,
+  "desc": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
+  "homepage": "http://openinterpreter.com/",
+  "fetched": "2026-12-07"
+ },
+ "github/opensource.guide": {
+  "license": "CC-BY-4.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 15850,
+  "desc": "📚 Community guides for open source creators",
+  "homepage": "https://opensource.guide/",
+  "fetched": "2026-12-07"
+ },
+ "ossf/scorecard": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 5905,
+  "desc": "OpenSSF Scorecard - Security health metrics for Open Source",
+  "homepage": "https://scorecard.dev",
+  "fetched": "2026-12-07"
+ },
+ "ossf/scorecard-action": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "stars": 437,
+  "desc": "Official GitHub Action for OpenSSF Scorecard.",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "dottxt-ai/outlines": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-01",
+  "archived": false,
+  "stars": 16038,
+  "desc": "Structured Outputs",
+  "homepage": "https://dottxt-ai.github.io/outlines/",
+  "fetched": "2026-12-07"
+ },
+ "owasp/asvs": {
+  "license": "CC-BY-SA-4.0",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "stars": 3866,
+  "desc": "Application Security Verification Standard",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "zaproxy/zaproxy": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 16386,
+  "desc": "The ZAP by Checkmarx Core project",
+  "homepage": "https://www.zaproxy.org",
+  "fetched": "2026-12-07"
+ },
+ "pgvector/pgvector": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 23953,
+  "desc": "Open-source vector similarity search for Postgres",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "phosphor-icons/homepage": {
+  "license": "MIT",
+  "pushed": "2026-08-26",
+  "archived": false,
+  "stars": 7914,
+  "desc": "The homepage of Phosphor Icons, a flexible icon family for everyone",
+  "homepage": "https://phosphoricons.com",
+  "fetched": "2026-12-07"
+ },
+ "phosphor-icons/web": {
+  "license": "MIT",
+  "pushed": "2026-01-06",
+  "archived": false,
+  "stars": 532,
+  "desc": "A flexible icon family for the web",
+  "homepage": "https://phosphoricons.com",
+  "fetched": "2026-12-07"
+ },
+ "phosphor-icons/react": {
+  "license": "MIT",
+  "pushed": "2026-01-06",
+  "archived": false,
+  "stars": 1814,
+  "desc": "A flexible icon family for React",
+  "homepage": "https://phosphoricons.com",
+  "fetched": "2026-12-07"
+ },
+ "phosphor-icons/vue": {
+  "license": "MIT",
+  "pushed": "2026-01-06",
+  "archived": false,
+  "stars": 243,
+  "desc": "A flexible icon family for Vue",
+  "homepage": "https://phosphoricons.com",
+  "fetched": "2026-12-07"
+ },
+ "pipecat-ai/pipecat": {
+  "license": "BSD-2-Clause",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 17640,
+  "desc": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
+  "homepage": "https://pipecat.ai",
+  "fetched": "2026-12-07"
+ },
+ "pipecat-ai/pipecat-examples": {
+  "license": "BSD-2-Clause",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 445,
+  "desc": "Pipecat example applications. Use and learn from these patterns to build your own voice AI applications.",
+  "homepage": "https://pipecat-examples-gilt.vercel.app",
+  "fetched": "2026-12-07"
+ },
+ "gsa/plainlanguage.gov": {
+  "license": "NOASSERTION",
+  "pushed": "2025-09-23",
+  "archived": true,
+  "stars": 229,
+  "desc": "A resource to help federal employees write in plain language and comply with the Plain Writing Act of 2010",
+  "homepage": "https://www.plainlanguage.gov",
+  "fetched": "2026-12-07"
+ },
+ "pre-commit/pre-commit": {
+  "license": "MIT",
+  "pushed": "2026-11-09",
+  "archived": false,
+  "stars": 15729,
+  "desc": "A framework for managing and maintaining multi-language pre-commit hooks.",
+  "homepage": "https://pre-commit.com",
+  "fetched": "2026-12-07"
+ },
+ "progit/progit2": {
+  "license": "NOASSERTION",
+  "pushed": "2026-05-25",
+  "archived": false,
+  "stars": 6645,
+  "desc": "Pro Git 2nd Edition",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "pydantic/logfire": {
+  "license": "MIT",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "stars": 4581,
+  "desc": "AI observability platform for production LLM and agent systems.",
+  "homepage": "https://pydantic.dev/logfire/",
+  "fetched": "2026-12-07"
+ },
+ "microsoft/pyrit": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 5293,
+  "desc": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
+  "homepage": "https://microsoft.github.io/PyRIT/",
+  "fetched": "2026-12-07"
+ },
+ "pytorch/tutorials": {
+  "license": "BSD-3-Clause",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 9460,
+  "desc": "PyTorch tutorials.",
+  "homepage": "https://pytorch.org/tutorials/",
+  "fetched": "2026-12-07"
+ },
+ "qdrant/qdrant": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 35913,
+  "desc": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+  "homepage": "https://qdrant.tech",
+  "fetched": "2026-12-07"
+ },
+ "vibrantlabsai/ragas": {
+  "license": "Apache-2.0",
+  "pushed": "2026-11-14",
+  "archived": false,
+  "stars": 16559,
+  "desc": "Supercharge Your LLM Application Evaluations 🚀",
+  "homepage": "https://docs.ragas.io",
+  "fetched": "2026-12-07"
+ },
+ "astral-sh/ruff": {
+  "license": "MIT",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 51940,
+  "desc": "An extremely fast Python linter and code formatter, written in Rust.",
+  "homepage": "https://docs.astral.sh/ruff",
+  "fetched": "2026-12-07"
+ },
+ "astral-sh/ruff-vscode": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 1687,
+  "desc": "A Visual Studio Code extension with support for the Ruff linter.",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "astral-sh/ruff-pre-commit": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 2060,
+  "desc": "A pre-commit hook for Ruff.",
+  "homepage": null,
+  "fetched": "2026-12-07"
+ },
+ "microsoft/semantic-kernel": {
+  "license": "MIT",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 28846,
+  "desc": "Integrate cutting-edge LLM technology quickly and easily into your apps",
+  "homepage": "https://aka.ms/semantic-kernel",
+  "fetched": "2026-12-07"
+ },
+ "semver/semver": {
+  "license": null,
+  "pushed": "2025-11-05",
+  "archived": false,
+  "stars": 7893,
+  "desc": "Semantic Versioning Specification",
+  "homepage": "semver.org",
+  "fetched": "2026-12-07"
+ },
+ "oraios/serena": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "stars": 32021,
+  "desc": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+  "homepage": "https://oraios.github.io/serena",
+  "fetched": "2026-12-07"
+ },
+ "sgl-project/sglang": {
+  "license": "Apache-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 39496,
+  "desc": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+  "homepage": "https://sglang.io",
+  "fetched": "2026-12-07"
+ },
+ "koalaman/shellcheck": {
+  "license": "GPL-3.0",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "stars": 40433,
+  "desc": "ShellCheck, a static analysis tool for shell scripts",
+  "homepage": "https://www.shellcheck.net",
+  "fetched": "2026-12-07"
+ },
+ "slsa-framework/slsa": {
+  "license": "NOASSERTION",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "stars": 1979,
+  "desc": "Supply-chain Levels for Software Artifacts",
+  "homepage": "https://slsa.dev",
+  "fetched": "2026-12-07"
+ },
+ "getsops/sops": {
+  "license": "MPL-2.0",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "stars": 23985,
+  "desc": "Simple and flexible tool for managing secrets",
+  "homepage": "https://getsops.io",
+  "fetched": "2026-12-07"
+ }
+}

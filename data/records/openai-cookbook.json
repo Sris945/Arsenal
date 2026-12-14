@@ -1,0 +1,24 @@
+{
+  "id": "openai-cookbook",
+  "name": "OpenAI Cookbook",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "reference",
+  "url": "https://github.com/openai/openai-cookbook",
+  "links": [
+    "https://cookbook.openai.com"
+  ],
+  "what": "Official OpenAI GitHub repo of example code and guides for common tasks with the OpenAI API, published alongside cookbook.openai.com; MIT licensed and mostly Python.",
+  "why": "Use it to find runnable examples and guides for OpenAI API tasks before writing your own integration code; the repo links to related resources from around the web.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "openai-api",
+    "cookbook",
+    "code-examples",
+    "python"
+  ],
+  "source": "https://github.com/openai/openai-cookbook",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

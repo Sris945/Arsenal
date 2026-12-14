@@ -1,0 +1,19 @@
+# Browser profile used by the design tooling: holds Login Data and cookies. Never publish.
+.taste-skill/
+
+# Screenshots, the old HTML export, local scratch
+shots/
+Sri's Arsenal — Knowledge Base 2026.html
+Sri's Arsenal — Knowledge Base 2026_files/
+
+# Internal planning notes (mention org policy and private plans): keep out of the public repo
+PLAN.md
+MASTER.md
+
+# Secrets and tooling
+.env
+.env.*
+.claude/
+node_modules/
+.vercel/
+.netlify/

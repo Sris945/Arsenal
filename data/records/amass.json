@@ -1,0 +1,24 @@
+{
+  "id": "amass",
+  "name": "OWASP Amass",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://github.com/owasp-amass/amass",
+  "what": "Maps an organisation's external attack surface by enumerating subdomains and network assets from many sources.",
+  "why": "Use it to build an inventory of the domains and hosts your team exposes.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "recon",
+    "subdomains",
+    "attack-surface"
+  ],
+  "source": "https://github.com/owasp-amass/amass",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

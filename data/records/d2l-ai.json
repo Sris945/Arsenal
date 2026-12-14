@@ -1,0 +1,23 @@
+{
+  "id": "d2l-ai",
+  "name": "Dive into Deep Learning",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "guide",
+  "url": "https://d2l.ai/",
+  "what": "Interactive open book that teaches deep learning with maths, code and discussion in PyTorch and other frameworks.",
+  "why": "Use it to learn deep learning with runnable notebooks, used in many university courses.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "deep-learning",
+    "pytorch",
+    "book"
+  ],
+  "source": "https://d2l.ai/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

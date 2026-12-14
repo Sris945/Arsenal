@@ -1,0 +1,32 @@
+{
+  "id": "local-first-software",
+  "name": "Local-first software: You own your data, in spite of the cloud",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "paper",
+  "url": "https://www.inkandswitch.com/essay/local-first/",
+  "links": [
+    "https://doi.org/10.1145/3359591.3359737",
+    "https://www.inkandswitch.com/essay/local-first/local-first.pdf"
+  ],
+  "what": "Essay proposing seven ideals for local-first software, reviewing existing storage models and CRDTs, with Ink & Switch prototype findings.",
+  "why": "Suits developers and designers interested in software that works offline and keeps data under user control. Also published at Onward! 2019.",
+  "status": "unclear",
+  "authors": [
+    "Martin Kleppmann",
+    "Adam Wiggins",
+    "Peter van Hardenberg",
+    "Mark McGranaghan"
+  ],
+  "year": 2019,
+  "tags": [
+    "local-first",
+    "crdt",
+    "software-design",
+    "data-ownership"
+  ],
+  "source": "https://www.inkandswitch.com/essay/local-first/",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

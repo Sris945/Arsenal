@@ -1,0 +1,25 @@
+{
+  "id": "stanford-cs25-transformers-united",
+  "name": "Stanford CS25: Transformers United V6",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://web.stanford.edu/class/cs25",
+  "links": [
+    "https://web.stanford.edu/class/cs25/recordings/",
+    "https://web.stanford.edu/class/cs25/logistics/"
+  ],
+  "what": "Stanford seminar, sixth iteration (Spring Quarter March 30 - June 3), with weekly talks by Transformer researchers; instructors Feng, Singh, Frank and Manning.",
+  "why": "Suits learners following current Transformer and LLM research through guest talks. The page says anyone may audit in person or on Zoom, and the only homework is weekly attendance.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "transformers",
+    "seminar",
+    "stanford",
+    "llm"
+  ],
+  "source": "https://web.stanford.edu/class/cs25",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

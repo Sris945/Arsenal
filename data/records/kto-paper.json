@@ -1,0 +1,33 @@
+{
+  "id": "kto-paper",
+  "name": "KTO: Model Alignment as Prospect Theoretic Optimization",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2402.01306",
+  "links": [
+    "https://arxiv.org/pdf/2402.01306"
+  ],
+  "what": "Frames alignment losses as human-aware losses (HALOs) and proposes KTO, which maximizes generation utility from a binary desirable/undesirable signal.",
+  "why": "Relevant if you only have binary feedback rather than preference pairs. The abstract says KTO matches or exceeds preference-based methods from 1B to 30B, and that no single HALO is universally best.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Kawin Ethayarajh",
+    "Winnie Xu",
+    "Niklas Muennighoff",
+    "Dan Jurafsky",
+    "Douwe Kiela"
+  ],
+  "year": 2024,
+  "venue": "ICML 2024",
+  "tags": [
+    "alignment",
+    "kto",
+    "preference-optimization",
+    "prospect-theory"
+  ],
+  "source": "https://arxiv.org/abs/2402.01306",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mitre-atlas",
+  "name": "MITRE ATLAS (Adversarial Threat Landscape for AI Systems)",
+  "cat": "security",
+  "group": "Standards & frameworks",
+  "kind": "reference",
+  "url": "https://atlas.mitre.org/",
+  "links": [
+    "https://github.com/mitre-atlas/atlas-data"
+  ],
+  "what": "Public knowledge base of adversary tactics, techniques, mitigations and case studies targeting AI systems, with monthly YAML content releases.",
+  "why": "Suits security teams threat-modelling ML and generative or agentic AI systems, mapping attacks to mitigations; the repo also exports STIX, Navigator and Excel.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "ai-security",
+    "threat-modeling",
+    "mitre",
+    "taxonomy"
+  ],
+  "source": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

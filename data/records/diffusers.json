@@ -1,0 +1,27 @@
+{
+  "id": "diffusers",
+  "name": "Diffusers",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "library",
+  "url": "https://github.com/huggingface/diffusers",
+  "links": [
+    "https://huggingface.co/docs/diffusers",
+    "https://huggingface.co/docs/diffusers/quicktour"
+  ],
+  "what": "Library of pretrained diffusion models for generating images, audio and 3D structures of molecules, in PyTorch.",
+  "why": "The README describes a modular toolbox of diffusion pipelines, noise schedulers and pretrained models. It supports both simple inference and training your own diffusion models.",
+  "cost": "open-source",
+  "license": "Apache License 2.0",
+  "status": "active",
+  "install": "pip install --upgrade diffusers[torch]",
+  "tags": [
+    "diffusion",
+    "pytorch",
+    "image-generation",
+    "pipelines"
+  ],
+  "source": "https://github.com/huggingface/diffusers",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

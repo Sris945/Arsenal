@@ -1,0 +1,34 @@
+{
+  "id": "chain-of-verification-paper",
+  "name": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2309.11495",
+  "links": [
+    "https://arxiv.org/pdf/2309.11495"
+  ],
+  "what": "CoVe has the model draft an answer, plan verification questions, answer them independently, then produce a verified final response.",
+  "why": "Shows a prompting pattern that reduces hallucinations on Wikidata list questions, closed-book MultiSpanQA and longform generation. The abstract reports decreases, not elimination.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Shehzaad Dhuliawala",
+    "Mojtaba Komeili",
+    "Jing Xu",
+    "Roberta Raileanu",
+    "Xian Li",
+    "Asli Celikyilmaz",
+    "Jason Weston"
+  ],
+  "year": 2023,
+  "tags": [
+    "hallucination",
+    "prompting",
+    "verification",
+    "reasoning"
+  ],
+  "source": "https://arxiv.org/abs/2309.11495",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "garak",
+  "name": "garak",
+  "cat": "security",
+  "group": "AI red-teaming & guardrails",
+  "kind": "tool",
+  "url": "https://github.com/NVIDIA/garak",
+  "links": [
+    "https://reference.garak.ai/",
+    "https://garak.ai/"
+  ],
+  "what": "Command-line LLM vulnerability scanner that runs probes for prompt injection, jailbreaks, data leakage, toxicity and hallucination against a model or app.",
+  "why": "Use it to red-team an LLM or LLM-backed app before release. The README lists local models, model APIs, REST endpoints and agents as targets. It sends many prompts, so expect API usage on hosted models.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "python -m pip install -U garak",
+  "tags": [
+    "llm",
+    "red-teaming",
+    "vulnerability-scanner",
+    "prompt-injection"
+  ],
+  "source": "https://github.com/NVIDIA/garak",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

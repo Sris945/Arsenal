@@ -1,0 +1,31 @@
+{
+  "id": "openhands",
+  "name": "OpenHands",
+  "cat": "build",
+  "group": "Coding assistants",
+  "kind": "agent",
+  "url": "https://openhands.dev",
+  "links": [
+    "https://github.com/OpenHands/OpenHands",
+    "https://docs.openhands.dev/openhands/usage/agent-canvas/backends",
+    "https://github.com/OpenHands/software-agent-sdk"
+  ],
+  "what": "Self-hosted control center for coding agents; runs the open source OpenHands agent out-of-the-box.",
+  "why": "Use it to run OpenHands, Claude Code, Codex, Gemini, or OpenCode locally, in Docker, or on servers, with Slack and GitHub automations.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "unclear",
+  "platforms": [
+    "web",
+    "self-host",
+    "cli"
+  ],
+  "tags": [
+    "ai-agent",
+    "self-hosted",
+    "open-source"
+  ],
+  "source": "https://github.com/OpenHands/OpenHands",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

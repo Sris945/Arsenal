@@ -1,0 +1,26 @@
+{
+  "id": "pro-git",
+  "name": "Pro Git",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "reference",
+  "url": "https://git-scm.com/book/en/v2",
+  "links": [
+    "https://github.com/progit/progit2",
+    "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+  ],
+  "what": "Pro Git by Scott Chacon and Ben Straub, published by Apress; the page shows 2nd Edition (2014) with contributor updates, in 13 chapters and appendices.",
+  "why": "Suits anyone learning Git, from basics and branching to internals, hooks and server setup. The page says the online version carries corrections and additions from hundreds of contributors.",
+  "cost": "free",
+  "license": "CC BY-NC-SA 3.0",
+  "status": "unclear",
+  "tags": [
+    "git",
+    "version-control",
+    "book",
+    "reference"
+  ],
+  "source": "https://git-scm.com/book/en/v2",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

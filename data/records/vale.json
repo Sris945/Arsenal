@@ -1,0 +1,24 @@
+{
+  "id": "vale",
+  "name": "Vale",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "tool",
+  "url": "https://vale.sh/",
+  "what": "Command-line prose linter that enforces a style guide on Markdown, docs and code comments.",
+  "why": "Use it to keep documentation consistent in CI with rules like Google or Microsoft style.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "linter",
+    "docs",
+    "style"
+  ],
+  "source": "https://vale.sh/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

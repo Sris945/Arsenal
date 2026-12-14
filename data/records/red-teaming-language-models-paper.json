@@ -1,0 +1,32 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2202.03286",
+  "id": "red-teaming-language-models-paper",
+  "name": "Red Teaming Language Models with Language Models",
+  "cat": "research",
+  "group": "Security & safety",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2202.03286",
+  "what": "Uses one language model to generate test cases that find harmful outputs in another, before users do.",
+  "why": "Read it for the idea of automated red teaming and how to scale safety testing.",
+  "cost": "free",
+  "year": 2022,
+  "authors": [
+    "Ethan Perez",
+    "Saffron Huang",
+    "Francis Song",
+    "Trevor Cai",
+    "Roman Ring",
+    "John Aslanides",
+    "Amelia Glaese",
+    "Nat McAleese",
+    "Geoffrey Irving"
+  ],
+  "tags": [
+    "red-teaming",
+    "safety",
+    "testing"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

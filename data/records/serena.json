@@ -1,0 +1,34 @@
+{
+  "id": "serena",
+  "name": "Serena",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://oraios.github.io/serena",
+  "links": [
+    "https://github.com/oraios/serena",
+    "https://oraios.github.io/serena/02-usage/030_clients.html",
+    "https://oraios.github.io/serena/01-about/060_license.html"
+  ],
+  "what": "MCP toolkit that gives coding agents symbol-level code retrieval, editing and refactoring tools. It uses language servers by default, or a paid JetBrains plugin as an alternative backend.",
+  "why": "Use it to add IDE-like semantic navigation and edits to an MCP-capable coding agent. The README says not to install via MCP or plugin marketplaces (outdated commands). The JetBrains plugin is paid, with a free trial.",
+  "cost": "open-source",
+  "license": "GPL-3.0-or-later; SolidLSP MIT",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "cli",
+    "self-host"
+  ],
+  "install": "uv tool install -p 3.13 serena-agent",
+  "tags": [
+    "mcp",
+    "coding-agent",
+    "semantic-code",
+    "lsp",
+    "refactoring"
+  ],
+  "source": "https://github.com/oraios/serena",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

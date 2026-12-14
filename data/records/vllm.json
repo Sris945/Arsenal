@@ -1,0 +1,31 @@
+{
+  "id": "vllm",
+  "name": "vLLM",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "tool",
+  "url": "https://vllm.ai/",
+  "links": [
+    "https://github.com/vllm-project/vllm",
+    "https://docs.vllm.ai",
+    "https://recipes.vllm.ai"
+  ],
+  "what": "High-throughput, memory-efficient inference and serving engine for LLMs, with a drop-in OpenAI-compatible API.",
+  "why": "Reach for it to serve open-source LLMs at high throughput on your own GPUs, using PagedAttention and continuous batching.",
+  "install": "uv pip install vllm --torch-backend auto",
+  "pin": "v0.34.0",
+  "platforms": [
+    "self-host",
+    "api"
+  ],
+  "status": "active",
+  "tags": [
+    "llm-inference",
+    "serving",
+    "openai-compatible"
+  ],
+  "source": "https://vllm.ai/",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

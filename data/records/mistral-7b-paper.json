@@ -1,0 +1,35 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2310.06825",
+  "id": "mistral-7b-paper",
+  "name": "Mistral 7B",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.06825",
+  "what": "Describes a 7B-parameter model using grouped-query and sliding-window attention that outperforms larger Llama 2 models on benchmarks.",
+  "why": "Read it to see how architecture choices make a small model punch above its size.",
+  "cost": "free",
+  "year": 2023,
+  "authors": [
+    "Albert Q. Jiang",
+    "Alexandre Sablayrolles",
+    "Arthur Mensch",
+    "Chris Bamford",
+    "Devendra Singh Chaplot",
+    "Diego de las Casas",
+    "Florian Bressand",
+    "Gianna Lengyel",
+    "Guillaume Lample",
+    "Lucile Saulnier",
+    "Lélio Renard Lavaud",
+    "Marie-Anne Lachaux"
+  ],
+  "tags": [
+    "mistral",
+    "small-models",
+    "attention"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

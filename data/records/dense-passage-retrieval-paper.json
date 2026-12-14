@@ -1,0 +1,36 @@
+{
+  "id": "dense-passage-retrieval-paper",
+  "name": "Dense Passage Retrieval for Open-Domain Question Answering",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2004.04906",
+  "links": [
+    "https://arxiv.org/pdf/2004.04906"
+  ],
+  "what": "Shows open-domain passage retrieval can run on dense dual-encoder embeddings alone, beating a strong Lucene-BM25 system by 9%-19% absolute top-20 passage retrieval accuracy.",
+  "why": "Dense retrieval is the retriever step in many RAG pipelines; the abstract reports the retrieval gains and new end-to-end QA state of the art on several open-domain benchmarks.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Vladimir Karpukhin",
+    "Barlas Oğuz",
+    "Sewon Min",
+    "Patrick Lewis",
+    "Ledell Wu",
+    "Sergey Edunov",
+    "Danqi Chen",
+    "Wen-tau Yih"
+  ],
+  "year": 2020,
+  "venue": "EMNLP 2020",
+  "tags": [
+    "dense-retrieval",
+    "rag",
+    "question-answering",
+    "nlp"
+  ],
+  "source": "https://arxiv.org/abs/2004.04906",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

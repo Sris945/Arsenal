@@ -1,0 +1,21 @@
+{
+  "id": "the-pragmatic-engineer",
+  "name": "The Pragmatic Engineer",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://newsletter.pragmaticengineer.com/",
+  "what": "Substack newsletter by Gergely Orosz on Big Tech and startups from the inside, with over 1,100,000 subscribers.",
+  "why": "Aimed at software engineers, AI engineers and engineering leaders, and useful to others working in tech.",
+  "status": "unclear",
+  "tags": [
+    "newsletter",
+    "engineering",
+    "big-tech",
+    "leadership"
+  ],
+  "source": "https://newsletter.pragmaticengineer.com/",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

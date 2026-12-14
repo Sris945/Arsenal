@@ -1,0 +1,24 @@
+{
+  "status": "active",
+  "source": "https://www.pinecone.io/",
+  "id": "pinecone",
+  "name": "Pinecone",
+  "cat": "ai",
+  "group": "Vector databases",
+  "kind": "service",
+  "url": "https://www.pinecone.io/",
+  "what": "Managed, serverless vector database for similarity search and retrieval-augmented generation.",
+  "why": "Use it when you want vector search as a hosted service with no cluster to run.",
+  "cost": "freemium",
+  "platforms": [
+    "api",
+    "web"
+  ],
+  "tags": [
+    "vector-db",
+    "managed",
+    "rag"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

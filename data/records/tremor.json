@@ -1,0 +1,24 @@
+{
+  "id": "tremor",
+  "name": "Tremor",
+  "cat": "ui",
+  "group": "Data visualization",
+  "kind": "library",
+  "url": "https://www.tremor.so/",
+  "what": "React components for dashboards, including charts, KPI cards and tables, built on Tailwind CSS and Radix.",
+  "why": "Use it to build an analytics dashboard quickly with consistent styling.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "dashboard",
+    "charts",
+    "react"
+  ],
+  "source": "https://www.tremor.so/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

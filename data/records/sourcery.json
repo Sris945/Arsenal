@@ -1,0 +1,31 @@
+{
+  "id": "sourcery",
+  "name": "Sourcery",
+  "cat": "build",
+  "group": "Code review",
+  "kind": "tool",
+  "url": "https://sourcery.ai/",
+  "links": [
+    "https://sourcery.ai/pricing",
+    "https://docs.sourcery.ai",
+    "https://github.com/sourcery-ai/sourcery"
+  ],
+  "what": "AI code review tool that reviews every pull request, posts a summary, review comments and suggested fixes on GitHub and GitLab.",
+  "why": "Reach for it to catch bugs and security issues in PRs with one-click suggested fixes. The FAQ says open-source projects are free and GitLab is supported.",
+  "cost": "freemium",
+  "price": "Pro $12/seat/month; Team $24 (billed annually)",
+  "status": "active",
+  "platforms": [
+    "web",
+    "vscode",
+    "self-host"
+  ],
+  "tags": [
+    "ai-code-review",
+    "pull-requests",
+    "security-scanning"
+  ],
+  "source": "https://sourcery.ai/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

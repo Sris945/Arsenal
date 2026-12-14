@@ -1,0 +1,28 @@
+{
+  "id": "nhs-every-mind-matters",
+  "name": "NHS Every Mind Matters",
+  "cat": "life",
+  "group": "Health & ergonomics",
+  "kind": "guide",
+  "url": "https://www.nhs.uk/every-mind-matters/",
+  "links": [
+    "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/",
+    "https://www.nhs.uk/every-mind-matters/urgent-support/"
+  ],
+  "what": "NHS site on mental wellbeing with tips, pages on stress, low mood, anxiety and sleep, a 5-question Mind Plan quiz and free email programmes.",
+  "why": "The NHS presents it for people who feel low, anxious or overwhelmed and want to understand how they feel and find support. It also links to urgent support.",
+  "cost": "free",
+  "status": "unclear",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "mental-health",
+    "wellbeing",
+    "nhs",
+    "stress"
+  ],
+  "source": "https://www.nhs.uk/every-mind-matters/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

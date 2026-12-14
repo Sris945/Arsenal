@@ -1,0 +1,26 @@
+{
+  "id": "faster-whisper",
+  "name": "faster-whisper",
+  "cat": "ai",
+  "group": "Speech",
+  "kind": "library",
+  "url": "https://github.com/SYSTRAN/faster-whisper",
+  "links": [
+    "https://pypi.org/project/faster-whisper/"
+  ],
+  "what": "Reimplementation of OpenAI's Whisper model using CTranslate2, a fast inference engine for Transformer models.",
+  "why": "The README says it is up to 4 times faster than openai/whisper for the same accuracy while using less memory. It adds 8-bit quantization on CPU and GPU, and does not need FFmpeg installed.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "install": "pip install faster-whisper",
+  "tags": [
+    "whisper",
+    "speech-to-text",
+    "ctranslate2",
+    "quantization"
+  ],
+  "source": "https://github.com/SYSTRAN/faster-whisper",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

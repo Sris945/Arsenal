@@ -1,0 +1,24 @@
+{
+  "id": "evergreen-notes",
+  "name": "Evergreen notes",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "guide",
+  "url": "https://notes.andymatuschak.org/Evergreen_notes",
+  "links": [
+    "https://notes.andymatuschak.org/About_these_notes"
+  ],
+  "what": "Andy Matuschak's working note describing evergreen notes, written to evolve and accumulate over time, plus principles such as atomic and densely linked.",
+  "why": "Suits readers who want a note-writing practice aimed at developing insight rather than just capturing. Relates the idea to the Zettelkasten.",
+  "status": "unclear",
+  "tags": [
+    "notes",
+    "note-taking",
+    "writing",
+    "thinking"
+  ],
+  "source": "https://notes.andymatuschak.org/Evergreen_notes",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

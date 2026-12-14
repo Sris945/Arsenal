@@ -1,0 +1,27 @@
+{
+  "id": "smithery",
+  "name": "Smithery",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "service",
+  "url": "https://smithery.ai/",
+  "links": [
+    "https://www.arcade.dev",
+    "https://docs.arcade.dev/en/home"
+  ],
+  "what": "Registry for browsing MCP servers, now part of Arcade; its hosted MCP proxy and managed identity shut down on October 31.",
+  "why": "Use it to browse listed MCP servers such as Context7 and Exa. The page advertises auth and credentials handled for you, but confirm current availability since the MCP proxy has shut down.",
+  "status": "unclear",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "mcp-registry",
+    "discovery",
+    "arcade"
+  ],
+  "source": "https://smithery.ai/",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

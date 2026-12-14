@@ -1,0 +1,26 @@
+{
+  "id": "llm-guard",
+  "name": "LLM Guard",
+  "cat": "security",
+  "group": "AI red-teaming & guardrails",
+  "kind": "library",
+  "url": "https://github.com/protectai/llm-guard",
+  "links": [
+    "https://protectai.github.io/llm-guard/"
+  ],
+  "what": "Python toolkit from Protect AI with input and output scanners for sanitization, harmful language, data leakage and prompt injection in LLM interactions.",
+  "why": "Its scanners cover prompt injection, secrets, PII anonymization and toxicity. Caveat: the repo is archived, and its README says the project and its Hugging Face models are no longer actively maintained.",
+  "cost": "open-source",
+  "license": "The MIT License (MIT)",
+  "status": "archived",
+  "install": "pip install llm-guard",
+  "tags": [
+    "llm-security",
+    "prompt-injection",
+    "scanners",
+    "python"
+  ],
+  "source": "https://github.com/protectai/llm-guard",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "building-a-generative-ai-platform",
+  "name": "Building A Generative AI Platform",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://huyenchip.com/2024/07/25/genai-platform.html",
+  "links": [
+    "https://huyenchip.com/2024/01/16/sampling.html"
+  ],
+  "what": "Covers building a generative AI platform step by step: context enhancement (RAG), guardrails, model router and gateway, caching, and observability. Author Chip Huyen; dated Jul 25, 2024.",
+  "why": "Read when planning the infrastructure around model calls: it adds guardrails, routing, gateways, and caches in stages. The page says evaluation and prompt engineering are out of scope.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "genai-platform",
+    "guardrails",
+    "caching",
+    "gateway"
+  ],
+  "source": "https://huyenchip.com/2024/07/25/genai-platform.html",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

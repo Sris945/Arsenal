@@ -1,0 +1,23 @@
+{
+  "id": "hacktricks",
+  "name": "HackTricks",
+  "cat": "security",
+  "group": "Training & CTF",
+  "kind": "reference",
+  "url": "https://github.com/HackTricks-wiki/hacktricks",
+  "what": "Large community wiki of pentesting techniques, tools and checklists across web, network, cloud and mobile.",
+  "why": "Use it as a lookup when you meet an unfamiliar service or technique during a test.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "pentest",
+    "cheatsheet",
+    "wiki"
+  ],
+  "source": "https://github.com/HackTricks-wiki/hacktricks",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

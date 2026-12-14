@@ -1,0 +1,26 @@
+{
+  "id": "generative-ai-for-beginners",
+  "name": "Generative AI for Beginners",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://github.com/microsoft/generative-ai-for-beginners",
+  "links": [
+    "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
+    "https://github.com/microsoft/generative-ai-for-beginners/blob/main/00-course-setup/README.md"
+  ],
+  "what": "Generative AI for Beginners (Version 3), a 21-lesson course by Microsoft Cloud Advocates with Python and TypeScript code samples.",
+  "why": "Suits developers starting to build generative AI apps, with Learn and Build lessons. The page says basic Python or TypeScript knowledge helps; running the samples needs one of the listed model services.",
+  "cost": "free",
+  "license": "MIT license",
+  "status": "active",
+  "tags": [
+    "generative-ai",
+    "llm",
+    "course",
+    "microsoft"
+  ],
+  "source": "https://github.com/microsoft/generative-ai-for-beginners",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

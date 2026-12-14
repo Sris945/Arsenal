@@ -1,0 +1,24 @@
+{
+  "id": "heroicons",
+  "name": "Heroicons",
+  "cat": "ui",
+  "group": "Icons & assets",
+  "kind": "library",
+  "url": "https://heroicons.com/",
+  "what": "Hand-crafted SVG icon set from the makers of Tailwind CSS, in outline, solid and mini styles.",
+  "why": "Use it as the default icon set in a Tailwind or React project.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "icons",
+    "svg",
+    "tailwind"
+  ],
+  "source": "https://heroicons.com/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "zettelkasten-de-introduction",
+  "name": "Introduction to the Zettelkasten Method",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "guide",
+  "url": "https://zettelkasten.de/introduction/",
+  "links": [
+    "https://zettelkasten.de/overview/",
+    "https://forum.zettelkasten.de"
+  ],
+  "what": "Introduction to the Zettelkasten note method based on Niklas Luhmann: unique IDs, atomic notes, links, structure notes and choosing software.",
+  "why": "Suits people starting a linked-note system for thinking and writing. Covers both paper and digital setups.",
+  "status": "unclear",
+  "tags": [
+    "zettelkasten",
+    "note-taking",
+    "writing",
+    "knowledge-work"
+  ],
+  "source": "https://zettelkasten.de/introduction/",
+  "verified": "2026-12-07",
+  "trust": "listed",
+  "cost": "unknown"
+}

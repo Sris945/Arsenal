@@ -1,0 +1,30 @@
+{
+  "id": "baml",
+  "name": "BAML",
+  "cat": "agents",
+  "group": "LLM programming",
+  "kind": "framework",
+  "url": "https://docs.boundaryml.com",
+  "links": [
+    "https://github.com/BoundaryML/baml",
+    "https://www.boundaryml.com/"
+  ],
+  "what": "BAML (Basically A Made-up Language) is described in its README as the programming language for agents. Its docs call it a DSL for structured LLM outputs.",
+  "why": "Use it to define LLM functions and tests in BAML and call them from TS, Py, Go, C# or Java. The docs.boundaryml.com site says it documents BAML v0, the legacy DSL, and that v1 has separate docs.",
+  "cost": "open-source",
+  "license": "Apache License",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "vscode"
+  ],
+  "tags": [
+    "llm",
+    "dsl",
+    "structured-output",
+    "agents"
+  ],
+  "source": "https://github.com/BoundaryML/baml",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

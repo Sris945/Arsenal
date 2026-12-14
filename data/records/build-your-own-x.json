@@ -1,0 +1,23 @@
+{
+  "id": "build-your-own-x",
+  "name": "Build Your Own X",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "reference",
+  "url": "https://github.com/codecrafters-io/build-your-own-x",
+  "what": "Curated list of tutorials for recreating technologies from scratch, such as a database, a shell or a git.",
+  "why": "Use it to learn a technology deeply by rebuilding a small version of it.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "projects",
+    "from-scratch",
+    "tutorials"
+  ],
+  "source": "https://github.com/codecrafters-io/build-your-own-x",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

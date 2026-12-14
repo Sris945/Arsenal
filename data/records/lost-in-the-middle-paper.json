@@ -1,0 +1,35 @@
+{
+  "id": "lost-in-the-middle-paper",
+  "name": "Lost in the Middle: How Language Models Use Long Contexts",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2307.03172",
+  "links": [
+    "https://arxiv.org/pdf/2307.03172"
+  ],
+  "what": "Shows LM accuracy drops significantly when the relevant information sits in the middle of a long input context, across multi-document QA and key-value retrieval tasks.",
+  "why": "Relevant to RAG prompt design: the abstract finds performance is often best when key information is at the start or end of the context, and it provides new evaluation protocols for long-context models.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Nelson F. Liu",
+    "Kevin Lin",
+    "John Hewitt",
+    "Ashwin Paranjape",
+    "Michele Bevilacqua",
+    "Fabio Petroni",
+    "Percy Liang"
+  ],
+  "year": 2023,
+  "venue": "TACL 2023",
+  "tags": [
+    "long-context",
+    "llm",
+    "evaluation",
+    "rag"
+  ],
+  "source": "https://arxiv.org/abs/2307.03172",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

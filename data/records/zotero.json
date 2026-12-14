@@ -1,0 +1,25 @@
+{
+  "id": "zotero",
+  "name": "Zotero",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "tool",
+  "url": "https://www.zotero.org/",
+  "what": "Free reference manager that collects, organises, annotates and cites research papers and web pages.",
+  "why": "Use it to keep your papers and sources in one library and generate citations.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "web"
+  ],
+  "tags": [
+    "references",
+    "research",
+    "citations"
+  ],
+  "source": "https://www.zotero.org/",
+  "license": "AGPL-3.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

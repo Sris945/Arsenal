@@ -1,0 +1,23 @@
+{
+  "status": "active",
+  "source": "https://openlibrary.org/",
+  "id": "open-library",
+  "name": "Open Library",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "reference",
+  "url": "https://openlibrary.org/",
+  "what": "Open, editable catalogue of books, with borrowing of scanned copies and reading lists.",
+  "why": "Use it to look up books and borrow digital copies for free.",
+  "cost": "free",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "books",
+    "catalogue",
+    "borrow"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

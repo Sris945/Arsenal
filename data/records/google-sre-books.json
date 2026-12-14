@@ -1,0 +1,26 @@
+{
+  "id": "google-sre-books",
+  "name": "Site Reliability Engineering (Google SRE books)",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "reference",
+  "url": "https://sre.google/books/",
+  "links": [
+    "https://sre.google/sre-book/table-of-contents/",
+    "https://sre.google/workbook/table-of-contents/",
+    "https://sre.google/resources/"
+  ],
+  "what": "Google's SRE books page: Site Reliability Engineering 2nd Edition (edited by Betsy Beyer et al.), the Workbook, and Building Secure & Reliable Systems.",
+  "why": "Suits engineers and operators learning how Google runs reliable production systems. The page offers the first edition, the Workbook and the security book to read online, while the 2nd Edition is linked as a Google Books purchase.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "sre",
+    "reliability",
+    "operations",
+    "books"
+  ],
+  "source": "https://sre.google/books/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

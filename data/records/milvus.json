@@ -1,0 +1,32 @@
+{
+  "id": "milvus",
+  "name": "Milvus",
+  "cat": "ai",
+  "group": "Vector databases",
+  "kind": "tool",
+  "url": "https://milvus.io",
+  "links": [
+    "https://github.com/milvus-io/milvus",
+    "https://milvus.io/docs",
+    "https://milvus.io/docs/milvus_lite.md"
+  ],
+  "what": "Vector database written in Go and C++ for searching unstructured data, with distributed, Standalone and Milvus Lite deployment options.",
+  "why": "The README says it scales horizontally for large vector collections and supports hybrid and full text search. Milvus Lite offers a quickstart in Python via pip, and Zilliz Cloud is a managed option.",
+  "cost": "open-source",
+  "license": "Apache License Version 2.0",
+  "status": "unclear",
+  "platforms": [
+    "api",
+    "self-host"
+  ],
+  "install": "pip install -U pymilvus",
+  "tags": [
+    "vector-database",
+    "similarity-search",
+    "distributed",
+    "rag"
+  ],
+  "source": "https://raw.githubusercontent.com/milvus-io/milvus/master/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "qdrant",
+  "name": "Qdrant",
+  "cat": "ai",
+  "group": "Vector databases",
+  "kind": "tool",
+  "url": "https://qdrant.tech",
+  "links": [
+    "https://github.com/qdrant/qdrant",
+    "https://qdrant.tech/documentation/quickstart/",
+    "https://qdrant.tech/pricing/"
+  ],
+  "what": "Vector similarity search engine and vector database, written in Rust, that stores vectors with payloads and exposes REST and gRPC APIs.",
+  "why": "The README says it is tailored for extended filtering support. It supports dense, sparse and multi vector search, hybrid search, and quantization. A managed Qdrant Cloud with a free tier is also available.",
+  "cost": "open-source",
+  "price": "Qdrant Cloud includes a free tier",
+  "license": "Apache License Version 2.0",
+  "status": "unclear",
+  "platforms": [
+    "api",
+    "web",
+    "self-host"
+  ],
+  "install": "docker run -p 6333:6333 qdrant/qdrant",
+  "tags": [
+    "vector-database",
+    "similarity-search",
+    "rust",
+    "hybrid-search"
+  ],
+  "source": "https://raw.githubusercontent.com/qdrant/qdrant/master/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

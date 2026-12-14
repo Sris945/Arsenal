@@ -1,0 +1,25 @@
+{
+  "id": "nist-ai-risk-management-framework",
+  "name": "NIST AI Risk Management Framework",
+  "cat": "security",
+  "group": "Standards & frameworks",
+  "kind": "spec",
+  "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+  "links": [
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+    "https://airc.nist.gov/airmf-resources/playbook/"
+  ],
+  "what": "Voluntary NIST framework, released January 26, 2023, for managing risks from AI to individuals, organizations and society; the page notes AI RMF 1.0 is being revised.",
+  "why": "Use it to structure AI risk governance and to build trustworthiness into the design, development and evaluation of AI systems.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "ai-risk",
+    "governance",
+    "nist",
+    "trustworthy-ai"
+  ],
+  "source": "https://www.nist.gov/itl/ai-risk-management-framework",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

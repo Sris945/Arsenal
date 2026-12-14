@@ -1,0 +1,32 @@
+{
+  "id": "opencode",
+  "name": "OpenCode",
+  "cat": "build",
+  "group": "Coding assistants",
+  "kind": "agent",
+  "url": "https://opencode.ai",
+  "links": [
+    "https://opencode.ai/docs/",
+    "https://github.com/anomalyco/opencode",
+    "https://opencode.ai/changelog"
+  ],
+  "what": "Open source coding agent (opencode.ai, repo anomalyco/opencode) for desktop, terminal, mobile, and SDK use.",
+  "why": "Pick it for an open-source coding agent that works with free models, or with 200+ LLM providers including local models.",
+  "cost": "open-source",
+  "price": "Free models available; OpenCode Go from $10/month",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "cli",
+    "mobile"
+  ],
+  "tags": [
+    "terminal",
+    "open-source",
+    "coding-agent"
+  ],
+  "source": "https://opencode.ai/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

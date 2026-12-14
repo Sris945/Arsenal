@@ -1,0 +1,27 @@
+{
+  "id": "cwe",
+  "name": "CWE (Common Weakness Enumeration)",
+  "cat": "security",
+  "group": "Standards & frameworks",
+  "kind": "reference",
+  "url": "https://cwe.mitre.org/",
+  "links": [
+    "https://cwe.mitre.org/data/index.html",
+    "https://cwe.mitre.org/top25/",
+    "https://cwe.mitre.org/about/new_to_cwe.html",
+    "https://cwe.mitre.org/about/termsofuse.html"
+  ],
+  "what": "Community-developed list of software and hardware weaknesses, run by MITRE and sponsored by DHS CISA. The site lists 956 weaknesses and a Top 25 list.",
+  "why": "Use it to look up a weakness by ID or to map a vulnerability's root cause to a CWE. The site also offers a REST API and a Top 25 list.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "weaknesses",
+    "mitre",
+    "taxonomy",
+    "top-25"
+  ],
+  "source": "https://cwe.mitre.org/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

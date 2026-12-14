@@ -1,0 +1,33 @@
+{
+  "id": "firecrawl-mcp",
+  "name": "Firecrawl MCP",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://docs.firecrawl.dev/mcp-server",
+  "links": [
+    "https://github.com/firecrawl/firecrawl-mcp-server",
+    "https://www.firecrawl.dev/pricing"
+  ],
+  "what": "Hosted and local MCP server giving AI agents web search, scrape, crawl, map, parse and browser-interaction tools via the Firecrawl API.",
+  "why": "Reach for it to give an MCP client live web search and clean page scraping. The local server needs FIRECRAWL_API_KEY set. The page read gives no security warning for the MCP server.",
+  "cost": "freemium",
+  "price": "Free: 1,000 credits a month, no card. Hobby from $19/month billed monthly.",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "cli",
+    "api",
+    "self-host"
+  ],
+  "install": "npx -y firecrawl-mcp",
+  "tags": [
+    "web-scraping",
+    "web-search",
+    "mcp-server",
+    "data-extraction"
+  ],
+  "source": "https://firecrawl.dev/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

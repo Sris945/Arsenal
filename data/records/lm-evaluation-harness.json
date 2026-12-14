@@ -1,0 +1,29 @@
+{
+  "id": "lm-evaluation-harness",
+  "name": "lm-evaluation-harness",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+  "links": [
+    "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/docs"
+  ],
+  "what": "EleutherAI's unified framework for testing generative language models across a large number of evaluation tasks.",
+  "why": "Reach for it to benchmark models on many standard academic tasks with published prompts, using HF, vLLM or API backends for comparable results.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip install \"lm_eval[hf]\"",
+  "tags": [
+    "llm-evaluation",
+    "benchmarks",
+    "model-evals",
+    "python"
+  ],
+  "source": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/main/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

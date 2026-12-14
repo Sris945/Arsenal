@@ -1,0 +1,23 @@
+{
+  "id": "mit-ocw",
+  "name": "MIT OpenCourseWare",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://ocw.mit.edu/",
+  "what": "Free lecture notes, assignments and videos from MIT courses across science, engineering and computing.",
+  "why": "Use it to study a university-level subject for free and at your own pace.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "university",
+    "lectures",
+    "free"
+  ],
+  "source": "https://ocw.mit.edu/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

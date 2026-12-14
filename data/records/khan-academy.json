@@ -1,0 +1,24 @@
+{
+  "status": "active",
+  "source": "https://www.khanacademy.org/",
+  "id": "khan-academy",
+  "name": "Khan Academy",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "course",
+  "url": "https://www.khanacademy.org/",
+  "what": "Free lessons and practice in maths, science, computing and more, with progress tracking.",
+  "why": "Use it to fill a gap in maths or science fundamentals at your own pace.",
+  "cost": "free",
+  "platforms": [
+    "web",
+    "mobile"
+  ],
+  "tags": [
+    "maths",
+    "science",
+    "practice"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

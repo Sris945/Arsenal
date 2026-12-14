@@ -1,0 +1,24 @@
+{
+  "id": "have-i-been-pwned",
+  "name": "Have I Been Pwned",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "service",
+  "url": "https://haveibeenpwned.com/",
+  "what": "Free service by Troy Hunt that tells you whether an email or password appears in known data breaches.",
+  "why": "Use it to check accounts for breaches and to set up domain-wide breach alerts.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "breaches",
+    "passwords",
+    "osint"
+  ],
+  "source": "https://haveibeenpwned.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

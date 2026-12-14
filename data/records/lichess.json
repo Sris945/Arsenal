@@ -1,0 +1,33 @@
+{
+  "id": "lichess",
+  "name": "Lichess",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "service",
+  "url": "https://github.com/lichess-org/lila",
+  "links": [
+    "https://lichess.org",
+    "https://lichess.org/api",
+    "https://database.lichess.org"
+  ],
+  "what": "Free online chess game server with tournaments, computer analysis, a tactic trainer, studies, forums, a mobile app and an HTTP API.",
+  "why": "Suits people who want to play or study chess online. The repository describes it as forever free, adless and open source.",
+  "cost": "open-source",
+  "license": "AGPL-3.0",
+  "status": "unclear",
+  "platforms": [
+    "web",
+    "mobile",
+    "api",
+    "self-host"
+  ],
+  "tags": [
+    "chess",
+    "open-source",
+    "games",
+    "tactics"
+  ],
+  "source": "https://github.com/lichess-org/lila",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

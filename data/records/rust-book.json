@@ -1,0 +1,23 @@
+{
+  "id": "rust-book",
+  "name": "The Rust Programming Language",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "guide",
+  "url": "https://doc.rust-lang.org/book/",
+  "what": "The official free book for learning Rust, from ownership to concurrency.",
+  "why": "Use it as the first resource when learning Rust, then move to Rust by Example.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "rust",
+    "book",
+    "systems"
+  ],
+  "source": "https://doc.rust-lang.org/book/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

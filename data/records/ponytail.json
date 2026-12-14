@@ -1,0 +1,33 @@
+{
+  "id": "ponytail",
+  "name": "Ponytail",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "plugin",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "links": [
+    "https://ponytail.dev",
+    "https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md",
+    "https://github.com/DietrichGebert/ponytail/blob/main/LICENSE"
+  ],
+  "what": "Prompt-based skill packaged as a Claude Code plugin; it steers the agent to write only what the task needs. MIT licensed.",
+  "why": "Reach for it when you want an agent to skip extra code, abstractions or dependencies; the README says validation, error handling, security and accessibility are not cut. Adds /ponytail-review and /ponytail-audit.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "desktop"
+  ],
+  "install": "/plugin marketplace add DietrichGebert/ponytail && /plugin install ponytail@ponytail",
+  "pin": "5.3.3",
+  "tags": [
+    "claude-code",
+    "plugin",
+    "yagni",
+    "code-review"
+  ],
+  "source": "https://github.com/DietrichGebert/ponytail",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

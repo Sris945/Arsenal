@@ -1,0 +1,34 @@
+{
+  "id": "mcp-python-sdk",
+  "name": "MCP Python SDK",
+  "cat": "agents",
+  "group": "Agent protocols & standards",
+  "kind": "library",
+  "url": "https://py.sdk.modelcontextprotocol.io/",
+  "links": [
+    "https://github.com/modelcontextprotocol/python-sdk",
+    "https://pypi.org/project/mcp/",
+    "https://modelcontextprotocol.io"
+  ],
+  "what": "Official Python implementation of the Model Context Protocol for building MCP servers and clients, supporting stdio, Streamable HTTP and SSE transports.",
+  "why": "Use it for a low-dependency, official Python MCP server or client. Requires Python 3.11+. The docs describe a v2 and include a migration guide, so check your version.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "cli",
+    "api"
+  ],
+  "install": "uv add \"mcp[cli]\"",
+  "tags": [
+    "mcp",
+    "python",
+    "sdk",
+    "server",
+    "client"
+  ],
+  "source": "https://github.com/modelcontextprotocol/python-sdk",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

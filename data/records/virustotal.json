@@ -1,0 +1,24 @@
+{
+  "id": "virustotal",
+  "name": "VirusTotal",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "service",
+  "url": "https://www.virustotal.com/",
+  "what": "Analyses files, URLs, domains and IPs with dozens of antivirus engines and reputation sources.",
+  "why": "Use it to check whether a suspicious file or link is known to be malicious.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "malware",
+    "reputation",
+    "analysis"
+  ],
+  "source": "https://www.virustotal.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

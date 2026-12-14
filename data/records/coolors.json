@@ -1,0 +1,23 @@
+{
+  "status": "active",
+  "source": "https://coolors.co/",
+  "id": "coolors",
+  "name": "Coolors",
+  "cat": "ui",
+  "group": "CSS tools",
+  "kind": "tool",
+  "url": "https://coolors.co/",
+  "what": "Colour palette generator that lets you lock colours, explore shades and export palettes.",
+  "why": "Use it to find a palette quickly and check contrast before building a theme.",
+  "cost": "freemium",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "colors",
+    "palette",
+    "design"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

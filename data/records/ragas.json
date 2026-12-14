@@ -1,0 +1,30 @@
+{
+  "id": "ragas",
+  "name": "Ragas",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "library",
+  "url": "https://docs.ragas.io/",
+  "links": [
+    "https://docs.ragas.io/en/latest/getstarted/quickstart",
+    "https://github.com/vibrantlabsai/ragas"
+  ],
+  "what": "Open-source toolkit for evaluating LLM applications with LLM-based and traditional metrics, plus test dataset generation.",
+  "why": "Reach for it to score RAG pipelines and LLM outputs with objective metrics and to generate synthetic test datasets without hand-labeling.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip install ragas",
+  "tags": [
+    "rag-evaluation",
+    "llm-evaluation",
+    "metrics",
+    "python"
+  ],
+  "source": "https://raw.githubusercontent.com/explodinggradients/ragas/main/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "llama-cpp",
+  "name": "llama.cpp",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "tool",
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "links": [
+    "https://github.com/ggml-org/llama.cpp/releases",
+    "https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md"
+  ],
+  "what": "LLM (and MLLM) inference in C/C++ with minimal setup, built on the ggml library, locally and in the cloud.",
+  "why": "Reach for it to run LLMs on your own hardware with minimal setup, or to serve an OpenAI-compatible API. Follow the install steps in its README.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "api",
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "llm-inference",
+    "local-llm",
+    "c-cpp",
+    "openai-compatible"
+  ],
+  "source": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "react-aria",
+  "name": "React Aria",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://react-aria.adobe.com/",
+  "what": "Adobe library of unstyled, accessible React hooks and components with keyboard, focus and screen-reader support built in.",
+  "why": "Use it to build your own design system on top of correct accessibility behaviour.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "accessibility",
+    "react",
+    "headless"
+  ],
+  "source": "https://react-aria.adobe.com/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "giscus",
+  "name": "Giscus",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://giscus.app",
+  "links": [
+    "https://github.com/giscus/giscus",
+    "https://github.com/giscus/giscus/blob/main/SELF-HOSTING.md"
+  ],
+  "what": "A comments system powered by GitHub Discussions that lets website visitors leave comments and reactions via GitHub.",
+  "why": "Reach for it to add comments to a docs or blog site without a database, since all comments are stored in GitHub Discussions.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "comments",
+    "github-discussions",
+    "website-widget"
+  ],
+  "source": "https://raw.githubusercontent.com/giscus/giscus/main/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

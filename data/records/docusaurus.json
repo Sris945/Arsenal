@@ -1,0 +1,29 @@
+{
+  "id": "docusaurus",
+  "name": "Docusaurus",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "framework",
+  "url": "https://docusaurus.io",
+  "links": [
+    "https://github.com/facebook/docusaurus",
+    "https://docusaurus.io/docs/installation"
+  ],
+  "what": "Project for building, deploying, and maintaining open source project websites, including docs, blog, and support pages.",
+  "why": "Reach for it to build a documentation site from Markdown with localization support, a blog, and customizable pages.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "install": "npm init docusaurus@latest",
+  "tags": [
+    "docs-site",
+    "static-site",
+    "react"
+  ],
+  "source": "https://raw.githubusercontent.com/facebook/docusaurus/main/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "greptile",
+  "name": "Greptile",
+  "cat": "build",
+  "group": "Code review",
+  "kind": "tool",
+  "url": "https://www.greptile.com/",
+  "links": [
+    "https://www.greptile.com/pricing.md",
+    "https://www.greptile.com/docs/code-review/cli-onboarding"
+  ],
+  "what": "AI agents that review and test pull requests with full context of the codebase, using a graph index of the repository.",
+  "why": "Reach for it to catch multi-file logic bugs and enforce team standards on PRs. The pricing page says qualified non-commercial open-source projects get it free.",
+  "cost": "freemium",
+  "price": "Pro: $1 per credit, no seat fees",
+  "status": "active",
+  "platforms": [
+    "web",
+    "mcp",
+    "api",
+    "self-host"
+  ],
+  "tags": [
+    "ai-code-review",
+    "pull-requests",
+    "codebase-context"
+  ],
+  "source": "https://www.greptile.com/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

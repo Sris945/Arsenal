@@ -1,0 +1,24 @@
+{
+  "id": "superclaude",
+  "name": "SuperClaude Framework",
+  "cat": "agents",
+  "group": "Skills & rules",
+  "kind": "framework",
+  "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "what": "Configuration framework that extends Claude Code with slash commands, personas and workflow modes.",
+  "why": "Use it to add structured commands and modes to Claude Code without building them yourself.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "claude-code",
+    "commands",
+    "personas"
+  ],
+  "source": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

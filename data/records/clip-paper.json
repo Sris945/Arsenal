@@ -1,0 +1,36 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2103.00020",
+  "id": "clip-paper",
+  "name": "Learning Transferable Visual Models From Natural Language Supervision (CLIP)",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2103.00020",
+  "what": "Trains an image encoder and a text encoder together on image-caption pairs, enabling zero-shot image classification.",
+  "why": "Read it to understand the joint image-text embeddings behind many multimodal and image-search systems.",
+  "cost": "free",
+  "year": 2021,
+  "authors": [
+    "Alec Radford",
+    "Jong Wook Kim",
+    "Chris Hallacy",
+    "Aditya Ramesh",
+    "Gabriel Goh",
+    "Sandhini Agarwal",
+    "Girish Sastry",
+    "Amanda Askell",
+    "Pamela Mishkin",
+    "Jack Clark",
+    "Gretchen Krueger",
+    "Ilya Sutskever"
+  ],
+  "tags": [
+    "multimodal",
+    "embeddings",
+    "zero-shot"
+  ],
+  "venue": "ICML 2021",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

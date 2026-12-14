@@ -1,0 +1,24 @@
+{
+  "id": "awesome-mcp-servers",
+  "name": "Awesome MCP Servers",
+  "cat": "agents",
+  "group": "Ecosystem lists",
+  "kind": "reference",
+  "url": "https://github.com/punkpeye/awesome-mcp-servers",
+  "what": "Community-curated list of Model Context Protocol servers grouped by category.",
+  "why": "Use it to find an existing MCP server before writing your own.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "mcp",
+    "directory",
+    "list"
+  ],
+  "source": "https://github.com/punkpeye/awesome-mcp-servers",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

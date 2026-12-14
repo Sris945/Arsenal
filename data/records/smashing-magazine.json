@@ -1,0 +1,23 @@
+{
+  "id": "smashing-magazine",
+  "name": "Smashing Magazine",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "reference",
+  "url": "https://www.smashingmagazine.com/",
+  "what": "Publication with in-depth articles for web designers and developers on CSS, UX, accessibility and performance.",
+  "why": "Use it for deeper, practitioner-written pieces on front-end craft.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "web-design",
+    "ux",
+    "articles"
+  ],
+  "source": "https://www.smashingmagazine.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

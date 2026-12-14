@@ -1,0 +1,24 @@
+{
+  "id": "equipping-agents-for-the-real-world-with-agent-skills",
+  "name": "Equipping agents for the real world with Agent Skills",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+  "links": [
+    "https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview"
+  ],
+  "what": "Anthropic engineering article, published Oct 16, 2025, explaining Agent Skills as SKILL.md folders with progressive disclosure, bundled code and security guidance.",
+  "why": "Read when packaging domain expertise into reusable skills for Claude; it covers how skills load into context and cautions about installing skills from untrusted sources.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "agent-skills",
+    "skill-md",
+    "progressive-disclosure",
+    "claude-code"
+  ],
+  "source": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

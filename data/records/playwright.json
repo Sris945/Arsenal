@@ -1,0 +1,24 @@
+{
+  "id": "playwright",
+  "name": "Playwright",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://playwright.dev/",
+  "what": "Cross-browser end-to-end testing framework for Chromium, Firefox and WebKit with auto-waiting and tracing.",
+  "why": "Use it to test real user flows in a browser and debug failures with traces.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "e2e",
+    "testing",
+    "browser"
+  ],
+  "source": "https://playwright.dev/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

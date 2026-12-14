@@ -1,0 +1,30 @@
+{
+  "id": "playwright-mcp",
+  "name": "Playwright MCP",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://github.com/microsoft/playwright-mcp",
+  "links": [
+    "https://playwright.dev",
+    "https://www.npmjs.com/package/@playwright/mcp"
+  ],
+  "what": "Browser automation MCP server that lets clients drive Playwright using structured accessibility snapshots, not screenshots.",
+  "why": "Use it when an LLM agent needs browser control without a vision model. The README notes that coding agents may prefer the Playwright CLI with SKILLS, which is more token-efficient.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "cli"
+  ],
+  "install": "claude mcp add playwright npx @playwright/mcp@latest",
+  "tags": [
+    "browser-automation",
+    "playwright",
+    "accessibility"
+  ],
+  "source": "https://github.com/microsoft/playwright-mcp",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

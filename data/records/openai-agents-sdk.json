@@ -1,0 +1,27 @@
+{
+  "id": "openai-agents-sdk",
+  "name": "OpenAI Agents SDK",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "library",
+  "url": "https://openai.github.io/openai-agents-python/",
+  "links": [
+    "https://github.com/openai/openai-agents-python",
+    "https://github.com/openai/openai-agents-js"
+  ],
+  "what": "Lightweight, provider-agnostic Python SDK for multi-agent workflows, supporting OpenAI Responses and Chat Completions APIs and 100+ other LLMs.",
+  "why": "Use it to build agents with instructions, tools, guardrails, handoffs, sessions and built-in tracing, including sandbox, realtime and voice agents.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "install": "pip install openai-agents",
+  "tags": [
+    "agents",
+    "multi-agent",
+    "openai",
+    "python"
+  ],
+  "source": "https://github.com/openai/openai-agents-python",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

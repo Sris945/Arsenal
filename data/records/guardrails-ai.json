@@ -1,0 +1,28 @@
+{
+  "id": "guardrails-ai",
+  "name": "Guardrails AI",
+  "cat": "security",
+  "group": "AI red-teaming & guardrails",
+  "kind": "framework",
+  "url": "https://github.com/guardrails-ai/guardrails",
+  "links": [
+    "https://www.guardrailsai.com/docs",
+    "https://guardrailsai.com/hub/"
+  ],
+  "what": "Python framework that runs input and output Guards using validators from Guardrails Hub, and can also generate structured data from LLMs.",
+  "why": "Use it to validate LLM inputs and outputs, or to enforce structured output. Caveat: the README news says validators are moving to standard PyPI packages and hosted remote inferencing is being discontinued.",
+  "cost": "open-source",
+  "license": "Apache License, Version 2.0",
+  "status": "active",
+  "install": "pip install guardrails-ai",
+  "tags": [
+    "llm",
+    "validation",
+    "guardrails",
+    "python",
+    "structured-output"
+  ],
+  "source": "https://github.com/guardrails-ai/guardrails",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

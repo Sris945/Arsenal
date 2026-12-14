@@ -1,0 +1,24 @@
+{
+  "id": "fontsource",
+  "name": "Fontsource",
+  "cat": "ui",
+  "group": "Icons & assets",
+  "kind": "library",
+  "url": "https://fontsource.org/",
+  "what": "Self-hostable open-source fonts packaged as npm modules, so you can ship fonts without calling a font CDN.",
+  "why": "Use it to self-host Google Fonts for speed and privacy.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "fonts",
+    "self-host",
+    "privacy"
+  ],
+  "source": "https://fontsource.org/",
+  "license": "OFL-1.1",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

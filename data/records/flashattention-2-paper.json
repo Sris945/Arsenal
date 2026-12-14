@@ -1,0 +1,24 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2307.08691",
+  "id": "flashattention-2-paper",
+  "name": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2307.08691",
+  "what": "Improves FlashAttention with better work partitioning on GPUs, roughly doubling attention speed.",
+  "why": "Read it for how attention kernels are tuned for modern GPUs.",
+  "cost": "free",
+  "year": 2023,
+  "authors": [
+    "Tri Dao"
+  ],
+  "tags": [
+    "attention",
+    "gpu",
+    "speed"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

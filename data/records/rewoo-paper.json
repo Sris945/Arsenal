@@ -1,0 +1,33 @@
+{
+  "id": "rewoo-paper",
+  "name": "ReWOO: Decoupling Reasoning from Observations in Augmented LMs",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.18323",
+  "links": [
+    "https://arxiv.org/pdf/2305.18323"
+  ],
+  "what": "ReWOO is a modular paradigm that separates LLM reasoning from external tool observations to cut token use in augmented language models.",
+  "why": "Relevant if interleaved reasoning and tool calls cost you too many tokens. The abstract reports 5x token efficiency and 4% accuracy gain on HotpotQA, and offloading reasoning from GPT3.5 to a 7B LLaMA.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Binfeng Xu",
+    "Zhiyuan Peng",
+    "Bowen Lei",
+    "Subhabrata Mukherjee",
+    "Yuchen Liu",
+    "Dongkuan Xu"
+  ],
+  "year": 2023,
+  "tags": [
+    "agents",
+    "tool-use",
+    "token-efficiency",
+    "reasoning"
+  ],
+  "source": "https://arxiv.org/abs/2305.18323",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

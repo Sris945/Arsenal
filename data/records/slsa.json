@@ -1,0 +1,27 @@
+{
+  "id": "slsa",
+  "name": "SLSA (Supply-chain Levels for Software Artifacts)",
+  "cat": "security",
+  "group": "Standards & frameworks",
+  "kind": "spec",
+  "url": "https://slsa.dev/",
+  "links": [
+    "https://slsa.dev/spec/v1.2/",
+    "https://slsa.dev/get-started",
+    "https://github.com/slsa-framework/slsa"
+  ],
+  "what": "Security framework of standards and controls to prevent tampering and improve integrity of software artifacts, defined as levels of increasing assurance for builds, sources and dependencies.",
+  "why": "Use it as a common language for rating and hardening a supply chain. The site says the first step is generating provenance. Its specs are versioned (v1.2, v1.1 and a working draft).",
+  "cost": "free",
+  "license": "Community Specification License 1.0",
+  "status": "active",
+  "tags": [
+    "supply-chain",
+    "provenance",
+    "standard",
+    "openssf"
+  ],
+  "source": "https://slsa.dev/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

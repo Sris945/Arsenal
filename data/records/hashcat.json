@@ -1,0 +1,24 @@
+{
+  "id": "hashcat",
+  "name": "hashcat",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://hashcat.net/hashcat/",
+  "what": "GPU-accelerated password recovery tool supporting hundreds of hash types and several attack modes.",
+  "why": "Use it to audit password strength by testing hashes you are authorised to crack.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "password",
+    "hashes",
+    "gpu"
+  ],
+  "source": "https://hashcat.net/hashcat/",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

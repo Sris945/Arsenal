@@ -1,0 +1,27 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2109.07958",
+  "id": "truthfulqa-paper",
+  "name": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2109.07958",
+  "what": "A benchmark of questions where humans often answer falsely, used to test whether language models repeat common misconceptions.",
+  "why": "Read it to understand a widely cited test of model truthfulness and its limits.",
+  "cost": "free",
+  "year": 2021,
+  "authors": [
+    "Stephanie Lin",
+    "Jacob Hilton",
+    "Owain Evans"
+  ],
+  "tags": [
+    "benchmark",
+    "truthfulness",
+    "evaluation"
+  ],
+  "venue": "ACL 2022",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

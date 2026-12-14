@@ -1,0 +1,28 @@
+{
+  "id": "supabase-mcp",
+  "name": "Supabase MCP",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://supabase.com/docs/guides/getting-started/mcp",
+  "links": [
+    "https://github.com/supabase/mcp"
+  ],
+  "what": "Supabase's hosted MCP server that lets AI tools query and manage Supabase projects on your behalf.",
+  "why": "Use it to let an AI assistant inspect schema, run SQL, manage Edge Functions, and check advisors. The docs recommend read-only and project-scoped modes for production data.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "cli"
+  ],
+  "install": "claude mcp add --scope project --transport http supabase \"https://mcp.supabase.com/mcp\"",
+  "tags": [
+    "supabase",
+    "database",
+    "postgres"
+  ],
+  "source": "https://supabase.com/docs/guides/getting-started/mcp",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

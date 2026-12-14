@@ -1,0 +1,23 @@
+{
+  "id": "21st-dev",
+  "name": "21st.dev",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "service",
+  "url": "https://21st.dev/",
+  "what": "Community registry of React and Tailwind UI components with an MCP and prompts for AI-assisted UI building.",
+  "why": "Use it to find a polished component to copy and to let an agent pull UI blocks.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "components",
+    "registry",
+    "tailwind"
+  ],
+  "source": "https://21st.dev/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

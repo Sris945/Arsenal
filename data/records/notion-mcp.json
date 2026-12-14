@@ -1,0 +1,28 @@
+{
+  "id": "notion-mcp",
+  "name": "Notion MCP",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://developers.notion.com/docs/mcp",
+  "links": [
+    "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+  ],
+  "what": "The Notion hosted MCP server lets AI assistants search, create and edit Notion pages and manage databases.",
+  "why": "Connect it when an assistant should read or update your Notion workspace. Sign-in is per user, only workspace members can connect, and access follows your Notion permissions. Some features depend on plan.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "mcp"
+  ],
+  "install": "claude mcp add --transport http notion https://mcp.notion.com/mcp",
+  "tags": [
+    "notion",
+    "workspace",
+    "docs",
+    "mcp-server"
+  ],
+  "source": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

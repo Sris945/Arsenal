@@ -1,0 +1,38 @@
+{
+  "id": "training-compute-optimal-large-language-models-paper",
+  "name": "Training Compute-Optimal Large Language Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2203.15556",
+  "links": [
+    "https://arxiv.org/pdf/2203.15556"
+  ],
+  "what": "Finds that model size and training tokens should scale equally for compute-optimal training; 70B Chinchilla beats the 280B Gopher on the same budget.",
+  "why": "Changes how training budgets are split between parameters and data; the abstract argues earlier large models were undertrained, which matters when planning training or fine-tuning runs.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Jordan Hoffmann",
+    "Sebastian Borgeaud",
+    "Arthur Mensch",
+    "Elena Buchatskaya",
+    "Trevor Cai",
+    "Eliza Rutherford",
+    "Diego de Las Casas",
+    "Lisa Anne Hendricks",
+    "Johannes Welbl",
+    "Aidan Clark",
+    "Tom Hennigan",
+    "Eric Noland"
+  ],
+  "year": 2022,
+  "tags": [
+    "scaling",
+    "training",
+    "compute"
+  ],
+  "source": "https://arxiv.org/abs/2203.15556",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

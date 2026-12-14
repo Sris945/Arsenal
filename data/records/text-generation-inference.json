@@ -1,0 +1,25 @@
+{
+  "id": "text-generation-inference",
+  "name": "Text Generation Inference",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "tool",
+  "url": "https://github.com/huggingface/text-generation-inference",
+  "what": "Hugging Face server for deploying LLMs with batching, quantization and token streaming.",
+  "why": "Use it to serve a Hugging Face model behind an API in production.",
+  "cost": "open-source",
+  "status": "archived",
+  "platforms": [
+    "self-host",
+    "api"
+  ],
+  "tags": [
+    "serving",
+    "llm",
+    "huggingface"
+  ],
+  "source": "https://github.com/huggingface/text-generation-inference",
+  "license": "Apache-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

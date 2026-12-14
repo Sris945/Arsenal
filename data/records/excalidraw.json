@@ -1,0 +1,36 @@
+{
+  "id": "excalidraw",
+  "name": "Excalidraw",
+  "cat": "ui",
+  "group": "Design tools",
+  "kind": "tool",
+  "url": "https://excalidraw.com",
+  "links": [
+    "https://github.com/excalidraw/excalidraw",
+    "https://www.npmjs.com/package/@excalidraw/excalidraw",
+    "https://plus.excalidraw.com/docs/sdk",
+    "https://plus.excalidraw.com/docs/self-hosting/excalidraw-open-source-selfhosting"
+  ],
+  "what": "Open source virtual whiteboard with a hand-drawn style, collaborative and end-to-end encrypted, for sketching diagrams and wireframes.",
+  "why": "The README says to sketch diagrams at excalidraw.com or embed the editor in your own app as a React component. It lists real-time collaboration, Mermaid paste, PNG/SVG export and a CLI.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "web",
+    "cli",
+    "mcp",
+    "self-host"
+  ],
+  "install": "npm install react react-dom @excalidraw/excalidraw",
+  "tags": [
+    "whiteboard",
+    "diagrams",
+    "react",
+    "collaboration",
+    "drawing"
+  ],
+  "source": "https://github.com/excalidraw/excalidraw",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

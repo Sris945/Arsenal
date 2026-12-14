@@ -1,0 +1,33 @@
+{
+  "id": "react-reasoning-acting-paper",
+  "name": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2210.03629",
+  "links": [
+    "https://arxiv.org/pdf/2210.03629"
+  ],
+  "what": "Interleaves reasoning traces with task-specific actions, such as Wikipedia API lookups or environment moves, so the model can gather information as it reasons.",
+  "why": "Pattern behind many tool-using agents; the abstract reports fewer hallucinations than chain-of-thought alone on HotpotQA and Fever, plus gains on ALFWorld and WebShop.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Shunyu Yao",
+    "Jeffrey Zhao",
+    "Dian Yu",
+    "Nan Du",
+    "Izhak Shafran",
+    "Karthik Narasimhan",
+    "Yuan Cao"
+  ],
+  "year": 2022,
+  "tags": [
+    "react",
+    "agents",
+    "tool-use"
+  ],
+  "source": "https://arxiv.org/abs/2210.03629",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

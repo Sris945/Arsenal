@@ -1,0 +1,33 @@
+{
+  "id": "coderabbit",
+  "name": "CodeRabbit",
+  "cat": "build",
+  "group": "Code review",
+  "kind": "tool",
+  "url": "https://www.coderabbit.ai/",
+  "links": [
+    "https://www.coderabbit.ai/pricing",
+    "https://docs.coderabbit.ai/code/access-and-billing",
+    "https://docs.coderabbit.ai/management/rate-limits"
+  ],
+  "what": "Agentic AI code review for pull requests, also available in the CLI and IDE, with walkthroughs, pre-merge checks and one-click fixes.",
+  "why": "Reach for it to get automated reviews on every PR. The pricing page says public repositories get free reviews, with no setup beyond installing the app.",
+  "cost": "freemium",
+  "price": "Essentials $24/user/mo billed annually ($30 monthly)",
+  "status": "active",
+  "platforms": [
+    "web",
+    "cli",
+    "api",
+    "mcp",
+    "self-host"
+  ],
+  "tags": [
+    "ai-code-review",
+    "pull-requests",
+    "code-review"
+  ],
+  "source": "https://www.coderabbit.ai/pricing",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

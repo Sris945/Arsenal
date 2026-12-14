@@ -1,0 +1,30 @@
+{
+  "id": "github-mcp-server",
+  "name": "GitHub MCP Server",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://github.com/github/github-mcp-server",
+  "links": [
+    "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md",
+    "https://github.com/github/github-mcp-server/blob/main/docs/oauth-login.md"
+  ],
+  "what": "GitHub's official MCP server that connects AI tools to repositories, issues, pull requests, and GitHub Actions workflows.",
+  "why": "Use it to give AI agents access to GitHub repos, issues, PRs, and CI. The README offers a hosted remote server or a local Docker or Go build, with toolsets and read-only mode.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "self-host"
+  ],
+  "install": "claude mcp add github -e GITHUB_PERSONAL_ACCESS_TOKEN=$GITHUB_PAT -- docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+  "tags": [
+    "github",
+    "code-hosting",
+    "ai-agents"
+  ],
+  "source": "https://github.com/github/github-mcp-server",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

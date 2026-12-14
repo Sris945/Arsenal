@@ -1,0 +1,26 @@
+{
+  "id": "semantic-versioning",
+  "name": "Semantic Versioning",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "spec",
+  "url": "https://semver.org/",
+  "links": [
+    "https://github.com/semver/semver",
+    "https://semver.org/spec/v2.0.0.html"
+  ],
+  "what": "Semantic Versioning 2.0.0 specification (MAJOR.MINOR.PATCH rules), originally authored by Tom Preston-Werner.",
+  "why": "Suits maintainers and consumers of packages who want clear rules for version numbers and dependency ranges. The page shows 2.0.0 as the current version, with older versions listed.",
+  "cost": "free",
+  "license": "CC BY 3.0",
+  "status": "unclear",
+  "tags": [
+    "versioning",
+    "semver",
+    "specification",
+    "dependencies"
+  ],
+  "source": "https://semver.org/",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "a-practical-guide-to-building-agents",
+  "name": "A practical guide to building agents",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+  "links": [
+    "https://openai.com/business/guides-and-resources/"
+  ],
+  "what": "OpenAI business guide dated January 15, 2026, on what agents are, choosing models, defining tools, single vs multi-agent orchestration, and guardrails.",
+  "why": "Read when deciding whether to build an agent or split work across several agents; it covers design foundations, guardrail types and human intervention for production.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "ai-agents",
+    "agent-design",
+    "guardrails",
+    "orchestration"
+  ],
+  "source": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

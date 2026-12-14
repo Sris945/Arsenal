@@ -1,0 +1,29 @@
+{
+  "id": "deepeval",
+  "name": "DeepEval",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://github.com/confident-ai/deepeval",
+  "links": [
+    "https://deepeval.com/docs/getting-started"
+  ],
+  "what": "Open-source LLM evaluation framework described as similar to Pytest, specialized for unit testing LLM apps with ready-made metrics.",
+  "why": "Reach for it to write pytest-style tests for LLM apps, RAG pipelines and agents using metrics such as G-Eval, faithfulness and answer relevancy.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip install -U deepeval",
+  "tags": [
+    "llm-evaluation",
+    "pytest",
+    "rag-evals",
+    "python"
+  ],
+  "source": "https://raw.githubusercontent.com/confident-ai/deepeval/main/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

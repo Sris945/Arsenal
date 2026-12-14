@@ -1,0 +1,35 @@
+{
+  "id": "chain-of-thought-prompting-reasoning-paper",
+  "name": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "cat": "research",
+  "group": "Reasoning & prompting",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2201.11903",
+  "links": [
+    "https://arxiv.org/pdf/2201.11903"
+  ],
+  "what": "Shows that a few exemplars with intermediate reasoning steps in the prompt improve large models on arithmetic, commonsense and symbolic reasoning tasks.",
+  "why": "The basic technique behind most reasoning prompts; the abstract notes the gains emerge in sufficiently large models, so results depend on model scale.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Jason Wei",
+    "Xuezhi Wang",
+    "Dale Schuurmans",
+    "Maarten Bosma",
+    "Brian Ichter",
+    "Fei Xia",
+    "Ed Chi",
+    "Quoc Le",
+    "Denny Zhou"
+  ],
+  "year": 2022,
+  "tags": [
+    "chain-of-thought",
+    "prompting",
+    "reasoning"
+  ],
+  "source": "https://arxiv.org/abs/2201.11903",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

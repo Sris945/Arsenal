@@ -1,0 +1,24 @@
+{
+  "id": "writing-effective-tools-for-agents",
+  "name": "Writing effective tools for agents — with agents",
+  "cat": "learning",
+  "group": "Agent engineering",
+  "kind": "guide",
+  "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+  "links": [
+    "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+  ],
+  "what": "Anthropic engineering article, published Sep 11, 2025, on building, evaluating and refining tools for agents, including namespacing and token-efficient tool responses.",
+  "why": "Read when writing tools or MCP servers for agents; it covers prototyping, running tool evaluations, and prompt-engineering tool descriptions.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "tool-design",
+    "ai-agents",
+    "mcp",
+    "tool-use"
+  ],
+  "source": "https://www.anthropic.com/research/writing-tools-for-agents",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

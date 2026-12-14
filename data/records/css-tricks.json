@@ -1,0 +1,23 @@
+{
+  "id": "css-tricks",
+  "name": "CSS-Tricks",
+  "cat": "learning",
+  "group": "Guides",
+  "kind": "reference",
+  "url": "https://css-tricks.com/",
+  "what": "Long-running site of articles, guides and almanac entries on CSS, JavaScript and front-end techniques.",
+  "why": "Use it to look up a CSS technique, such as flexbox or grid, with clear examples.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "css",
+    "front-end",
+    "tutorials"
+  ],
+  "source": "https://css-tricks.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

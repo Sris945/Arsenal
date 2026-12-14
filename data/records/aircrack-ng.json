@@ -1,0 +1,24 @@
+{
+  "id": "aircrack-ng",
+  "name": "Aircrack-ng",
+  "cat": "security",
+  "group": "Networking & OS",
+  "kind": "tool",
+  "url": "https://www.aircrack-ng.org/",
+  "what": "Suite for assessing Wi-Fi network security: capture, replay attacks, and cracking WEP and WPA-PSK keys.",
+  "why": "Use it to test the strength of your own Wi-Fi setup in an authorised lab.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "wifi",
+    "wireless",
+    "audit"
+  ],
+  "source": "https://www.aircrack-ng.org/",
+  "license": "GPL-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

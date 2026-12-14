@@ -1,0 +1,29 @@
+{
+  "id": "motion",
+  "name": "Motion",
+  "cat": "ui",
+  "group": "Animation",
+  "kind": "library",
+  "url": "https://motion.dev",
+  "links": [
+    "https://motion.dev/docs/quick-start",
+    "https://motion.dev/changelog"
+  ],
+  "what": "Free and open source animation library, previously Framer Motion, for React, JavaScript and Vue with layout, scroll and spring animations.",
+  "why": "Reach for it to add layout, gesture, scroll and spring animations to React, JavaScript or Vue interfaces with a small bundle footprint.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "install": "npm install motion",
+  "tags": [
+    "animation",
+    "react",
+    "javascript",
+    "vue"
+  ],
+  "source": "https://motion.dev",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

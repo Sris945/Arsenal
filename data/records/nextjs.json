@@ -1,0 +1,24 @@
+{
+  "status": "active",
+  "source": "https://nextjs.org/",
+  "id": "nextjs",
+  "name": "Next.js",
+  "cat": "ui",
+  "group": "Web stack & motion",
+  "kind": "framework",
+  "url": "https://nextjs.org/",
+  "what": "React framework from Vercel with routing, server rendering, server components and API routes built in.",
+  "why": "Use it when a React app needs server rendering, routing and deployment out of the box.",
+  "cost": "open-source",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "react",
+    "ssr",
+    "framework"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

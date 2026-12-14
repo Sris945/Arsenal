@@ -1,0 +1,28 @@
+{
+  "id": "osha-computer-workstations-etool",
+  "name": "OSHA Computer Workstations eTool",
+  "cat": "life",
+  "group": "Health & ergonomics",
+  "kind": "guide",
+  "url": "https://www.osha.gov/etools/computer-workstations",
+  "links": [
+    "https://www.osha.gov/etools/computer-workstations/checklists/evaluation",
+    "https://www.osha.gov/etools/computer-workstations/positions"
+  ],
+  "what": "OSHA web-based guide to setting up a computer workstation, with sections on positions, components, checklists and environment.",
+  "why": "Per OSHA, it gives simple, inexpensive principles and checklists to evaluate an existing workstation or a new purchase. OSHA says there is no single correct posture for everyone.",
+  "cost": "free",
+  "status": "unclear",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "ergonomics",
+    "workstation",
+    "osha",
+    "checklist"
+  ],
+  "source": "https://www.osha.gov/etools/computer-workstations",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

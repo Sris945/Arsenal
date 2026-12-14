@@ -1,0 +1,25 @@
+{
+  "id": "mitre-attack",
+  "name": "MITRE ATT&CK",
+  "cat": "security",
+  "group": "Standards & frameworks",
+  "kind": "reference",
+  "url": "https://attack.mitre.org",
+  "links": [
+    "https://github.com/mitre-attack/attack-stix-data",
+    "https://attack.mitre.org/resources/terms-of-use/"
+  ],
+  "what": "Globally accessible knowledge base of adversary tactics and techniques based on real-world observations, also shipped as STIX 2.1 JSON collections.",
+  "why": "Suits defenders, threat intelligence teams and security tool builders who need a shared taxonomy for adversary behavior; STIX 2.1 bundles suit automated tooling.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "threat-intelligence",
+    "att-ck",
+    "stix",
+    "cybersecurity"
+  ],
+  "source": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/README.md",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pytorch-tutorials",
+  "name": "PyTorch Tutorials",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "reference",
+  "url": "https://docs.pytorch.org/tutorials",
+  "links": [
+    "https://github.com/pytorch/tutorials",
+    "https://docs.pytorch.org/docs/stable/index.html"
+  ],
+  "what": "Official PyTorch tutorials by PyTorch Contributors: Learn the Basics, recipes, and topics from vision to distributed training; page header shows v2.15.0+cu132.",
+  "why": "Suits beginners starting with the Learn the Basics workflow, and advanced users needing distributed training, torch.compile, profiling or custom operator guides.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "pytorch",
+    "tutorials",
+    "deep-learning",
+    "distributed"
+  ],
+  "source": "https://docs.pytorch.org/tutorials",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

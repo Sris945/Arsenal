@@ -1,0 +1,28 @@
+{
+  "id": "act",
+  "name": "act",
+  "cat": "build",
+  "group": "CI & workflow",
+  "kind": "tool",
+  "url": "https://github.com/nektos/act",
+  "links": [
+    "https://nektosact.com",
+    "https://sanjulaganepola.github.io/github-local-actions-docs/"
+  ],
+  "what": "Runs your GitHub Actions workflows locally by reading .github/workflows and using the Docker API to run each job's container.",
+  "why": "Reach for it to test workflow changes without committing and pushing, or to use your workflows as a local task runner.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "github-actions",
+    "local-testing",
+    "ci"
+  ],
+  "source": "https://github.com/nektos/act",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

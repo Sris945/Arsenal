@@ -1,0 +1,34 @@
+{
+  "id": "vitest",
+  "name": "Vitest",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://vitest.dev/",
+  "links": [
+    "https://github.com/vitest-dev/vitest",
+    "https://vitest.dev/guide/",
+    "https://github.com/vitest-dev/vitest/releases"
+  ],
+  "what": "A Vite-native testing framework that reuses your Vite config and plugins, with a Jest-compatible API.",
+  "why": "Reach for it when your app already uses Vite: it reuses your Vite config and plugins, has smart watch mode, and also works for backend code.",
+  "cost": "open-source",
+  "price": "Free and open source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "vscode"
+  ],
+  "install": "npm install -D vitest",
+  "pin": "v5.1.2",
+  "tags": [
+    "unit-testing",
+    "vite",
+    "javascript",
+    "jest-compatible"
+  ],
+  "source": "https://vitest.dev/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

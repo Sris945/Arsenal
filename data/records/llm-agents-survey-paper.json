@@ -1,0 +1,39 @@
+{
+  "id": "llm-agents-survey-paper",
+  "name": "The Rise and Potential of Large Language Model Based Agents: A Survey",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2309.07864",
+  "links": [
+    "https://arxiv.org/pdf/2309.07864"
+  ],
+  "what": "Survey of LLM-based agents presenting a brain, perception and action framework and reviewing single-agent, multi-agent and human-agent applications.",
+  "why": "Offers a conceptual framework and overview of applications for people designing LLM agents. It is a survey, not a benchmark, and it also lists open problems in the field.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Zhiheng Xi",
+    "Wenxiang Chen",
+    "Xin Guo",
+    "Wei He",
+    "Yiwen Ding",
+    "Boyang Hong",
+    "Ming Zhang",
+    "Junzhe Wang",
+    "Senjie Jin",
+    "Enyu Zhou",
+    "Rui Zheng",
+    "Xiaoran Fan"
+  ],
+  "year": 2023,
+  "tags": [
+    "agents",
+    "survey",
+    "multi-agent",
+    "llm"
+  ],
+  "source": "https://export.arxiv.org/abs/2309.07864",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

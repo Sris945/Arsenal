@@ -1,0 +1,31 @@
+{
+  "id": "mcp-reference-servers",
+  "name": "MCP reference servers",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://github.com/modelcontextprotocol/servers",
+  "links": [
+    "https://modelcontextprotocol.io",
+    "https://registry.modelcontextprotocol.io/"
+  ],
+  "what": "Reference implementations of the Model Context Protocol, including Fetch, Filesystem, Git, Memory, and Time servers.",
+  "why": "Useful for learning how MCP servers are built. The README calls them educational examples, not production-ready solutions, so evaluate security before use.",
+  "cost": "open-source",
+  "license": "Apache-2.0 and MIT",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "cli",
+    "self-host"
+  ],
+  "install": "npx -y @modelcontextprotocol/server-memory",
+  "tags": [
+    "mcp",
+    "reference-servers",
+    "examples"
+  ],
+  "source": "https://github.com/modelcontextprotocol/servers",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "autogen-paper",
+  "name": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2308.08155",
+  "links": [
+    "https://arxiv.org/pdf/2308.08155"
+  ],
+  "what": "Describes AutoGen, an open-source framework where developers build LLM applications from customizable agents that converse with each other, with humans and tools in the loop.",
+  "why": "Shows how to define agent interaction patterns in natural language and code; the abstract cites example applications across math, coding, QA and decision-making.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Qingyun Wu",
+    "Gagan Bansal",
+    "Jieyu Zhang",
+    "Yiran Wu",
+    "Beibin Li",
+    "Erkang Zhu",
+    "Li Jiang",
+    "Xiaoyun Zhang",
+    "Shaokun Zhang",
+    "Jiale Liu",
+    "Ahmed Hassan Awadallah",
+    "Ryen W White"
+  ],
+  "year": 2023,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "framework",
+    "agents"
+  ],
+  "source": "https://arxiv.org/abs/2308.08155",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

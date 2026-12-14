@@ -1,0 +1,32 @@
+{
+  "id": "pytest",
+  "name": "pytest",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://docs.pytest.org/en/stable/",
+  "links": [
+    "https://github.com/pytest-dev/pytest",
+    "https://pypi.org/project/pytest/",
+    "https://docs.pytest.org/en/stable/getting-started.html",
+    "https://docs.pytest.org/en/stable/license.html"
+  ],
+  "what": "Python testing framework for writing small, readable tests that scale to complex functional testing.",
+  "why": "Reach for it to write Python tests with plain assert statements, detailed failure introspection, fixtures, and over 1300 external plugins.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip install -U pytest",
+  "tags": [
+    "python",
+    "unit-testing",
+    "fixtures",
+    "assertions"
+  ],
+  "source": "https://docs.pytest.org/en/stable/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

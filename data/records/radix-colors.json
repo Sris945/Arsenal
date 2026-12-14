@@ -1,0 +1,24 @@
+{
+  "id": "radix-colors",
+  "name": "Radix Colors",
+  "cat": "ui",
+  "group": "CSS tools",
+  "kind": "library",
+  "url": "https://www.radix-ui.com/colors",
+  "what": "Accessible colour scales designed for UI, with light and dark steps and guidance on which step to use where.",
+  "why": "Use it to build a consistent, accessible palette for both themes.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "colors",
+    "accessibility",
+    "dark-mode"
+  ],
+  "source": "https://www.radix-ui.com/colors",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

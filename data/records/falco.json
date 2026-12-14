@@ -1,0 +1,25 @@
+{
+  "id": "falco",
+  "name": "Falco",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://falco.org/",
+  "what": "Cloud-native runtime security tool that watches kernel syscalls and raises alerts on suspicious container or host behaviour.",
+  "why": "Use it to detect a shell spawning in a container or a sensitive file being read at runtime.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "tags": [
+    "runtime",
+    "containers",
+    "kubernetes"
+  ],
+  "source": "https://falco.org/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

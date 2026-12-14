@@ -1,0 +1,23 @@
+{
+  "id": "pomofocus",
+  "name": "Pomofocus",
+  "cat": "life",
+  "group": "Systems",
+  "kind": "tool",
+  "url": "https://pomofocus.io/",
+  "what": "Simple online Pomodoro timer with a task list and configurable focus and break lengths.",
+  "why": "Use it to work in focused blocks without installing anything.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "pomodoro",
+    "focus",
+    "timer"
+  ],
+  "source": "https://pomofocus.io/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

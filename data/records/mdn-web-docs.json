@@ -1,0 +1,27 @@
+{
+  "id": "mdn-web-docs",
+  "name": "MDN Web Docs",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "doc",
+  "url": "https://developer.mozilla.org/",
+  "links": [
+    "https://developer.mozilla.org/en-US/docs/Web/API",
+    "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  ],
+  "what": "Reference and guides for HTML, CSS, JavaScript, and Web APIs, documenting web technologies since 2005 with browser compatibility data.",
+  "why": "Use it as a reference for HTML, CSS, JavaScript, and Web API details, or to check browser compatibility before shipping a feature.",
+  "cost": "free",
+  "license": "Creative Commons (variant not stated)",
+  "status": "active",
+  "tags": [
+    "web-development",
+    "html-css-js",
+    "browser-compat",
+    "reference"
+  ],
+  "source": "https://developer.mozilla.org/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

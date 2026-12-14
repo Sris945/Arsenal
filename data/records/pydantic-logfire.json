@@ -1,0 +1,35 @@
+{
+  "id": "pydantic-logfire",
+  "name": "Pydantic Logfire",
+  "cat": "agents",
+  "group": "Agent observability",
+  "kind": "tool",
+  "url": "https://pydantic.dev/logfire/",
+  "links": [
+    "https://github.com/pydantic/logfire",
+    "https://pydantic.dev/docs/logfire/",
+    "https://pydantic.dev/pricing"
+  ],
+  "what": "Observability platform for LLM and agent systems, built as a wrapper around OpenTelemetry, with SQL querying of traces, logs and metrics.",
+  "why": "Reach for it to trace agent runs and Python services and query the data with SQL. The Python SDK is open source (MIT), but the platform UI and backend are closed source.",
+  "cost": "freemium",
+  "price": "Personal free; Team $49/mo; Growth $249/mo; Enterprise custom",
+  "license": "The MIT License (MIT)",
+  "status": "active",
+  "platforms": [
+    "web",
+    "api",
+    "cli"
+  ],
+  "install": "pip install logfire",
+  "tags": [
+    "observability",
+    "opentelemetry",
+    "llm",
+    "tracing",
+    "python"
+  ],
+  "source": "https://github.com/pydantic/logfire",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

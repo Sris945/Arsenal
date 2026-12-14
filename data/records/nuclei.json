@@ -1,0 +1,24 @@
+{
+  "id": "nuclei",
+  "name": "Nuclei",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://github.com/projectdiscovery/nuclei",
+  "what": "Template-driven vulnerability scanner: YAML templates describe a check and nuclei runs them across many targets.",
+  "why": "Use it to sweep your own assets for known CVEs and misconfigurations with a community template library.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "scanner",
+    "cve",
+    "templates"
+  ],
+  "source": "https://github.com/projectdiscovery/nuclei",
+  "license": "MIT",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

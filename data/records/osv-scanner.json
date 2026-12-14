@@ -1,0 +1,30 @@
+{
+  "id": "osv-scanner",
+  "name": "OSV-Scanner",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://github.com/google/osv-scanner",
+  "links": [
+    "https://osv.dev/",
+    "https://google.github.io/osv-scanner/"
+  ],
+  "what": "Go-based vulnerability scanner that checks project dependencies and container images against the OSV.dev database.",
+  "why": "Use it to check lockfiles and container images for known vulnerable dependencies, and get guided upgrade suggestions for npm and Maven.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest",
+  "tags": [
+    "dependency-scanning",
+    "sca",
+    "osv",
+    "vulnerability-scanner"
+  ],
+  "source": "https://github.com/google/osv-scanner",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "scaling-laws-neural-language-models-paper",
+  "name": "Scaling Laws for Neural Language Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2001.08361",
+  "links": [
+    "https://arxiv.org/pdf/2001.08361"
+  ],
+  "what": "Empirical study finding that language model cross-entropy loss follows power laws in model size, dataset size, and training compute.",
+  "why": "Explains how loss scales with model, data and compute, and how to allocate a fixed compute budget; useful when planning training runs.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Jared Kaplan",
+    "Sam McCandlish",
+    "Tom Henighan",
+    "Tom B. Brown",
+    "Benjamin Chess",
+    "Rewon Child",
+    "Scott Gray",
+    "Alec Radford",
+    "Jeffrey Wu",
+    "Dario Amodei"
+  ],
+  "year": 2020,
+  "tags": [
+    "scaling-laws",
+    "language-models",
+    "training"
+  ],
+  "source": "https://arxiv.org/abs/2001.08361",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

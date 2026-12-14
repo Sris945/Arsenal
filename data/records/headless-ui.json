@@ -1,0 +1,27 @@
+{
+  "id": "headless-ui",
+  "name": "Headless UI",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "library",
+  "url": "https://headlessui.com",
+  "links": [
+    "https://github.com/tailwindlabs/headlessui"
+  ],
+  "what": "Set of completely unstyled, fully accessible UI components designed to integrate with Tailwind CSS, with React and Vue packages.",
+  "why": "Use it when you want accessible components that you style yourself, for example with Tailwind CSS. Packages are @headlessui/react and @headlessui/vue.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "unclear",
+  "install": "npm install @headlessui/react@latest",
+  "tags": [
+    "accessibility",
+    "react",
+    "vue",
+    "tailwindcss",
+    "unstyled"
+  ],
+  "source": "https://github.com/tailwindlabs/headlessui",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

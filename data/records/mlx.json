@@ -1,0 +1,27 @@
+{
+  "id": "mlx",
+  "name": "MLX",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "framework",
+  "url": "https://github.com/ml-explore/mlx",
+  "links": [
+    "https://ml-explore.github.io/mlx/build/html/index.html",
+    "https://github.com/ml-explore/mlx-examples"
+  ],
+  "what": "Array framework for machine learning on Apple silicon from Apple machine learning research, with Python, C++, C and Swift APIs.",
+  "why": "Use it to run and train models on Apple silicon, where arrays live in unified memory shared by CPU and GPU. The README also lists a CUDA backend and a CPU-only package for Linux.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "install": "pip install mlx",
+  "tags": [
+    "apple-silicon",
+    "array-framework",
+    "machine-learning",
+    "python"
+  ],
+  "source": "https://github.com/ml-explore/mlx",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

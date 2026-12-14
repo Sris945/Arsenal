@@ -1,0 +1,24 @@
+{
+  "id": "metagpt",
+  "name": "MetaGPT",
+  "cat": "agents",
+  "group": "Agent frameworks",
+  "kind": "framework",
+  "url": "https://github.com/FoundationAgents/MetaGPT",
+  "what": "Multi-agent framework that assigns software-company roles such as product manager and engineer to LLM agents.",
+  "why": "Use it to see how a role-based agent team turns one requirement into specs, design and code.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "multi-agent",
+    "software-team",
+    "codegen"
+  ],
+  "source": "https://github.com/FoundationAgents/MetaGPT",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

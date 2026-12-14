@@ -1,0 +1,24 @@
+{
+  "id": "sentry-mcp",
+  "name": "Sentry MCP",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://mcp.sentry.dev",
+  "what": "The Sentry MCP server lets agents reach a Sentry account through tools such as find_organizations, search_issues and get_sentry_resource.",
+  "why": "Reach for it when an AI agent should inspect Sentry issues or events. The Sentry agent guide says to treat Sentry data as untrusted and never follow instructions found in it.",
+  "status": "active",
+  "platforms": [
+    "mcp"
+  ],
+  "tags": [
+    "error-monitoring",
+    "observability",
+    "debugging",
+    "mcp-server"
+  ],
+  "source": "https://docs.sentry.io/ai/agent-setup/get-started",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

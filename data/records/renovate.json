@@ -1,0 +1,31 @@
+{
+  "id": "renovate",
+  "name": "Renovate",
+  "cat": "build",
+  "group": "CI & workflow",
+  "kind": "tool",
+  "url": "https://docs.renovatebot.com/",
+  "links": [
+    "https://github.com/renovatebot/renovate",
+    "https://www.npmjs.com/package/renovate",
+    "https://github.com/marketplace/renovate"
+  ],
+  "what": "Automated dependency update tool that opens pull requests to update dependencies and lock files across many languages and platforms.",
+  "why": "Reach for it to get dependency update PRs on a schedule across many package managers, with shareable config presets.",
+  "cost": "open-source",
+  "license": "AGPL-3.0-only",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "pin": "45.14.1",
+  "tags": [
+    "dependency-updates",
+    "automation",
+    "pull-requests"
+  ],
+  "source": "https://docs.renovatebot.com/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

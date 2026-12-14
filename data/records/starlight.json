@@ -1,0 +1,29 @@
+{
+  "id": "starlight",
+  "name": "Starlight",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "framework",
+  "url": "https://starlight.astro.build/",
+  "links": [
+    "https://github.com/withastro/starlight",
+    "https://starlight.astro.build/getting-started/"
+  ],
+  "what": "Documentation website framework, a full-featured theme built on top of the Astro framework.",
+  "why": "Reach for it to build a docs site on Astro from Markdown or MDX pages with sidebar navigation and built-in components.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "install": "npm create astro@latest -- --template starlight",
+  "tags": [
+    "docs-site",
+    "astro",
+    "documentation"
+  ],
+  "source": "https://starlight.astro.build/getting-started/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

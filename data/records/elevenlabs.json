@@ -1,0 +1,24 @@
+{
+  "status": "active",
+  "source": "https://elevenlabs.io/",
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "cat": "ai",
+  "group": "Speech",
+  "kind": "service",
+  "url": "https://elevenlabs.io/",
+  "what": "Text-to-speech and voice AI platform with natural voices, voice cloning and an API.",
+  "why": "Use it for realistic voiceovers and voice agents when quality matters more than self-hosting.",
+  "cost": "freemium",
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "tts",
+    "voice",
+    "speech"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

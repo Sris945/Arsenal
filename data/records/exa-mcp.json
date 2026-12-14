@@ -1,0 +1,29 @@
+{
+  "id": "exa-mcp",
+  "name": "Exa MCP",
+  "cat": "agents",
+  "group": "MCP servers",
+  "kind": "mcp",
+  "url": "https://exa.ai/docs/get-started/exa-mcp",
+  "links": [
+    "https://exa.ai/docs",
+    "https://github.com/exa-labs/exa-mcp-server"
+  ],
+  "what": "Hosted Exa MCP server that lets tool-using agents call the Exa web search API without writing code.",
+  "why": "Use it when an agent needs web search and page contents without custom integration code. The Exa API authenticates with an EXA_API_KEY bearer key. The page read gives no security warning.",
+  "status": "active",
+  "platforms": [
+    "mcp",
+    "api"
+  ],
+  "tags": [
+    "web-search",
+    "ai-search",
+    "mcp-server",
+    "search-api"
+  ],
+  "source": "https://exa.ai/docs",
+  "cost": "unknown",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

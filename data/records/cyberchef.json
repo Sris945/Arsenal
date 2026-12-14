@@ -1,0 +1,25 @@
+{
+  "id": "cyberchef",
+  "name": "CyberChef",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://gchq.github.io/CyberChef/",
+  "what": "Browser app from GCHQ for chaining encode, decode, hash and crypto operations on data with drag-and-drop recipes.",
+  "why": "Use it to quickly decode base64, hex or obfuscated strings without writing a script.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "encoding",
+    "decode",
+    "forensics"
+  ],
+  "source": "https://gchq.github.io/CyberChef/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "apple-hig",
+  "name": "Apple Human Interface Guidelines",
+  "cat": "ui",
+  "group": "Design tools",
+  "kind": "reference",
+  "url": "https://developer.apple.com/design/human-interface-guidelines/",
+  "what": "Apple's design guidance for building interfaces across iOS, macOS, watchOS and visionOS.",
+  "why": "Use it when designing for Apple platforms or to learn platform-native conventions.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "design-system",
+    "apple",
+    "guidelines"
+  ],
+  "source": "https://developer.apple.com/design/human-interface-guidelines/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

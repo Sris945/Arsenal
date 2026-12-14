@@ -1,0 +1,27 @@
+{
+  "id": "advent-of-code",
+  "name": "Advent of Code",
+  "cat": "life",
+  "group": "Skills practice",
+  "kind": "service",
+  "url": "https://adventofcode.com/2026/about",
+  "links": [
+    "https://adventofcode.com/"
+  ],
+  "what": "Advent calendar of small programming puzzles for varied skill levels, solvable in any programming language, made by Eric Wastl.",
+  "why": "Suits anyone with a little programming knowledge who wants puzzle practice; no computer science background is needed. The site says it is free to use.",
+  "cost": "free",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "puzzles",
+    "programming",
+    "practice",
+    "yearly"
+  ],
+  "source": "https://adventofcode.com/2026/about",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

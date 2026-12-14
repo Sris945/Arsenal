@@ -1,0 +1,32 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/1406.2661",
+  "id": "generative-adversarial-nets-paper",
+  "name": "Generative Adversarial Nets",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1406.2661",
+  "what": "Proposes training a generator and a discriminator against each other so the generator learns to produce realistic samples.",
+  "why": "Read it for the origin of GANs and the adversarial training idea that shaped generative modelling.",
+  "cost": "free",
+  "year": 2014,
+  "authors": [
+    "Ian J. Goodfellow",
+    "Jean Pouget-Abadie",
+    "Mehdi Mirza",
+    "Bing Xu",
+    "David Warde-Farley",
+    "Sherjil Ozair",
+    "Aaron Courville",
+    "Yoshua Bengio"
+  ],
+  "tags": [
+    "gan",
+    "generative",
+    "adversarial"
+  ],
+  "venue": "NeurIPS 2014",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

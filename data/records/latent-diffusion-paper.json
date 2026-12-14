@@ -1,0 +1,29 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2112.10752",
+  "id": "latent-diffusion-paper",
+  "name": "High-Resolution Image Synthesis with Latent Diffusion Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2112.10752",
+  "what": "Runs diffusion in a compressed latent space, cutting cost while keeping quality; the basis of Stable Diffusion.",
+  "why": "Read it to understand why Stable Diffusion runs on consumer GPUs.",
+  "cost": "free",
+  "year": 2021,
+  "authors": [
+    "Robin Rombach",
+    "Andreas Blattmann",
+    "Dominik Lorenz",
+    "Patrick Esser",
+    "Björn Ommer"
+  ],
+  "tags": [
+    "diffusion",
+    "stable-diffusion",
+    "images"
+  ],
+  "venue": "CVPR 2022",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

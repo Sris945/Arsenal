@@ -1,0 +1,27 @@
+{
+  "status": "active",
+  "source": "https://arxiv.org/abs/2307.02483",
+  "id": "jailbroken-llm-safety-training-paper",
+  "name": "Jailbroken: How Does LLM Safety Training Fail?",
+  "cat": "research",
+  "group": "Security & safety",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2307.02483",
+  "what": "Analyses two failure modes of safety training, competing objectives and mismatched generalisation, and builds jailbreaks from them.",
+  "why": "Read it to understand why safety-trained models can still be steered into harmful outputs.",
+  "cost": "free",
+  "year": 2023,
+  "authors": [
+    "Alexander Wei",
+    "Nika Haghtalab",
+    "Jacob Steinhardt"
+  ],
+  "tags": [
+    "jailbreak",
+    "safety",
+    "alignment"
+  ],
+  "venue": "NeurIPS 2023",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

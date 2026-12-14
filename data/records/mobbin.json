@@ -1,0 +1,23 @@
+{
+  "id": "mobbin",
+  "name": "Mobbin",
+  "cat": "ui",
+  "group": "Inspiration & research",
+  "kind": "service",
+  "url": "https://mobbin.com/",
+  "what": "Library of real mobile and web app screens and flows from well-known products, searchable by pattern.",
+  "why": "Use it to see how real products solve onboarding, checkout or settings before you design yours.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "inspiration",
+    "patterns",
+    "flows"
+  ],
+  "source": "https://mobbin.com/",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

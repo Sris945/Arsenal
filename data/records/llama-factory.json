@@ -1,0 +1,25 @@
+{
+  "id": "llama-factory",
+  "name": "LLaMA-Factory",
+  "cat": "ai",
+  "group": "Fine-tuning",
+  "kind": "tool",
+  "url": "https://github.com/hiyouga/LLaMA-Factory",
+  "what": "Unified framework with a web UI and CLI for fine-tuning over a hundred LLMs with LoRA, QLoRA and full tuning.",
+  "why": "Use it to fine-tune an open model without writing the training loop yourself.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web"
+  ],
+  "tags": [
+    "fine-tuning",
+    "lora",
+    "llm"
+  ],
+  "source": "https://github.com/hiyouga/LLaMA-Factory",
+  "license": "Apache-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

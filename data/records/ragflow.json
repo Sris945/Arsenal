@@ -1,0 +1,25 @@
+{
+  "id": "ragflow",
+  "name": "RAGFlow",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "framework",
+  "url": "https://github.com/infiniflow/ragflow",
+  "what": "Open-source RAG engine with deep document understanding, chunking templates and cited answers.",
+  "why": "Use it to stand up a document Q&A system over messy PDFs and tables.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "self-host",
+    "web"
+  ],
+  "tags": [
+    "rag",
+    "documents",
+    "self-host"
+  ],
+  "source": "https://github.com/infiniflow/ragflow",
+  "license": "Apache-2.0",
+  "verified": "2026-12-11",
+  "trust": "listed"
+}

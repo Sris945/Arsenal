@@ -1,0 +1,26 @@
+{
+  "id": "owasp-cheat-sheet-series",
+  "name": "OWASP Cheat Sheet Series",
+  "cat": "security",
+  "group": "Standards & frameworks",
+  "kind": "reference",
+  "url": "https://cheatsheetseries.owasp.org/",
+  "links": [
+    "https://github.com/OWASP/CheatSheetSeries",
+    "https://owasp.org/www-project-cheat-sheets/"
+  ],
+  "what": "Concise collection of OWASP cheat sheets giving high-value guidance on specific application security topics.",
+  "why": "Use it as a quick, topic-specific reference when implementing secure features such as authentication, input validation or session management.",
+  "cost": "free",
+  "license": "CC-BY-SA-4.0",
+  "status": "active",
+  "tags": [
+    "appsec",
+    "secure-coding",
+    "owasp",
+    "reference"
+  ],
+  "source": "https://cheatsheetseries.owasp.org/",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "invokeai",
+  "name": "InvokeAI",
+  "cat": "ai",
+  "group": "Platforms & self-hosting",
+  "kind": "tool",
+  "url": "https://github.com/invoke-ai/InvokeAI",
+  "what": "Creative engine for local image and video generation with a polished web UI, node workflows and a unified canvas, supporting many model families.",
+  "why": "Use it for local image generation with a more professional workflow than a basic web UI.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "tags": [
+    "image-generation",
+    "canvas",
+    "local"
+  ],
+  "source": "https://github.com/invoke-ai/InvokeAI",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

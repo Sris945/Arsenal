@@ -1,0 +1,33 @@
+{
+  "id": "indirect-prompt-injection-paper",
+  "name": "Indirect Prompt Injection: Compromising LLM-Integrated Applications",
+  "cat": "research",
+  "group": "Security & safety",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2302.12173",
+  "links": [
+    "https://arxiv.org/pdf/2302.12173"
+  ],
+  "what": "Introduces indirect prompt injection, where attackers plant prompts in data an LLM-integrated app retrieves, and gives a security taxonomy of the resulting threats.",
+  "why": "Foundational reading for anyone building retrieval or tool-using LLM apps. It demonstrates attacks on Bing Chat and GPT-4 apps and states that effective mitigations were lacking at the time.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Kai Greshake",
+    "Sahar Abdelnabi",
+    "Shailesh Mishra",
+    "Christoph Endres",
+    "Thorsten Holz",
+    "Mario Fritz"
+  ],
+  "year": 2023,
+  "tags": [
+    "prompt-injection",
+    "security",
+    "llm-apps",
+    "attacks"
+  ],
+  "source": "https://arxiv.org/abs/2302.12173",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "iconify",
+  "name": "Iconify",
+  "cat": "ui",
+  "group": "Icons & assets",
+  "kind": "library",
+  "url": "https://iconify.design/",
+  "what": "Unified access to over 300,000 open-source icons from many sets, through one API and component set.",
+  "why": "Use it when you want any icon set in one consistent way, loaded on demand.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "icons",
+    "svg",
+    "sets"
+  ],
+  "source": "https://iconify.design/",
+  "license": "Apache-2.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

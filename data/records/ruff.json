@@ -1,0 +1,34 @@
+{
+  "id": "ruff",
+  "name": "Ruff",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/astral-sh/ruff",
+  "links": [
+    "https://docs.astral.sh/ruff/",
+    "https://play.ruff.rs/",
+    "https://github.com/astral-sh/ruff-vscode",
+    "https://github.com/astral-sh/ruff-pre-commit"
+  ],
+  "what": "Python linter and code formatter written in Rust, configured via pyproject.toml, ruff.toml or .ruff.toml.",
+  "why": "Reach for it to replace Flake8, Black, isort and similar tools with one CLI. Preview mode enables unstable features that may change before stabilization.",
+  "cost": "open-source",
+  "license": "MIT License",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "vscode"
+  ],
+  "install": "pip install ruff",
+  "pin": "0.17.6",
+  "tags": [
+    "python",
+    "linter",
+    "formatter",
+    "rust"
+  ],
+  "source": "https://raw.githubusercontent.com/astral-sh/ruff/main/README.md",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

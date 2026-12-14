@@ -1,0 +1,33 @@
+{
+  "id": "letta",
+  "name": "Letta",
+  "cat": "agents",
+  "group": "Agent memory",
+  "kind": "framework",
+  "url": "https://github.com/letta-ai/letta-code",
+  "links": [
+    "https://github.com/letta-ai/letta",
+    "https://docs.letta.com"
+  ],
+  "what": "Letta (formerly MemGPT) is a platform for stateful agents with memory that learns over time. Current source is Letta Code, a CLI/App Server harness; letta-ai/letta is historical.",
+  "why": "Use it to run long-lived agents that keep and rewrite their own memory. The letta-ai/letta repo now holds docs and policy files, with the retired V1 API server on its archive branch; the README says active projects should use letta-code.",
+  "cost": "open-source",
+  "license": "Apache License, Version 2.0",
+  "status": "active",
+  "platforms": [
+    "cli",
+    "web",
+    "mobile",
+    "self-host"
+  ],
+  "install": "npm install -g @letta-ai/letta-code",
+  "tags": [
+    "memory",
+    "stateful-agents",
+    "memgpt",
+    "cli"
+  ],
+  "source": "https://github.com/letta-ai/letta",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

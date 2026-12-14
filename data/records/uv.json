@@ -1,0 +1,24 @@
+{
+  "id": "uv",
+  "name": "uv",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://docs.astral.sh/uv/",
+  "what": "Very fast Python package and project manager from Astral that replaces pip, venv and pip-tools.",
+  "why": "Use it to install dependencies and run scripts in a fraction of the time pip takes.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "tags": [
+    "python",
+    "package-manager",
+    "fast"
+  ],
+  "source": "https://docs.astral.sh/uv/",
+  "license": "MIT",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

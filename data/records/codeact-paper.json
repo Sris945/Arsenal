@@ -1,0 +1,35 @@
+{
+  "id": "codeact-paper",
+  "name": "Executable Code Actions Elicit Better LLM Agents",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2402.01030",
+  "links": [
+    "https://arxiv.org/pdf/2402.01030"
+  ],
+  "what": "CodeAct uses executable Python code as a unified action space for LLM agents, with an interpreter and multi-turn revision of actions.",
+  "why": "Relevant if you build tool-using agents. On API-Bank and a new benchmark, CodeAct beat alternative action formats by up to 20% higher success rate. It also releases CodeActInstruct and CodeActAgent.",
+  "cost": "free",
+  "status": "active",
+  "venue": "ICML 2024",
+  "authors": [
+    "Xingyao Wang",
+    "Yangyi Chen",
+    "Lifan Yuan",
+    "Yizhe Zhang",
+    "Yunzhu Li",
+    "Hao Peng",
+    "Heng Ji"
+  ],
+  "year": 2024,
+  "tags": [
+    "agents",
+    "code-actions",
+    "tool-use",
+    "python"
+  ],
+  "source": "https://export.arxiv.org/abs/2402.01030",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

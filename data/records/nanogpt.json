@@ -1,0 +1,26 @@
+{
+  "id": "nanogpt",
+  "name": "nanoGPT",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "reference",
+  "url": "https://github.com/karpathy/nanoGPT",
+  "links": [
+    "https://github.com/karpathy/nanochat"
+  ],
+  "what": "Andrej Karpathy's repository for training and finetuning medium-sized GPTs, with train.py and model.py of about 300 lines each; reproduces GPT-2 (124M) on OpenWebText.",
+  "why": "Suits learners wanting small, readable GPT code. The README says (Update Nov 2025) the repo is very old and deprecated, left up for posterity, and points to nanochat instead.",
+  "cost": "open-source",
+  "license": "MIT license",
+  "status": "unclear",
+  "tags": [
+    "gpt",
+    "pytorch",
+    "training",
+    "finetuning",
+    "deprecated"
+  ],
+  "source": "https://github.com/karpathy/nanoGPT",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

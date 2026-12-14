@@ -1,0 +1,23 @@
+{
+  "id": "burp-suite",
+  "name": "Burp Suite",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://portswigger.net/burp",
+  "what": "Web security testing platform whose proxy, repeater and scanner are the standard for manual web testing.",
+  "why": "Use it to intercept and modify web traffic when testing an app you are allowed to test.",
+  "cost": "freemium",
+  "status": "active",
+  "platforms": [
+    "desktop"
+  ],
+  "tags": [
+    "proxy",
+    "web",
+    "pentest"
+  ],
+  "source": "https://portswigger.net/burp",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

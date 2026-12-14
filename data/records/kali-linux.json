@@ -1,0 +1,24 @@
+{
+  "id": "kali-linux",
+  "name": "Kali Linux",
+  "cat": "security",
+  "group": "Networking & OS",
+  "kind": "tool",
+  "url": "https://www.kali.org/",
+  "what": "Debian-based distribution that ships with hundreds of security and forensics tools preinstalled.",
+  "why": "Use it as a ready-made lab machine, in a VM, for security testing and learning.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "desktop"
+  ],
+  "tags": [
+    "linux",
+    "pentest",
+    "distro"
+  ],
+  "source": "https://www.kali.org/",
+  "license": "GPL",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

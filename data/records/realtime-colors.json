@@ -1,0 +1,23 @@
+{
+  "status": "active",
+  "source": "https://www.realtimecolors.com/",
+  "id": "realtime-colors",
+  "name": "Realtime Colors",
+  "cat": "ui",
+  "group": "CSS tools",
+  "kind": "tool",
+  "url": "https://www.realtimecolors.com/",
+  "what": "Previews colour and font choices on a live example site and exports them for use in a project.",
+  "why": "Use it to judge a palette and type pairing on a realistic page before committing.",
+  "cost": "free",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "colors",
+    "fonts",
+    "preview"
+  ],
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

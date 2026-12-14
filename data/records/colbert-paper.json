@@ -1,0 +1,30 @@
+{
+  "id": "colbert-paper",
+  "name": "ColBERT: Efficient and Effective Passage Search via Late Interaction",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2004.12832",
+  "links": [
+    "https://arxiv.org/pdf/2004.12832"
+  ],
+  "what": "ColBERT encodes query and document separately with BERT, then applies a cheap late-interaction step so document vectors can be precomputed offline.",
+  "why": "Explains late interaction for retrieval that is competitive with BERT rankers while running about two orders of magnitude faster. Evaluated on two passage search datasets per the abstract.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Omar Khattab",
+    "Matei Zaharia"
+  ],
+  "year": 2020,
+  "venue": "SIGIR 2020",
+  "tags": [
+    "retrieval",
+    "late-interaction",
+    "bert",
+    "ranking"
+  ],
+  "source": "https://export.arxiv.org/abs/2004.12832",
+  "verified": "2026-12-07",
+  "trust": "listed"
+}

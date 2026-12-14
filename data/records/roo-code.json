@@ -1,0 +1,29 @@
+{
+  "id": "roo-code",
+  "name": "Roo Code",
+  "cat": "build",
+  "group": "Coding assistants",
+  "kind": "plugin",
+  "url": "https://roocode.com",
+  "links": [
+    "https://roocodeinc.github.io/Roo-Code/",
+    "https://github.com/RooCodeInc/Roo-Code",
+    "https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline"
+  ],
+  "what": "VS Code coding agent; the extension was shut down on May 15 and the repo was archived by its owner.",
+  "why": "Not a current choice. The repo page says the extension was shut down and points users to ZooCode or Cline as alternatives.",
+  "cost": "open-source",
+  "license": "Apache-2.0",
+  "status": "shut-down",
+  "platforms": [
+    "vscode"
+  ],
+  "tags": [
+    "vscode",
+    "ai-agent",
+    "coding-assistant"
+  ],
+  "source": "https://github.com/RooCodeInc/Roo-Code",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "koboldcpp",
+  "name": "KoboldCpp",
+  "cat": "ai",
+  "group": "Chat interfaces",
+  "kind": "tool",
+  "url": "https://github.com/LostRuins/koboldcpp",
+  "what": "Single-file runner for GGUF models built on llama.cpp, with a web UI, API and story and chat modes.",
+  "why": "Use it to run local models quickly with no install, including on modest hardware.",
+  "cost": "open-source",
+  "status": "active",
+  "platforms": [
+    "desktop",
+    "web"
+  ],
+  "tags": [
+    "gguf",
+    "local-llm",
+    "llama-cpp"
+  ],
+  "source": "https://github.com/LostRuins/koboldcpp",
+  "license": "AGPL-3.0",
+  "verified": "2026-12-14",
+  "trust": "listed"
+}

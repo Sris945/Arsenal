@@ -1,0 +1,34 @@
+{
+  "id": "lora-low-rank-adaptation-llms-paper",
+  "name": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2106.09685",
+  "links": [
+    "https://arxiv.org/pdf/2106.09685"
+  ],
+  "what": "Freezes pretrained weights and injects trainable low-rank decomposition matrices into Transformer layers, cutting trainable parameters by up to 10,000x versus GPT-3 175B fine-tuning.",
+  "why": "Reduces the cost of adapting large models: fewer trainable parameters and lower GPU memory, and unlike adapters it adds no inference latency. A standard parameter-efficient fine-tuning baseline.",
+  "cost": "free",
+  "status": "active",
+  "authors": [
+    "Edward J. Hu",
+    "Yelong Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "Yuanzhi Li",
+    "Shean Wang",
+    "Lu Wang",
+    "Weizhu Chen"
+  ],
+  "year": 2021,
+  "tags": [
+    "fine-tuning",
+    "peft",
+    "low-rank-adaptation"
+  ],
+  "source": "https://arxiv.org/abs/2106.09685",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}

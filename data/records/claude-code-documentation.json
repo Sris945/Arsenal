@@ -1,0 +1,26 @@
+{
+  "id": "claude-code-documentation",
+  "name": "Claude Code documentation",
+  "cat": "learning",
+  "group": "Docs & references",
+  "kind": "doc",
+  "url": "https://code.claude.com/docs/en/overview",
+  "links": [
+    "https://code.claude.com/docs/en/quickstart",
+    "https://code.claude.com/docs/en/cli-reference",
+    "https://code.claude.com/docs/en/memory"
+  ],
+  "what": "Docs for Claude Code, the agentic coding tool that reads your codebase, edits files and runs commands in terminal, IDE, desktop and web.",
+  "why": "Use it to install Claude Code, run its CLI, set up CLAUDE.md memory, skills, hooks, MCP servers, or scripted use with claude -p. The tool itself needs a paid plan or API access.",
+  "cost": "free",
+  "status": "active",
+  "tags": [
+    "claude-code",
+    "agentic-coding",
+    "cli",
+    "developer-tools"
+  ],
+  "source": "https://code.claude.com/docs/en/overview",
+  "verified": "2026-12-04",
+  "trust": "listed"
+}
