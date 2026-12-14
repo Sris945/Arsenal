@@ -1,8 +1,8 @@
 // Validates one record file in data/records/<id>.json: the format contributors will submit in pull requests.
 // validateRecord(rec, fileName, collections) -> array of error strings (empty = valid). Pure, so it is unit-tested.
-import { COSTS, STATUSES, PLATFORMS } from '../site/filter.js';
+import { COSTS, STATUSES, PLATFORMS, KINDS } from '../site/filter.js';
 
-export const KINDS = ['tool', 'library', 'framework', 'skill', 'plugin', 'mcp', 'agent', 'service', 'paper', 'doc', 'guide', 'course', 'dataset', 'cheatsheet', 'spec', 'reference'];
+export { KINDS }; // defined next to the site form so both use one list
 export const TRUST = ['reviewed', 'listed', 'flagged']; // reviewed: the maintainer checked it; listed: passed the checks only; flagged: a known risk
 const ID = /^[a-z0-9][a-z0-9-]{1,59}$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;

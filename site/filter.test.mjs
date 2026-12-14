@@ -1,6 +1,7 @@
 // Run: node site/filter.test.mjs
 import assert from 'node:assert/strict';
-import { safeUrl, matches, parseHash, buildHash, cleanItem, rank } from './filter.js';
+import { safeUrl, matches, parseHash, buildHash, cleanItem, rank, buildRecord, newFileUrl } from './filter.js';
+import { validateRecord } from '../scripts/validate-record.mjs';
 
 // links: only http(s) survives
 assert.equal(safeUrl('https://example.com/a'), 'https://example.com/a');
@@ -21,6 +22,25 @@ assert.ok(rank({ name: 'Vite', tags: [] }, 'vite') > rank({ name: 'Other', tags:
 assert.ok(rank({ name: 'Other', tags: ['vite'] }, 'vite') > rank({ name: 'Other', tags: [] }, 'vite'));
 assert.ok(rank({ name: 'Vitest', tags: [] }, 'vite') > rank({ name: 'The vite kit', tags: [] }, 'vite'));
 assert.equal(rank({ name: 'Vite' }, ''), 0);
+
+// "Add yours" form: what it builds must pass the same validator the pull request gate uses
+const cols2 = { build: 'Build', ui: 'UI & Design' };
+const form = { name: ' My  Tool! ', cat: 'build', group: 'Dev tooling', kind: 'tool', url: 'https://example.com/', what: 'Does a useful thing for developers daily.', why: 'Reach for it when you need that useful thing quickly.\nSecond line.', cost: 'unknown', status: 'active', tags: 'Alpha, beta  gamma', source: '' };
+const built = buildRecord(form, cols2, '2026-12-14');
+assert.ok(built.rec, JSON.stringify(built.errors));
+assert.equal(built.rec.id, 'my-tool');
+assert.deepEqual(built.rec.tags, ['alpha', 'beta', 'gamma']);
+assert.equal(built.rec.source, 'https://example.com/', 'source defaults to the link');
+assert.ok(!built.rec.why.includes('\n'), 'newlines collapse so the validator accepts it');
+assert.deepEqual(validateRecord(built.rec, 'my-tool.json', cols2, '2026-12-14'), []);
+for (const [k, v] of [['name', ''], ['cat', 'nope'], ['group', 'x'], ['kind', 'paper'], ['url', 'http://insecure.example'], ['url', 'javascript:alert(1)'], ['what', 'too short'], ['why', 'y'.repeat(301)], ['cost', 'cheap'], ['status', 'x'], ['tags', 'one'], ['tags', 'a b c d e f'], ['tags', 'ok Bad!word'], ['source', 'ftp://x.example']]) {
+  assert.ok(buildRecord({ ...form, [k]: v }, cols2).errors?.[k], `${k}=${v} should be rejected`);
+}
+// the GitHub link carries the file name and the exact JSON, and nothing else
+const link = new URL(newFileUrl('Sris945/Arsenal', built.rec));
+assert.equal(link.origin + link.pathname, 'https://github.com/Sris945/Arsenal/new/main/data/records');
+assert.equal(link.searchParams.get('filename'), 'my-tool.json');
+assert.deepEqual(JSON.parse(link.searchParams.get('value')), built.rec);
 
 // hash: round trip, and junk input does not throw
 const f = { q: 'react hooks', c: 'ui', cost: 'free', v: true };

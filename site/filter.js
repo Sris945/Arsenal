@@ -12,6 +12,9 @@ export const PLATFORMS = {
   web: 'Web', desktop: 'Desktop', cli: 'CLI', vscode: 'VS Code', mcp: 'MCP', api: 'API', mobile: 'Mobile', 'self-host': 'Self-host',
 };
 
+// one list for the site form and for scripts/validate-record.mjs, so they cannot drift apart
+export const KINDS = ['tool', 'library', 'framework', 'skill', 'plugin', 'mcp', 'agent', 'service', 'paper', 'doc', 'guide', 'course', 'dataset', 'cheatsheet', 'spec', 'reference'];
+
 // Only http(s) links are ever rendered; javascript:, data: and the rest return null.
 export function safeUrl(u) {
   try {
@@ -57,6 +60,34 @@ export function buildHash(f) {
 }
 
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+
+// Turns the "Add an item" form into a catalogue record using the same limits as scripts/validate-record.mjs.
+// Returns { rec } or { errors: { fieldName: message } }. Papers are left to hand-written pull requests (they need authors and a year).
+const ID_OK = /^[a-z0-9][a-z0-9-]{1,59}$/, TAG_OK = /^[a-z0-9][a-z0-9.+-]{0,29}$/;
+export function buildRecord(fd, collections, today = new Date().toISOString().slice(0, 10)) {
+  const one = (v) => String(v ?? '').replace(/\s+/g, ' ').trim(); // a pasted newline would be rejected by the validator
+  const e = {}, name = one(fd.name), group = one(fd.group), url = one(fd.url), what = one(fd.what), why = one(fd.why);
+  const source = one(fd.source) || url, tags = [...new Set(one(fd.tags).toLowerCase().split(/[\s,]+/).filter(Boolean))];
+  const id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+  const https = (u) => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
+  if (!name || name.length > 80 || !ID_OK.test(id)) e.name = 'Write the name (up to 80 characters, with letters or digits).';
+  if (!Object.hasOwn(collections, fd.cat)) e.cat = 'Choose a collection.';
+  if (group.length < 2 || group.length > 40) e.group = 'Name the group, such as "Dev tooling" (2 to 40 characters).';
+  if (!KINDS.includes(fd.kind) || fd.kind === 'paper') e.kind = 'Choose what kind of thing it is.';
+  if (!https(url) || url.length > 500) e.url = 'Write a full link that starts with https://';
+  if (what.length < 20 || what.length > 200) e.what = `Say what it is in one line, 20 to 200 characters (now ${what.length}).`;
+  if (why.length < 20 || why.length > 300) e.why = `Say when you would reach for it, 20 to 300 characters (now ${why.length}).`;
+  if (!Object.hasOwn(COSTS, fd.cost)) e.cost = 'Choose the cost. Use "Pricing not stated" if the page does not say.';
+  if (!Object.hasOwn(STATUSES, fd.status)) e.status = 'Choose the status.';
+  if (tags.length < 2 || tags.length > 5 || !tags.every((t) => TAG_OK.test(t))) e.tags = 'Give 2 to 5 tags: lowercase words, separated by spaces.';
+  if (!https(source)) e.source = 'The source must be a full https:// link (leave it empty to use the link above).';
+  if (Object.keys(e).length) return { errors: e };
+  return { rec: { id, name, cat: fd.cat, group, kind: fd.kind, url, what, why, cost: fd.cost, status: fd.status, tags, source, verified: today } };
+}
+
+// GitHub opens its "create new file" page with the file name and contents filled in; for a visitor it forks the repo and then offers "Create pull request".
+export const newFileUrl = (repo, rec) =>
+  `https://github.com/${repo}/new/main/data/records?filename=${encodeURIComponent(rec.id)}.json&value=${encodeURIComponent(`${JSON.stringify(rec, null, 2)}\n`)}`;
 
 // Validates anything a visitor adds or imports; returns a clean item or null. `id` keeps an existing id.
 export function cleanItem(raw, collections, id) {

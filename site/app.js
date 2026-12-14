@@ -1,4 +1,4 @@
-import { COSTS, STATUSES, PLATFORMS, safeUrl, matches, parseHash, buildHash, cleanItem, rank } from './filter.js';
+import { COSTS, STATUSES, PLATFORMS, KINDS, safeUrl, matches, parseHash, buildHash, cleanItem, rank, buildRecord, newFileUrl } from './filter.js';
 
 const $ = (s) => document.querySelector(s);
 // DOM builder: children are appended as text nodes, never parsed as HTML, so catalogue and visitor text cannot inject markup.
@@ -156,26 +156,42 @@ function openDetails(i) {
 }
 
 /* add, export, import */
-const FIELDS = { name: 'e-name', url: 'e-url', desc: 'e-desc' };
+const REPO = 'Sris945/Arsenal'; // submissions become pull requests here
+const FIELDS = ['name', 'cat', 'group', 'kind', 'url', 'what', 'why', 'cost', 'status', 'tags', 'source'];
+const formDefaults = () => { $('#f-cost').value = 'unknown'; $('#f-status').value = 'active'; }; // never claim a price or state the visitor did not give
+const setGroups = () => $('#groupList').replaceChildren(...[...new Set(allItems().filter((i) => i.cat === $('#f-cat').value && i.group).map((i) => i.group))].sort().map((g) => h('option', { value: g })));
 function submitAdd(e) {
   e.preventDefault();
-  if (!data) { $('#addStatus').textContent = 'The catalogue has not loaded yet, so nothing can be saved.'; return; }
-  const form = e.currentTarget, fd = Object.fromEntries(new FormData(form));
-  const errs = {};
-  if (!fd.name.trim()) errs.name = 'Write the name of the tool or reference.';
-  if (fd.url.trim() && !safeUrl(fd.url.trim())) errs.url = 'Write a full link that starts with https://';
-  if (!fd.desc.trim()) errs.desc = 'Say in a sentence what it is and why you are keeping it.';
-  for (const [k, id] of Object.entries(FIELDS)) {
-    $(`#${id}`).textContent = errs[k] ?? '';
+  const status = $('#addStatus');
+  if (!data) { status.textContent = 'The catalogue has not loaded yet, so nothing can be saved.'; return; }
+  const form = e.currentTarget, fd = Object.fromEntries(new FormData(form)), toGithub = (e.submitter?.dataset.act ?? 'github') === 'github';
+  let errs = {}, rec;
+  if (toGithub) {
+    ({ rec, errors: errs = {} } = buildRecord(fd, data.collections));
+    if (rec && allItems().some((i) => i.id === rec.id)) { errs = { name: `“${rec.name}” is already in the catalogue. Search for it, or use a different name.` }; rec = null; }
+  } else { // keeping it in this browser only: the old, lighter rules
+    if (!fd.name.trim()) errs.name = 'Write the name of the tool or reference.';
+    if (fd.url.trim() && !safeUrl(fd.url.trim())) errs.url = 'Write a full link that starts with https://';
+    if (!fd.what.trim()) errs.what = 'Say in a sentence what it is.';
+  }
+  for (const k of FIELDS) {
+    $(`#e-${k}`).textContent = errs[k] ?? '';
     form.elements[k].setAttribute('aria-invalid', String(Boolean(errs[k])));
   }
-  const bad = Object.keys(errs);
-  if (bad.length) { $('#addStatus').textContent = `${bad.length} ${bad.length === 1 ? 'field needs' : 'fields need'} fixing.`; form.elements[bad[0]].focus(); return; }
-  const item = cleanItem(fd, data.collections);
-  if (!item) { $('#addStatus').textContent = 'That item could not be saved. Check the fields and try again.'; return; }
+  const bad = FIELDS.filter((k) => errs[k]);
+  if (bad.length) { status.textContent = `${bad.length} ${bad.length === 1 ? 'field needs' : 'fields need'} fixing.`; form.elements[bad[0]].focus(); return; }
+  if (toGithub) {
+    const url = newFileUrl(REPO, rec);
+    if (url.length > 7500) { status.textContent = 'This entry is too long to send in a link. Shorten the text and try again.'; return; }
+    window.open(url, '_blank', 'noopener');
+    status.replaceChildren('GitHub opened in a new tab. There, choose “Commit changes…”, then “Create pull request”. If nothing opened, ', h('a', { href: url, target: '_blank', rel: 'noopener' }, 'open it here'), '.');
+    return;
+  }
+  const item = cleanItem({ name: fd.name, cat: fd.cat, url: fd.url, group: fd.group, tags: fd.tags, desc: [fd.what, fd.why].filter(Boolean).join(' ') }, data.collections);
+  if (!item) { status.textContent = 'That item could not be saved. Check the fields and try again.'; return; }
   userItems.push(item);
-  if (!store.write(userItems)) { userItems.pop(); $('#addStatus').textContent = 'Could not save: this browser is blocking storage.'; return; }
-  form.reset(); $('#addStatus').textContent = ''; $('#addDlg').close(); render(); say(`Saved “${item.name}” to my additions.`);
+  if (!store.write(userItems)) { userItems.pop(); status.textContent = 'Could not save: this browser is blocking storage.'; return; }
+  form.reset(); formDefaults(); setGroups(); status.textContent = ''; $('#addDlg').close(); render(); say(`Saved “${item.name}” to my additions.`);
 }
 $('#export').addEventListener('click', () => {
   if (!userItems.length) return say('You have not added anything yet, so there is nothing to export.');
@@ -219,6 +235,11 @@ function buildChrome() {
   $('#chips').replaceChildren(add('', 'All'), ...Object.entries(data.collections).map(([id, name]) => add(id, name)));
   $('#cost').append(...Object.entries(COSTS).map(([k, v]) => h('option', { value: k }, v)));
   $('#f-cat').append(...Object.entries(data.collections).map(([k, v]) => h('option', { value: k }, v)));
+  $('#f-kind').append(...KINDS.filter((k) => k !== 'paper').map((k) => h('option', { value: k }, k))); // papers need authors and a year: submit those as a hand-written pull request
+  $('#f-cost').append(...Object.entries(COSTS).map(([k, v]) => h('option', { value: k }, v)));
+  $('#f-status').append(...Object.entries(STATUSES).map(([k, v]) => h('option', { value: k }, v)));
+  $('#f-cat').addEventListener('change', setGroups);
+  formDefaults(); setGroups();
   const verified = data.items.filter((i) => i.verified).length;
   $('#facts').replaceChildren(...[[data.items.length, 'items'], [verified, 'checked against a source'], [Object.keys(data.collections).length, 'collections']]
     .map(([n, t]) => h('div', { class: 'stat', role: 'listitem' }, h('span', { class: 'stat__n' }, String(n)), h('span', { class: 'stat__t' }, t))));
@@ -247,7 +268,8 @@ $('#clear').addEventListener('click', clearAll);
 $('#add').addEventListener('click', () => {
   if (!data) return say('The catalogue has not loaded yet, so nothing can be added.');
   $('#addStatus').textContent = '';
-  for (const [k, id] of Object.entries(FIELDS)) { $(`#${id}`).textContent = ''; $('#addForm').elements[k].removeAttribute('aria-invalid'); }
+  for (const k of FIELDS) { $(`#e-${k}`).textContent = ''; $('#addForm').elements[k].removeAttribute('aria-invalid'); }
+  setGroups();
   $('#addDlg').showModal(); $('#f-name').focus();
 });
 $('#addForm').addEventListener('submit', submitAdd);

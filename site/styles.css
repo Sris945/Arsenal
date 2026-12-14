@@ -243,6 +243,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.6); backdrop-filter: blur(3px); }
 .drawer { width: min(560px, 100vw); height: 100dvh; max-height: none; margin: 0 0 0 auto; border-radius: var(--r-lg) 0 0 var(--r-lg); }
 .dlg { padding: 32px; }
 .dlg__head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.dlg .lead { margin: -8px 0 24px; color: var(--p-muted); font-size: 15px; line-height: 1.6; }
 .dlg__head h2 { flex: 1; font: 500 28px/1.15 var(--font-text); letter-spacing: -0.02em; }
 .dlg__foot { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; margin-top: 24px; }
 .dlg section { margin-top: 24px; }

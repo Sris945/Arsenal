@@ -127,22 +127,34 @@
       <h2 id="a-title">Add an item</h2>
       <button class="btn btn--secondary btn--icon" type="button" data-close aria-label="Close this form">×</button>
     </div>
+    <p class="lead">Share it with everyone: <strong>Submit on GitHub</strong> opens GitHub with your entry filled in, and you send it as a pull request (you need a free GitHub account). The maintainer reviews it before it appears. Or keep it only in this browser.</p>
     <div class="field"><label for="f-name">Name (required)</label>
       <input id="f-name" name="name" type="text" maxlength="80" autocomplete="off" aria-required="true" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
     <div class="field"><label for="f-cat">Collection</label>
-      <select id="f-cat" name="cat"></select></div>
-    <div class="field"><label for="f-url">Link (optional)</label>
+      <select id="f-cat" name="cat" aria-describedby="e-cat"></select><p class="err" id="e-cat"></p></div>
+    <div class="field"><label for="f-group">Group (for example "Dev tooling")</label>
+      <input id="f-group" name="group" type="text" list="groupList" maxlength="40" autocomplete="off" aria-describedby="e-group"><datalist id="groupList"></datalist><p class="err" id="e-group"></p></div>
+    <div class="field"><label for="f-kind">What kind of thing is it?</label>
+      <select id="f-kind" name="kind" aria-describedby="e-kind"></select><p class="err" id="e-kind"></p></div>
+    <div class="field"><label for="f-url">Link (https, required to submit)</label>
       <input id="f-url" name="url" type="url" inputmode="url" maxlength="500" autocomplete="off" placeholder="https://" aria-describedby="e-url"><p class="err" id="e-url"></p></div>
-    <div class="field"><label for="f-desc">What it is and why you are keeping it (required)</label>
-      <textarea id="f-desc" name="desc" maxlength="600" aria-required="true" aria-describedby="e-desc"></textarea><p class="err" id="e-desc"></p></div>
-    <div class="field"><label for="f-tags">Tags, separated by spaces</label>
-      <input id="f-tags" name="tags" type="text" maxlength="120" autocomplete="off"></div>
-    <div class="field"><label for="f-note">Note or source (optional)</label>
-      <input id="f-note" name="note" type="text" maxlength="200" autocomplete="off"></div>
+    <div class="field"><label for="f-what">What it is, in one line (20 to 200 characters)</label>
+      <input id="f-what" name="what" type="text" maxlength="200" autocomplete="off" aria-required="true" aria-describedby="e-what"><p class="err" id="e-what"></p></div>
+    <div class="field"><label for="f-why">When would you reach for it? (20 to 300 characters)</label>
+      <textarea id="f-why" name="why" maxlength="300" aria-describedby="e-why"></textarea><p class="err" id="e-why"></p></div>
+    <div class="field"><label for="f-cost">Cost</label>
+      <select id="f-cost" name="cost" aria-describedby="e-cost"></select><p class="err" id="e-cost"></p></div>
+    <div class="field"><label for="f-status">Is it still maintained?</label>
+      <select id="f-status" name="status" aria-describedby="e-status"></select><p class="err" id="e-status"></p></div>
+    <div class="field"><label for="f-tags">Tags: 2 to 5 lowercase words, separated by spaces</label>
+      <input id="f-tags" name="tags" type="text" maxlength="120" autocomplete="off" aria-describedby="e-tags"><p class="err" id="e-tags"></p></div>
+    <div class="field"><label for="f-source">Page you read the facts on (optional; defaults to the link)</label>
+      <input id="f-source" name="source" type="url" inputmode="url" maxlength="500" autocomplete="off" placeholder="https://" aria-describedby="e-source"><p class="err" id="e-source"></p></div>
     <p class="status" id="addStatus" role="status"></p>
     <div class="dlg__foot">
       <button class="btn btn--secondary" type="button" data-close>Cancel</button>
-      <button class="btn btn--primary" type="submit">Save to my additions</button>
+      <button class="btn btn--secondary" type="submit" data-act="local">Keep in this browser only</button>
+      <button class="btn btn--primary" type="submit" data-act="github">Submit on GitHub</button>
     </div>
   </form>
 </dialog>

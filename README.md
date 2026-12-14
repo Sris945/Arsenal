@@ -46,6 +46,9 @@ See `scripts/validate-record.mjs` for the full rules. A minimal entry:
 
 ## Contributing
 
+The quickest way: click **Add item** on the site, fill the form and choose **Submit on GitHub**. It opens GitHub with your entry filled in.
+
+
 Pull requests that add or fix an entry are welcome, and you only need a GitHub account. See [CONTRIBUTING.md](CONTRIBUTING.md) for the 3-minute flow. An automatic check runs on every pull request and says which field to fix; the maintainer reviews and merges, and the catalogue is rebuilt on merge.
 
 ## Licence
