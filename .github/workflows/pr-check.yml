@@ -1,0 +1,34 @@
+name: PR check
+
+# Trigger is pull_request (not pull_request_target): fork PRs get a read-only token and no secrets.
+# The checker runs from the BASE commit, so a PR cannot change the rules it is judged by.
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  records:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gate self-test
+        run: node trusted/scripts/check-pr.test.mjs
+      - name: Check the changed records
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: node trusted/scripts/check-pr.mjs "$BASE"
