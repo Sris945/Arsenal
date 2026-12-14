@@ -50,4 +50,6 @@ Pull requests that add or fix an entry are welcome; contribution guidelines and 
 
 ## Licence
 
-Not yet chosen.
+- **Code** (`scripts/`, `site/` except `site/data/`): [MIT](LICENSE).
+- **Data** (`data/`, including every record, and `site/data/`): [CC0 1.0](LICENSE-DATA), public domain. Contributions to the data are accepted under the same dedication.
+- Tool names and logos belong to their owners and are not covered by either licence.
