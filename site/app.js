@@ -51,12 +51,13 @@ const BLURB = { build: 'Editors, frameworks and app builders', ui: 'Components, 
 
 /* cards */
 // a real brand icon where the kit has one, else the first letter on the same tile
-const mark = (i) => h('span', { class: `ico${i.icon ? '' : ' ico--letter'}`, 'aria-hidden': 'true' }, i.icon ? h('img', { src: `icons/${i.icon}.svg`, alt: '', width: '24', height: '24', loading: 'lazy' }) : (i.name.match(/[A-Za-z0-9]/)?.[0] ?? '·').toUpperCase());
+const hue = (s) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) % 8;
+const mark = (i) => h('span', { class: `ico${i.icon ? '' : ` ico--letter ico--h${hue(i.id ?? i.name)}`}`, 'aria-hidden': 'true' }, i.icon ? h('img', { src: `icons/${i.icon}.svg`, alt: '', width: '24', height: '24', loading: 'lazy' }) : (i.name.match(/[A-Za-z0-9]/)?.[0] ?? '·').toUpperCase());
 function card(i) {
   const url = safeUrl(i.url);
   const badges = [];
   if (i.cost) {
-    badges.push(h('span', { class: 'badge' }, COSTS[i.cost] ?? i.cost));
+    badges.push(h('span', { class: `pill pill--${i.cost}` }, COSTS[i.cost] ?? i.cost));
     const tone = TONE[i.status] ?? '';
     badges.push(h('span', { class: `badge ${tone ? `badge--${tone}` : ''}` }, h('span', { class: 'dot', 'aria-hidden': 'true' }), STATUSES[i.status] ?? i.status));
     if (i.stars) badges.push(h('span', { class: 'badge' }, h('span', { 'aria-hidden': 'true' }, '★ '), fmtStars(i.stars), h('span', { class: 'sr' }, ' stars')));
@@ -69,7 +70,7 @@ function card(i) {
     h('p', { class: 'card__what' }, i.what),
     i.renamedTo ? h('p', { class: 'n' }, `Now called ${i.renamedTo}`) : null,
     badges.length ? h('div', { class: 'badges' }, badges) : null,
-    i.tags?.length ? h('div', { class: 'tags' }, i.tags.slice(0, 3).map((t) => h('button', { class: 'tag', type: 'button', onclick: () => { $('#q').value = t; setFilters({ q: t }); $('#q').focus(); } }, h('span', { 'aria-hidden': 'true' }, '#'), t))) : null,
+    i.tags?.length ? h('div', { class: 'tags' }, i.tags.slice(0, 2).map((t) => h('button', { class: 'tag', type: 'button', onclick: () => { $('#q').value = t; setFilters({ q: t }); $('#q').focus(); } }, h('span', { 'aria-hidden': 'true' }, '#'), t))) : null,
     h('div', { class: 'card__foot' },
       h('span', { class: 'n' }, i.verified ? `Checked ${fmtDate(i.verified)}` : i.from === 'user' && url ? new URL(url).hostname.replace(/^www\./, '') : ''),
       h('button', { class: 'btn btn--secondary', type: 'button', 'aria-label': `Details for ${i.name}`, onclick: () => openDetails(i) }, 'Details')));
@@ -258,6 +259,8 @@ function buildChrome() {
   const verified = data.items.filter((i) => i.verified).length;
   $('#facts').replaceChildren(...[[data.items.length, 'items'], [verified, 'checked against a source'], [Object.keys(data.collections).length, 'collections']]
     .map(([n, t]) => h('div', { class: 'stat', role: 'listitem' }, h('span', { class: 'stat__n' }, String(n)), h('span', { class: 'stat__t' }, t))));
+  $('#hq').placeholder = `Search ${data.items.length} tools, e.g. mcp`;
+  $('#try').append(...['agents', 'open-source', 'security', 'figma'].map((t) => h('button', { class: 'tag', type: 'button', onclick: () => { $('#hq').value = t; heroSearch(t); } }, t)));
   $('#wall').replaceChildren(...data.items.filter((i) => i.icon).filter((i, n, a) => a.findIndex((x) => x.icon === i.icon) === n).slice(0, 24)
     .map((i) => h('button', { class: 'wallbtn', type: 'button', 'aria-label': `Details for ${i.name}`, onclick: () => openDetails(i) }, mark(i))));
   const uniqIcon = (i, n, a) => a.findIndex((x) => x.icon === i.icon) === n;
@@ -275,6 +278,8 @@ function buildChrome() {
 }
 
 let timer;
+function heroSearch(q) { $('#q').value = q; setFilters({ q }); }
+$('#hsearch').addEventListener('submit', (e) => { e.preventDefault(); heroSearch($('#hq').value.trim()); });
 $('#q').addEventListener('input', (e) => { clearTimeout(timer); timer = setTimeout(() => setFilters({ q: e.target.value }), 250); });
 $('#q').addEventListener('keydown', (e) => { if (e.key === 'Escape' && e.target.value) { e.target.value = ''; setFilters({ q: '' }); } });
 $('#cost').addEventListener('change', (e) => setFilters({ cost: e.target.value }));
