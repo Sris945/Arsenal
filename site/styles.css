@@ -347,3 +347,5 @@ dialog::backdrop { background: rgb(0 0 0 / 0.6); backdrop-filter: blur(3px); }
 .tags { gap: 6px; }
 .tag { min-height: 26px; padding: 0 9px; font-size: 12px; background: color-mix(in srgb, var(--p-ink) 6%, transparent); border-radius: 999px; }
 @media (max-width: 560px) { .hero__search { flex-direction: column; } .hero__search .btn { width: 100%; } }
+@media (max-width: 560px) { .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; } .stat + .stat { padding-left: 0; border-left: 0; } .stat__n { font-size: 30px; } .stat__t { font-size: 12px; } }
+.brand__mark { box-shadow: 0 6px 18px -8px var(--glow); }
