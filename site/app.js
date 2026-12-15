@@ -87,18 +87,33 @@ function render() {
   const active = Boolean(f.q || f.c || f.cost || f.v);
   $('#count').textContent = active ? `${shown.length} of ${allItems().length} items shown` : `${allItems().length} items`;
   $('#clear').hidden = !active;
-  const out = [];
+  const out = [], jump = [];
   for (const [cid, cname] of Object.entries(data.collections)) {
     const inCol = shown.filter((i) => i.cat === cid);
     if (!inCol.length) continue;
     const groups = new Map();
     for (const i of inCol) { const g = i.group ?? 'Other'; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(i); }
+    jump.push(h('optgroup', { label: cname }, [...groups].map(([g, list]) => h('option', { value: gid(cid, g) }, `${g} (${list.length})`))));
     out.push(h('section', { class: 'col' },
       h('div', { class: 'col__head' }, h('span', { class: 'col__i', 'aria-hidden': 'true' }, String(Object.keys(data.collections).indexOf(cid) + 1).padStart(2, '0')), h('h2', { id: `h-${cid}` }, cname), h('span', { class: 'n' }, String(inCol.length))),
-      [...groups].map(([g, list]) => h('div', { class: 'group' }, h('h3', {}, g), h('div', { class: 'grid' }, (f.q ? [...list].sort((a, b) => rank(b, f.q) - rank(a, f.q)) : list).map(card))))));
+      [...groups].map(([g, list]) => h('div', { class: 'group', id: gid(cid, g) }, h('h3', {}, g), h('div', { class: 'grid' }, (f.q ? [...list].sort((a, b) => rank(b, f.q) - rank(a, f.q)) : list).map(card))))));
   }
+  $('#jump').replaceChildren(h('option', { value: '' }, 'Group'), ...jump);
+  $('#jump').parentElement.hidden = !jump.length;
   $('#results').replaceChildren(...(out.length ? out : [h('div', { class: 'empty' }, h('p', {}, 'Nothing matches those filters.'), h('button', { class: 'btn btn--secondary', type: 'button', onclick: clearAll }, 'Clear filters'))]));
 }
+
+const gid = (cid, g) => `g-${cid}-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+$('#jump').addEventListener('change', (e) => {
+  // instant, not smooth: a smooth scroll chases the estimated heights of skipped groups and ends in the wrong place
+  const el = $(`#${CSS.escape(e.target.value)}`);
+  // groups between here and the target only get their real height once rendered, so re-aim as they settle
+  for (const ms of [0, 60, 200]) setTimeout(() => el?.scrollIntoView({ block: 'start', behavior: 'instant' }), ms);
+  e.target.value = '';
+});
+const totop = $('#totop');
+addEventListener('scroll', () => { totop.hidden = scrollY < 1400; }, { passive: true });
+totop.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
 
 // Results sit below the hero, so a filter change brings them into view. Clearing the search box by typing stays put.
 function toResults(behavior) {

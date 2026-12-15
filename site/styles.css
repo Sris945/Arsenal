@@ -211,6 +211,11 @@ select { appearance: none; -webkit-appearance: none; padding-right: 38px; cursor
 .col__i { font: 500 13px/1 var(--font-mono); color: var(--hi); }
 .col h2 { font: 500 clamp(28px, 3.2vw, 40px)/1.1 var(--font-text); letter-spacing: -0.025em; }
 .col__head .n { margin-left: auto; }
+.group { content-visibility: auto; contain-intrinsic-size: auto 1100px; } /* off-screen groups skip layout and paint: the page is 600 cards long */
+#jump { max-width: 170px; min-height: 40px; }
+.totop { position: fixed; right: 20px; bottom: 20px; z-index: 30; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--p-surface); color: var(--p-ink); font: 500 20px/1 var(--font-text); cursor: pointer; box-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.6); }
+.totop[hidden] { display: none; }
+.totop:hover { border-color: var(--hi); color: var(--hi); }
 .group h3 { margin: 40px 0 16px; font: 500 13px/1.3 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--p-muted); }
 .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
 .card { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 20px; overflow: hidden; background: color-mix(in srgb, var(--p-ink) 4.5%, transparent); border: 1px solid color-mix(in srgb, var(--p-ink) 7%, transparent); border-radius: 14px; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sri's Arsenal: a checked catalogue of developer tools, AI platforms and agent skills</title>
-<meta name="description" content="Over 120 tools, libraries, agent skills and references for building with AI, each with its price, status and the date it was last checked.">
+<meta name="description" content="600 tools, libraries, agent skills and references for building with AI, each with its price, status and the date it was last checked.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0a0d14" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#e9edf3" media="(prefers-color-scheme: light)">
 <meta property="og:title" content="Sri's Arsenal: a checked catalogue of developer tools, AI platforms and agent skills">
-<meta property="og:description" content="Over 120 tools, libraries, agent skills and references for building with AI, each with its price, status and the date it was last checked.">
+<meta property="og:description" content="600 tools, libraries, agent skills and references for building with AI, each with its price, status and the date it was last checked.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ssarsenal.vercel.app/">
 <meta property="og:image" content="https://ssarsenal.vercel.app/share.jpeg">
@@ -59,6 +59,7 @@
     <label class="sel">Cost
       <select id="cost"><option value="">Any</option></select>
     </label>
+    <label class="sel hide-s">Jump to <select id="jump" aria-label="Jump to a group"><option value="">Group</option></select></label>
     <label class="check"><input type="checkbox" id="verified"> Checked only</label>
     <button class="btn btn--secondary btn--sm" id="clear" type="button" hidden>Clear</button>
   </div>
@@ -118,6 +119,8 @@
     <a class="link" href="#top">Back to top</a>
   </div>
 </footer>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top" hidden>↑</button>
 
 <dialog id="drawer" class="drawer" aria-labelledby="d-title"></dialog>
 
