@@ -265,7 +265,7 @@ function buildChrome() {
     .map((i) => h('button', { class: 'wallbtn', type: 'button', 'aria-label': `Details for ${i.name}`, onclick: () => openDetails(i) }, mark(i))));
   const uniqIcon = (i, n, a) => a.findIndex((x) => x.icon === i.icon) === n;
   $('#tiles').replaceChildren(...Object.entries(data.collections).map(([id, name]) => {
-    const its = data.items.filter((i) => i.cat === id), icons = its.filter((i) => i.icon).filter(uniqIcon).slice(0, id === 'build' ? 14 : 4);
+    const its = data.items.filter((i) => i.cat === id), icons = its.filter((i) => i.icon).filter(uniqIcon).slice(0, id === 'build' ? 9 : 5);
     return h('button', { class: 'tile', type: 'button', 'data-c': id,
       onclick: () => setFilters({ c: id }) },
       h('span', { class: 'tile__n' }, String(its.length)), h('span', { class: 'tile__name' }, name), h('span', { class: 'tile__d' }, BLURB[id] ?? ''),
