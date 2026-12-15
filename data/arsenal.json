@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "collections": {
   "build": "Build",
   "ui": "UI & Design",
@@ -421,7 +421,8 @@
    "platforms": [
     "desktop"
    ],
-   "verified": "2026-12-01"
+   "verified": "2026-12-01",
+   "icon": "si-lmstudio"
   },
   {
    "id": "huggingface-starcoder",
@@ -641,7 +642,8 @@
    "install": null,
    "verified": "2026-12-01",
    "lastPush": "2026-12-01",
-   "stars": 157053
+   "stars": 157053,
+   "icon": "si-langflow"
   },
   {
    "id": "dify",
@@ -2214,7 +2216,8 @@
     "mobile",
     "mcp"
    ],
-   "verified": "2026-12-01"
+   "verified": "2026-12-01",
+   "icon": "higgsfield-icon"
   },
   {
    "id": "viblo",
@@ -2246,7 +2249,8 @@
    "platforms": [
     "web"
    ],
-   "verified": "2026-12-01"
+   "verified": "2026-12-01",
+   "icon": "si-viblo"
   },
   {
    "id": "gemini-notebook-notebooklm",
@@ -2747,7 +2751,8 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Suits anyone with a little programming knowledge who wants puzzle practice; no computer science background is needed. The site says it is free to use.",
-   "from": "record"
+   "from": "record",
+   "icon": "si-adventofcode"
   },
   {
    "id": "agent-development-kit-adk",
@@ -3089,7 +3094,8 @@
    "desc": "Reach for it to pair-program with LLMs from the terminal. It maps your whole codebase and automatically commits changes with sensible commit messages.",
    "from": "record",
    "lastPush": "2026-05-22",
-   "stars": 50364
+   "stars": 50364,
+   "icon": "aider"
   },
   {
    "id": "aircrack-ng",
@@ -3147,7 +3153,8 @@
    "links": [
     "https://github.com/owasp-amass/amass"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-owasp"
   },
   {
    "id": "anki",
@@ -3183,7 +3190,8 @@
    "from": "record",
    "license": "see repository",
    "lastPush": "2026-12-06",
-   "stars": 33318
+   "stars": 33318,
+   "icon": "si-anki"
   },
   {
    "id": "ant-design",
@@ -3212,7 +3220,8 @@
    "links": [
     "https://ant.design/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "ant-design"
   },
   {
    "id": "anthropic-cookbook",
@@ -3756,7 +3765,8 @@
    "links": [
     "https://github.com/bentoml/BentoML"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-bentoml"
   },
   {
    "id": "bert-pre-training-deep-bidirectional-transformers-paper",
@@ -3819,7 +3829,8 @@
    "links": [
     "https://biomejs.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-biome"
   },
   {
    "id": "bmad-method",
@@ -3877,7 +3888,8 @@
    "links": [
     "https://www.braintrust.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-braintrust"
   },
   {
    "id": "browser-use",
@@ -3948,7 +3960,8 @@
    "links": [
     "https://www.browserbase.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "browserbase-icon"
   },
   {
    "id": "bruno",
@@ -3986,7 +3999,8 @@
    "desc": "Use it when you want API collections kept in a folder and shared through Git or another version control system. The README says it is offline-only with no cloud-sync plans, and the Bruno CLI runs collections in CI/CD pipelines.",
    "from": "record",
    "lastPush": "2026-12-05",
-   "stars": 48763
+   "stars": 48763,
+   "icon": "si-bruno"
   },
   {
    "id": "build-your-own-x",
@@ -4098,7 +4112,8 @@
    "links": [
     "https://bun.sh/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "bun"
   },
   {
    "id": "burp-suite",
@@ -4126,7 +4141,8 @@
    "links": [
     "https://portswigger.net/burp"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-burpsuite"
   },
   {
    "id": "caddy",
@@ -4164,7 +4180,8 @@
    "desc": "Use it when you want a web server or reverse proxy that uses TLS by default. The README says it uses ZeroSSL and Let's Encrypt for public names and a local CA for internal names and IPs.",
    "from": "record",
    "lastPush": "2026-12-02",
-   "stars": 80061
+   "stars": 80061,
+   "icon": "si-caddy"
   },
   {
    "id": "calibre",
@@ -4193,7 +4210,8 @@
    "links": [
     "https://calibre-ebook.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "calibre-icon"
   },
   {
    "id": "camel-ai",
@@ -4383,7 +4401,8 @@
    "links": [
     "https://chakra-ui.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-chakraui"
   },
   {
    "id": "chart-js",
@@ -4412,7 +4431,8 @@
    "links": [
     "https://www.chartjs.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "chartjs"
   },
   {
    "id": "checkov",
@@ -4514,7 +4534,8 @@
    "links": [
     "https://github.com/ChromeDevTools/chrome-devtools-mcp"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "chrome"
   },
   {
    "id": "claude-agent-sdk",
@@ -4577,7 +4598,8 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Use it to install Claude Code, run its CLI, set up CLAUDE.md memory, skills, hooks, MCP servers, or scripted use with claude -p. The tool itself needs a paid plan or API access.",
-   "from": "record"
+   "from": "record",
+   "icon": "claude"
   },
   {
    "id": "claude-code-github-action",
@@ -4611,7 +4633,8 @@
    "desc": "Use it to run Claude on PRs and issues for review, fixes or automation. It runs on your own GitHub runner. The quickstart needs repo admin and covers only direct Anthropic API users. Read the security docs.",
    "from": "record",
    "lastPush": "2026-12-05",
-   "stars": 10229
+   "stars": 10229,
+   "icon": "claude"
   },
   {
    "id": "claude-code-templates",
@@ -4892,7 +4915,8 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Reach for it to get automated reviews on every PR. The pricing page says public repositories get free reviews, with no setup beyond installing the app.",
-   "from": "record"
+   "from": "record",
+   "icon": "coderabbit-icon"
   },
   {
    "id": "codewars",
@@ -5066,7 +5090,8 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Use it to connect agents to SaaS apps without building OAuth per app. The pricing page says the Hobby plan is hard-capped at 20K tool calls a month on Composio-managed apps.",
-   "from": "record"
+   "from": "record",
+   "icon": "composio-icon"
   },
   {
    "id": "constitutional-ai-paper",
@@ -5602,7 +5627,8 @@
    "desc": "The site says it replaces long lists of utility classes with semantic class names, has no JS dependency, and works on all frameworks. It offers themes and an official MCP server.",
    "from": "record",
    "lastPush": "2026-11-26",
-   "stars": 43130
+   "stars": 43130,
+   "icon": "daisyui-icon"
   },
   {
    "id": "daytona",
@@ -5698,7 +5724,8 @@
    "desc": "Reach for it to give editors a web UI over YAML/Markdown content in a Git repo on a static site, without a hosted database.",
    "from": "record",
    "lastPush": "2026-12-03",
-   "stars": 19511
+   "stars": 19511,
+   "icon": "si-decapcms"
   },
   {
    "id": "deepeval",
@@ -6170,7 +6197,8 @@
    "desc": "Reach for it to build a documentation site from Markdown with localization support, a blog, and customizable pages.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 66846
+   "stars": 66846,
+   "icon": "docusaurus"
   },
   {
    "id": "dpo-paper",
@@ -6238,7 +6266,8 @@
    "from": "record",
    "license": "MIT",
    "lastPush": "2026-12-06",
-   "stars": 39403
+   "stars": 39403,
+   "icon": "dspy"
   },
   {
    "status": "active",
@@ -6267,7 +6296,8 @@
    "links": [
     "https://www.duolingo.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-duolingo"
   },
   {
    "id": "e2b",
@@ -6362,7 +6392,8 @@
    "links": [
     "https://elevenlabs.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "elevenlabs-icon"
   },
   {
    "id": "eloquent-javascript",
@@ -6587,7 +6618,8 @@
    "from": "record",
    "license": "MIT",
    "lastPush": "2026-12-02",
-   "stars": 5296
+   "stars": 5296,
+   "icon": "exa-icon"
   },
   {
    "id": "excalidraw",
@@ -6628,7 +6660,8 @@
    "desc": "The README says to sketch diagrams at excalidraw.com or embed the editor in your own app as a React component. It lists real-time collaboration, Mermaid paste, PNG/SVG export and a CLI.",
    "from": "record",
    "lastPush": "2026-12-06",
-   "stars": 137034
+   "stars": 137034,
+   "icon": "si-excalidraw"
   },
   {
    "id": "exercism",
@@ -6661,7 +6694,8 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Suits programmers who want to practice a language and get mentor feedback on their code. Runs as a not-for-profit and states it is free.",
-   "from": "record"
+   "from": "record",
+   "icon": "si-exercism"
   },
   {
    "id": "falco",
@@ -6691,7 +6725,8 @@
    "links": [
     "https://falco.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-falco"
   },
   {
    "id": "farnam-street-mental-models",
@@ -6944,7 +6979,8 @@
    "from": "record",
    "license": "MIT",
    "lastPush": "2026-12-04",
-   "stars": 7990
+   "stars": 7990,
+   "icon": "firecrawl-icon"
   },
   {
    "id": "fireworks-ai",
@@ -6973,7 +7009,8 @@
    "links": [
     "https://fireworks.ai/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "fireworks-ai"
   },
   {
    "id": "flan-instruction-finetuning-paper",
@@ -7633,7 +7670,8 @@
    "desc": "Use it to work with GitHub pull requests and issues from the terminal next to git. The README says GitHub-hosted runners have it pre-installed.",
    "from": "record",
    "lastPush": "2026-12-06",
-   "stars": 47561
+   "stars": 47561,
+   "icon": "github"
   },
   {
    "id": "github-mcp-server",
@@ -7962,7 +8000,8 @@
    "desc": "The README says no JavaScript, CSS or web hosting experience is needed. It also provides gr.ChatInterface for chatbot UIs and a share=True option that creates a public URL.",
    "from": "record",
    "lastPush": "2026-12-03",
-   "stars": 44256
+   "stars": 44256,
+   "icon": "gradio-icon"
   },
   {
    "id": "graphify",
@@ -8241,7 +8280,8 @@
    "links": [
     "https://gsap.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "gsap"
   },
   {
    "id": "gsm8k-training-verifiers-math-paper",
@@ -8467,7 +8507,8 @@
    "links": [
     "https://hashcat.net/hashcat/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-hashcat"
   },
   {
    "id": "have-i-been-pwned",
@@ -8496,7 +8537,8 @@
    "links": [
     "https://haveibeenpwned.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-haveibeenpwned"
   },
   {
    "id": "haystack",
@@ -8568,7 +8610,8 @@
    "desc": "Use it when you want accessible components that you style yourself, for example with Tailwind CSS. Packages are @headlessui/react and @headlessui/vue.",
    "from": "record",
    "lastPush": "2026-04-13",
-   "stars": 28847
+   "stars": 28847,
+   "icon": "headlessui-icon"
   },
   {
    "id": "helicone",
@@ -8737,7 +8780,8 @@
    "links": [
     "https://www.heroui.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-heroui"
   },
   {
    "id": "how-to-do-great-work",
@@ -8820,7 +8864,8 @@
    "links": [
     "https://httpie.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "httpie-icon"
   },
   {
    "id": "hugging-face-agents-course",
@@ -9012,7 +9057,8 @@
    "links": [
     "https://iconify.design/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-iconify"
   },
   {
    "id": "indirect-prompt-injection-paper",
@@ -9383,7 +9429,8 @@
    "links": [
     "https://joplinapp.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-joplin"
   },
   {
    "id": "jq",
@@ -9542,7 +9589,8 @@
    "links": [
     "https://www.kali.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-kalilinux"
   },
   {
    "id": "karpathy-neural-networks-zero-to-hero",
@@ -9733,7 +9781,8 @@
    "desc": "The README says LanceDB Embedded runs in-process, with data on local disk or in object storage. It supports vector, full-text and SQL search, with Python, TypeScript and Rust SDKs.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 12050
+   "stars": 12050,
+   "icon": "lancedb-icon"
   },
   {
    "id": "land-book",
@@ -9870,7 +9919,8 @@
    "desc": "Reach for it when agents need durable execution that resumes after failures, human-in-the-loop inspection and editing of state, and short- and long-term memory.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 45815
+   "stars": 45815,
+   "icon": "si-langgraph"
   },
   {
    "id": "langsmith",
@@ -10211,7 +10261,8 @@
    "desc": "Suits people who want to play or study chess online. The repository describes it as forever free, adless and open source.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 19093
+   "stars": 19093,
+   "icon": "si-lichess"
   },
   {
    "id": "lighthouse",
@@ -10241,7 +10292,8 @@
    "links": [
     "https://developer.chrome.com/docs/lighthouse/overview"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "lighthouse"
   },
   {
    "id": "linear-mcp",
@@ -10950,7 +11002,8 @@
    "links": [
     "https://logseq.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-logseq"
   },
   {
    "id": "lora-low-rank-adaptation-llms-paper",
@@ -11091,7 +11144,8 @@
    "desc": "Reach for it when a project needs a consistent, tree-shakable SVG icon set for web or React Native UIs with adjustable color, size and stroke width.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 26273
+   "stars": 26273,
+   "icon": "si-lucide"
   },
   {
    "id": "made-with-ml",
@@ -11313,7 +11367,8 @@
    "links": [
     "https://mui.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "material-ui"
   },
   {
    "id": "mattpocock-skills",
@@ -11566,7 +11621,8 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Use it as a reference for HTML, CSS, JavaScript, and Web API details, or to check browser compatibility before shipping a feature.",
-   "from": "record"
+   "from": "record",
+   "icon": "si-mdnwebdocs"
   },
   {
    "id": "mem0",
@@ -11604,7 +11660,8 @@
    "desc": "Reach for it to add persistent memory to a chatbot or agent. The library needs an LLM and an embedder. The README says the cloud platform has proprietary optimizations not in the open-source SDK.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 70149
+   "stars": 70149,
+   "icon": "mem0-icon"
   },
   {
    "id": "memgpt-llms-as-operating-systems-paper",
@@ -11678,7 +11735,8 @@
    "desc": "Use it to keep diagrams as editable text in docs. The docs warn that sanitizing untrusted user diagram text is hard to guarantee, and the sandboxed security level blocks some interactivity.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 91371
+   "stars": 91371,
+   "icon": "mermaid"
   },
   {
    "id": "metagpt",
@@ -11736,7 +11794,8 @@
    "links": [
     "https://www.metasploit.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-metasploit"
   },
   {
    "id": "milvus",
@@ -11773,7 +11832,8 @@
    "desc": "The README says it scales horizontally for large vector collections and supports hybrid and full text search. Milvus Lite offers a quickstart in Python via pip, and Zilliz Cloud is a managed option.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 46822
+   "stars": 46822,
+   "icon": "milvus-icon"
   },
   {
    "id": "mise",
@@ -12106,7 +12166,8 @@
    "links": [
     "https://mlflow.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-mlflow"
   },
   {
    "id": "mlx",
@@ -12236,7 +12297,8 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Reach for it to run GPU inference, fine-tuning or sandboxed agent code without managing infrastructure, turning functions into HTTPS endpoints.",
-   "from": "record"
+   "from": "record",
+   "icon": "si-modal"
   },
   {
    "id": "model-context-protocol-documentation",
@@ -12296,7 +12358,8 @@
    "desc": "Suits people who want to measure and track typing speed and accuracy, with live feedback on typos, speed and accuracy, per its README.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 21144
+   "stars": 21144,
+   "icon": "si-monkeytype"
   },
   {
    "id": "motion-primitives",
@@ -12479,7 +12542,8 @@
    "links": [
     "https://nextjs.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "nextjs-icon"
   },
   {
    "id": "nhs-every-mind-matters",
@@ -12717,7 +12781,8 @@
    "desc": "Use it for exploratory data analysis, where its README says it aims to be concise and expressive. A gallery of examples is linked from the README.",
    "from": "record",
    "lastPush": "2026-12-05",
-   "stars": 5452
+   "stars": 5452,
+   "icon": "si-observable"
   },
   {
    "id": "official-mcp-registry",
@@ -13053,7 +13118,8 @@
    "desc": "Pick it for an open-source coding agent that works with free models, or with 200+ LLM providers including local models.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 230982
+   "stars": 230982,
+   "icon": "opencode-icon"
   },
   {
    "id": "openhands",
@@ -13480,7 +13546,8 @@
    "links": [
     "https://owasp.org/www-project-juice-shop/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-owasp"
   },
   {
    "id": "owasp-top-10-llm-applications",
@@ -13538,7 +13605,8 @@
    "desc": "The README says it can help you automatically find security vulnerabilities in your web applications while you are developing and testing them. It also says pentesters use it for manual testing.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 16386
+   "stars": 16386,
+   "icon": "si-owasp"
   },
   {
    "id": "pagedattention-vllm-paper",
@@ -13723,7 +13791,8 @@
    "links": [
     "https://penpot.app/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "penpot-icon"
   },
   {
    "id": "pgvector",
@@ -13795,7 +13864,8 @@
    "desc": "The README says it suits interfaces, diagrams and presentations. It is available as a webfont, React components and Vue components, with a license of MIT © Phosphor Icons.",
    "from": "record",
    "lastPush": "2026-08-26",
-   "stars": 7914
+   "stars": 7914,
+   "icon": "si-phosphoricons"
   },
   {
    "status": "active",
@@ -13824,7 +13894,8 @@
    "links": [
     "https://www.pinecone.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "pinecone-icon"
   },
   {
    "id": "pipecat",
@@ -13863,7 +13934,8 @@
    "desc": "Use it to build voice assistants or phone agents that combine speech recognition, an LLM and text-to-speech over transports such as WebSockets or WebRTC. Its README lists the supported services.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 17640
+   "stars": 17640,
+   "icon": "pipecat"
   },
   {
    "id": "plain-language-guide-series",
@@ -13960,7 +14032,8 @@
    "links": [
     "https://playwright.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "playwright"
   },
   {
    "id": "pnpm",
@@ -13989,7 +14062,8 @@
    "links": [
     "https://pnpm.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "pnpm"
   },
   {
    "id": "pomofocus",
@@ -14150,7 +14224,8 @@
    "from": "record",
    "license": "MIT",
    "lastPush": "2026-11-09",
-   "stars": 15729
+   "stars": 15729,
+   "icon": "si-precommit"
   },
   {
    "id": "preline-ui",
@@ -14243,7 +14318,8 @@
    "desc": "Reach for it to automate GitHub workflows by writing handlers for webhook events such as issues.opened in a GitHub App.",
    "from": "record",
    "lastPush": "2026-12-02",
-   "stars": 9651
+   "stars": 9651,
+   "icon": "si-probot"
   },
   {
    "status": "active",
@@ -14430,7 +14506,8 @@
    "desc": "Reach for it when you want validated, typed agent outputs and dependency injection, with models from many providers swappable by a string and OpenTelemetry instrumentation.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 21540
+   "stars": 21540,
+   "icon": "pydantic-icon"
   },
   {
    "id": "pydantic-logfire",
@@ -14470,7 +14547,8 @@
    "desc": "Reach for it to trace agent runs and Python services and query the data with SQL. The Python SDK is open source (MIT), but the platform UI and backend are closed source.",
    "from": "record",
    "lastPush": "2026-12-05",
-   "stars": 4581
+   "stars": 4581,
+   "icon": "pydantic-icon"
   },
   {
    "id": "pyrit",
@@ -14537,7 +14615,8 @@
    "desc": "Reach for it to write Python tests with plain assert statements, detailed failure introspection, fixtures, and over 1300 external plugins.",
    "from": "record",
    "lastPush": "2026-12-02",
-   "stars": 14873
+   "stars": 14873,
+   "icon": "si-pytest"
   },
   {
    "id": "pytorch-tutorials",
@@ -14607,7 +14686,8 @@
    "desc": "The README says it is tailored for extended filtering support. It supports dense, sparse and multi vector search, hybrid search, and quantization. A managed Qdrant Cloud with a free tier is also available.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 35913
+   "stars": 35913,
+   "icon": "qdrant-icon"
   },
   {
    "id": "qlora-efficient-finetuning-quantized-llms-paper",
@@ -14679,7 +14759,8 @@
    "from": "record",
    "license": "MIT",
    "lastPush": "2026-12-02",
-   "stars": 16867
+   "stars": 16867,
+   "icon": "qodo-icon"
   },
   {
    "id": "qwen2-5-paper",
@@ -14750,7 +14831,8 @@
    "links": [
     "https://www.radix-ui.com/colors"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "radix-icon"
   },
   {
    "id": "radix-ui",
@@ -14784,7 +14866,8 @@
    "from": "record",
    "license": "MIT",
    "lastPush": "2026-12-03",
-   "stars": 19802
+   "stars": 19802,
+   "icon": "radix-icon"
   },
   {
    "id": "raft-paper",
@@ -14969,7 +15052,8 @@
    "links": [
     "https://github.com/infiniflow/ragflow"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "ragflow"
   },
   {
    "status": "active",
@@ -14999,7 +15083,8 @@
    "links": [
     "https://www.ray.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-ray"
   },
   {
    "id": "react-aria",
@@ -15286,7 +15371,8 @@
    "desc": "Reach for it to get dependency update PRs on a schedule across many package managers, with shareable config presets.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 23392
+   "stars": 23392,
+   "icon": "si-renovate"
   },
   {
    "id": "replicate",
@@ -15322,7 +15408,8 @@
    "from": "record",
    "license": "Apache-2.0",
    "lastPush": "2026-11-24",
-   "stars": 9499
+   "stars": 9499,
+   "icon": "si-replicate"
   },
   {
    "id": "rewoo-paper",
@@ -15526,7 +15613,8 @@
    "desc": "Reach for it to replace Flake8, Black, isort and similar tools with one CLI. Preview mode enables unstable features that may change before stabilization.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 51940
+   "stars": 51940,
+   "icon": "si-ruff"
   },
   {
    "id": "rust-book",
@@ -16407,7 +16495,8 @@
    "links": [
     "https://github.com/github/spec-kit"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "github"
   },
   {
    "id": "speculative-decoding-paper",
@@ -16901,7 +16990,8 @@
    "links": [
     "https://svelte.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "svelte-icon"
   },
   {
    "id": "svgomg",
@@ -17219,7 +17309,8 @@
    "links": [
     "https://tanstack.com/table"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-tanstack"
   },
   {
    "id": "tau-bench-tool-agent-user-interaction-paper",
@@ -17288,7 +17379,8 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "The README says it lets developers build scalable applications without sacrificing productivity or reliability. A local dev server starts with 'temporal server start-dev'.",
-   "from": "record"
+   "from": "record",
+   "icon": "temporal-icon"
   },
   {
    "status": "active",
@@ -17561,7 +17653,8 @@
    "links": [
     "https://threejs.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "threejs"
   },
   {
    "id": "tldr-pages",
@@ -17881,7 +17974,8 @@
    "desc": "Use it to scan container images, filesystems and IaC for CVEs, misconfigurations and leaked secrets before deployment.",
    "from": "record",
    "lastPush": "2026-12-03",
-   "stars": 40023
+   "stars": 40023,
+   "icon": "si-trivy"
   },
   {
    "id": "trufflehog",
@@ -18257,7 +18351,8 @@
    ],
    "from": "record",
    "lastPush": "2026-11-20",
-   "stars": 35277
+   "stars": 35277,
+   "icon": "vercel"
   },
   {
    "id": "vercel-ai-sdk",
@@ -18286,7 +18381,8 @@
    "links": [
     "https://ai-sdk.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "vercel"
   },
   {
    "id": "virustotal",
@@ -18315,7 +18411,8 @@
    "links": [
     "https://www.virustotal.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-virustotal"
   },
   {
    "status": "active",
@@ -18385,7 +18482,8 @@
    "links": [
     "https://vite.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "vite-icon"
   },
   {
    "id": "vitest",
@@ -18462,7 +18560,8 @@
    "from": "record",
    "license": "Apache-2.0",
    "lastPush": "2026-12-04",
-   "stars": 98192
+   "stars": 98192,
+   "icon": "si-vllm"
   },
   {
    "id": "volatility3",
@@ -18557,7 +18656,8 @@
    "links": [
     "https://vuejs.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "vue"
   },
   {
    "id": "wazuh",
@@ -18616,7 +18716,8 @@
    "links": [
     "https://weaviate.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "weaviate-icon"
   },
   {
    "id": "web-dev-learn",
@@ -18961,7 +19062,8 @@
    "links": [
     "https://www.wireshark.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-wireshark"
   },
   {
    "status": "active",
@@ -19255,7 +19357,8 @@
    "links": [
     "https://www.zotero.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-zotero"
   }
  ]
 }
