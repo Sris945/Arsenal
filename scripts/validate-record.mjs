@@ -8,7 +8,9 @@ const ID = /^[a-z0-9][a-z0-9-]{1,59}$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const CONTROL = /[\u0000-\u001f\u007f]/; // no control characters in any text field (a pasted newline in an install command would run a second command)
 
-const https = (u) => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
+const https = (u) => { try { return !CONTROL.test(u) && new URL(u).protocol === 'https:'; } catch { return false; } }; // new URL() silently drops newlines and tabs, so test the raw text
+// one rule for "the same link", used by the PR gate and the build: case, www, query, fragment and trailing slash do not matter
+export const canon = (u) => String(u).toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[#?].*$/, '').replace(/\/+$/, '');
 const text = (v, min, max) => typeof v === 'string' && v.trim().length >= min && v.length <= max && !CONTROL.test(v);
 
 export function validateRecord(rec, file, collections, today = new Date().toISOString().slice(0, 10)) {

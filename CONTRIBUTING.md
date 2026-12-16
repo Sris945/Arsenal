@@ -44,6 +44,7 @@ You can add a tool, paper, course or reference to the Arsenal, or fix an entry t
 1. An automatic check runs on your pull request. It checks the fields above, that the id and link are not already in the catalogue, and that the link answers. A link that is blocked to bots is only a warning.
 2. The maintainer reads the entry and merges it. Merging rebuilds the catalogue.
 3. If the check fails, the message says which field to fix. Edit your file and the check runs again.
+4. Two things only the maintainer changes: an `install` command, and the `url`, `links` or `source` of an entry that already exists. If your pull request touches them, the check stays red on purpose; say why in the description (for example "the old link is dead") and the maintainer will look.
 
 ## Licence
 

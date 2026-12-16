@@ -78,7 +78,8 @@ function card(i) {
 
 /* results */
 function render() {
-  const f = filters;
+  const f = filters, gen = ++renderGen;
+  grids = [];
   const pool = allItems().filter((i) => matches(i, { ...f, c: '' }));
   const shown = f.c ? pool.filter((i) => i.cat === f.c) : pool;
   for (const [id, el] of Object.entries(chipEls)) {
@@ -97,17 +98,33 @@ function render() {
     jump.push(h('optgroup', { label: cname }, [...groups].map(([g, list]) => h('option', { value: gid(cid, g) }, `${g} (${list.length})`))));
     out.push(h('section', { class: 'col' },
       h('div', { class: 'col__head' }, h('span', { class: 'col__i', 'aria-hidden': 'true' }, String(Object.keys(data.collections).indexOf(cid) + 1).padStart(2, '0')), h('h2', { id: `h-${cid}` }, cname), h('span', { class: 'n' }, String(inCol.length))),
-      [...groups].map(([g, list]) => h('div', { class: 'group', id: gid(cid, g) }, h('h3', {}, g), h('div', { class: 'grid' }, (f.q ? [...list].sort((a, b) => rank(b, f.q) - rank(a, f.q)) : list).map(card))))));
+      [...groups].map(([g, list]) => h('div', { class: 'group', id: gid(cid, g) }, h('h3', {}, g), lazyGrid(f.q ? [...list].sort((a, b) => rank(b, f.q) - rank(a, f.q)) : list)))));
   }
   $('#jump').replaceChildren(h('option', { value: '' }, 'Group'), ...jump);
   $('#jump').parentElement.hidden = !jump.length;
   $('#results').replaceChildren(...(out.length ? out : [h('div', { class: 'empty' }, h('p', {}, 'Nothing matches those filters.'), h('button', { class: 'btn btn--secondary', type: 'button', onclick: clearAll }, 'Clear filters'))]));
+  const pump = () => { // 600 cards built at once freeze a mid-range phone for ~2 s; build a few groups per turn instead
+    const t = performance.now();
+    while (gen === renderGen && grids.length && performance.now() - t < 12) grids.shift().fill();
+    if (gen === renderGen && grids.length) setTimeout(pump);
+  };
+  pump();
+}
+// a group's cards are built when its turn comes, or at once when the jump menu aims at it
+let renderGen = 0, grids = [];
+function lazyGrid(list) {
+  const g = h('div', { class: 'grid' });
+  let todo = list;
+  g.fill = () => { if (todo) { g.append(...todo.map(card)); todo = null; } };
+  grids.push(g);
+  return g;
 }
 
 const gid = (cid, g) => `g-${cid}-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
 $('#jump').addEventListener('change', (e) => {
   // instant, not smooth: a smooth scroll chases the estimated heights of skipped groups and ends in the wrong place
   const el = $(`#${CSS.escape(e.target.value)}`);
+  el?.querySelector('.grid').fill();
   // groups between here and the target only get their real height once rendered, so re-aim as they settle
   for (const ms of [0, 60, 200]) setTimeout(() => el?.scrollIntoView({ block: 'start', behavior: 'instant' }), ms);
   e.target.value = '';
@@ -153,7 +170,7 @@ function openDetails(i) {
       h('button', { class: 'btn btn--secondary btn--icon', type: 'button', 'aria-label': 'Close details', onclick: () => d.close() }, '×')),
     h('p', {}, i.what),
     i.why ? h('section', {}, h('h3', {}, 'When to reach for it'), h('p', {}, i.why)) : null,
-    i.desc && i.desc !== i.what ? h('section', {}, h('h3', {}, 'From my notes'), h('p', {}, i.desc)) : null,
+    i.desc && i.desc !== i.what && i.desc !== i.why ? h('section', {}, h('h3', {}, 'From my notes'), h('p', {}, i.desc)) : null,
     rows.length ? h('section', {}, h('h3', {}, 'Facts'), h('dl', { class: 'dl' }, rows.map(([k, v]) => [h('dt', {}, k), h('dd', {}, String(v))]))) : null,
     i.install ? h('section', {}, h('h3', {}, 'Install'), h('pre', { class: 'code' }, h('code', {}, i.install)),
       h('button', { class: 'btn btn--secondary', type: 'button', onclick: async (e) => {

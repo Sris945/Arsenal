@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import assert from 'node:assert/strict';
-import { validateRecord } from './validate-record.mjs';
+import { validateRecord, canon } from './validate-record.mjs';
 import { COSTS } from '../site/filter.js';
 
 const root = resolve(import.meta.dirname, '..');
@@ -24,7 +24,6 @@ const catId = (h) => CATS.find(([re]) => re.test(h.trim()))?.[1];
 
 const PART = { 'PAGE SNAPSHOT': 'snapshot', 'RESEARCHED ADDITIONS': 'added', 'RESEARCH NOTE PRINCIPLES': 'principle', 'EXISTING / UPDATE-ONLY RECORDS': 'existing' };
 const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const canon = (u) => u.toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[#?].*$/, '').replace(/\/+$/, '');
 const FIELD = /^\*\*(Link|Additional links|Description|Tags|Note \/ Source|Note|Subcategory \/ Type|Subcategory|Category):\*\*\s*(.*)$/;
 
 const records = [], existing = [], problems = [], warnings = [], noUrlOk = new Set();
@@ -88,6 +87,9 @@ for (const [id, patch] of Object.entries(overrides)) {
   Object.assign(i, patch);
   if (patch.url) i.links = [patch.url, ...i.links.filter((u) => u !== patch.url && u !== old)];
 }
+
+// an override can change a link after the first dedupe pass: re-key the index so a record cannot slip in under the corrected link
+seenUrl.clear(); for (const i of items) if (i.url) seenUrl.set(canon(i.url), i);
 
 // taxonomy: every record gets a collection (cat) and a group; unmapped or unknown ids are problems
 const tax = JSON.parse(readFileSync(`${root}/data/taxonomy.json`, 'utf8'));

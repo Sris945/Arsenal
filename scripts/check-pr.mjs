@@ -4,11 +4,11 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import { validateRecord } from './validate-record.mjs';
+import { validateRecord, canon } from './validate-record.mjs';
 
 const REC = /^data\/records\/([a-z0-9][a-z0-9-]{1,59})\.json$/;
 export const MAX_FILES = 10, MAX_BYTES = 6000;
-export const canon = (u) => { try { const x = new URL(u); return x.hostname.replace(/^www\./, '') + x.pathname.replace(/\/$/, ''); } catch { return String(u); } };
+export { canon };
 
 // changes: [[status, path], ...] from `git diff --name-status --no-renames`
 export function pathProblems(changes) {
@@ -19,6 +19,15 @@ export function pathProblems(changes) {
     if (!REC.test(f)) p.push(`${f}: only data/records/<id>.json may change in a contribution`);
     else if (s !== 'A' && s !== 'M') p.push(`${f}: removing a record needs a maintainer; open an issue instead`);
   }
+  return p;
+}
+
+// What a stranger must not change silently: where a card sends people, and the command visitors are told to run.
+// `base` is the record as it is on main (undefined for a new record). Install commands are added by the maintainer only.
+export function riskyChanges(rec, base) {
+  const p = [], same = (k) => JSON.stringify(rec[k]) === JSON.stringify(base?.[k]);
+  if (!same('install')) p.push('"install" is added or changed by the maintainer only. Remove it (open an issue if the command is missing)');
+  if (base) for (const k of ['url', 'links', 'source']) if (!same(k)) p.push(`"${k}" of an existing record changed. A maintainer must review that, so this check stays red until then`);
   return p;
 }
 
@@ -40,6 +49,8 @@ async function main(base) {
     try { rec = JSON.parse(readFileSync(f, 'utf8')); } catch { problems.push(`${f}: not valid JSON`); continue; }
     const errs = validateRecord(rec, `${m[1]}.json`, collections);
     if (errs.length) { problems.push(...errs); continue; }
+    let before; try { before = JSON.parse(execFileSync('git', ['show', `${base}:${f}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })); } catch { /* a new file */ }
+    problems.push(...riskyChanges(rec, before).map((m) => `${f}: ${m}`));
     if (rec.trust !== undefined && rec.trust !== 'listed') problems.push(`${f}: trust must be "listed"; only the maintainer sets "reviewed" or "flagged"`);
     const items = [...built, ...recs.filter((x) => x.f !== `${m[1]}.json`).map((x) => x.r)]; // everything except this very file
     const same = items.find((i) => i.id === rec.id), dupUrl = items.find((i) => i.id !== rec.id && canon(i.url) === canon(rec.url));

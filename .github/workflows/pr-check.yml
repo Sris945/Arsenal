@@ -1,9 +1,10 @@
 name: PR check
 
-# Trigger is pull_request (not pull_request_target): fork PRs get a read-only token and no secrets.
-# The checker runs from the BASE commit, so a PR cannot change the rules it is judged by.
+# pull_request_target runs THIS file as it is on main, so a pull request cannot rewrite it to make itself pass.
+# That is only safe because nothing from the pull request is ever executed: its files are read as data,
+# every script comes from the base commit, the token is read-only and no secrets are used. Keep it that way.
 on:
-  pull_request:
+  pull_request_target:
     branches: [main]
 
 permissions:
@@ -14,11 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4 # the pull request merged into main: data only, never run
         with:
+          ref: refs/pull/${{ github.event.number }}/merge
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4 # the trusted scripts, from the base commit
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           path: trusted
@@ -32,3 +34,8 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: node trusted/scripts/check-pr.mjs "$BASE"
+      - name: Build the catalogue with the new records (what Vercel runs after a merge)
+        run: |
+          rm -rf trusted/data/records
+          cp -R data/records trusted/data/records
+          node trusted/scripts/build-data.mjs
