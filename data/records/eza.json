@@ -1,0 +1,21 @@
+{
+  "id": "eza",
+  "name": "eza",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/eza-community/eza",
+  "what": "A modern replacement for ls with colours, icons and git status.",
+  "why": "Use it for a faster, more readable directory listing in the terminal.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/eza-community/eza",
+  "tags": [
+    "cli",
+    "ls",
+    "rust"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed",
+  "license": "EUPL-1.2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "helix",
+  "name": "Helix",
+  "cat": "build",
+  "group": "Editors & terminals",
+  "kind": "tool",
+  "url": "https://helix-editor.com/",
+  "what": "A modal terminal editor written in Rust with built-in language-server support and no plugin setup.",
+  "why": "Use it for a Vim-like editor that works well out of the box with little configuration.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://helix-editor.com/",
+  "tags": [
+    "editor",
+    "modal",
+    "rust"
+  ],
+  "license": "MPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

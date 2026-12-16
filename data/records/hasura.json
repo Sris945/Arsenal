@@ -1,0 +1,21 @@
+{
+  "id": "hasura",
+  "name": "Hasura",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://hasura.io/",
+  "what": "Instantly builds a GraphQL or REST API on top of your databases.",
+  "why": "Use it to get a working data API in minutes, with permissions defined in config.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://hasura.io/",
+  "tags": [
+    "graphql",
+    "api",
+    "postgres"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

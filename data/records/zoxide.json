@@ -1,0 +1,21 @@
+{
+  "id": "zoxide",
+  "name": "zoxide",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/ajeetdsouza/zoxide",
+  "what": "A smarter cd command that remembers the folders you use and jumps to them with a few letters.",
+  "why": "Use it to stop typing long paths when moving around projects.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/ajeetdsouza/zoxide",
+  "tags": [
+    "cli",
+    "navigation",
+    "shell"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

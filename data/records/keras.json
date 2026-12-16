@@ -1,0 +1,21 @@
+{
+  "id": "keras",
+  "name": "Keras",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "framework",
+  "url": "https://keras.io/",
+  "what": "A high-level deep-learning API that runs on JAX, TensorFlow and PyTorch.",
+  "why": "Use it for readable model code that is easy to prototype, with the backend of your choice.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://keras.io/",
+  "tags": [
+    "deep-learning",
+    "api",
+    "python"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

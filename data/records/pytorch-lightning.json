@@ -1,0 +1,21 @@
+{
+  "id": "pytorch-lightning",
+  "name": "PyTorch Lightning",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "framework",
+  "url": "https://lightning.ai/pytorch-lightning",
+  "what": "A PyTorch wrapper that organises training code and handles multi-GPU, logging and checkpoints.",
+  "why": "Use it to remove boilerplate from training loops and scale from a laptop to many GPUs.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://lightning.ai/pytorch-lightning",
+  "tags": [
+    "pytorch",
+    "training",
+    "framework"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

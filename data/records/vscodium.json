@@ -1,0 +1,21 @@
+{
+  "id": "vscodium",
+  "name": "VSCodium",
+  "cat": "build",
+  "group": "Editors & terminals",
+  "kind": "tool",
+  "url": "https://vscodium.com/",
+  "what": "Community builds of VS Code without Microsoft's telemetry and branding, under an open licence.",
+  "why": "Use it if you want the VS Code editor without Microsoft's product branding and tracking.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://vscodium.com/",
+  "tags": [
+    "editor",
+    "vscode",
+    "open-source"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

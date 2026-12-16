@@ -1,0 +1,21 @@
+{
+  "id": "freshrss",
+  "name": "FreshRSS",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "tool",
+  "url": "https://freshrss.org/",
+  "what": "A free, self-hosted RSS feed aggregator that is light, easy to run and has many extensions.",
+  "why": "Use it as a flexible RSS reader with multi-user support and mobile app compatibility.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://freshrss.org/",
+  "tags": [
+    "rss",
+    "self-hosted",
+    "reading"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

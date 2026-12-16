@@ -1,0 +1,21 @@
+{
+  "id": "deepspeed",
+  "name": "DeepSpeed",
+  "cat": "ai",
+  "group": "Fine-tuning",
+  "kind": "library",
+  "url": "https://www.deepspeed.ai/",
+  "what": "Microsoft's library for training and serving very large models with ZeRO, offloading and parallelism.",
+  "why": "Use it when a model does not fit on one GPU or training is too slow.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.deepspeed.ai/",
+  "tags": [
+    "training",
+    "distributed",
+    "microsoft"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

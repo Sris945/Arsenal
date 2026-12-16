@@ -1,0 +1,21 @@
+{
+  "id": "esbuild",
+  "name": "esbuild",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://esbuild.github.io/",
+  "what": "An extremely fast JavaScript and TypeScript bundler written in Go.",
+  "why": "Use it when bundle times matter; many other tools use it under the hood.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://esbuild.github.io/",
+  "tags": [
+    "bundler",
+    "javascript",
+    "go"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

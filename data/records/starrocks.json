@@ -1,0 +1,21 @@
+{
+  "id": "starrocks",
+  "name": "StarRocks",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "service",
+  "url": "https://www.starrocks.io/",
+  "what": "A fast analytical database for real-time dashboards, compatible with the MySQL protocol.",
+  "why": "Use it when dashboards need sub-second queries on large, fresh data.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.starrocks.io/",
+  "tags": [
+    "olap",
+    "real-time",
+    "sql"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

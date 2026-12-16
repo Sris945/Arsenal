@@ -1,0 +1,21 @@
+{
+  "id": "headscale",
+  "name": "Headscale",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "tool",
+  "url": "https://headscale.net/",
+  "what": "An open-source, self-hosted implementation of the Tailscale control server.",
+  "why": "Use it to run your own Tailscale-style private network without the hosted coordination service.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://headscale.net/",
+  "tags": [
+    "vpn",
+    "tailscale",
+    "self-hosted"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

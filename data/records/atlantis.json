@@ -1,0 +1,21 @@
+{
+  "id": "atlantis",
+  "name": "Atlantis",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://www.runatlantis.io/",
+  "what": "Runs Terraform plan and apply from pull-request comments, so infrastructure changes are reviewed.",
+  "why": "Use it to make Terraform changes a team workflow with review and an audit trail.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.runatlantis.io/",
+  "tags": [
+    "terraform",
+    "pull-requests",
+    "automation"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

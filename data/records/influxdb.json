@@ -1,0 +1,21 @@
+{
+  "id": "influxdb",
+  "name": "InfluxDB",
+  "cat": "data",
+  "group": "Time-series & graph",
+  "kind": "service",
+  "url": "https://www.influxdata.com/products/influxdb/",
+  "what": "A purpose-built time-series database for metrics, events and sensor data.",
+  "why": "Use it to store and query time-stamped data from servers, devices and apps.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.influxdata.com/products/influxdb/",
+  "tags": [
+    "time-series",
+    "metrics",
+    "iot"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed",
+  "license": "Apache-2.0"
+}

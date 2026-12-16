@@ -1,0 +1,21 @@
+{
+  "id": "volta",
+  "name": "Volta",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://volta.sh/",
+  "what": "A fast manager for Node.js versions that pins the right tool versions per project.",
+  "why": "Use it so every developer and CI run uses the same Node and npm versions.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://volta.sh/",
+  "tags": [
+    "nodejs",
+    "versions",
+    "rust"
+  ],
+  "license": "BSD-2-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "timescaledb",
+  "name": "TimescaleDB",
+  "cat": "data",
+  "group": "Time-series & graph",
+  "kind": "service",
+  "url": "https://www.timescale.com/",
+  "what": "A time-series extension for PostgreSQL that adds fast ingest and time-based queries.",
+  "why": "Use it to keep time-series data inside Postgres, with all its tools and SQL.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.timescale.com/",
+  "tags": [
+    "postgres",
+    "time-series",
+    "sql"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

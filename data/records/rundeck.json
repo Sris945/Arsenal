@@ -1,0 +1,21 @@
+{
+  "id": "rundeck",
+  "name": "Rundeck",
+  "cat": "automation",
+  "group": "Workflow engines",
+  "kind": "tool",
+  "url": "https://www.rundeck.com/",
+  "what": "A runbook-automation platform for scheduling and running operations jobs across servers.",
+  "why": "Use it to turn manual ops tasks into audited, self-service jobs for your team.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.rundeck.com/",
+  "tags": [
+    "runbooks",
+    "operations",
+    "scheduling"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

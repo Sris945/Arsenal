@@ -1,0 +1,21 @@
+{
+  "id": "borgbackup",
+  "name": "BorgBackup",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://www.borgbackup.org/",
+  "what": "A deduplicating, encrypting backup tool that makes efficient, repeatable backups.",
+  "why": "Use it for space-efficient backups with compression and encryption, run by cron.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.borgbackup.org/",
+  "tags": [
+    "backup",
+    "deduplication",
+    "encryption"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rclone",
+  "name": "rclone",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://rclone.org/",
+  "what": "A command-line tool that syncs and mounts files on dozens of cloud storage services.",
+  "why": "Use it to script backups and transfers between your machine and almost any cloud storage.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://rclone.org/",
+  "tags": [
+    "cloud-storage",
+    "sync",
+    "cli"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

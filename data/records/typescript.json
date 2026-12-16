@@ -1,0 +1,21 @@
+{
+  "id": "typescript",
+  "name": "TypeScript",
+  "cat": "build",
+  "group": "Languages & runtimes",
+  "kind": "tool",
+  "url": "https://www.typescriptlang.org/",
+  "what": "A typed superset of JavaScript that compiles to plain JavaScript and catches mistakes before you run the code.",
+  "why": "Learn it to write safer JavaScript and get better editor support across large codebases.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.typescriptlang.org/",
+  "tags": [
+    "typescript",
+    "javascript",
+    "types"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

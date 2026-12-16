@@ -1,0 +1,21 @@
+{
+  "id": "kokoro-tts",
+  "name": "Kokoro",
+  "cat": "ai",
+  "group": "Speech",
+  "kind": "library",
+  "url": "https://github.com/hexgrad/kokoro",
+  "what": "A small, open text-to-speech model with natural-sounding voices that runs on modest hardware.",
+  "why": "Use it for local speech synthesis without a cloud API or a large GPU.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/hexgrad/kokoro",
+  "tags": [
+    "tts",
+    "speech",
+    "local"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

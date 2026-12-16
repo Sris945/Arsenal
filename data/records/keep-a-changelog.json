@@ -1,0 +1,20 @@
+{
+  "id": "keep-a-changelog",
+  "name": "Keep a Changelog",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://keepachangelog.com/",
+  "what": "A guide and format for writing a human-readable changelog for each release of a project.",
+  "why": "Use it so users can see what changed between versions without reading every commit.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://keepachangelog.com/",
+  "tags": [
+    "changelog",
+    "releases",
+    "documentation"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

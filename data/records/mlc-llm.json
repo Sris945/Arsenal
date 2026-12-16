@@ -1,0 +1,21 @@
+{
+  "id": "mlc-llm",
+  "name": "MLC LLM",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "tool",
+  "url": "https://llm.mlc.ai/",
+  "what": "Compiles and runs language models natively on phones, browsers, laptops and GPUs.",
+  "why": "Use it to deploy an LLM on devices where a normal Python server is not an option.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://llm.mlc.ai/",
+  "tags": [
+    "on-device",
+    "compiler",
+    "llm"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

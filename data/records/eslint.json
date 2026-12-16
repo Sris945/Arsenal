@@ -1,0 +1,21 @@
+{
+  "id": "eslint",
+  "name": "ESLint",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://eslint.org/",
+  "what": "The standard pluggable linter for JavaScript and TypeScript.",
+  "why": "Use it to catch bugs and enforce team conventions as you type and in CI.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://eslint.org/",
+  "tags": [
+    "linter",
+    "javascript",
+    "ci"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

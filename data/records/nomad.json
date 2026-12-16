@@ -1,0 +1,21 @@
+{
+  "id": "nomad",
+  "name": "HashiCorp Nomad",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://developer.hashicorp.com/nomad",
+  "what": "A simple workload orchestrator that runs containers and other apps across a cluster.",
+  "why": "Look at it as a lighter alternative to Kubernetes, especially for mixed container and non-container jobs.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://developer.hashicorp.com/nomad",
+  "tags": [
+    "orchestration",
+    "hashicorp",
+    "scheduling"
+  ],
+  "license": "BSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

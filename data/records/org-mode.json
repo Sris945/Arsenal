@@ -1,0 +1,21 @@
+{
+  "id": "org-mode",
+  "name": "Org mode",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "tool",
+  "url": "https://orgmode.org/",
+  "what": "A plain-text system inside Emacs for notes, to-do lists, planning and literate programming.",
+  "why": "Use it if you use Emacs and want one text format for notes, tasks, agendas and code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://orgmode.org/",
+  "tags": [
+    "emacs",
+    "notes",
+    "planning"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

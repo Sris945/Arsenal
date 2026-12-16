@@ -1,0 +1,21 @@
+{
+  "id": "backstage",
+  "name": "Backstage",
+  "cat": "devops",
+  "group": "Platform engineering",
+  "kind": "framework",
+  "url": "https://backstage.io/",
+  "what": "Spotify's open framework for building an internal developer portal with a software catalogue and docs.",
+  "why": "Use it to give engineers one place for services, docs and templates in a large organisation.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://backstage.io/",
+  "tags": [
+    "platform",
+    "developer-portal",
+    "catalog"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

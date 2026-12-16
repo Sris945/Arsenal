@@ -1,0 +1,21 @@
+{
+  "id": "postgrest",
+  "name": "PostgREST",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://postgrest.org/",
+  "what": "Turns a PostgreSQL database straight into a REST API using the schema's own permissions.",
+  "why": "Use it to skip writing CRUD endpoints, letting the database define the API.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://postgrest.org/",
+  "tags": [
+    "postgres",
+    "rest",
+    "api"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

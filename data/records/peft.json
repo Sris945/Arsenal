@@ -1,0 +1,21 @@
+{
+  "id": "peft",
+  "name": "PEFT",
+  "cat": "ai",
+  "group": "Fine-tuning",
+  "kind": "library",
+  "url": "https://github.com/huggingface/peft",
+  "what": "Hugging Face's library for parameter-efficient fine-tuning, such as LoRA, so large models adapt on small GPUs.",
+  "why": "Use it to fine-tune a big model by training only a few extra weights.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/huggingface/peft",
+  "tags": [
+    "fine-tuning",
+    "lora",
+    "huggingface"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

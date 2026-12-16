@@ -1,0 +1,21 @@
+{
+  "id": "apache-druid",
+  "name": "Apache Druid",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "service",
+  "url": "https://druid.apache.org/",
+  "what": "A real-time analytics database built for fast queries on streaming and event data.",
+  "why": "Use it for interactive analytics over event streams with many users at once.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://druid.apache.org/",
+  "tags": [
+    "olap",
+    "streaming",
+    "analytics"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

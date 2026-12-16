@@ -1,0 +1,21 @@
+{
+  "id": "mypy",
+  "name": "mypy",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://mypy-lang.org/",
+  "what": "A static type checker for Python that finds type errors using the annotations in your code.",
+  "why": "Use it to catch a whole class of bugs in Python before you run the program.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://mypy-lang.org/",
+  "tags": [
+    "python",
+    "types",
+    "static-analysis"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

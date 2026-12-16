@@ -1,0 +1,21 @@
+{
+  "id": "llamafile",
+  "name": "llamafile",
+  "cat": "ai",
+  "group": "Platforms & self-hosting",
+  "kind": "tool",
+  "url": "https://github.com/Mozilla-Ocho/llamafile",
+  "what": "Packages a language model and its runtime into one executable file that runs on most computers.",
+  "why": "Use it to share or try a local model by downloading a single file, with nothing to install.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/Mozilla-Ocho/llamafile",
+  "tags": [
+    "local",
+    "llm",
+    "portable"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

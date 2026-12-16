@@ -1,0 +1,20 @@
+{
+  "id": "google-sre-book",
+  "name": "Google SRE Book",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://sre.google/sre-book/table-of-contents/",
+  "what": "Google's free book on running production systems: SLOs, incident response, monitoring and toil.",
+  "why": "Read it to learn reliability practice from people who run very large systems.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://sre.google/sre-book/table-of-contents/",
+  "tags": [
+    "sre",
+    "reliability",
+    "operations"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-16",
  "complete": false,
- "unknownCount": 11,
+ "unknownCount": 13,
  "results": [
   {
    "id": "21st-dev",
@@ -40,6 +40,15 @@
    "hostChanged": false
   },
   {
+   "id": "simclr-paper",
+   "name": "A Simple Framework for Contrastive Learning of Visual Representations",
+   "url": "https://arxiv.org/abs/2002.05709",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2002.05709",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "llm-survey-paper",
    "name": "A Survey of Large Language Models",
    "url": "https://arxiv.org/abs/2303.18223",
@@ -55,6 +64,18 @@
    "status": 200,
    "finalUrl": "https://a2a-protocol.org/",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "hf-accelerate",
+   "name": "Accelerate",
+   "url": "https://github.com/huggingface/accelerate",
+   "status": 200,
+   "finalUrl": "https://github.com/huggingface/accelerate",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -97,11 +118,29 @@
    "hostChanged": false
   },
   {
+   "id": "activitywatch",
+   "name": "ActivityWatch",
+   "url": "https://activitywatch.net/",
+   "status": 200,
+   "finalUrl": "https://activitywatch.net/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "adam-paper",
    "name": "Adam: A Method for Stochastic Optimization",
    "url": "https://arxiv.org/abs/1412.6980",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/1412.6980",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "controlnet-paper",
+   "name": "Adding Conditional Control to Text-to-Image Diffusion Models",
+   "url": "https://arxiv.org/abs/2302.05543",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2302.05543",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -112,6 +151,18 @@
    "status": 200,
    "finalUrl": "https://adventofcode.com/2026/about",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "age",
+   "name": "age",
+   "url": "https://github.com/FiloSottile/age",
+   "status": 200,
+   "finalUrl": "https://github.com/FiloSottile/age",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -193,6 +244,15 @@
    "hostChanged": false
   },
   {
+   "id": "agentverse-paper",
+   "name": "AgentVerse: Facilitating Multi-Agent Collaboration",
+   "url": "https://arxiv.org/abs/2308.10848",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2308.10848",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "agno",
    "name": "Agno",
    "url": "https://docs.agno.com",
@@ -229,12 +289,39 @@
    "hostChanged": false
   },
   {
+   "id": "airbyte",
+   "name": "Airbyte",
+   "url": "https://airbyte.com/",
+   "status": 200,
+   "finalUrl": "https://airbyte.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "aircrack-ng",
    "name": "Aircrack-ng",
    "url": "https://www.aircrack-ng.org/",
    "status": 403,
    "finalUrl": "https://www.aircrack-ng.org/",
    "verdict": "blocked",
+   "hostChanged": false
+  },
+  {
+   "id": "airtable",
+   "name": "Airtable",
+   "url": "https://airtable.com/",
+   "status": 200,
+   "finalUrl": "https://www.airtable.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "alembic",
+   "name": "Alembic",
+   "url": "https://alembic.sqlalchemy.org/",
+   "status": 200,
+   "finalUrl": "https://alembic.sqlalchemy.org/en/latest/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -272,6 +359,15 @@
    "finalUrl": "https://apps.ankiweb.net/",
    "verdict": "ok",
    "hostChanged": false
+  },
+  {
+   "id": "ansible",
+   "name": "Ansible",
+   "url": "https://www.ansible.com/",
+   "status": 200,
+   "finalUrl": "https://www.redhat.com/en/ansible-collaborative?intcmp=7015Y000003t7aWQAQ",
+   "verdict": "ok",
+   "hostChanged": true
   },
   {
    "id": "ant-design",
@@ -340,11 +436,155 @@
    "hostChanged": false
   },
   {
+   "id": "apache-airflow",
+   "name": "Apache Airflow",
+   "url": "https://airflow.apache.org/",
+   "status": 200,
+   "finalUrl": "https://airflow.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "apache-arrow",
+   "name": "Apache Arrow",
+   "url": "https://arrow.apache.org/",
+   "status": 200,
+   "finalUrl": "https://arrow.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "cassandra",
+   "name": "Apache Cassandra",
+   "url": "https://cassandra.apache.org/",
+   "status": 200,
+   "finalUrl": "https://cassandra.apache.org/_/index.html",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "couchdb",
+   "name": "Apache CouchDB",
+   "url": "https://couchdb.apache.org/",
+   "status": 200,
+   "finalUrl": "https://couchdb.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "apache-druid",
+   "name": "Apache Druid",
+   "url": "https://druid.apache.org/",
+   "status": 200,
+   "finalUrl": "https://druid.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "apache-flink",
+   "name": "Apache Flink",
+   "url": "https://flink.apache.org/",
+   "status": 200,
+   "finalUrl": "https://flink.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "apache-iceberg",
+   "name": "Apache Iceberg",
+   "url": "https://iceberg.apache.org/",
+   "status": 200,
+   "finalUrl": "https://iceberg.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "apache-kafka",
+   "name": "Apache Kafka",
+   "url": "https://kafka.apache.org/",
+   "status": 200,
+   "finalUrl": "https://kafka.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "apache-spark",
+   "name": "Apache Spark",
+   "url": "https://spark.apache.org/",
+   "status": 200,
+   "finalUrl": "https://spark.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "apache-superset",
+   "name": "Apache Superset",
+   "url": "https://superset.apache.org/",
+   "status": 200,
+   "finalUrl": "https://superset.apache.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "apify",
+   "name": "Apify",
+   "url": "https://apify.com/",
+   "status": 200,
+   "finalUrl": "https://apify.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "apple-hig",
    "name": "Apple Human Interface Guidelines",
    "url": "https://developer.apple.com/design/human-interface-guidelines/",
    "status": 200,
    "finalUrl": "https://developer.apple.com/design/human-interface-guidelines/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "appsmith",
+   "name": "Appsmith",
+   "url": "https://www.appsmith.com/",
+   "status": 200,
+   "finalUrl": "https://www.appsmith.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "adr-github-io",
+   "name": "Architecture Decision Records",
+   "url": "https://adr.github.io/",
+   "status": 200,
+   "finalUrl": "https://adr.github.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "argo-cd",
+   "name": "Argo CD",
+   "url": "https://argo-cd.readthedocs.io/",
+   "status": 200,
+   "finalUrl": "https://argo-cd.readthedocs.io/en/stable/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "argo-rollouts",
+   "name": "Argo Rollouts",
+   "url": "https://argo-rollouts.readthedocs.io/",
+   "status": 200,
+   "finalUrl": "https://argo-rollouts.readthedocs.io/en/stable/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "argo-workflows",
+   "name": "Argo Workflows",
+   "url": "https://argoproj.github.io/workflows/",
+   "status": 200,
+   "finalUrl": "https://argoproj.github.io/workflows/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -379,6 +619,15 @@
    "hostChanged": false
   },
   {
+   "id": "atlantis",
+   "name": "Atlantis",
+   "url": "https://www.runatlantis.io/",
+   "status": 200,
+   "finalUrl": "https://www.runatlantis.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "atropos",
    "name": "Atropos",
    "url": "https://atroposjs.com/",
@@ -406,6 +655,15 @@
    "hostChanged": false
   },
   {
+   "id": "vae-paper",
+   "name": "Auto-Encoding Variational Bayes",
+   "url": "https://arxiv.org/abs/1312.6114",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1312.6114",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "autogen",
    "name": "AutoGen",
    "url": "https://microsoft.github.io/autogen/",
@@ -420,6 +678,15 @@
    "url": "https://arxiv.org/abs/2308.08155",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2308.08155",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "autohotkey",
+   "name": "AutoHotkey",
+   "url": "https://www.autohotkey.com/",
+   "status": 200,
+   "finalUrl": "https://www.autohotkey.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -517,6 +784,15 @@
    "hostChanged": false
   },
   {
+   "id": "backstage",
+   "name": "Backstage",
+   "url": "https://backstage.io/",
+   "status": 200,
+   "finalUrl": "https://backstage.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "baml",
    "name": "BAML",
    "url": "https://docs.boundaryml.com",
@@ -538,11 +814,41 @@
    "hostChanged": false
   },
   {
+   "id": "baserow",
+   "name": "Baserow",
+   "url": "https://baserow.io/",
+   "status": 200,
+   "finalUrl": "https://baserow.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "bat",
+   "name": "bat",
+   "url": "https://github.com/sharkdp/bat",
+   "status": 200,
+   "finalUrl": "https://github.com/sharkdp/bat",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "batch-normalization-paper",
    "name": "Batch Normalization: Accelerating Deep Network Training",
    "url": "https://arxiv.org/abs/1502.03167",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/1502.03167",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "beautifulsoup",
+   "name": "Beautiful Soup",
+   "url": "https://www.crummy.com/software/BeautifulSoup/",
+   "status": 200,
+   "finalUrl": "https://www.crummy.com/software/BeautifulSoup/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -577,6 +883,36 @@
    "hostChanged": false
   },
   {
+   "id": "bitsandbytes",
+   "name": "bitsandbytes",
+   "url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+   "status": 200,
+   "finalUrl": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
+   "id": "bitwarden",
+   "name": "Bitwarden",
+   "url": "https://bitwarden.com/",
+   "status": 200,
+   "finalUrl": "https://bitwarden.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "bloom-paper",
+   "name": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+   "url": "https://arxiv.org/abs/2211.05100",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2211.05100",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "bmad-method",
    "name": "BMAD-METHOD",
    "url": "https://github.com/bmad-code-org/BMAD-METHOD",
@@ -594,6 +930,15 @@
    "url": "https://bolt.new/",
    "status": 200,
    "finalUrl": "https://bolt.new/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "borgbackup",
+   "name": "BorgBackup",
+   "url": "https://www.borgbackup.org/",
+   "status": 200,
+   "finalUrl": "https://www.borgbackup.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -630,6 +975,15 @@
    "url": "https://www.usebruno.com",
    "status": 200,
    "finalUrl": "https://www.usebruno.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "budibase",
+   "name": "Budibase",
+   "url": "https://budibase.com/",
+   "status": 200,
+   "finalUrl": "https://budibase.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -751,6 +1105,24 @@
    "hostChanged": false
   },
   {
+   "id": "cert-manager",
+   "name": "cert-manager",
+   "url": "https://cert-manager.io/",
+   "status": 200,
+   "finalUrl": "https://cert-manager.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "certbot",
+   "name": "Certbot",
+   "url": "https://certbot.eff.org/",
+   "status": 200,
+   "finalUrl": "https://certbot.eff.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "chain-of-thought-prompting-reasoning-paper",
    "name": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
    "url": "https://arxiv.org/abs/2201.11903",
@@ -778,6 +1150,15 @@
    "hostChanged": false
   },
   {
+   "id": "changedetection-io",
+   "name": "changedetection.io",
+   "url": "https://changedetection.io/",
+   "status": 200,
+   "finalUrl": "https://changedetection.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "chart-js",
    "name": "Chart.js",
    "url": "https://www.chartjs.org/",
@@ -792,6 +1173,24 @@
    "url": "https://www.checkov.io/",
    "status": 200,
    "finalUrl": "https://www.checkov.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "cheerio",
+   "name": "Cheerio",
+   "url": "https://cheerio.js.org/",
+   "status": 200,
+   "finalUrl": "https://cheerio.js.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "choose-a-license",
+   "name": "Choose a License",
+   "url": "https://choosealicense.com/",
+   "status": 200,
+   "finalUrl": "https://choosealicense.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -814,6 +1213,33 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "cilium",
+   "name": "Cilium",
+   "url": "https://cilium.io/",
+   "status": 200,
+   "finalUrl": "https://cilium.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "circleci",
+   "name": "CircleCI",
+   "url": "https://circleci.com/",
+   "status": 200,
+   "finalUrl": "https://circleci.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "civitai",
+   "name": "Civitai",
+   "url": "https://civitai.com/",
+   "status": 200,
+   "finalUrl": "https://civitai.com/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -877,11 +1303,38 @@
    "hostChanged": false
   },
   {
+   "id": "clickhouse",
+   "name": "ClickHouse",
+   "url": "https://clickhouse.com/",
+   "status": 200,
+   "finalUrl": "https://clickhouse.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "cline",
    "name": "Cline",
    "url": "https://cline.bot",
    "status": 200,
    "finalUrl": "https://cline.bot/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "cloudflare-workers",
+   "name": "Cloudflare Workers",
+   "url": "https://workers.cloudflare.com/",
+   "status": 200,
+   "finalUrl": "https://www.cloudflare.com/products/workers/",
+   "verdict": "ok",
+   "hostChanged": true
+  },
+  {
+   "id": "cockroachdb",
+   "name": "CockroachDB",
+   "url": "https://www.cockroachlabs.com/",
+   "status": 200,
+   "finalUrl": "https://www.cockroachlabs.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -961,11 +1414,29 @@
    "hostChanged": false
   },
   {
+   "id": "conductor",
+   "name": "Conductor",
+   "url": "https://conductor-oss.org/",
+   "status": 200,
+   "finalUrl": "https://conductor-oss.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "constitutional-ai-paper",
    "name": "Constitutional AI: Harmlessness from AI Feedback",
    "url": "https://arxiv.org/abs/2212.08073",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2212.08073",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "containerd",
+   "name": "containerd",
+   "url": "https://containerd.io/",
+   "status": 200,
+   "finalUrl": "https://containerd.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1000,6 +1471,15 @@
    "hostChanged": false
   },
   {
+   "id": "coolify",
+   "name": "Coolify",
+   "url": "https://coolify.io/",
+   "status": 200,
+   "finalUrl": "https://coolify.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "coolors",
    "name": "Coolors",
    "url": "https://coolors.co/",
@@ -1021,6 +1501,15 @@
    "hostChanged": false
   },
   {
+   "id": "crafting-interpreters",
+   "name": "Crafting Interpreters",
+   "url": "https://craftinginterpreters.com/",
+   "status": 200,
+   "finalUrl": "https://craftinginterpreters.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "crawl4ai",
    "name": "Crawl4AI",
    "url": "https://crawl4ai.com",
@@ -1030,11 +1519,38 @@
    "hostChanged": false
   },
   {
+   "id": "crawlee",
+   "name": "Crawlee",
+   "url": "https://crawlee.dev/",
+   "status": 200,
+   "finalUrl": "https://crawlee.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "crewai",
    "name": "CrewAI",
    "url": "https://docs.crewai.com",
    "status": 200,
    "finalUrl": "https://docs.crewai.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "crossplane",
+   "name": "Crossplane",
+   "url": "https://www.crossplane.io/",
+   "status": 200,
+   "finalUrl": "https://www.crossplane.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "crowdsec",
+   "name": "CrowdSec",
+   "url": "https://www.crowdsec.net/",
+   "status": 200,
+   "finalUrl": "https://www.crowdsec.net/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1120,6 +1636,15 @@
    "hostChanged": false
   },
   {
+   "id": "dagster",
+   "name": "Dagster",
+   "url": "https://dagster.io/",
+   "status": 200,
+   "finalUrl": "https://dagster.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "daisyui",
    "name": "daisyUI",
    "url": "https://daisyui.com/",
@@ -1145,6 +1670,27 @@
    "status": 200,
    "finalUrl": "https://www.daytona.io/",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "dbeaver",
+   "name": "DBeaver",
+   "url": "https://dbeaver.io/",
+   "status": 200,
+   "finalUrl": "https://dbeaver.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "dbt-core",
+   "name": "dbt Core",
+   "url": "https://github.com/dbt-labs/dbt-core",
+   "status": 200,
+   "finalUrl": "https://github.com/dbt-labs/dbt",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -1205,6 +1751,63 @@
    "hostChanged": false
   },
   {
+   "id": "deepspeed",
+   "name": "DeepSpeed",
+   "url": "https://www.deepspeed.ai/",
+   "status": 200,
+   "finalUrl": "https://www.deepspeed.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "delta",
+   "name": "delta",
+   "url": "https://github.com/dandavison/delta",
+   "status": 200,
+   "finalUrl": "https://github.com/dandavison/delta",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
+   "id": "delta-lake",
+   "name": "Delta Lake",
+   "url": "https://delta.io/",
+   "status": 200,
+   "finalUrl": "https://delta.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "dsp-paper",
+   "name": "Demonstrate-Search-Predict: Composing Retrieval and LMs",
+   "url": "https://arxiv.org/abs/2212.14024",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2212.14024",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "deno",
+   "name": "Deno",
+   "url": "https://deno.com/",
+   "status": 200,
+   "finalUrl": "https://deno.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "ddim-paper",
+   "name": "Denoising Diffusion Implicit Models",
+   "url": "https://arxiv.org/abs/2010.02502",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2010.02502",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "ddpm-paper",
    "name": "Denoising Diffusion Probabilistic Models",
    "url": "https://arxiv.org/abs/2006.11239",
@@ -1241,6 +1844,15 @@
    "hostChanged": false
   },
   {
+   "id": "devbox",
+   "name": "Devbox",
+   "url": "https://www.jetify.com/devbox",
+   "status": 200,
+   "finalUrl": "https://www.jetify.com/devbox",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "development-containers-specification",
    "name": "Development Containers specification",
    "url": "https://containers.dev/",
@@ -1255,6 +1867,15 @@
    "url": "https://diataxis.fr/",
    "status": 200,
    "finalUrl": "https://diataxis.fr/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "difftastic",
+   "name": "Difftastic",
+   "url": "https://difftastic.wilfred.me.uk/",
+   "status": 200,
+   "finalUrl": "https://difftastic.wilfred.me.uk/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1289,6 +1910,15 @@
    "hostChanged": false
   },
   {
+   "id": "directus",
+   "name": "Directus",
+   "url": "https://directus.io/",
+   "status": 200,
+   "finalUrl": "https://directus.com/",
+   "verdict": "ok",
+   "hostChanged": true
+  },
+  {
    "id": "direnv",
    "name": "direnv",
    "url": "https://direnv.net",
@@ -1298,11 +1928,50 @@
    "hostChanged": false
   },
   {
+   "id": "distillation-paper",
+   "name": "Distilling the Knowledge in a Neural Network",
+   "url": "https://arxiv.org/abs/1503.02531",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1503.02531",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "dive",
+   "name": "dive",
+   "url": "https://github.com/wagoodman/dive",
+   "status": 200,
+   "finalUrl": "https://github.com/wagoodman/dive",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "d2l-ai",
    "name": "Dive into Deep Learning",
    "url": "https://d2l.ai/",
    "status": 200,
    "finalUrl": "https://d2l.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "dlt",
+   "name": "dlt",
+   "url": "https://dlthub.com/",
+   "status": 200,
+   "finalUrl": "https://dlthub.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "url": "https://www.docker.com/",
+   "status": 200,
+   "finalUrl": "https://www.docker.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1337,6 +2006,24 @@
    "hostChanged": false
   },
   {
+   "id": "dreambooth-paper",
+   "name": "DreamBooth: Fine Tuning Text-to-Image Diffusion Models",
+   "url": "https://arxiv.org/abs/2208.12242",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2208.12242",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "drizzle-orm",
+   "name": "Drizzle ORM",
+   "url": "https://orm.drizzle.team/",
+   "status": 200,
+   "finalUrl": "https://orm.drizzle.team/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "dspy",
    "name": "DSPy",
    "url": "https://dspy.ai",
@@ -1346,11 +2033,29 @@
    "hostChanged": false
   },
   {
+   "id": "duckdb",
+   "name": "DuckDB",
+   "url": "https://duckdb.org/",
+   "status": 200,
+   "finalUrl": "https://duckdb.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "duolingo",
    "name": "Duolingo",
    "url": "https://www.duolingo.com/",
    "status": 200,
    "finalUrl": "https://www.duolingo.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "duplicati",
+   "name": "Duplicati",
+   "url": "https://duplicati.com/",
+   "status": 200,
+   "finalUrl": "https://duplicati.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1391,6 +2096,15 @@
    "hostChanged": false
   },
   {
+   "id": "elasticsearch",
+   "name": "Elasticsearch",
+   "url": "https://www.elastic.co/elasticsearch",
+   "status": 200,
+   "finalUrl": "https://www.elastic.co/elasticsearch",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "elevenlabs",
    "name": "ElevenLabs",
    "url": "https://elevenlabs.io/",
@@ -1409,11 +2123,74 @@
    "hostChanged": false
   },
   {
+   "id": "detr-paper",
+   "name": "End-to-End Object Detection with Transformers",
+   "url": "https://arxiv.org/abs/2005.12872",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2005.12872",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "envoy",
+   "name": "Envoy",
+   "url": "https://www.envoyproxy.io/",
+   "status": 200,
+   "finalUrl": "https://www.envoyproxy.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "equipping-agents-for-the-real-world-with-agent-skills",
    "name": "Equipping agents for the real world with Agent Skills",
    "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
    "status": 200,
    "finalUrl": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "esbuild",
+   "name": "esbuild",
+   "url": "https://esbuild.github.io/",
+   "status": 200,
+   "finalUrl": "https://esbuild.github.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "eslint",
+   "name": "ESLint",
+   "url": "https://eslint.org/",
+   "status": 200,
+   "finalUrl": "https://eslint.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "espanso",
+   "name": "Espanso",
+   "url": "https://espanso.org/",
+   "status": 200,
+   "finalUrl": "https://espanso.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "esphome",
+   "name": "ESPHome",
+   "url": "https://esphome.io/",
+   "status": 200,
+   "finalUrl": "https://esphome.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "etcd",
+   "name": "etcd",
+   "url": "https://etcd.io/",
+   "status": 200,
+   "finalUrl": "https://etcd.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1503,6 +2280,39 @@
    "hostChanged": false
   },
   {
+   "id": "external-secrets",
+   "name": "External Secrets Operator",
+   "url": "https://external-secrets.io/",
+   "status": 200,
+   "finalUrl": "https://external-secrets.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "eza",
+   "name": "eza",
+   "url": "https://github.com/eza-community/eza",
+   "status": 200,
+   "finalUrl": "https://github.com/eza-community/eza",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
+   "id": "fail2ban",
+   "name": "Fail2ban",
+   "url": "https://github.com/fail2ban/fail2ban",
+   "status": 200,
+   "finalUrl": "https://github.com/fail2ban/fail2ban",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "falco",
    "name": "Falco",
    "url": "https://falco.org/",
@@ -1542,6 +2352,18 @@
    "hostChanged": false
   },
   {
+   "id": "fd",
+   "name": "fd",
+   "url": "https://github.com/sharkdp/fd",
+   "status": 200,
+   "finalUrl": "https://github.com/sharkdp/fd",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "ffuf",
    "name": "ffuf",
    "url": "https://github.com/ffuf/ffuf",
@@ -1554,11 +2376,38 @@
    "hostChanged": false
   },
   {
+   "id": "figma-community",
+   "name": "Figma Community",
+   "url": "https://www.figma.com/community",
+   "status": 403,
+   "finalUrl": "https://www.figma.com/community",
+   "verdict": "blocked",
+   "hostChanged": false
+  },
+  {
    "id": "figma-mcp-server",
    "name": "Figma MCP server",
    "url": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server",
    "status": 200,
    "finalUrl": "https://help.figma.com/hc/en-us/articles/32132100833559-Get-started-with-the-Figma-MCP-server",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "flan-zero-shot-paper",
+   "name": "Finetuned Language Models Are Zero-Shot Learners",
+   "url": "https://arxiv.org/abs/2109.01652",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2109.01652",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "firecrawl",
+   "name": "Firecrawl",
+   "url": "https://www.firecrawl.dev/",
+   "status": 200,
+   "finalUrl": "https://www.firecrawl.dev/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1578,6 +2427,18 @@
    "status": 200,
    "finalUrl": "https://fireworks.ai/",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "flash-attention",
+   "name": "FlashAttention",
+   "url": "https://github.com/Dao-AILab/flash-attention",
+   "status": 200,
+   "finalUrl": "https://github.com/Dao-AILab/flash-attention",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -1611,10 +2472,36 @@
    "id": "flowise",
    "name": "Flowise",
    "url": "https://flowiseai.com",
-   "status": 0,
-   "finalUrl": "https://flowiseai.com",
-   "verdict": "dead",
-   "err": "ENOTFOUND",
+   "status": 200,
+   "finalUrl": "https://flowiseai.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "fluent-bit",
+   "name": "Fluent Bit",
+   "url": "https://fluentbit.io/",
+   "status": 200,
+   "finalUrl": "https://fluentbit.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "flux",
+   "name": "Flux",
+   "url": "https://fluxcd.io/",
+   "status": 200,
+   "finalUrl": "https://fluxcd.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "fly-io",
+   "name": "Fly.io",
+   "url": "https://fly.io/",
+   "status": 200,
+   "finalUrl": "https://fly.io/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -1623,6 +2510,15 @@
    "url": "https://flyonui.com/",
    "status": 200,
    "finalUrl": "https://flyonui.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "flyway",
+   "name": "Flyway",
+   "url": "https://www.red-gate.com/products/flyway/",
+   "status": 200,
+   "finalUrl": "https://www.red-gate.com/products/flyway/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1654,6 +2550,15 @@
    "hostChanged": false
   },
   {
+   "id": "freshrss",
+   "name": "FreshRSS",
+   "url": "https://freshrss.org/",
+   "status": 200,
+   "finalUrl": "https://freshrss.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "graphrag-local-to-global-paper",
    "name": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
    "url": "https://arxiv.org/abs/2404.16130",
@@ -1680,6 +2585,15 @@
    "url": "https://arxiv.org/abs/2305.05176",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2305.05176",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "full-stack-deep-learning",
+   "name": "Full Stack Deep Learning",
+   "url": "https://fullstackdeeplearning.com/",
+   "status": 200,
+   "finalUrl": "https://fullstackdeeplearning.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1742,6 +2656,15 @@
    "finalUrl": "https://notebook.google.com/",
    "verdict": "ok",
    "hostChanged": true
+  },
+  {
+   "id": "gemini-paper",
+   "name": "Gemini: A Family of Highly Capable Multimodal Models",
+   "url": "https://arxiv.org/abs/2312.11805",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2312.11805",
+   "verdict": "ok",
+   "hostChanged": false
   },
   {
    "id": "generative-adversarial-nets-paper",
@@ -1834,6 +2757,15 @@
    "hostChanged": false
   },
   {
+   "id": "gitlab-ci",
+   "name": "GitLab CI/CD",
+   "url": "https://docs.gitlab.com/ci/",
+   "status": 200,
+   "finalUrl": "https://docs.gitlab.com/ci/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "gitleaks",
    "name": "gitleaks",
    "url": "https://github.com/gitleaks/gitleaks",
@@ -1846,13 +2778,13 @@
    "hostChanged": false
   },
   {
-   "id": "godly-website",
-   "name": "Godly",
-   "url": "https://godly.website/",
+   "id": "glm-130b-paper",
+   "name": "GLM-130B: An Open Bilingual Pre-trained Model",
+   "url": "https://arxiv.org/abs/2210.02414",
    "status": 200,
-   "finalUrl": "https://recent.design/?ref=godly",
+   "finalUrl": "https://arxiv.org/abs/2210.02414",
    "verdict": "ok",
-   "hostChanged": true
+   "hostChanged": false
   },
   {
    "id": "google-developer-documentation-style-guide",
@@ -1860,6 +2792,15 @@
    "url": "https://developers.google.com/style",
    "status": 200,
    "finalUrl": "https://developers.google.com/style",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "google-sre-book",
+   "name": "Google SRE Book",
+   "url": "https://sre.google/sre-book/table-of-contents/",
+   "status": 200,
+   "finalUrl": "https://sre.google/sre-book/table-of-contents/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1882,6 +2823,15 @@
    "hostChanged": false
   },
   {
+   "id": "gpqa-paper",
+   "name": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+   "url": "https://arxiv.org/abs/2311.12022",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2311.12022",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "gpt-researcher",
    "name": "GPT Researcher",
    "url": "https://github.com/assafelovic/gpt-researcher",
@@ -1894,11 +2844,29 @@
    "hostChanged": false
   },
   {
+   "id": "gpt4all",
+   "name": "GPT4All",
+   "url": "https://www.nomic.ai/gpt4all",
+   "status": 200,
+   "finalUrl": "https://www.nomic.ai/gpt4all",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "gptq-paper",
    "name": "GPTQ: Accurate Post-Training Quantization for GPT Models",
    "url": "https://arxiv.org/abs/2210.17323",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2210.17323",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "gqa-paper",
+   "name": "GQA: Training Generalized Multi-Query Transformer Models",
+   "url": "https://arxiv.org/abs/2305.13245",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2305.13245",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1912,11 +2880,29 @@
    "hostChanged": false
   },
   {
+   "id": "grafana",
+   "name": "Grafana",
+   "url": "https://grafana.com/oss/grafana/",
+   "status": 200,
+   "finalUrl": "https://grafana.com/oss/grafana/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "k6",
    "name": "Grafana k6",
    "url": "https://k6.io/",
    "status": 200,
    "finalUrl": "https://k6.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "loki",
+   "name": "Grafana Loki",
+   "url": "https://grafana.com/oss/loki/",
+   "status": 200,
+   "finalUrl": "https://grafana.com/oss/loki/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1954,11 +2940,29 @@
    "hostChanged": false
   },
   {
+   "id": "great-expectations",
+   "name": "Great Expectations",
+   "url": "https://greatexpectations.io/",
+   "status": 200,
+   "finalUrl": "https://greatexpectations.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "greptile",
    "name": "Greptile",
    "url": "https://www.greptile.com/",
    "status": 200,
    "finalUrl": "https://www.greptile.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "grist",
+   "name": "Grist",
+   "url": "https://www.getgrist.com/",
+   "status": 200,
+   "finalUrl": "https://www.getgrist.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2014,6 +3018,15 @@
    "hostChanged": false
   },
   {
+   "id": "hackthebox",
+   "name": "Hack The Box",
+   "url": "https://www.hackthebox.com/",
+   "status": 200,
+   "finalUrl": "https://www.hackthebox.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "hacktricks",
    "name": "HackTricks",
    "url": "https://github.com/HackTricks-wiki/hacktricks",
@@ -2038,6 +3051,15 @@
    "hostChanged": false
   },
   {
+   "id": "hammerspoon",
+   "name": "Hammerspoon",
+   "url": "https://www.hammerspoon.org/",
+   "status": 200,
+   "finalUrl": "https://www.hammerspoon.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "hands-on-large-language-models",
    "name": "Hands-On Large Language Models (book code repo)",
    "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
@@ -2050,11 +3072,65 @@
    "hostChanged": false
   },
   {
+   "id": "haproxy",
+   "name": "HAProxy",
+   "url": "https://www.haproxy.org/",
+   "status": 200,
+   "finalUrl": "https://www.haproxy.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "hashcat",
    "name": "hashcat",
    "url": "https://hashcat.net/hashcat/",
    "status": 200,
    "finalUrl": "https://hashcat.net/hashcat/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "consul",
+   "name": "HashiCorp Consul",
+   "url": "https://developer.hashicorp.com/consul",
+   "status": 200,
+   "finalUrl": "https://developer.hashicorp.com/consul",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "nomad",
+   "name": "HashiCorp Nomad",
+   "url": "https://developer.hashicorp.com/nomad",
+   "status": 200,
+   "finalUrl": "https://developer.hashicorp.com/nomad",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "hashicorp-vault",
+   "name": "HashiCorp Vault",
+   "url": "https://www.vaultproject.io/",
+   "status": 200,
+   "finalUrl": "https://developer.hashicorp.com/vault",
+   "verdict": "ok",
+   "hostChanged": true
+  },
+  {
+   "id": "hasura",
+   "name": "Hasura",
+   "url": "https://hasura.io/",
+   "status": 200,
+   "finalUrl": "https://hasura.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "hatchet",
+   "name": "Hatchet",
+   "url": "https://hatchet.run/",
+   "status": 200,
+   "finalUrl": "https://hatchet.run/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2086,11 +3162,47 @@
    "hostChanged": false
   },
   {
+   "id": "headscale",
+   "name": "Headscale",
+   "url": "https://headscale.net/",
+   "status": 200,
+   "finalUrl": "https://headscale.net/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "healthchecks-io",
+   "name": "Healthchecks.io",
+   "url": "https://healthchecks.io/",
+   "status": 200,
+   "finalUrl": "https://healthchecks.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "helicone",
    "name": "Helicone",
    "url": "https://www.helicone.ai",
    "status": 200,
    "finalUrl": "https://www.helicone.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "helix",
+   "name": "Helix",
+   "url": "https://helix-editor.com/",
+   "status": 200,
+   "finalUrl": "https://helix-editor.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "helm",
+   "name": "Helm",
+   "url": "https://helm.sh/",
+   "status": 200,
+   "finalUrl": "https://helm.sh/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2134,6 +3246,15 @@
    "hostChanged": false
   },
   {
+   "id": "dalle2-paper",
+   "name": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+   "url": "https://arxiv.org/abs/2204.06125",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2204.06125",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "higgsfield",
    "name": "Higgsfield",
    "url": "https://higgsfield.ai/",
@@ -2157,6 +3278,33 @@
    "url": "https://arxiv.org/abs/2211.09110",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2211.09110",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "home-assistant",
+   "name": "Home Assistant",
+   "url": "https://www.home-assistant.io/",
+   "status": 200,
+   "finalUrl": "https://www.home-assistant.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "homebridge",
+   "name": "Homebridge",
+   "url": "https://homebridge.io/",
+   "status": 200,
+   "finalUrl": "https://homebridge.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "how-far-can-camels-go",
+   "name": "How Far Can Camels Go? The State of Instruction Tuning",
+   "url": "https://arxiv.org/abs/2306.04751",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2306.04751",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2197,12 +3345,33 @@
    "hostChanged": false
   },
   {
+   "id": "huggingface-spaces",
+   "name": "Hugging Face Spaces",
+   "url": "https://huggingface.co/spaces",
+   "status": 200,
+   "finalUrl": "https://huggingface.co/spaces",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "huggingface-starcoder",
    "name": "HuggingFace + StarCoder",
    "url": "https://huggingface.co/",
    "status": 200,
    "finalUrl": "https://huggingface.co/",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "huginn",
+   "name": "Huginn",
+   "url": "https://github.com/huginn/huginn",
+   "status": 200,
+   "finalUrl": "https://github.com/huginn/huginn",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -2233,6 +3402,24 @@
    "hostChanged": false
   },
   {
+   "id": "ifttt",
+   "name": "IFTTT",
+   "url": "https://ifttt.com/",
+   "status": 200,
+   "finalUrl": "https://ifttt.ai/",
+   "verdict": "ok",
+   "hostChanged": true
+  },
+  {
+   "id": "ignore-previous-prompt",
+   "name": "Ignore Previous Prompt: Attack Techniques For Language Models",
+   "url": "https://arxiv.org/abs/2211.09527",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2211.09527",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "image-to-code",
    "name": "Image to Code",
    "url": "https://github.com/Leonxlnx/imagegen-skills",
@@ -2245,11 +3432,47 @@
    "hostChanged": false
   },
   {
+   "id": "dropout-paper",
+   "name": "Improving neural networks by preventing co-adaptation of feature detectors",
+   "url": "https://arxiv.org/abs/1207.0580",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1207.0580",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "indirect-prompt-injection-paper",
    "name": "Indirect Prompt Injection: Compromising LLM-Integrated Applications",
    "url": "https://arxiv.org/abs/2302.12173",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2302.12173",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "infisical",
+   "name": "Infisical",
+   "url": "https://infisical.com/",
+   "status": 200,
+   "finalUrl": "https://infisical.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "influxdb",
+   "name": "InfluxDB",
+   "url": "https://www.influxdata.com/products/influxdb/",
+   "status": 200,
+   "finalUrl": "https://www.influxdata.com/products/influxdb/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "infracost",
+   "name": "Infracost",
+   "url": "https://www.infracost.io/",
+   "status": 200,
+   "finalUrl": "https://www.infracost.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2311,6 +3534,24 @@
    "hostChanged": false
   },
   {
+   "id": "istio",
+   "name": "Istio",
+   "url": "https://istio.io/",
+   "status": 200,
+   "finalUrl": "https://istio.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "jaeger",
+   "name": "Jaeger",
+   "url": "https://www.jaegertracing.io/",
+   "status": 200,
+   "finalUrl": "https://www.jaegertracing.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "jailbroken-llm-safety-training-paper",
    "name": "Jailbroken: How Does LLM Safety Training Fail?",
    "url": "https://arxiv.org/abs/2307.02483",
@@ -2329,6 +3570,27 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "jax",
+   "name": "JAX",
+   "url": "https://github.com/jax-ml/jax",
+   "status": 200,
+   "finalUrl": "https://github.com/jax-ml/jax",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
+   "id": "jenkins",
+   "name": "Jenkins",
+   "url": "https://www.jenkins.io/",
+   "status": 200,
+   "finalUrl": "https://www.jenkins.io/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -2380,6 +3642,24 @@
    "hostChanged": false
   },
   {
+   "id": "k3s",
+   "name": "K3s",
+   "url": "https://k3s.io/",
+   "status": 200,
+   "finalUrl": "https://k3s.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "k9s",
+   "name": "K9s",
+   "url": "https://k9scli.io/",
+   "status": 200,
+   "finalUrl": "https://k9scli.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "kaggle-learn",
    "name": "Kaggle Learn",
    "url": "https://www.kaggle.com/learn",
@@ -2394,6 +3674,51 @@
    "url": "https://www.kali.org/",
    "status": 200,
    "finalUrl": "https://www.kali.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "karabiner-elements",
+   "name": "Karabiner-Elements",
+   "url": "https://karabiner-elements.pqrs.org/",
+   "status": 200,
+   "finalUrl": "https://karabiner-elements.pqrs.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "keep-a-changelog",
+   "name": "Keep a Changelog",
+   "url": "https://keepachangelog.com/",
+   "status": 200,
+   "finalUrl": "https://keepachangelog.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "keepassxc",
+   "name": "KeePassXC",
+   "url": "https://keepassxc.org/",
+   "status": 200,
+   "finalUrl": "https://keepassxc.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "keras",
+   "name": "Keras",
+   "url": "https://keras.io/",
+   "status": 200,
+   "finalUrl": "https://keras.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "kestra",
+   "name": "Kestra",
+   "url": "https://kestra.io/",
+   "status": 200,
+   "finalUrl": "https://kestra.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2415,6 +3740,15 @@
    "url": "https://www.khanacademy.org/",
    "status": 200,
    "finalUrl": "https://www.khanacademy.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "kind",
+   "name": "kind",
+   "url": "https://kind.sigs.k8s.io/",
+   "status": 200,
+   "finalUrl": "https://kind.sigs.k8s.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2449,6 +3783,18 @@
    "hostChanged": false
   },
   {
+   "id": "kokoro-tts",
+   "name": "Kokoro",
+   "url": "https://github.com/hexgrad/kokoro",
+   "status": 200,
+   "finalUrl": "https://github.com/hexgrad/kokoro",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "krea-ai-gemini-imagen",
    "name": "Krea AI + Gemini Imagen",
    "url": "https://krea.ai/",
@@ -2458,11 +3804,47 @@
    "hostChanged": false
   },
   {
+   "id": "kserve",
+   "name": "KServe",
+   "url": "https://kserve.github.io/website/",
+   "status": 200,
+   "finalUrl": "https://kserve.github.io/website/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "kto-paper",
    "name": "KTO: Model Alignment as Prospect Theoretic Optimization",
    "url": "https://arxiv.org/abs/2402.01306",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2402.01306",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "kubernetes",
+   "name": "Kubernetes",
+   "url": "https://kubernetes.io/",
+   "status": 200,
+   "finalUrl": "https://kubernetes.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "kustomize",
+   "name": "Kustomize",
+   "url": "https://kustomize.io/",
+   "status": 200,
+   "finalUrl": "https://kustomize.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "kyverno",
+   "name": "Kyverno",
+   "url": "https://kyverno.io/",
+   "status": 200,
+   "finalUrl": "https://kyverno.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2551,6 +3933,15 @@
    "hostChanged": false
   },
   {
+   "id": "languagetool",
+   "name": "LanguageTool",
+   "url": "https://languagetool.org/",
+   "status": 200,
+   "finalUrl": "https://languagetool.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "zero-shot-reasoners-paper",
    "name": "Large Language Models are Zero-Shot Reasoners",
    "url": "https://arxiv.org/abs/2205.11916",
@@ -2575,6 +3966,27 @@
    "status": 200,
    "finalUrl": "https://lawsofux.com/",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "layernorm-paper",
+   "name": "Layer Normalization",
+   "url": "https://arxiv.org/abs/1607.06450",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1607.06450",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "lazydocker",
+   "name": "lazydocker",
+   "url": "https://github.com/jesseduffield/lazydocker",
+   "status": 200,
+   "finalUrl": "https://github.com/jesseduffield/lazydocker",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -2604,6 +4016,15 @@
    "url": "https://arxiv.org/abs/2103.00020",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2103.00020",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "lets-encrypt",
+   "name": "Let's Encrypt",
+   "url": "https://letsencrypt.org/",
+   "status": 200,
+   "finalUrl": "https://letsencrypt.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2654,7 +4075,7 @@
    "name": "Lighthouse",
    "url": "https://developer.chrome.com/docs/lighthouse/overview",
    "status": 200,
-   "finalUrl": "https://developer.chrome.com/docs/lighthouse/overview",
+   "finalUrl": "https://developer.chrome.com/docs/lighthouse/overview?hl=ko",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2677,6 +4098,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "litestream",
+   "name": "Litestream",
+   "url": "https://litestream.io/",
+   "status": 200,
+   "finalUrl": "https://litestream.io/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -2706,6 +4136,18 @@
    "url": "https://github.com/ggml-org/llama.cpp",
    "status": 200,
    "finalUrl": "https://github.com/ggml-org/llama.cpp",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
+   "id": "llamafile",
+   "name": "llamafile",
+   "url": "https://github.com/Mozilla-Ocho/llamafile",
+   "status": 200,
+   "finalUrl": "https://github.com/mozilla-ai/llamafile",
    "verdict": "ok",
    "gh": {
     "apiStatus": 403
@@ -2786,11 +4228,14 @@
   },
   {
    "id": "lobechat",
-   "name": "LobeChat",
-   "url": "https://lobehub.com/",
+   "name": "LobeHub (formerly LobeChat)",
+   "url": "https://github.com/lobehub/lobehub",
    "status": 200,
-   "finalUrl": "https://lobehub.com/",
+   "finalUrl": "https://github.com/lobehub/lobehub",
    "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -2820,6 +4265,15 @@
    "url": "https://logseq.com/",
    "status": 200,
    "finalUrl": "https://logseq.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "longhorn",
+   "name": "Longhorn",
+   "url": "https://longhorn.io/",
+   "status": 200,
+   "finalUrl": "https://longhorn.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2876,7 +4330,16 @@
    "name": "Machine Learning Crash Course (Google)",
    "url": "https://developers.google.com/machine-learning/crash-course",
    "status": 200,
-   "finalUrl": "https://developers.google.com/machine-learning/crash-course?hl=fa",
+   "finalUrl": "https://developers.google.com/machine-learning/crash-course",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "macrodroid",
+   "name": "MacroDroid",
+   "url": "https://www.macrodroid.com/",
+   "status": 200,
+   "finalUrl": "https://macrodroid.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2938,11 +4401,29 @@
    "hostChanged": false
   },
   {
+   "id": "mariadb",
+   "name": "MariaDB",
+   "url": "https://mariadb.org/",
+   "status": 200,
+   "finalUrl": "https://mariadb.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "marp",
    "name": "Marp",
    "url": "https://marp.app/",
    "status": 200,
    "finalUrl": "https://marp.app/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "mae-paper",
+   "name": "Masked Autoencoders Are Scalable Vision Learners",
+   "url": "https://arxiv.org/abs/2111.06377",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2111.06377",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3046,11 +4527,38 @@
    "hostChanged": false
   },
   {
+   "id": "megatron-lm-paper",
+   "name": "Megatron-LM: Training Multi-Billion Parameter Language Models",
+   "url": "https://arxiv.org/abs/1909.08053",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1909.08053",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "meilisearch",
+   "name": "Meilisearch",
+   "url": "https://www.meilisearch.com/",
+   "status": 200,
+   "finalUrl": "https://www.meilisearch.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "mem0",
    "name": "Mem0",
    "url": "https://mem0.ai",
    "status": 200,
    "finalUrl": "https://mem0.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "memcached",
+   "name": "Memcached",
+   "url": "https://memcached.org/",
+   "status": 200,
+   "finalUrl": "https://memcached.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3094,6 +4602,15 @@
    "hostChanged": false
   },
   {
+   "id": "metabase",
+   "name": "Metabase",
+   "url": "https://www.metabase.com/",
+   "status": 200,
+   "finalUrl": "https://www.metabase.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "metagpt",
    "name": "MetaGPT",
    "url": "https://github.com/FoundationAgents/MetaGPT",
@@ -3120,6 +4637,24 @@
    "url": "https://milvus.io",
    "status": 200,
    "finalUrl": "https://milvus.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "miniflux",
+   "name": "Miniflux",
+   "url": "https://miniflux.app/",
+   "status": 200,
+   "finalUrl": "https://miniflux.app/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "minikube",
+   "name": "minikube",
+   "url": "https://minikube.sigs.k8s.io/",
+   "status": 200,
+   "finalUrl": "https://minikube.sigs.k8s.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3197,6 +4732,15 @@
    "hostChanged": false
   },
   {
+   "id": "mlc-llm",
+   "name": "MLC LLM",
+   "url": "https://llm.mlc.ai/",
+   "status": 200,
+   "finalUrl": "https://llm.mlc.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "mlflow",
    "name": "MLflow",
    "url": "https://mlflow.org/",
@@ -3245,6 +4789,15 @@
    "hostChanged": false
   },
   {
+   "id": "mongodb",
+   "name": "MongoDB",
+   "url": "https://www.mongodb.com/",
+   "status": 200,
+   "finalUrl": "https://www.mongodb.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "monkeytype",
    "name": "Monkeytype",
    "url": "https://github.com/monkeytypegame/monkeytype",
@@ -3284,11 +4837,38 @@
    "hostChanged": false
   },
   {
+   "id": "mypy",
+   "name": "mypy",
+   "url": "https://mypy-lang.org/",
+   "status": 200,
+   "finalUrl": "https://mypy-lang.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "mysql",
+   "name": "MySQL",
+   "url": "https://www.mysql.com/",
+   "status": 200,
+   "finalUrl": "https://www.mysql.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "n8n",
    "name": "n8n",
    "url": "https://n8n.io/",
    "status": 200,
    "finalUrl": "https://n8n.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "nand2tetris",
+   "name": "Nand2Tetris",
+   "url": "https://www.nand2tetris.org/",
+   "status": 200,
+   "finalUrl": "https://www.nand2tetris.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3305,6 +4885,15 @@
    "hostChanged": false
   },
   {
+   "id": "nats",
+   "name": "NATS",
+   "url": "https://nats.io/",
+   "status": 200,
+   "finalUrl": "https://nats.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "nemo-guardrails",
    "name": "NeMo Guardrails",
    "url": "https://github.com/NVIDIA-NeMo/Guardrails",
@@ -3317,11 +4906,65 @@
    "hostChanged": false
   },
   {
+   "id": "neo4j",
+   "name": "Neo4j",
+   "url": "https://neo4j.com/",
+   "status": 200,
+   "finalUrl": "https://neo4j.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "neon",
+   "name": "Neon",
+   "url": "https://neon.com/",
+   "status": 200,
+   "finalUrl": "https://neon.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "neovim",
+   "name": "Neovim",
+   "url": "https://neovim.io/",
+   "status": 200,
+   "finalUrl": "https://neovim.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "netdata",
+   "name": "Netdata",
+   "url": "https://www.netdata.cloud/",
+   "status": 200,
+   "finalUrl": "https://www.netdata.cloud/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "netlify",
+   "name": "Netlify",
+   "url": "https://www.netlify.com/",
+   "status": 200,
+   "finalUrl": "https://www.netlify.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "netlify-documentation",
    "name": "Netlify documentation",
    "url": "https://docs.netlify.com",
    "status": 200,
    "finalUrl": "https://docs.netlify.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "bahdanau-attention",
+   "name": "Neural Machine Translation by Jointly Learning to Align and Translate",
+   "url": "https://arxiv.org/abs/1409.0473",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1409.0473",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3340,6 +4983,24 @@
    "url": "https://nextjs.org/",
    "status": 200,
    "finalUrl": "https://nextjs.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "nginx",
+   "name": "nginx",
+   "url": "https://nginx.org/",
+   "status": 200,
+   "finalUrl": "https://nginx.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "nginx-proxy-manager",
+   "name": "Nginx Proxy Manager",
+   "url": "https://nginxproxymanager.com/",
+   "status": 200,
+   "finalUrl": "https://nginxproxymanager.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3383,6 +5044,15 @@
    "hostChanged": false
   },
   {
+   "id": "nix",
+   "name": "Nix",
+   "url": "https://nixos.org/",
+   "status": 200,
+   "finalUrl": "https://nixos.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "nmap",
    "name": "Nmap",
    "url": "https://nmap.org/",
@@ -3392,11 +5062,38 @@
    "hostChanged": false
   },
   {
+   "id": "nocodb",
+   "name": "NocoDB",
+   "url": "https://nocodb.com/",
+   "status": 200,
+   "finalUrl": "https://nocodb.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "node-red",
+   "name": "Node-RED",
+   "url": "https://nodered.org/",
+   "status": 200,
+   "finalUrl": "https://nodered.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "notion-mcp",
    "name": "Notion MCP",
    "url": "https://developers.notion.com/docs/mcp",
    "status": 200,
    "finalUrl": "https://developers.notion.com/guides/mcp/overview",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "ntfy",
+   "name": "ntfy",
+   "url": "https://ntfy.sh/",
+   "status": 200,
+   "finalUrl": "https://ntfy.sh/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3418,6 +5115,15 @@
    "url": "https://build.nvidia.com/",
    "status": 200,
    "finalUrl": "https://build.nvidia.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "nx",
+   "name": "Nx",
+   "url": "https://nx.dev/",
+   "status": 200,
+   "finalUrl": "https://nx.dev/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3452,6 +5158,15 @@
    "hostChanged": false
   },
   {
+   "id": "onnx-runtime",
+   "name": "ONNX Runtime",
+   "url": "https://onnxruntime.ai/",
+   "status": 200,
+   "finalUrl": "https://onnxruntime.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "open-interpreter",
    "name": "Open Interpreter",
    "url": "https://www.openinterpreter.com",
@@ -3466,6 +5181,15 @@
    "url": "https://openlibrary.org/",
    "status": 200,
    "finalUrl": "https://openlibrary.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "open-policy-agent",
+   "name": "Open Policy Agent",
+   "url": "https://www.openpolicyagent.org/",
+   "status": 200,
+   "finalUrl": "https://www.openpolicyagent.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3554,11 +5278,32 @@
    "hostChanged": false
   },
   {
+   "id": "openllmetry",
+   "name": "OpenLLMetry",
+   "url": "https://github.com/traceloop/openllmetry",
+   "status": 200,
+   "finalUrl": "https://github.com/traceloop/openllmetry",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "openrouter",
    "name": "OpenRouter",
    "url": "https://openrouter.ai",
    "status": 200,
    "finalUrl": "https://openrouter.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "opensearch",
+   "name": "OpenSearch",
+   "url": "https://opensearch.org/",
+   "status": 200,
+   "finalUrl": "https://opensearch.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3587,6 +5332,15 @@
    "hostChanged": false
   },
   {
+   "id": "opentelemetry",
+   "name": "OpenTelemetry",
+   "url": "https://opentelemetry.io/",
+   "status": 200,
+   "finalUrl": "https://opentelemetry.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "opentelemetry-genai-semconv",
    "name": "OpenTelemetry GenAI semantic conventions",
    "url": "https://github.com/open-telemetry/semantic-conventions-genai",
@@ -3599,12 +5353,57 @@
    "hostChanged": false
   },
   {
+   "id": "opentofu",
+   "name": "OpenTofu",
+   "url": "https://opentofu.org/",
+   "status": 200,
+   "finalUrl": "https://opentofu.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "ostep",
+   "name": "Operating Systems: Three Easy Pieces",
+   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+   "status": 200,
+   "finalUrl": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "opt-paper",
+   "name": "OPT: Open Pre-trained Transformer Language Models",
+   "url": "https://arxiv.org/abs/2205.01068",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2205.01068",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "org-mode",
+   "name": "Org mode",
+   "url": "https://orgmode.org/",
+   "status": 200,
+   "finalUrl": "https://orgmode.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "osha-computer-workstations-etool",
    "name": "OSHA Computer Workstations eTool",
    "url": "https://www.osha.gov/etools/computer-workstations",
    "status": 403,
    "finalUrl": "https://www.osha.gov/etools/computer-workstations",
    "verdict": "blocked",
+   "hostChanged": false
+  },
+  {
+   "id": "osquery",
+   "name": "osquery",
+   "url": "https://osquery.io/",
+   "status": 200,
+   "finalUrl": "https://osquery.io/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -3704,11 +5503,47 @@
    "hostChanged": false
   },
   {
+   "id": "packer",
+   "name": "Packer",
+   "url": "https://developer.hashicorp.com/packer",
+   "status": 200,
+   "finalUrl": "https://developer.hashicorp.com/packer",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "pagefind",
    "name": "Pagefind",
    "url": "https://pagefind.app/",
    "status": 200,
    "finalUrl": "https://pagefind.app/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "palm-paper",
+   "name": "PaLM: Scaling Language Modeling with Pathways",
+   "url": "https://arxiv.org/abs/2204.02311",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2204.02311",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "pandas",
+   "name": "pandas",
+   "url": "https://pandas.pydata.org/",
+   "status": 200,
+   "finalUrl": "https://pandas.pydata.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "pandoc",
+   "name": "Pandoc",
+   "url": "https://pandoc.org/",
+   "status": 200,
+   "finalUrl": "https://pandoc.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3725,9 +5560,10 @@
    "id": "park-ui",
    "name": "Park UI",
    "url": "https://park-ui.com/",
-   "status": 200,
+   "status": 0,
    "finalUrl": "https://park-ui.com/",
-   "verdict": "ok",
+   "verdict": "error",
+   "err": "UND_ERR_CONNECT_TIMEOUT",
    "hostChanged": false
   },
   {
@@ -3746,6 +5582,18 @@
    "status": 200,
    "finalUrl": "https://paulgraham.com/articles.html",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "peft",
+   "name": "PEFT",
+   "url": "https://github.com/huggingface/peft",
+   "status": 200,
+   "finalUrl": "https://github.com/huggingface/peft",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -3782,6 +5630,15 @@
    "hostChanged": false
   },
   {
+   "id": "pgadmin",
+   "name": "pgAdmin",
+   "url": "https://www.pgadmin.org/",
+   "status": 200,
+   "finalUrl": "https://www.pgadmin.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "pgvector",
    "name": "pgvector",
    "url": "https://github.com/pgvector/pgvector",
@@ -3799,6 +5656,24 @@
    "url": "https://phosphoricons.com",
    "status": 200,
    "finalUrl": "https://phosphoricons.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "imagen-paper",
+   "name": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+   "url": "https://arxiv.org/abs/2205.11487",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2205.11487",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "picoctf",
+   "name": "picoCTF",
+   "url": "https://picoctf.org/",
+   "status": 200,
+   "finalUrl": "https://picoctf.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3829,6 +5704,15 @@
    "url": "https://docs.pipecat.ai",
    "status": 200,
    "finalUrl": "https://docs.pipecat.ai/overview/introduction",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "pipedream",
+   "name": "Pipedream",
+   "url": "https://pipedream.com/",
+   "status": 200,
+   "finalUrl": "https://pipedream.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3884,6 +5768,33 @@
    "hostChanged": false
   },
   {
+   "id": "pocketbase",
+   "name": "PocketBase",
+   "url": "https://pocketbase.io/",
+   "status": 200,
+   "finalUrl": "https://pocketbase.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "podman",
+   "name": "Podman",
+   "url": "https://podman.io/",
+   "status": 200,
+   "finalUrl": "https://podman.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "polars",
+   "name": "Polars",
+   "url": "https://pola.rs/",
+   "status": 200,
+   "finalUrl": "https://pola.rs/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "pomofocus",
    "name": "Pomofocus",
    "url": "https://pomofocus.io/",
@@ -3905,6 +5816,15 @@
    "hostChanged": false
   },
   {
+   "id": "portainer",
+   "name": "Portainer",
+   "url": "https://www.portainer.io/",
+   "status": 200,
+   "finalUrl": "https://www.portainer.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "portkey",
    "name": "Portkey",
    "url": "https://portkey.ai/",
@@ -3912,6 +5832,24 @@
    "finalUrl": "https://portkey.ai/",
    "verdict": "ok",
    "hostChanged": false
+  },
+  {
+   "id": "postgresql",
+   "name": "PostgreSQL",
+   "url": "https://www.postgresql.org/",
+   "status": 200,
+   "finalUrl": "https://www.postgresql.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "postgrest",
+   "name": "PostgREST",
+   "url": "https://postgrest.org/",
+   "status": 200,
+   "finalUrl": "https://docs.postgrest.org/en/v16/",
+   "verdict": "ok",
+   "hostChanged": true
   },
   {
    "id": "practical-deep-learning-for-coders",
@@ -3941,11 +5879,38 @@
    "hostChanged": false
   },
   {
+   "id": "prefect",
+   "name": "Prefect",
+   "url": "https://www.prefect.io/",
+   "status": 200,
+   "finalUrl": "https://www.prefect.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "preline-ui",
    "name": "Preline UI",
    "url": "https://preline.co/",
    "status": 200,
    "finalUrl": "https://preline.co/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "prettier",
+   "name": "Prettier",
+   "url": "https://prettier.io/",
+   "status": 200,
+   "finalUrl": "https://prettier.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "prisma",
+   "name": "Prisma ORM",
+   "url": "https://www.prisma.io/orm",
+   "status": 200,
+   "finalUrl": "https://www.prisma.io/orm",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3986,6 +5951,15 @@
    "hostChanged": false
   },
   {
+   "id": "prometheus",
+   "name": "Prometheus",
+   "url": "https://prometheus.io/",
+   "status": 200,
+   "finalUrl": "https://prometheus.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "prompt-engineering",
    "name": "Prompt Engineering",
    "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
@@ -4013,6 +5987,24 @@
    "hostChanged": false
   },
   {
+   "id": "pulumi",
+   "name": "Pulumi",
+   "url": "https://www.pulumi.com/",
+   "status": 200,
+   "finalUrl": "https://www.pulumi.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "puppeteer",
+   "name": "Puppeteer",
+   "url": "https://pptr.dev/",
+   "status": 200,
+   "finalUrl": "https://pptr.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "pydantic-ai",
    "name": "Pydantic AI",
    "url": "https://pydantic.dev/docs/ai/",
@@ -4028,6 +6020,18 @@
    "status": 200,
    "finalUrl": "https://pydantic.dev/logfire",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "pyright",
+   "name": "Pyright",
+   "url": "https://github.com/microsoft/pyright",
+   "status": 200,
+   "finalUrl": "https://github.com/microsoft/pyright",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -4050,6 +6054,24 @@
    "finalUrl": "https://docs.pytest.org/en/stable/",
    "verdict": "ok",
    "hostChanged": false
+  },
+  {
+   "id": "pytorch",
+   "name": "PyTorch",
+   "url": "https://pytorch.org/",
+   "status": 200,
+   "finalUrl": "https://pytorch.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "pytorch-lightning",
+   "name": "PyTorch Lightning",
+   "url": "https://lightning.ai/pytorch-lightning",
+   "status": 200,
+   "finalUrl": "https://github.com/lightning-ai/pytorch-lightning",
+   "verdict": "ok",
+   "hostChanged": true
   },
   {
    "id": "pytorch-tutorials",
@@ -4109,11 +6131,29 @@
    "hostChanged": false
   },
   {
+   "id": "questdb",
+   "name": "QuestDB",
+   "url": "https://questdb.com/",
+   "status": 200,
+   "finalUrl": "https://questdb.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "qwen2-5-paper",
    "name": "Qwen2.5 Technical Report",
    "url": "https://arxiv.org/abs/2412.15115",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2412.15115",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "rabbitmq",
+   "name": "RabbitMQ",
+   "url": "https://www.rabbitmq.com/",
+   "status": 200,
+   "finalUrl": "https://www.rabbitmq.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4175,13 +6215,31 @@
    "hostChanged": false
   },
   {
+   "id": "raycast",
+   "name": "Raycast",
+   "url": "https://www.raycast.com/",
+   "status": 200,
+   "finalUrl": "https://www.raycast.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "rclone",
+   "name": "rclone",
+   "url": "https://rclone.org/",
+   "status": 200,
+   "finalUrl": "https://rclone.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "react-aria",
    "name": "React Aria",
-   "url": "https://react-spectrum.adobe.com/react-aria/",
+   "url": "https://react-aria.adobe.com/",
    "status": 200,
    "finalUrl": "https://react-aria.adobe.com/",
    "verdict": "ok",
-   "hostChanged": true
+   "hostChanged": false
   },
   {
    "id": "react-bits",
@@ -4211,6 +6269,15 @@
    "hostChanged": false
   },
   {
+   "id": "realm-paper",
+   "name": "REALM: Retrieval-Augmented Language Model Pre-Training",
+   "url": "https://arxiv.org/abs/2002.08909",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2002.08909",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "realtime-colors",
    "name": "Realtime Colors",
    "url": "https://www.realtimecolors.com/",
@@ -4234,6 +6301,15 @@
    "url": "https://arxiv.org/abs/2202.03286",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2202.03286",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "redpanda",
+   "name": "Redpanda",
+   "url": "https://www.redpanda.com/",
+   "status": 200,
+   "finalUrl": "https://www.redpanda.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4274,6 +6350,15 @@
    "hostChanged": false
   },
   {
+   "id": "render",
+   "name": "Render",
+   "url": "https://render.com/",
+   "status": 200,
+   "finalUrl": "https://render.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "renovate",
    "name": "Renovate",
    "url": "https://docs.renovatebot.com/",
@@ -4288,6 +6373,24 @@
    "url": "https://replicate.com/",
    "status": 200,
    "finalUrl": "https://replicate.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "restic",
+   "name": "restic",
+   "url": "https://restic.net/",
+   "status": 200,
+   "finalUrl": "https://restic.net/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "retool",
+   "name": "Retool",
+   "url": "https://retool.com/",
+   "status": 200,
+   "finalUrl": "https://retool.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4340,6 +6443,15 @@
    "hostChanged": false
   },
   {
+   "id": "roformer-rope",
+   "name": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+   "url": "https://arxiv.org/abs/2104.09864",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2104.09864",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "roo-code",
    "name": "Roo Code",
    "url": "https://roocode.com",
@@ -4347,6 +6459,15 @@
    "finalUrl": "https://roomote.dev/",
    "verdict": "ok",
    "hostChanged": true
+  },
+  {
+   "id": "rmsnorm-paper",
+   "name": "Root Mean Square Layer Normalization",
+   "url": "https://arxiv.org/abs/1910.07467",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1910.07467",
+   "verdict": "ok",
+   "hostChanged": false
   },
   {
    "id": "rosen-charts",
@@ -4379,6 +6500,24 @@
    "hostChanged": false
   },
   {
+   "id": "rundeck",
+   "name": "Rundeck",
+   "url": "https://www.rundeck.com/",
+   "status": 200,
+   "finalUrl": "https://www.rundeck.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "dit-paper",
+   "name": "Scalable Diffusion Models with Transformers",
+   "url": "https://arxiv.org/abs/2212.09748",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2212.09748",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "flan-instruction-finetuning-paper",
    "name": "Scaling Instruction-Finetuned Language Models",
    "url": "https://arxiv.org/abs/2210.11416",
@@ -4406,6 +6545,45 @@
    "hostChanged": false
   },
   {
+   "id": "sd3-paper",
+   "name": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+   "url": "https://arxiv.org/abs/2403.03206",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2403.03206",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "scikit-learn",
+   "name": "scikit-learn",
+   "url": "https://scikit-learn.org/",
+   "status": 200,
+   "finalUrl": "https://scikit-learn.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "scrapy",
+   "name": "Scrapy",
+   "url": "https://scrapy.org/",
+   "status": 200,
+   "finalUrl": "https://www.scrapy.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "sealed-secrets",
+   "name": "Sealed Secrets",
+   "url": "https://github.com/bitnami-labs/sealed-secrets",
+   "status": 200,
+   "finalUrl": "https://github.com/bitnami/sealed-secrets",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "seclists",
    "name": "SecLists",
    "url": "https://github.com/danielmiessler/SecLists",
@@ -4415,6 +6593,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "selenium",
+   "name": "Selenium",
+   "url": "https://www.selenium.dev/",
+   "status": 200,
+   "finalUrl": "https://www.selenium.dev/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -4499,6 +6686,15 @@
    "hostChanged": false
   },
   {
+   "id": "seq2seq-paper",
+   "name": "Sequence to Sequence Learning with Neural Networks",
+   "url": "https://arxiv.org/abs/1409.3215",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1409.3215",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "serena",
    "name": "Serena",
    "url": "https://oraios.github.io/serena",
@@ -4556,11 +6752,38 @@
    "hostChanged": false
   },
   {
+   "id": "signoz",
+   "name": "SigNoz",
+   "url": "https://signoz.io/",
+   "status": 200,
+   "finalUrl": "https://signoz.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "silverbullet",
+   "name": "SilverBullet",
+   "url": "https://silverbullet.md/",
+   "status": 200,
+   "finalUrl": "https://silverbullet.md/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "google-sre-books",
    "name": "Site Reliability Engineering (Google SRE books)",
    "url": "https://sre.google/books/",
    "status": 200,
    "finalUrl": "https://sre.google/books/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "skaffold",
+   "name": "Skaffold",
+   "url": "https://skaffold.dev/",
+   "status": 200,
+   "finalUrl": "https://skaffold.dev/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4581,6 +6804,15 @@
    "finalUrl": "https://skiper-ui.com/",
    "verdict": "ok",
    "hostChanged": false
+  },
+  {
+   "id": "skypilot",
+   "name": "SkyPilot",
+   "url": "https://skypilot.readthedocs.io/",
+   "status": 200,
+   "finalUrl": "https://docs.skypilot.ai/en/latest/",
+   "verdict": "ok",
+   "hostChanged": true
   },
   {
    "id": "skyvern",
@@ -4664,11 +6896,47 @@
    "hostChanged": false
   },
   {
+   "id": "sparks-of-agi",
+   "name": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+   "url": "https://arxiv.org/abs/2303.12712",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2303.12712",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "sqlfluff",
+   "name": "SQLFluff",
+   "url": "https://sqlfluff.com/",
+   "status": 200,
+   "finalUrl": "https://www.sqlfluff.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "sqlite",
+   "name": "SQLite",
+   "url": "https://www.sqlite.org/",
+   "status": 200,
+   "finalUrl": "https://www.sqlite.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "sqlmap",
    "name": "sqlmap",
    "url": "https://sqlmap.org/",
    "status": 200,
    "finalUrl": "https://sqlmap.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "sqlmesh",
+   "name": "SQLMesh",
+   "url": "https://sqlmesh.readthedocs.io/",
+   "status": 200,
+   "finalUrl": "https://sqlmesh.readthedocs.io/en/stable/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4730,6 +6998,24 @@
    "hostChanged": false
   },
   {
+   "id": "cs229-machine-learning",
+   "name": "Stanford CS229: Machine Learning",
+   "url": "https://cs229.stanford.edu/",
+   "status": 200,
+   "finalUrl": "https://cs229.stanford.edu/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "cs231n-vision",
+   "name": "Stanford CS231n: Deep Learning for Computer Vision",
+   "url": "https://cs231n.stanford.edu/",
+   "status": 200,
+   "finalUrl": "https://cs231n.stanford.edu/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "stanford-cs25-transformers-united",
    "name": "Stanford CS25: Transformers United V6",
    "url": "https://web.stanford.edu/class/cs25",
@@ -4757,11 +7043,65 @@
    "hostChanged": false
   },
   {
+   "id": "starrocks",
+   "name": "StarRocks",
+   "url": "https://www.starrocks.io/",
+   "status": 200,
+   "finalUrl": "https://www.starrocks.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "starship",
+   "name": "Starship",
+   "url": "https://starship.rs/",
+   "status": 200,
+   "finalUrl": "https://starship.rs/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "storybook",
    "name": "Storybook",
    "url": "https://storybook.js.org",
    "status": 200,
    "finalUrl": "https://storybook.js.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "strapi",
+   "name": "Strapi",
+   "url": "https://strapi.io/",
+   "status": 200,
+   "finalUrl": "https://strapi.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "streamlit",
+   "name": "Streamlit",
+   "url": "https://streamlit.io/",
+   "status": 200,
+   "finalUrl": "https://streamlit.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "stretchly",
+   "name": "Stretchly",
+   "url": "https://hovancik.net/stretchly/",
+   "status": 200,
+   "finalUrl": "https://hovancik.net/stretchly/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "supabase",
+   "name": "Supabase",
+   "url": "https://supabase.com/",
+   "status": 200,
+   "finalUrl": "https://supabase.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4808,6 +7148,15 @@
    "hostChanged": false
   },
   {
+   "id": "surrealdb",
+   "name": "SurrealDB",
+   "url": "https://surrealdb.com/",
+   "status": 200,
+   "finalUrl": "https://surrealdb.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "svelte",
    "name": "Svelte",
    "url": "https://svelte.dev/",
@@ -4822,6 +7171,15 @@
    "url": "https://jakearchibald.github.io/svgomg/",
    "status": 200,
    "finalUrl": "https://jakearchibald.github.io/svgomg/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "swc",
+   "name": "SWC",
+   "url": "https://swc.rs/",
+   "status": 200,
+   "finalUrl": "https://swc.rs/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4856,6 +7214,15 @@
    "hostChanged": false
   },
   {
+   "id": "swin-transformer",
+   "name": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+   "url": "https://arxiv.org/abs/2103.14030",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2103.14030",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "switch-transformers-paper",
    "name": "Switch Transformers: Scaling to Trillion Parameter Models",
    "url": "https://arxiv.org/abs/2101.03961",
@@ -4874,6 +7241,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "syncthing",
+   "name": "Syncthing",
+   "url": "https://syncthing.net/",
+   "status": 200,
+   "finalUrl": "https://syncthing.net/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -4898,6 +7274,15 @@
    "hostChanged": false
   },
   {
+   "id": "tailscale",
+   "name": "Tailscale",
+   "url": "https://tailscale.com/",
+   "status": 200,
+   "finalUrl": "https://tailscale.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "tailwind-css",
    "name": "Tailwind CSS",
    "url": "https://tailwindcss.com",
@@ -4916,6 +7301,15 @@
    "hostChanged": false
   },
   {
+   "id": "taskwarrior",
+   "name": "Taskwarrior",
+   "url": "https://taskwarrior.org/",
+   "status": 200,
+   "finalUrl": "https://taskwarrior.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "taste-skill",
    "name": "Taste Skill",
    "url": "https://github.com/Leonxlnx/taste-skill",
@@ -4925,6 +7319,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "tekton",
+   "name": "Tekton",
+   "url": "https://tekton.dev/",
+   "status": 200,
+   "finalUrl": "https://tekton.dev/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -4949,23 +7352,47 @@
    "hostChanged": false
   },
   {
+   "id": "termux",
+   "name": "Termux",
+   "url": "https://termux.dev/",
+   "status": 200,
+   "finalUrl": "https://termux.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "terraform",
+   "name": "Terraform",
+   "url": "https://www.terraform.io/",
+   "status": 200,
+   "finalUrl": "https://developer.hashicorp.com/terraform",
+   "verdict": "ok",
+   "hostChanged": true
+  },
+  {
+   "id": "terraform-docs",
+   "name": "terraform-docs",
+   "url": "https://terraform-docs.io/",
+   "status": 200,
+   "finalUrl": "https://terraform-docs.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "terragrunt",
+   "name": "Terragrunt",
+   "url": "https://terragrunt.com/",
+   "status": 200,
+   "finalUrl": "https://terragrunt.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "text-generation-inference",
    "name": "Text Generation Inference",
    "url": "https://github.com/huggingface/text-generation-inference",
    "status": 200,
    "finalUrl": "https://github.com/huggingface/text-generation-inference",
-   "verdict": "ok",
-   "gh": {
-    "apiStatus": 403
-   },
-   "hostChanged": false
-  },
-  {
-   "id": "text-generation-webui",
-   "name": "Text Generation WebUI",
-   "url": "https://github.com/oobabooga/text-generation-webui",
-   "status": 200,
-   "finalUrl": "https://github.com/oobabooga/textgen",
    "verdict": "ok",
    "gh": {
     "apiStatus": 403
@@ -4979,6 +7406,30 @@
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2306.11644",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "text-generation-webui",
+   "name": "textgen (formerly Text Generation WebUI)",
+   "url": "https://github.com/oobabooga/textgen",
+   "status": 200,
+   "finalUrl": "https://github.com/oobabooga/textgen",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
+   "id": "tflint",
+   "name": "TFLint",
+   "url": "https://github.com/terraform-linters/tflint",
+   "status": 200,
+   "finalUrl": "https://github.com/terraform-linters/tflint",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -5008,6 +7459,15 @@
    "url": "https://fs.blog/feynman-technique/",
    "status": 200,
    "finalUrl": "https://fs.blog/feynman-technique/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "grugbrain-dev",
+   "name": "The Grug Brained Developer",
+   "url": "https://grugbrain.dev/",
+   "status": 200,
+   "finalUrl": "https://grugbrain.dev/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5084,6 +7544,15 @@
    "hostChanged": false
   },
   {
+   "id": "twelve-factor-app",
+   "name": "The Twelve-Factor App",
+   "url": "https://12factor.net/",
+   "status": 200,
+   "finalUrl": "https://12factor.net/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "theharvester",
    "name": "theHarvester",
    "url": "https://github.com/laramies/theHarvester",
@@ -5105,6 +7574,24 @@
    "hostChanged": false
   },
   {
+   "id": "tidb",
+   "name": "TiDB",
+   "url": "https://www.pingcap.com/tidb/",
+   "status": 200,
+   "finalUrl": "https://www.pingcap.com/tidb/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "tiddlywiki",
+   "name": "TiddlyWiki",
+   "url": "https://tiddlywiki.com/",
+   "status": 200,
+   "finalUrl": "https://tiddlywiki.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "time-complexity-cheat-sheet",
    "name": "Time Complexity Cheat Sheet",
    "url": "https://bigocheatsheet.com/",
@@ -5114,11 +7601,41 @@
    "hostChanged": false
   },
   {
+   "id": "timescaledb",
+   "name": "TimescaleDB",
+   "url": "https://www.timescale.com/",
+   "status": 200,
+   "finalUrl": "https://www.tigerdata.com/",
+   "verdict": "ok",
+   "hostChanged": true
+  },
+  {
    "id": "tldr-pages",
    "name": "tldr pages",
    "url": "https://tldr.sh",
    "status": 200,
    "finalUrl": "https://tldr.sh/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "tmux",
+   "name": "tmux",
+   "url": "https://github.com/tmux/tmux",
+   "status": 200,
+   "finalUrl": "https://github.com/tmux/tmux",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
+   "id": "todoist",
+   "name": "Todoist",
+   "url": "https://todoist.com/",
+   "status": 200,
+   "finalUrl": "https://www.todoist.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5141,11 +7658,38 @@
    "hostChanged": false
   },
   {
+   "id": "tooljet",
+   "name": "ToolJet",
+   "url": "https://www.tooljet.com/",
+   "status": 200,
+   "finalUrl": "https://tooljet.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "toolllm-paper",
    "name": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
    "url": "https://arxiv.org/abs/2307.16789",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2307.16789",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "traefik",
+   "name": "Traefik",
+   "url": "https://traefik.io/traefik/",
+   "status": 200,
+   "finalUrl": "https://traefik.io/traefik",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "alibi-paper",
+   "name": "Train Short, Test Long: Attention with Linear Biases (ALiBi)",
+   "url": "https://arxiv.org/abs/2108.12409",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2108.12409",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5159,6 +7703,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "anthropic-hh-rlhf",
+   "name": "Training a Helpful and Harmless Assistant with RLHF",
+   "url": "https://arxiv.org/abs/2204.05862",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/2204.05862",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -5219,11 +7772,53 @@
    "hostChanged": false
   },
   {
+   "id": "trigger-dev",
+   "name": "Trigger.dev",
+   "url": "https://trigger.dev/",
+   "status": 200,
+   "finalUrl": "https://trigger.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "trino",
+   "name": "Trino",
+   "url": "https://trino.io/",
+   "status": 200,
+   "finalUrl": "https://trino.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "triton-inference-server",
+   "name": "Triton Inference Server",
+   "url": "https://github.com/triton-inference-server/server",
+   "status": 200,
+   "finalUrl": "https://github.com/triton-inference-server/server",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "trivy",
    "name": "Trivy",
    "url": "https://github.com/aquasecurity/trivy",
    "status": 200,
    "finalUrl": "https://github.com/aquasecurity/trivy",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
+   "id": "trl",
+   "name": "TRL",
+   "url": "https://github.com/huggingface/trl",
+   "status": 200,
+   "finalUrl": "https://github.com/huggingface/trl",
    "verdict": "ok",
    "gh": {
     "apiStatus": 403
@@ -5261,6 +7856,24 @@
    "hostChanged": false
   },
   {
+   "id": "turborepo",
+   "name": "Turborepo",
+   "url": "https://turborepo.com/",
+   "status": 200,
+   "finalUrl": "https://turborepo.dev/",
+   "verdict": "ok",
+   "hostChanged": true
+  },
+  {
+   "id": "turso",
+   "name": "Turso",
+   "url": "https://turso.tech/",
+   "status": 200,
+   "finalUrl": "https://turso.tech/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "txtai",
    "name": "txtai",
    "url": "https://neuml.github.io/txtai",
@@ -5277,6 +7890,33 @@
    "finalUrl": "https://play.typeracer.com/",
    "verdict": "error",
    "err": "ECONNRESET",
+   "hostChanged": false
+  },
+  {
+   "id": "typescript",
+   "name": "TypeScript",
+   "url": "https://www.typescriptlang.org/",
+   "status": 200,
+   "finalUrl": "https://www.typescriptlang.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "typesense",
+   "name": "Typesense",
+   "url": "https://typesense.org/",
+   "status": 200,
+   "finalUrl": "https://typesense.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "typst",
+   "name": "Typst",
+   "url": "https://typst.app/",
+   "status": 200,
+   "finalUrl": "https://typst.app/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -5349,6 +7989,15 @@
    "hostChanged": false
   },
   {
+   "id": "uptime-kuma",
+   "name": "Uptime Kuma",
+   "url": "https://uptime.kuma.pet/",
+   "status": 200,
+   "finalUrl": "https://uptime.kuma.pet/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "urban-export",
    "name": "Urban:EXPORT",
    "url": "https://urban-export.ildar.space/",
@@ -5385,6 +8034,24 @@
    "hostChanged": false
   },
   {
+   "id": "valkey",
+   "name": "Valkey",
+   "url": "https://valkey.io/",
+   "status": 200,
+   "finalUrl": "https://valkey.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "vector",
+   "name": "Vector",
+   "url": "https://vector.dev/",
+   "status": 200,
+   "finalUrl": "https://vector.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "vercel-agent-skills",
    "name": "Vercel Agent Skills",
    "url": "https://github.com/vercel-labs/agent-skills",
@@ -5415,11 +8082,29 @@
    "hostChanged": false
   },
   {
+   "id": "vgg-paper",
+   "name": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+   "url": "https://arxiv.org/abs/1409.1556",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1409.1556",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "viblo",
    "name": "Viblo",
    "url": "https://viblo.ai/",
    "status": 200,
    "finalUrl": "https://viblo.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "victoriametrics",
+   "name": "VictoriaMetrics",
+   "url": "https://victoriametrics.com/",
+   "status": 200,
+   "finalUrl": "https://victoriametrics.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5438,6 +8123,15 @@
    "url": "https://vite.dev/",
    "status": 200,
    "finalUrl": "https://vite.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "vitess",
+   "name": "Vitess",
+   "url": "https://vitess.io/",
+   "status": 200,
+   "finalUrl": "https://vitess.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5472,6 +8166,15 @@
    "hostChanged": false
   },
   {
+   "id": "volta",
+   "name": "Volta",
+   "url": "https://volta.sh/",
+   "status": 200,
+   "finalUrl": "https://volta.sh/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "voyager-open-ended-embodied-agent-llms-paper",
    "name": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
    "url": "https://arxiv.org/abs/2305.16291",
@@ -5481,11 +8184,29 @@
    "hostChanged": false
   },
   {
+   "id": "vscodium",
+   "name": "VSCodium",
+   "url": "https://vscodium.com/",
+   "status": 200,
+   "finalUrl": "https://vscodium.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "vue",
    "name": "Vue.js",
    "url": "https://vuejs.org/",
    "status": 200,
    "finalUrl": "https://vuejs.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "wallabag",
+   "name": "wallabag",
+   "url": "https://wallabag.org/",
+   "status": 200,
+   "finalUrl": "https://wallabag.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5520,11 +8241,20 @@
    "hostChanged": false
   },
   {
+   "id": "portswigger-web-security-academy",
+   "name": "Web Security Academy",
+   "url": "https://portswigger.net/web-security",
+   "status": 200,
+   "finalUrl": "https://portswigger.net/web-security",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "web-dev",
    "name": "web.dev",
    "url": "https://web.dev/",
    "status": 200,
-   "finalUrl": "https://web.dev/?hl=es-419",
+   "finalUrl": "https://web.dev/?hl=hi",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5634,6 +8364,15 @@
    "hostChanged": false
   },
   {
+   "id": "wireguard",
+   "name": "WireGuard",
+   "url": "https://www.wireguard.com/",
+   "status": 200,
+   "finalUrl": "https://www.wireguard.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "wireshark",
    "name": "Wireshark",
    "url": "https://www.wireshark.org/",
@@ -5648,6 +8387,15 @@
    "url": "https://wisprflow.ai/",
    "status": 200,
    "finalUrl": "https://wisprflow.ai/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "workrave",
+   "name": "Workrave",
+   "url": "https://workrave.org/",
+   "status": 200,
+   "finalUrl": "https://workrave.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5682,11 +8430,29 @@
    "hostChanged": false
   },
   {
+   "id": "xgboost",
+   "name": "XGBoost",
+   "url": "https://xgboost.readthedocs.io/",
+   "status": 200,
+   "finalUrl": "https://xgboost.readthedocs.io/en/stable/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "your-ai-product-needs-evals",
    "name": "Your AI Product Needs Evals",
    "url": "https://hamel.dev/blog/posts/evals/",
    "status": 200,
    "finalUrl": "https://hamel.dev/blog/posts/evals/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "yugabytedb",
+   "name": "YugabyteDB",
+   "url": "https://www.yugabyte.com/",
+   "status": 200,
+   "finalUrl": "https://www.yugabyte.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5709,12 +8475,42 @@
    "hostChanged": false
   },
   {
+   "id": "zero-paper",
+   "name": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+   "url": "https://arxiv.org/abs/1910.02054",
+   "status": 200,
+   "finalUrl": "https://arxiv.org/abs/1910.02054",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "zigbee2mqtt",
+   "name": "Zigbee2MQTT",
+   "url": "https://www.zigbee2mqtt.io/",
+   "status": 200,
+   "finalUrl": "https://www.zigbee2mqtt.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "zotero",
    "name": "Zotero",
    "url": "https://www.zotero.org/",
    "status": 200,
    "finalUrl": "https://www.zotero.org/",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "zoxide",
+   "name": "zoxide",
+   "url": "https://github.com/ajeetdsouza/zoxide",
+   "status": 200,
+   "finalUrl": "https://github.com/ajeetdsouza/zoxide",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {

@@ -1,0 +1,21 @@
+{
+  "id": "languagetool",
+  "name": "LanguageTool",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "tool",
+  "url": "https://languagetool.org/",
+  "what": "An open-source grammar and style checker for many languages, with a free web editor and browser add-ons.",
+  "why": "Use it to catch typos and awkward phrasing in emails, docs and READMEs, in more languages than most tools.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://languagetool.org/",
+  "tags": [
+    "grammar",
+    "writing",
+    "multilingual"
+  ],
+  "license": "LGPL-2.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

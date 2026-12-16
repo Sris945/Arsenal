@@ -1,0 +1,21 @@
+{
+  "id": "restic",
+  "name": "restic",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://restic.net/",
+  "what": "A fast, secure backup program with encryption, deduplication and many storage backends.",
+  "why": "Use it for simple, trustworthy encrypted backups of servers and laptops.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://restic.net/",
+  "tags": [
+    "backup",
+    "encryption",
+    "cli"
+  ],
+  "license": "BSD-2-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

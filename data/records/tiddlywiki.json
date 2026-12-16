@@ -1,0 +1,21 @@
+{
+  "id": "tiddlywiki",
+  "name": "TiddlyWiki",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "tool",
+  "url": "https://tiddlywiki.com/",
+  "what": "A non-linear personal notebook that runs in a single HTML file, with a large plugin ecosystem.",
+  "why": "Use it for a private wiki you can carry anywhere and keep for decades, with no server to run.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://tiddlywiki.com/",
+  "tags": [
+    "notes",
+    "wiki",
+    "single-file"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

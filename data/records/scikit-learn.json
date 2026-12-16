@@ -1,0 +1,21 @@
+{
+  "id": "scikit-learn",
+  "name": "scikit-learn",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "library",
+  "url": "https://scikit-learn.org/",
+  "what": "The standard Python library for classical machine learning: classification, regression, clustering and more.",
+  "why": "Reach for it first for tabular data; it is often faster and simpler than deep learning.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://scikit-learn.org/",
+  "tags": [
+    "machine-learning",
+    "python",
+    "tabular"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

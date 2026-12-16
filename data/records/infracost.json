@@ -1,0 +1,21 @@
+{
+  "id": "infracost",
+  "name": "Infracost",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://www.infracost.io/",
+  "what": "Shows the cloud cost of a Terraform change in the pull request before it is applied.",
+  "why": "Use it to catch an expensive infrastructure change during review, not on the bill.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.infracost.io/",
+  "tags": [
+    "terraform",
+    "cost",
+    "finops"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

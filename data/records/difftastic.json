@@ -1,0 +1,21 @@
+{
+  "id": "difftastic",
+  "name": "Difftastic",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://difftastic.wilfred.me.uk/",
+  "what": "A structural diff tool that compares code by its syntax tree, so it ignores formatting noise.",
+  "why": "Use it to review changes where re-indentation would otherwise hide the real edit.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://difftastic.wilfred.me.uk/",
+  "tags": [
+    "git",
+    "diff",
+    "syntax-tree"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

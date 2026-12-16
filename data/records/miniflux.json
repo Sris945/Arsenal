@@ -1,0 +1,21 @@
+{
+  "id": "miniflux",
+  "name": "Miniflux",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "tool",
+  "url": "https://miniflux.app/",
+  "what": "A minimalist, fast, self-hosted RSS reader written in Go.",
+  "why": "Use it to follow blogs and release feeds in one calm place, with no algorithm deciding what you see.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://miniflux.app/",
+  "tags": [
+    "rss",
+    "self-hosted",
+    "reading"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

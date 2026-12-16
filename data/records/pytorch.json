@@ -1,0 +1,21 @@
+{
+  "id": "pytorch",
+  "name": "PyTorch",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "framework",
+  "url": "https://pytorch.org/",
+  "what": "The leading open-source deep-learning framework, known for its Python-first design and dynamic graphs.",
+  "why": "Learn it first for deep learning: most research code and open models are written in it.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://pytorch.org/",
+  "tags": [
+    "deep-learning",
+    "python",
+    "gpu"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

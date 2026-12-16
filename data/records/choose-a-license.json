@@ -1,0 +1,20 @@
+{
+  "id": "choose-a-license",
+  "name": "Choose a License",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://choosealicense.com/",
+  "what": "GitHub's plain-English guide to picking an open-source licence for your project.",
+  "why": "Use it before publishing code, to pick a licence you understand and compare the common options.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://choosealicense.com/",
+  "tags": [
+    "licenses",
+    "open-source",
+    "legal"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

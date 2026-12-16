@@ -1,0 +1,21 @@
+{
+  "id": "duplicati",
+  "name": "Duplicati",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://duplicati.com/",
+  "what": "Free backup software that stores encrypted, compressed backups on cloud services.",
+  "why": "Use it for scheduled backups with a web interface, to cloud or local storage.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://duplicati.com/",
+  "tags": [
+    "backup",
+    "encryption",
+    "cloud"
+  ],
+  "license": "LGPL-2.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

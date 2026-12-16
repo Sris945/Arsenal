@@ -1,0 +1,21 @@
+{
+  "id": "xgboost",
+  "name": "XGBoost",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "library",
+  "url": "https://xgboost.readthedocs.io/",
+  "what": "A fast, widely used gradient-boosted decision tree library for tabular data.",
+  "why": "Use it for strong results on structured data, where it often beats neural networks.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://xgboost.readthedocs.io/",
+  "tags": [
+    "gradient-boosting",
+    "tabular",
+    "python"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

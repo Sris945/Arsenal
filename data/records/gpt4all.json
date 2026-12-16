@@ -1,0 +1,21 @@
+{
+  "id": "gpt4all",
+  "name": "GPT4All",
+  "cat": "ai",
+  "group": "Platforms & self-hosting",
+  "kind": "tool",
+  "url": "https://www.nomic.ai/gpt4all",
+  "what": "A desktop app that runs open language models locally and privately on ordinary hardware.",
+  "why": "Use it for a simple, offline chat app with local documents and no account.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.nomic.ai/gpt4all",
+  "tags": [
+    "local",
+    "desktop",
+    "privacy"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

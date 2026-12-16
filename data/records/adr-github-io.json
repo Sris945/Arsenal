@@ -1,0 +1,20 @@
+{
+  "id": "adr-github-io",
+  "name": "Architecture Decision Records",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://adr.github.io/",
+  "what": "Resources and templates for Architecture Decision Records, short notes that explain why a design choice was made.",
+  "why": "Use it to keep a lightweight, searchable history of technical decisions for your team.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://adr.github.io/",
+  "tags": [
+    "architecture",
+    "documentation",
+    "decisions"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

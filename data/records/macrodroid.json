@@ -1,0 +1,20 @@
+{
+  "id": "macrodroid",
+  "name": "MacroDroid",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://www.macrodroid.com/",
+  "what": "An Android app for building automations from triggers and actions without writing code.",
+  "why": "Use it to automate your phone, such as silencing it at work or logging calls, with a visual editor.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.macrodroid.com/",
+  "tags": [
+    "android",
+    "automation",
+    "no-code"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

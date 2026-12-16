@@ -1,0 +1,21 @@
+{
+  "id": "turborepo",
+  "name": "Turborepo",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://turborepo.com/",
+  "what": "A build system for JavaScript and TypeScript monorepos with caching, so only changed packages rebuild.",
+  "why": "Use it to speed up builds and tests across many packages in one repository.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://turborepo.com/",
+  "tags": [
+    "monorepo",
+    "build",
+    "caching"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

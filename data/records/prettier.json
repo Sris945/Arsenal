@@ -1,0 +1,21 @@
+{
+  "id": "prettier",
+  "name": "Prettier",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://prettier.io/",
+  "what": "An opinionated code formatter that ends style debates by rewriting code in one consistent style.",
+  "why": "Use it to stop arguing about formatting and keep diffs clean.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://prettier.io/",
+  "tags": [
+    "formatter",
+    "javascript",
+    "style"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

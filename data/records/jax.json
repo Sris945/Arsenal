@@ -1,0 +1,21 @@
+{
+  "id": "jax",
+  "name": "JAX",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "library",
+  "url": "https://github.com/jax-ml/jax",
+  "what": "A Python library for fast numerical computing with automatic differentiation and compilation for GPUs and TPUs.",
+  "why": "Use it when you want NumPy-style code that is differentiable and compiles to fast accelerators.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/jax-ml/jax",
+  "tags": [
+    "autodiff",
+    "python",
+    "tpu"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

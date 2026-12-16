@@ -1,0 +1,21 @@
+{
+  "id": "hf-accelerate",
+  "name": "Accelerate",
+  "cat": "ai",
+  "group": "Fine-tuning",
+  "kind": "library",
+  "url": "https://github.com/huggingface/accelerate",
+  "what": "Runs the same PyTorch training code on one GPU, many GPUs or TPUs with a few lines changed.",
+  "why": "Use it to make a training script work across hardware without rewriting it.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/huggingface/accelerate",
+  "tags": [
+    "training",
+    "pytorch",
+    "huggingface"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

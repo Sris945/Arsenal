@@ -1,0 +1,21 @@
+{
+  "id": "nix",
+  "name": "Nix",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://nixos.org/",
+  "what": "A package manager and system builder that makes installs reproducible and easy to roll back.",
+  "why": "Look at it when \"works on my machine\" problems keep costing time, and you can afford a learning curve.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nixos.org/",
+  "tags": [
+    "package-manager",
+    "reproducible",
+    "linux"
+  ],
+  "license": "LGPL-2.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

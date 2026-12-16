@@ -1,0 +1,21 @@
+{
+  "id": "wallabag",
+  "name": "wallabag",
+  "cat": "life",
+  "group": "Reading",
+  "kind": "tool",
+  "url": "https://wallabag.org/",
+  "what": "A self-hostable read-it-later app that saves web articles for clean, offline reading.",
+  "why": "Use it to keep articles you want to read without ads, on a service you control.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://wallabag.org/",
+  "tags": [
+    "read-later",
+    "self-hosted",
+    "articles"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

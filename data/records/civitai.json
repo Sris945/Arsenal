@@ -1,0 +1,20 @@
+{
+  "id": "civitai",
+  "name": "Civitai",
+  "cat": "ai",
+  "group": "Hosting & APIs",
+  "kind": "service",
+  "url": "https://civitai.com/",
+  "what": "A community site for sharing and finding image-generation models, LoRAs and example images.",
+  "why": "Use it to find Stable Diffusion checkpoints and styles, and check licences before using any of them.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://civitai.com/",
+  "tags": [
+    "image-generation",
+    "models",
+    "community"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

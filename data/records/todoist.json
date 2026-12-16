@@ -1,0 +1,20 @@
+{
+  "id": "todoist",
+  "name": "Todoist",
+  "cat": "life",
+  "group": "Systems",
+  "kind": "service",
+  "url": "https://todoist.com/",
+  "what": "A popular task manager with projects, labels, natural-language dates and apps on every platform.",
+  "why": "Use it for a simple, reliable to-do system that syncs everywhere. The free plan covers most personal use.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://todoist.com/",
+  "tags": [
+    "tasks",
+    "productivity",
+    "sync"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

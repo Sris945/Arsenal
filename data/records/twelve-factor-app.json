@@ -1,0 +1,20 @@
+{
+  "id": "twelve-factor-app",
+  "name": "The Twelve-Factor App",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://12factor.net/",
+  "what": "A concise methodology of twelve rules for building portable, scalable web apps as services.",
+  "why": "Read it for a short checklist that still shapes how modern cloud apps are configured and deployed.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://12factor.net/",
+  "tags": [
+    "architecture",
+    "cloud",
+    "best-practices"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "kserve",
+  "name": "KServe",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "tool",
+  "url": "https://kserve.github.io/website/",
+  "what": "A Kubernetes-native platform for serving machine-learning models with autoscaling.",
+  "why": "Use it to run models on a cluster with scale-to-zero and standard deployment patterns.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://kserve.github.io/website/",
+  "tags": [
+    "kubernetes",
+    "serving",
+    "mlops"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

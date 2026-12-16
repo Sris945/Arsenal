@@ -1,0 +1,21 @@
+{
+  "id": "workrave",
+  "name": "Workrave",
+  "cat": "life",
+  "group": "Health & ergonomics",
+  "kind": "tool",
+  "url": "https://workrave.org/",
+  "what": "Reminds you to rest your eyes, hands and body with timed micro-breaks and exercises.",
+  "why": "Use it as a free prompt to stand up and stretch if you work at a screen all day.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://workrave.org/",
+  "tags": [
+    "breaks",
+    "ergonomics",
+    "rsi"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

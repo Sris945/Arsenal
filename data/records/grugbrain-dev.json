@@ -1,0 +1,20 @@
+{
+  "id": "grugbrain-dev",
+  "name": "The Grug Brained Developer",
+  "cat": "life",
+  "group": "Engineering craft",
+  "kind": "guide",
+  "url": "https://grugbrain.dev/",
+  "what": "A humorous essay with a surprisingly practical view of software complexity and keeping code simple.",
+  "why": "Read it for a funny, memorable reminder to fight complexity and avoid clever code.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://grugbrain.dev/",
+  "tags": [
+    "simplicity",
+    "essay",
+    "craft"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

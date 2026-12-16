@@ -1,0 +1,21 @@
+{
+  "id": "termux",
+  "name": "Termux",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://termux.dev/",
+  "what": "A terminal emulator and Linux environment for Android, handy for scripts and automation.",
+  "why": "Use it to run shell and Python scripts on a phone, including scheduled jobs.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://termux.dev/",
+  "tags": [
+    "android",
+    "terminal",
+    "scripts"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

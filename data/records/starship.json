@@ -1,0 +1,21 @@
+{
+  "id": "starship",
+  "name": "Starship",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://starship.rs/",
+  "what": "A fast, customisable shell prompt that works in any shell and shows context such as git and language versions.",
+  "why": "Use it for an informative prompt that is quick to set up and works across machines.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://starship.rs/",
+  "tags": [
+    "shell",
+    "prompt",
+    "rust"
+  ],
+  "license": "ISC",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

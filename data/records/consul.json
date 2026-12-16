@@ -1,0 +1,21 @@
+{
+  "id": "consul",
+  "name": "HashiCorp Consul",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "tool",
+  "url": "https://developer.hashicorp.com/consul",
+  "what": "Service discovery and service-mesh networking for dynamic infrastructure.",
+  "why": "Use it to let services find and securely talk to each other across machines and clouds.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://developer.hashicorp.com/consul",
+  "tags": [
+    "service-discovery",
+    "service-mesh",
+    "hashicorp"
+  ],
+  "license": "BSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

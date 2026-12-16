@@ -1,0 +1,20 @@
+{
+  "id": "cockroachdb",
+  "name": "CockroachDB",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://www.cockroachlabs.com/",
+  "what": "A distributed SQL database built to survive failures and scale across regions, with Postgres compatibility.",
+  "why": "Look at it when an app needs a SQL database that stays up across zones and regions.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.cockroachlabs.com/",
+  "tags": [
+    "distributed",
+    "sql",
+    "postgres"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

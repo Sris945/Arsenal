@@ -1,0 +1,21 @@
+{
+  "id": "bat",
+  "name": "bat",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/sharkdp/bat",
+  "what": "A cat clone with syntax highlighting, line numbers and git integration.",
+  "why": "Use it to read files in the terminal with colour, paging and git change markers.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/sharkdp/bat",
+  "tags": [
+    "cli",
+    "syntax-highlighting",
+    "rust"
+  ],
+  "license": "MIT / Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

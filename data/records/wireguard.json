@@ -1,0 +1,21 @@
+{
+  "id": "wireguard",
+  "name": "WireGuard",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "tool",
+  "url": "https://www.wireguard.com/",
+  "what": "A fast, modern VPN protocol with a small codebase, built into the Linux kernel.",
+  "why": "Use it to connect machines securely with simple configuration; Tailscale builds on it.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.wireguard.com/",
+  "tags": [
+    "vpn",
+    "networking",
+    "linux"
+  ],
+  "license": "GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

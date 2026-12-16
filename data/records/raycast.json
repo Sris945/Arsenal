@@ -1,0 +1,20 @@
+{
+  "id": "raycast",
+  "name": "Raycast",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://www.raycast.com/",
+  "what": "A launcher for macOS with an extension store for snippets, window management and scripts.",
+  "why": "Use it to start apps, run scripts and automate small tasks from the keyboard. The free plan is generous.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.raycast.com/",
+  "tags": [
+    "macos",
+    "launcher",
+    "productivity"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

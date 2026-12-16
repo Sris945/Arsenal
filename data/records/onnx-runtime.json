@@ -1,0 +1,21 @@
+{
+  "id": "onnx-runtime",
+  "name": "ONNX Runtime",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "library",
+  "url": "https://onnxruntime.ai/",
+  "what": "A cross-platform engine for running ONNX machine-learning models fast on CPUs, GPUs and devices.",
+  "why": "Use it to ship a trained model in a lightweight runtime, away from the framework it was trained in.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://onnxruntime.ai/",
+  "tags": [
+    "inference",
+    "onnx",
+    "cross-platform"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

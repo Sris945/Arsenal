@@ -1,0 +1,20 @@
+{
+  "id": "lets-encrypt",
+  "name": "Let's Encrypt",
+  "cat": "devops",
+  "group": "Web servers & proxies",
+  "kind": "service",
+  "url": "https://letsencrypt.org/",
+  "what": "A free, automated certificate authority that issues the HTTPS certificates used by much of the web.",
+  "why": "Use it for free TLS certificates, usually through Certbot or your host's built-in support.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://letsencrypt.org/",
+  "tags": [
+    "https",
+    "certificates",
+    "nonprofit"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "longhorn",
+  "name": "Longhorn",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://longhorn.io/",
+  "what": "Lightweight, distributed block storage for Kubernetes with snapshots and backups.",
+  "why": "Use it to give stateful workloads persistent storage on a small cluster.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://longhorn.io/",
+  "tags": [
+    "kubernetes",
+    "storage",
+    "cncf"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

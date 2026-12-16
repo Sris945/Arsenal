@@ -1,0 +1,21 @@
+{
+  "id": "pandoc",
+  "name": "Pandoc",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "tool",
+  "url": "https://pandoc.org/",
+  "what": "A universal document converter between Markdown, Word, HTML, PDF, LaTeX and many more formats.",
+  "why": "Use it to write once in Markdown and publish to any format you need.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://pandoc.org/",
+  "tags": [
+    "converter",
+    "markdown",
+    "documents"
+  ],
+  "license": "GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

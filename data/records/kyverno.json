@@ -1,0 +1,21 @@
+{
+  "id": "kyverno",
+  "name": "Kyverno",
+  "cat": "devops",
+  "group": "Platform engineering",
+  "kind": "tool",
+  "url": "https://kyverno.io/",
+  "what": "A Kubernetes-native policy engine that validates, mutates and generates resources using YAML policies.",
+  "why": "Use it to enforce cluster rules, such as no privileged containers, without learning a new language.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://kyverno.io/",
+  "tags": [
+    "kubernetes",
+    "policy",
+    "security"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

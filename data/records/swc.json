@@ -1,0 +1,21 @@
+{
+  "id": "swc",
+  "name": "SWC",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://swc.rs/",
+  "what": "A fast Rust-based compiler for JavaScript and TypeScript, used by Next.js.",
+  "why": "Use it as a faster replacement for Babel when compiling modern JavaScript.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://swc.rs/",
+  "tags": [
+    "compiler",
+    "rust",
+    "javascript"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

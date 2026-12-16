@@ -1,0 +1,21 @@
+{
+  "id": "trino",
+  "name": "Trino",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "service",
+  "url": "https://trino.io/",
+  "what": "A fast distributed SQL query engine for running queries across many data sources at once.",
+  "why": "Use it to query lakes, warehouses and databases together with one SQL interface.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://trino.io/",
+  "tags": [
+    "sql",
+    "federation",
+    "analytics"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

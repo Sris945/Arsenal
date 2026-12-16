@@ -1,0 +1,21 @@
+{
+  "id": "argo-rollouts",
+  "name": "Argo Rollouts",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "tool",
+  "url": "https://argo-rollouts.readthedocs.io/",
+  "what": "Adds canary and blue-green deployments to Kubernetes with automated analysis and rollback.",
+  "why": "Use it to roll out changes gradually and stop automatically if metrics get worse.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://argo-rollouts.readthedocs.io/",
+  "tags": [
+    "kubernetes",
+    "deployment",
+    "canary"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

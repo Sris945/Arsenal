@@ -1,0 +1,21 @@
+{
+  "id": "silverbullet",
+  "name": "SilverBullet",
+  "cat": "life",
+  "group": "Notes & thinking",
+  "kind": "tool",
+  "url": "https://silverbullet.md/",
+  "what": "A self-hosted, programmable Markdown note-taking app with live queries and plugins.",
+  "why": "Use it if you want notes that you can query and extend with code, kept as plain Markdown files.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://silverbullet.md/",
+  "tags": [
+    "notes",
+    "markdown",
+    "self-hosted"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

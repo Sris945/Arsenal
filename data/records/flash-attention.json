@@ -1,0 +1,21 @@
+{
+  "id": "flash-attention",
+  "name": "FlashAttention",
+  "cat": "ai",
+  "group": "Inference & serving",
+  "kind": "library",
+  "url": "https://github.com/Dao-AILab/flash-attention",
+  "what": "Fast, memory-efficient exact attention kernels that speed up Transformer training and inference.",
+  "why": "Know it because most modern LLM stacks use it; pair it with the paper in the research shelf.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/Dao-AILab/flash-attention",
+  "tags": [
+    "attention",
+    "gpu",
+    "performance"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

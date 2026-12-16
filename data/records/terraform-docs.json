@@ -1,0 +1,21 @@
+{
+  "id": "terraform-docs",
+  "name": "terraform-docs",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://terraform-docs.io/",
+  "what": "Generates documentation from Terraform modules in Markdown or other formats.",
+  "why": "Use it to keep module READMEs accurate automatically.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://terraform-docs.io/",
+  "tags": [
+    "terraform",
+    "documentation",
+    "iac"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

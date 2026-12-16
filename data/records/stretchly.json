@@ -1,0 +1,21 @@
+{
+  "id": "stretchly",
+  "name": "Stretchly",
+  "cat": "life",
+  "group": "Health & ergonomics",
+  "kind": "tool",
+  "url": "https://hovancik.net/stretchly/",
+  "what": "A cross-platform app that reminds you to take short breaks and micro-breaks while you work.",
+  "why": "Use it to build a break habit, which helps your eyes, wrists and back over long coding days.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://hovancik.net/stretchly/",
+  "tags": [
+    "breaks",
+    "ergonomics",
+    "health"
+  ],
+  "license": "BSD-2-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "deno",
+  "name": "Deno",
+  "cat": "build",
+  "group": "Languages & runtimes",
+  "kind": "tool",
+  "url": "https://deno.com/",
+  "what": "A secure JavaScript and TypeScript runtime with built-in tooling, by the creator of Node.js.",
+  "why": "Use it for scripts and servers with TypeScript, permissions and a formatter and test runner included.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://deno.com/",
+  "tags": [
+    "javascript",
+    "typescript",
+    "runtime"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

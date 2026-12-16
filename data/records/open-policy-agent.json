@@ -1,0 +1,21 @@
+{
+  "id": "open-policy-agent",
+  "name": "Open Policy Agent",
+  "cat": "devops",
+  "group": "Platform engineering",
+  "kind": "tool",
+  "url": "https://www.openpolicyagent.org/",
+  "what": "A general-purpose policy engine where rules are written in Rego and enforced across your stack.",
+  "why": "Use it to keep authorisation and compliance rules in code, shared between services and pipelines.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.openpolicyagent.org/",
+  "tags": [
+    "policy",
+    "rego",
+    "cncf"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

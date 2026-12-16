@@ -1,0 +1,21 @@
+{
+  "id": "karabiner-elements",
+  "name": "Karabiner-Elements",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://karabiner-elements.pqrs.org/",
+  "what": "A powerful keyboard customiser for macOS that remaps keys and builds complex shortcuts.",
+  "why": "Use it to turn Caps Lock into a hyper key or build custom shortcuts for any app.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://karabiner-elements.pqrs.org/",
+  "tags": [
+    "macos",
+    "keyboard",
+    "remapping"
+  ],
+  "license": "Unlicense",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

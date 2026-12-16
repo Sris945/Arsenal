@@ -1,0 +1,21 @@
+{
+  "id": "typst",
+  "name": "Typst",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "tool",
+  "url": "https://typst.app/",
+  "what": "A modern markup-based typesetting system that is a faster, friendlier alternative to LaTeX.",
+  "why": "Use it to write papers, reports and CVs with readable syntax and near-instant compile times.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://typst.app/",
+  "tags": [
+    "typesetting",
+    "latex-alternative",
+    "documents"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

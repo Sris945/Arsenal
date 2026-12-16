@@ -1,0 +1,21 @@
+{
+  "id": "trl",
+  "name": "TRL",
+  "cat": "ai",
+  "group": "Fine-tuning",
+  "kind": "library",
+  "url": "https://github.com/huggingface/trl",
+  "what": "Hugging Face's library for training language models with supervised fine-tuning, DPO and reinforcement learning.",
+  "why": "Use it to align or instruction-tune a model without writing the training loop yourself.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/huggingface/trl",
+  "tags": [
+    "rlhf",
+    "fine-tuning",
+    "huggingface"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

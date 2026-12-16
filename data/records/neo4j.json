@@ -1,0 +1,21 @@
+{
+  "id": "neo4j",
+  "name": "Neo4j",
+  "cat": "data",
+  "group": "Time-series & graph",
+  "kind": "service",
+  "url": "https://neo4j.com/",
+  "what": "The best-known graph database, where data is stored as nodes and relationships and queried with Cypher.",
+  "why": "Use it when the links between records matter as much as the records, as in social or fraud data.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://neo4j.com/",
+  "tags": [
+    "graph",
+    "cypher",
+    "database"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed",
+  "license": "GPL-3.0 (Community)"
+}

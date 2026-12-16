@@ -1,0 +1,21 @@
+{
+  "id": "taskwarrior",
+  "name": "Taskwarrior",
+  "cat": "life",
+  "group": "Systems",
+  "kind": "tool",
+  "url": "https://taskwarrior.org/",
+  "what": "A command-line task manager with filters, tags, priorities and recurring tasks.",
+  "why": "Use it if you live in a terminal and want a fast, scriptable to-do list that keeps your data local.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://taskwarrior.org/",
+  "tags": [
+    "tasks",
+    "cli",
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

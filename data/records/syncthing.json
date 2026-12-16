@@ -1,0 +1,21 @@
+{
+  "id": "syncthing",
+  "name": "Syncthing",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://syncthing.net/",
+  "what": "Continuous peer-to-peer file synchronisation between your devices, with no cloud server.",
+  "why": "Use it to keep folders in sync across machines privately, without a third-party service.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://syncthing.net/",
+  "tags": [
+    "sync",
+    "p2p",
+    "privacy"
+  ],
+  "license": "MPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

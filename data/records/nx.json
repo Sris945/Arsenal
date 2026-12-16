@@ -1,0 +1,21 @@
+{
+  "id": "nx",
+  "name": "Nx",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://nx.dev/",
+  "what": "A monorepo build system with caching, task graphs and code generators.",
+  "why": "Use it to manage large repositories and run only the tasks affected by a change.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nx.dev/",
+  "tags": [
+    "monorepo",
+    "build",
+    "caching"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

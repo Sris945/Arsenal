@@ -1,0 +1,21 @@
+{
+  "id": "skypilot",
+  "name": "SkyPilot",
+  "cat": "ai",
+  "group": "Platforms & self-hosting",
+  "kind": "tool",
+  "url": "https://skypilot.readthedocs.io/",
+  "what": "Runs AI workloads on any cloud or cluster, finding the cheapest available GPUs automatically.",
+  "why": "Use it to launch training and serving jobs across clouds without learning each provider.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://skypilot.readthedocs.io/",
+  "tags": [
+    "gpu",
+    "multi-cloud",
+    "cost"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

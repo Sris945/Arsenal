@@ -1,0 +1,21 @@
+{
+  "id": "activitywatch",
+  "name": "ActivityWatch",
+  "cat": "life",
+  "group": "Systems",
+  "kind": "tool",
+  "url": "https://activitywatch.net/",
+  "what": "An open-source automatic time tracker that records which apps and sites you use, stored on your own machine.",
+  "why": "Use it to see where your time really goes, without sending the data to a cloud service.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://activitywatch.net/",
+  "tags": [
+    "time-tracking",
+    "privacy",
+    "productivity"
+  ],
+  "license": "MPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

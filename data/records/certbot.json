@@ -1,0 +1,21 @@
+{
+  "id": "certbot",
+  "name": "Certbot",
+  "cat": "devops",
+  "group": "Web servers & proxies",
+  "kind": "tool",
+  "url": "https://certbot.eff.org/",
+  "what": "The EFF's tool for getting free Let's Encrypt HTTPS certificates and renewing them automatically.",
+  "why": "Use it to put HTTPS on a web server you manage, at no cost.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://certbot.eff.org/",
+  "tags": [
+    "https",
+    "certificates",
+    "eff"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

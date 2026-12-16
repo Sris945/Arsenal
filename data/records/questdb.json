@@ -1,0 +1,21 @@
+{
+  "id": "questdb",
+  "name": "QuestDB",
+  "cat": "data",
+  "group": "Time-series & graph",
+  "kind": "service",
+  "url": "https://questdb.com/",
+  "what": "A fast open-source time-series database with SQL, aimed at market, IoT and metrics data.",
+  "why": "Use it for high-rate time-stamped data where Postgres would struggle on ingest speed.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://questdb.com/",
+  "tags": [
+    "time-series",
+    "sql",
+    "iot"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

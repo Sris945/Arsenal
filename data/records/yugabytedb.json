@@ -1,0 +1,21 @@
+{
+  "id": "yugabytedb",
+  "name": "YugabyteDB",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://www.yugabyte.com/",
+  "what": "A distributed, PostgreSQL-compatible SQL database for resilient, multi-region apps.",
+  "why": "Use it when you want a distributed database that keeps the PostgreSQL feature set.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.yugabyte.com/",
+  "tags": [
+    "distributed",
+    "postgres",
+    "sql"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}
