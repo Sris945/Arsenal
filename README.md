@@ -51,6 +51,10 @@ The quickest way: click **Add item** on the site, fill the form and choose **Sub
 
 Pull requests that add or fix an entry are welcome, and you only need a GitHub account. See [CONTRIBUTING.md](CONTRIBUTING.md) for the 3-minute flow. An automatic check runs on every pull request and says which field to fix; the maintainer reviews and merges, and the catalogue is rebuilt on merge.
 
+## Trademarks and removal requests
+
+Product names and logos belong to their owners and are shown only to identify the tools. This project is not affiliated with or endorsed by any listed tool or company. If you own a listed tool and want its entry or logo changed or removed, [open an issue](https://github.com/Sris945/Arsenal/issues/new?title=Listing%20change%20request) and it will be handled promptly.
+
 ## Licence
 
 - **Code** (`scripts/`, `site/` except `site/data/`): [MIT](LICENSE).
