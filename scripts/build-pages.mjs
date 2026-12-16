@@ -7,17 +7,17 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { COSTS, STATUSES, PLATFORMS, safeUrl } from '../site/filter.js';
 
-const SITE = (process.env.SITE_URL || 'https://ssarsenal.vercel.app').replace(/\/$/, '');
-const NAME = "Sri's Arsenal";
-const SAFE_ID = /^[a-z0-9][a-z0-9-]*$/;
-const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-const ld = (o) => JSON.stringify(o).replace(/</g, '\\u003c'); // "</script>" inside a value cannot end the block
-const cut = (s, n) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
-const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s ?? '');
-const text = (i) => i.what ?? i.desc ?? '';
+export const SITE = (process.env.SITE_URL || 'https://ssarsenal.vercel.app').replace(/\/$/, '');
+export const NAME = "Sri's Arsenal";
+export const SAFE_ID = /^[a-z0-9][a-z0-9-]*$/;
+export const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+export const ld = (o) => JSON.stringify(o).replace(/</g, '\\u003c'); // "</script>" inside a value cannot end the block
+export const cut = (s, n) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
+export const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s ?? '');
+export const text = (i) => i.what ?? i.desc ?? '';
 const APP_KINDS = new Set(['tool', 'library', 'framework', 'service', 'plugin', 'mcp', 'agent', 'skill']);
 
-function head({ title, description, path, type = 'website', extra = '', noindex = false }) {
+export function head({ title, description, path, type = 'website', extra = '', noindex = false }) {
   const url = `${SITE}${path}`;
   return `<!doctype html>
 <html lang="en">
@@ -41,7 +41,7 @@ function head({ title, description, path, type = 'website', extra = '', noindex 
 ${extra}</head>`;
 }
 
-const shell = (headHtml, crumbs, main) => `${headHtml}
+export const shell = (headHtml, crumbs, main) => `${headHtml}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"> ${NAME}</a>
@@ -50,6 +50,7 @@ const shell = (headHtml, crumbs, main) => `${headHtml}
 ${main}
 </main>
 <footer class="foot"><p>Product names and logos are trademarks of their owners and are shown only to identify the tools. ${NAME} is not affiliated with or endorsed by any listed tool or company.</p>
+<p><a href="/s/">Starter stacks</a> · <a href="/compare/">Compare entries</a> · <a href="/api/">JSON API</a> · <a href="/llms.txt">llms.txt</a></p>
 <p>Own a listed tool and want the entry changed or removed? <a href="https://github.com/Sris945/Arsenal/issues/new?template=listing-change.yml" rel="noopener">Open an issue</a>. Data is CC0 on <a href="https://github.com/Sris945/Arsenal" rel="noopener">GitHub</a>.</p></footer>
 </body>
 </html>
@@ -93,7 +94,7 @@ ${links.length ? `<p class="cta">${links.map((u, n) => `<a class="btn${n ? ' btn
 <dl>${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
 ${i.tags?.length ? `<p class="tags">${i.tags.map((t) => `<a href="/#q=${encodeURIComponent(t)}">${esc(t)}</a>`).join(' ')}</p>` : ''}
 ${sim.length ? `<h2>Similar</h2>\n<ul class="list">${sim.map((x) => `<li><a href="/t/${esc(x.id)}/">${esc(x.name)}</a> <span>${esc(cut(text(x), 90))}</span></li>`).join('')}</ul>` : ''}
-<p><a href="/#q=${encodeURIComponent(i.name)}">See it in the full catalogue</a></p>
+<p><a href="/#q=${encodeURIComponent(i.name)}">See it in the full catalogue</a> · <a href="/compare/?ids=${esc(i.id)}">Compare it with other entries</a></p>
 </article>`;
   const h = head({ title: `${cut(i.name, 45)}: what it is and when to use it | ${NAME}`, description: cut(text(i), 155), path,
     noindex: i.status === 'shut-down', extra: `<script type="application/ld+json">${ld(jsonLd(i, url))}</script>\n` });

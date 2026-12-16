@@ -1,0 +1,13 @@
+{
+  "name": "sris-arsenal-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only MCP server for Sri's Arsenal, an open catalogue of developer tools.",
+  "license": "MIT",
+  "bin": { "sris-arsenal-mcp": "server.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

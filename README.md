@@ -55,6 +55,14 @@ Pull requests that add or fix an entry are welcome, and you only need a GitHub a
 
 Product names and logos belong to their owners and are shown only to identify the tools. This project is not affiliated with or endorsed by any listed tool or company. If you own a listed tool and want its entry or logo changed or removed, [open an issue](https://github.com/Sris945/Arsenal/issues/new?title=Listing%20change%20request) and it will be handled promptly.
 
+## Use the data
+
+- **Starter stacks:** short hand-picked lists at [/s/](https://ssarsenal.vercel.app/s/), from running local models to a Postgres data stack. They live in `data/stacks.json`; the build fails if a stack names an entry that does not exist.
+- **Compare:** [/compare/](https://ssarsenal.vercel.app/compare/) puts two or three entries side by side.
+- **JSON API:** read-only, no key, CORS open, CC0: [/api/](https://ssarsenal.vercel.app/api/). `/api/v1/entries.json` is everything; install commands are left out.
+- **llms.txt:** [/llms.txt](https://ssarsenal.vercel.app/llms.txt) is the short index for language models, and `/llms-full.txt` lists every entry.
+- **MCP server:** [mcp/](mcp/) lets an AI assistant search the catalogue.
+
 ## Licence
 
 - **Code** (`scripts/`, `site/` except `site/data/`): [MIT](LICENSE).

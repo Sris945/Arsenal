@@ -1,0 +1,101 @@
+[
+  {
+    "id": "local-llm",
+    "title": "Run language models on your own machine",
+    "blurb": "Download open models, run them locally, put a chat window on top, and learn how they work. Nothing here needs an account with a model vendor.",
+    "items": [
+      { "id": "ollama", "role": "Download and run models with one command" },
+      { "id": "llama-cpp", "role": "The inference engine many local tools build on" },
+      { "id": "lm-studio", "role": "A desktop app if you prefer clicking to a terminal" },
+      { "id": "open-webui", "role": "A chat interface that talks to your local models" },
+      { "id": "vllm", "role": "Serve a model to several users at higher throughput" },
+      { "id": "hugging-face-llm-course", "role": "Learn how the models work" }
+    ]
+  },
+  {
+    "id": "ai-agent-toolkit",
+    "title": "Build and test an AI agent",
+    "blurb": "A framework to orchestrate the steps, typed output, tools over MCP, then tracing and tests so you can tell whether a change helped.",
+    "items": [
+      { "id": "langgraph", "role": "Orchestrate multi-step agent workflows" },
+      { "id": "claude-agent-sdk", "role": "A ready-made agent loop with tools" },
+      { "id": "pydantic-ai", "role": "Typed agents in Python" },
+      { "id": "instructor", "role": "Get structured output from a model" },
+      { "id": "mcp-python-sdk", "role": "Expose tools and data over MCP" },
+      { "id": "langfuse", "role": "Trace what the agent actually did" },
+      { "id": "promptfoo", "role": "Test prompts and models against cases" },
+      { "id": "your-ai-product-needs-evals", "role": "Read this before you trust your own demo" }
+    ]
+  },
+  {
+    "id": "homelab-basics",
+    "title": "A small self-hosted setup",
+    "blurb": "Containers, a reverse proxy, private remote access, home automation, and monitoring that tells you when something stops.",
+    "items": [
+      { "id": "docker", "role": "Run each service in a container" },
+      { "id": "portainer", "role": "Manage containers from a web page" },
+      { "id": "caddy", "role": "Reverse proxy with automatic HTTPS" },
+      { "id": "tailscale", "role": "Reach it all from anywhere without opening ports" },
+      { "id": "home-assistant", "role": "Automate your home devices" },
+      { "id": "uptime-kuma", "role": "Get told when a service goes down" },
+      { "id": "grafana", "role": "Dashboards for the numbers you care about" }
+    ]
+  },
+  {
+    "id": "security-hands-on",
+    "title": "Learn security by doing",
+    "blurb": "Free practice ranges first, then the standard tools. Only test systems you own or have written permission to test.",
+    "items": [
+      { "id": "overthewire", "role": "Start here: command-line wargames" },
+      { "id": "picoctf", "role": "Beginner-friendly capture-the-flag practice" },
+      { "id": "tryhackme", "role": "Guided rooms that teach as you go" },
+      { "id": "portswigger-web-security-academy", "role": "Web vulnerabilities, with labs" },
+      { "id": "hackthebox", "role": "Harder machines once you are comfortable" },
+      { "id": "nmap", "role": "Find what is running on a network" },
+      { "id": "wireshark", "role": "See the traffic itself" },
+      { "id": "burp-suite", "role": "Intercept and probe web requests" },
+      { "id": "owasp-zap", "role": "A free alternative for web scanning" }
+    ]
+  },
+  {
+    "id": "postgres-data-stack",
+    "title": "A data stack built around Postgres and DuckDB",
+    "blurb": "One reliable database, a fast engine for analysis, tools to move and transform data, and a way to look at it.",
+    "items": [
+      { "id": "postgresql", "role": "The main database" },
+      { "id": "pgvector", "role": "Vector search inside Postgres" },
+      { "id": "duckdb", "role": "Fast analytics on files and tables" },
+      { "id": "airbyte", "role": "Move data in from other systems" },
+      { "id": "dbt-core", "role": "Transform data with tested SQL" },
+      { "id": "dagster", "role": "Schedule and monitor the pipelines" },
+      { "id": "metabase", "role": "Let people explore the results" }
+    ]
+  },
+  {
+    "id": "frontend-quality",
+    "title": "Build a UI and keep it good",
+    "blurb": "Styling and components to start from, a place to develop them in isolation, and tests for behaviour, accessibility and speed.",
+    "items": [
+      { "id": "tailwind-css", "role": "Utility-first styling" },
+      { "id": "shadcn-ui", "role": "Components you copy into your project" },
+      { "id": "radix-ui", "role": "Accessible unstyled primitives" },
+      { "id": "storybook", "role": "Develop and document components in isolation" },
+      { "id": "vitest", "role": "Fast unit tests" },
+      { "id": "playwright", "role": "End-to-end tests in real browsers" },
+      { "id": "axe-core", "role": "Catch accessibility problems automatically" },
+      { "id": "lighthouse", "role": "Measure performance and best practice" }
+    ]
+  },
+  {
+    "id": "learn-how-computers-work",
+    "title": "Learn how computers really work",
+    "blurb": "A broad first course, then build a computer from logic gates, then write a language. A map of what to learn next sits alongside.",
+    "items": [
+      { "id": "cs50", "role": "A broad, friendly first course" },
+      { "id": "nand2tetris", "role": "Build a whole computer from logic gates" },
+      { "id": "crafting-interpreters", "role": "Write a programming language" },
+      { "id": "mit-ocw", "role": "Free university course material" },
+      { "id": "roadmap-sh", "role": "A map of what to learn next" }
+    ]
+  }
+]
