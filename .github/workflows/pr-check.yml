@@ -31,6 +31,8 @@ jobs:
           node-version: 22
       - name: Gate self-test
         run: node trusted/scripts/check-pr.test.mjs
+      - name: AI reviewer self-test
+        run: node trusted/scripts/ai-review.test.mjs
       - name: Check the changed records
         env:
           BASE: ${{ github.event.pull_request.base.sha }}

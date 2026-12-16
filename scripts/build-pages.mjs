@@ -50,7 +50,7 @@ const shell = (headHtml, crumbs, main) => `${headHtml}
 ${main}
 </main>
 <footer class="foot"><p>Product names and logos are trademarks of their owners and are shown only to identify the tools. ${NAME} is not affiliated with or endorsed by any listed tool or company.</p>
-<p>Own a listed tool and want the entry changed or removed? <a href="https://github.com/Sris945/Arsenal/issues/new?title=Listing%20change%20request" rel="noopener">Open an issue</a>. Data is CC0 on <a href="https://github.com/Sris945/Arsenal" rel="noopener">GitHub</a>.</p></footer>
+<p>Own a listed tool and want the entry changed or removed? <a href="https://github.com/Sris945/Arsenal/issues/new?template=listing-change.yml" rel="noopener">Open an issue</a>. Data is CC0 on <a href="https://github.com/Sris945/Arsenal" rel="noopener">GitHub</a>.</p></footer>
 </body>
 </html>
 `;

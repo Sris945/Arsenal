@@ -45,3 +45,5 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           PR_NUMBER: ${{ inputs.pr_number }}
+          # Optional repo variable. Empty means the default model; claude-haiku-5-5 is much cheaper.
+          ARSENAL_REVIEW_MODEL: ${{ vars.ARSENAL_REVIEW_MODEL }}

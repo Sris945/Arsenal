@@ -1,0 +1,45 @@
+name: Correct or remove a listing
+description: A detail is wrong, a link moved, or you own a listed tool and want it changed or removed.
+title: "Listing change: "
+labels: ["listing change"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you own or maintain a listed tool and want it changed or removed, say so below and it will be handled promptly. This catalogue is not affiliated with or endorsed by any listed tool or company.
+  - type: input
+    id: entry
+    attributes:
+      label: The entry
+      description: Its page on the site, for example https://ssarsenal.vercel.app/t/jest/
+    validations:
+      required: true
+  - type: dropdown
+    id: change
+    attributes:
+      label: What should change?
+      options:
+        - A detail is wrong (cost, licence, status or description)
+        - The link has moved or is dead
+        - Remove this listing
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What is wrong and what it should say. A link to the official page that shows it helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your connection to it
+      options:
+        - I use it
+        - I own or maintain it
+        - I work for the company behind it
+        - Other
+    validations:
+      required: true

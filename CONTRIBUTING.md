@@ -30,7 +30,7 @@ You can add a tool, paper, course or reference to the Arsenal, or fix an entry t
 
 ## Rules
 
-- `cat` is one of: build, ui, ai, agents, research, security, learning, life, saves.
+- `cat` is one of: build, ui, ai, agents, data, devops, automation, research, security, learning, life, saves.
 - `cost` is one of: free, freemium, paid, open-source, source-available, unknown. `status` is one of: active, stale, archived, renamed, shut-down, unclear.
 - `url` and `source` must be `https` links. `source` is the page you read the facts from.
 - Say only what the source page says. If you are not sure of the cost or licence, use `"cost": "unknown"` and leave `license` out.

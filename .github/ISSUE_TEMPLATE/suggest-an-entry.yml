@@ -1,0 +1,60 @@
+name: Suggest an entry
+description: Know a tool, paper or guide that belongs here? Tell us in a few lines. No pull request needed.
+title: "Suggest: "
+labels: ["entry suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. The maintainer reads every suggestion. If you would rather add it yourself, [CONTRIBUTING.md](https://github.com/Sris945/Arsenal/blob/main/CONTRIBUTING.md) shows the 3-minute pull request route.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link (https)
+      description: The official page or repository.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: collection
+    attributes:
+      label: Which collection fits best?
+      options:
+        - Build
+        - UI & Design
+        - AI platforms
+        - Agents & skills
+        - Data & Databases
+        - DevOps & Cloud
+        - Automation & No-code
+        - Research
+        - Security
+        - Learning
+        - Life
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is it, and why does it deserve a place?
+      description: Two or three plain sentences. Say only what the official page says.
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your connection to it
+      options:
+        - I use it
+        - I made or maintain it
+        - I work for the company behind it
+        - Other
+    validations:
+      required: true
