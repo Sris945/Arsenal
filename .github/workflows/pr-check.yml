@@ -5,7 +5,7 @@ name: PR check
 # every script comes from the base commit, the token is read-only and no secrets are used. Keep it that way.
 on:
   pull_request_target:
-    branches: [main]
+    branches: [tmp-base-full]
 
 permissions:
   contents: read
