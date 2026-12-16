@@ -1,0 +1,21 @@
+{
+  "id": "kotlin",
+  "name": "Kotlin",
+  "cat": "build",
+  "group": "Languages & runtimes",
+  "kind": "tool",
+  "url": "https://kotlinlang.org/",
+  "what": "A modern, concise language for the JVM, Android and multiplatform apps, developed by JetBrains.",
+  "why": "Use it for Android apps and JVM back ends where you want less boilerplate than Java.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://kotlinlang.org/",
+  "tags": [
+    "language",
+    "android",
+    "jvm"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

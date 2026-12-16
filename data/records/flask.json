@@ -1,0 +1,21 @@
+{
+  "id": "flask",
+  "name": "Flask",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://flask.palletsprojects.com/",
+  "what": "A small Python web framework that starts simple and grows with extensions.",
+  "why": "Use it for small APIs and apps where you want to choose your own database and tools.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://flask.palletsprojects.com/",
+  "tags": [
+    "python",
+    "web",
+    "microframework"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

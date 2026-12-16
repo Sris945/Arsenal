@@ -1,0 +1,21 @@
+{
+  "id": "grpc",
+  "name": "gRPC",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "framework",
+  "url": "https://grpc.io/",
+  "what": "A high-performance remote procedure call framework using Protocol Buffers over HTTP/2, with many languages supported.",
+  "why": "Use it for service-to-service calls where speed and a strict, shared contract matter.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://grpc.io/",
+  "tags": [
+    "rpc",
+    "protobuf",
+    "microservices"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "spring-boot",
+  "name": "Spring Boot",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://spring.io/projects/spring-boot",
+  "what": "A Java framework that creates production-ready Spring applications with sensible defaults.",
+  "why": "Use it for Java and Kotlin back-end services, especially in organisations that already run on the JVM.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://spring.io/projects/spring-boot",
+  "tags": [
+    "java",
+    "jvm",
+    "backend",
+    "framework"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

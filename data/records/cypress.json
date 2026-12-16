@@ -1,0 +1,21 @@
+{
+  "id": "cypress",
+  "name": "Cypress",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://www.cypress.io/",
+  "what": "An end-to-end and component testing tool that runs tests inside the browser, with time-travel debugging.",
+  "why": "Use it to test a web app the way a user clicks through it. The test runner is free; the cloud dashboard is paid.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.cypress.io/",
+  "tags": [
+    "testing",
+    "e2e",
+    "browser"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

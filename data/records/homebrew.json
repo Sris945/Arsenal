@@ -1,0 +1,22 @@
+{
+  "id": "homebrew",
+  "name": "Homebrew",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://brew.sh/",
+  "what": "A package manager for macOS and Linux that installs command-line tools and apps with one command.",
+  "why": "Use it to set up a development machine quickly and keep tools updated.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://brew.sh/",
+  "tags": [
+    "package-manager",
+    "macos",
+    "linux",
+    "cli"
+  ],
+  "license": "BSD-2-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

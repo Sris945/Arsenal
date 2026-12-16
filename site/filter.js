@@ -23,25 +23,71 @@ export function safeUrl(u) {
   } catch { return null; }
 }
 
-const haystack = (i) => [i.name, i.what, i.desc, i.note, i.group, i.kind, ...(i.tags ?? []), ...(i.also ?? [])].join(' ').toLowerCase();
+// Words that mean the same thing for search. A query word matches if it, its singular form, or any word in its group is in the text.
+const SYNONYMS = [
+  ['db', 'database', 'databases'], ['js', 'javascript'], ['ts', 'typescript'], ['py', 'python'], ['k8s', 'kubernetes'], ['postgres', 'postgresql'],
+  ['llm', 'llms', 'language model', 'language models'], ['ai', 'artificial intelligence'], ['ml', 'machine learning'], ['rag', 'retrieval'],
+  ['bundler', 'bundle', 'build tool'], ['ci', 'cicd', 'continuous integration', 'pipelines'], ['iac', 'infrastructure as code'],
+  ['learn', 'learning', 'course', 'tutorial', 'guide'], ['eval', 'evals', 'evaluation', 'benchmark', 'testing'], ['monitor', 'monitoring', 'observability'],
+  ['notes', 'note taking', 'note-taking', 'knowledge base'], ['docs', 'documentation'], ['repo', 'repository'], ['api', 'apis'],
+  ['pw', 'password', 'passwords'], ['tts', 'text to speech', 'text-to-speech', 'speech'], ['stt', 'speech to text', 'transcription'],
+  ['oss', 'open source', 'open-source'], ['selfhosted', 'self-host', 'self host', 'self-hosted', 'self hosted'], ['vector', 'embeddings'],
+];
+const STOP = new Set(['for', 'the', 'a', 'an', 'to', 'of', 'and', 'in', 'with', 'my', 'best', 'tool', 'tools']);
+const GROUP_OF = new Map(SYNONYMS.flatMap((g) => g.map((t) => [t, g])));
 
-// f = { q, c (collection id), cost, v (verified only) }; every search word must appear somewhere
+// "skills" -> "skill", "libraries" -> "library", "scraping" -> "scrap"; short words are left alone
+export function stem(w) {
+  if (w.length > 4 && w.endsWith('ies')) return w.slice(0, -3) + 'y';
+  if (w.length > 5 && w.endsWith('ing')) return w.slice(0, -3);
+  if (w.length > 3 && w.endsWith('s') && !w.endsWith('ss')) return w.slice(0, -1);
+  return w;
+}
+export const queryWords = (q) => (q ?? '').toLowerCase().split(/\s+/).filter((w) => w && !STOP.has(w));
+const variants = (w) => [...new Set([w, stem(w), ...(GROUP_OF.get(w) ?? []), ...(GROUP_OF.get(stem(w)) ?? [])])];
+
+const FREE_COSTS = new Set(['free', 'open-source', 'freemium']);
+const haystack = (i) => [i.name, i.what, i.desc, i.note, i.group, i.kind, i.license, ...(i.tags ?? []), ...(i.also ?? []),
+  ...(i.platforms ?? []).map((p) => (p === 'self-host' ? 'self hosted selfhosted' : p)), FREE_COSTS.has(i.cost) ? 'free' : '', i.cost === 'open-source' ? 'open source' : ''].join(' ').toLowerCase();
+const cache = new WeakMap();
+const hay = (i) => cache.get(i) ?? (cache.set(i, haystack(i)), cache.get(i));
+// words of up to 3 letters ("ci", "sql", "js") only count at the start of a word, so "ci" does not match "decision"
+const has = (text, v) => (v.length <= 3 ? new RegExp('(^|[^a-z0-9])' + v.replace(/[^a-z0-9]/g, '\\$&')).test(text) : text.includes(v));
+
+// 5 exact name, 4 name starts with, 3 name contains, 2 a tag, 1 anywhere else, 0 absent.
+// A word of up to 3 letters needs a whole-word hit to score in the name ("ci" is in "CircleCI" but not a word there).
+// A synonym counts 10% less than the word itself and never scores above tag level, so a long paper title cannot beat the tool.
+const whole = (text, v) => new RegExp('(^|[^a-z0-9])' + v.replace(/[^a-z0-9]/g, '\\$&') + '([^a-z0-9]|$)').test(text);
+function wordScore(i, w) {
+  const name = String(i.name ?? '').toLowerCase(), tags = (i.tags ?? []).join(' ').toLowerCase(), h = hay(i);
+  const tier = (v) => {
+    if (v.length <= 3) return name === v ? 5 : whole(name, v) ? 4 : whole(tags, v) ? 2 : has(h, v) ? 1 : 0;
+    return name === v ? 5 : name.startsWith(v) ? 4 : name.includes(v) ? 3 : tags.includes(v) ? 2 : h.includes(v) ? 1 : 0;
+  };
+  return Math.max(...variants(w).map((v) => (v === w ? tier(v) : Math.min(tier(v), 2) * 0.9)));
+}
+const hits = (i, words) => words.filter((w) => wordScore(i, w) > 0).length;
+
+// f = { q, c (collection id), cost, v (verified only), loose }. Every search word (or a synonym of it) must appear.
+// With loose, half of the words (rounded up) is enough: the page uses this when nothing matches exactly, and for "best matches".
 export function matches(i, f) {
   if (f.c && i.cat !== f.c) return false;
   if (f.cost && i.cost !== f.cost) return false;
   if (f.v && !i.verified) return false;
-  const words = (f.q ?? '').toLowerCase().split(/\s+/).filter(Boolean);
+  const words = queryWords(f.q);
   if (!words.length) return true;
-  const h = haystack(i);
-  return words.every((w) => h.includes(w));
+  const n = hits(i, words);
+  return f.loose ? n >= Math.ceil(words.length / 2) : n === words.length;
 }
 
-// Higher = better match, so a name hit lists before a description hit. 0 when there is no query. Sorting is stable, so ties keep catalogue order.
+// Higher = better. Sum of the word scores, +2 when every word is present; stars break ties inside a tier (max +0.9). 0 with no query.
 export function rank(i, q) {
-  const words = (q ?? '').toLowerCase().split(/\s+/).filter(Boolean);
+  const words = queryWords(q);
   if (!words.length) return 0;
-  const name = String(i.name ?? '').toLowerCase(), tags = (i.tags ?? []).join(' ').toLowerCase();
-  return words.reduce((s, w) => s + (name.startsWith(w) ? 4 : name.includes(w) ? 3 : tags.includes(w) ? 2 : 0), 0);
+  const sum = words.reduce((t, w) => t + wordScore(i, w), 0);
+  // a tool lookup should not be filled with papers; they come first only when the query asks for them
+  const paperPenalty = i.kind === 'paper' && !words.some((w) => /^(papers?|arxiv|research|study|survey)$/.test(w)) ? 1.5 : 0;
+  return sum + (hits(i, words) === words.length ? 2 : 0) + Math.min(0.9, Math.log10((i.stars ?? 0) + 1) / 6) - paperPenalty;
 }
 
 export function parseHash(hash) {

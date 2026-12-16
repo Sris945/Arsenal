@@ -1,0 +1,21 @@
+{
+  "id": "curl",
+  "name": "curl",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://curl.se/",
+  "what": "A command-line tool and library for transferring data over HTTP, FTP and many other protocols.",
+  "why": "Use it to test an API, download a file or reproduce a request from a script.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://curl.se/",
+  "tags": [
+    "http",
+    "cli",
+    "networking"
+  ],
+  "license": "curl (MIT-style)",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

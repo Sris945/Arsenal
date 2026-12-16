@@ -1,0 +1,21 @@
+{
+  "id": "matplotlib",
+  "name": "Matplotlib",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "library",
+  "url": "https://matplotlib.org/",
+  "what": "A Python plotting library for static, animated and interactive charts.",
+  "why": "Use it for publication-quality charts and as the base for libraries like Seaborn.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://matplotlib.org/",
+  "tags": [
+    "python",
+    "plotting",
+    "visualization"
+  ],
+  "license": "Matplotlib License (PSF-based)",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

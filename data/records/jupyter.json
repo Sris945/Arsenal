@@ -1,0 +1,21 @@
+{
+  "id": "jupyter",
+  "name": "Jupyter",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://jupyter.org/",
+  "what": "Interactive notebooks that mix code, results and text, for Python and many other languages.",
+  "why": "Use it to explore data, teach, or share an analysis that others can rerun.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://jupyter.org/",
+  "tags": [
+    "notebooks",
+    "python",
+    "data-science"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

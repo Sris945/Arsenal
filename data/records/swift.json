@@ -1,0 +1,21 @@
+{
+  "id": "swift",
+  "name": "Swift",
+  "cat": "build",
+  "group": "Languages & runtimes",
+  "kind": "tool",
+  "url": "https://www.swift.org/",
+  "what": "Apple programming language for iOS, macOS and other platforms, also usable on Linux and servers.",
+  "why": "Use it to build native Apple apps, or for command-line tools and server code in Swift.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.swift.org/",
+  "tags": [
+    "language",
+    "ios",
+    "macos"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

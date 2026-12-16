@@ -1,0 +1,21 @@
+{
+  "id": "cloudflared",
+  "name": "Cloudflare Tunnel (cloudflared)",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "tool",
+  "url": "https://github.com/cloudflare/cloudflared",
+  "what": "A client that connects a local service to Cloudflare through an outbound tunnel, with no open inbound ports.",
+  "why": "Use it to expose a self-hosted service safely without opening your router. It needs a Cloudflare account.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/cloudflare/cloudflared",
+  "tags": [
+    "tunnel",
+    "cloudflare",
+    "self-hosted"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

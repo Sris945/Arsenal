@@ -1,0 +1,22 @@
+{
+  "id": "fastapi",
+  "name": "FastAPI",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://fastapi.tiangolo.com/",
+  "what": "A Python web framework for building APIs with type hints, automatic validation and generated OpenAPI docs.",
+  "why": "Use it for modern Python APIs, especially async ones and services that front machine learning models.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://fastapi.tiangolo.com/",
+  "tags": [
+    "python",
+    "api",
+    "async",
+    "openapi"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

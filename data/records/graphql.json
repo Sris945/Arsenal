@@ -1,0 +1,21 @@
+{
+  "id": "graphql",
+  "name": "GraphQL",
+  "cat": "build",
+  "group": "Specs & standards",
+  "kind": "spec",
+  "url": "https://graphql.org/",
+  "what": "A query language and specification for APIs that lets clients ask for exactly the fields they need.",
+  "why": "Use it when many different clients need flexible views of the same data, at the cost of extra server complexity.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://graphql.org/",
+  "tags": [
+    "api",
+    "query-language",
+    "spec"
+  ],
+  "license": "OWFa 1.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "flutter",
+  "name": "Flutter",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://flutter.dev/",
+  "what": "A UI toolkit from Google that builds mobile, web and desktop apps from one Dart codebase.",
+  "why": "Use it to ship the same polished app on several platforms without separate native code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://flutter.dev/",
+  "tags": [
+    "dart",
+    "mobile",
+    "cross-platform"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "webpack",
+  "name": "webpack",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://webpack.js.org/",
+  "what": "A module bundler that packages JavaScript, CSS and assets for the browser.",
+  "why": "Use it when a project already depends on it or needs its loader and plugin ecosystem. New projects often start with Vite.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://webpack.js.org/",
+  "tags": [
+    "bundler",
+    "javascript",
+    "build"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

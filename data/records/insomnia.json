@@ -1,0 +1,22 @@
+{
+  "id": "insomnia",
+  "name": "Insomnia",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "tool",
+  "url": "https://insomnia.rest/",
+  "what": "An API client for REST, GraphQL and gRPC with environments, plugins and optional sync.",
+  "why": "Use it as a lighter alternative to Postman, with a free local mode.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://insomnia.rest/",
+  "tags": [
+    "api",
+    "rest",
+    "graphql",
+    "http"
+  ],
+  "license": "Apache-2.0 (core)",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

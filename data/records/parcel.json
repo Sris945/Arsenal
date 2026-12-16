@@ -1,0 +1,21 @@
+{
+  "id": "parcel",
+  "name": "Parcel",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://parceljs.org/",
+  "what": "A zero-configuration web bundler with a dev server and fast incremental builds.",
+  "why": "Use it to get a working web build with almost no setup.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://parceljs.org/",
+  "tags": [
+    "bundler",
+    "javascript",
+    "zero-config"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

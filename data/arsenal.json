@@ -2439,6 +2439,32 @@
    "verified": null
   },
   {
+   "id": "1password",
+   "name": "1Password",
+   "cat": "life",
+   "group": "Systems",
+   "kind": "service",
+   "url": "https://1password.com/",
+   "what": "A paid password manager with vaults, passkey support, a developer CLI and secrets integrations.",
+   "why": "Use it if you want a polished password manager for a family or team. Bitwarden is the open-source alternative.",
+   "cost": "paid",
+   "status": "active",
+   "source": "https://1password.com/",
+   "tags": [
+    "passwords",
+    "security",
+    "secrets"
+   ],
+   "license": "Proprietary",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it if you want a polished password manager for a family or team. Bitwarden is the open-source alternative.",
+   "links": [
+    "https://1password.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "21st-dev",
    "name": "21st.dev",
    "cat": "ui",
@@ -3386,6 +3412,32 @@
    "icon": "si-owasp"
   },
   {
+   "id": "angular",
+   "name": "Angular",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://angular.dev/",
+   "what": "A TypeScript front-end framework from Google with components, routing, forms and a CLI included.",
+   "why": "Use it for large front-end apps where you want one opinionated, complete toolset.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://angular.dev/",
+   "tags": [
+    "typescript",
+    "frontend",
+    "framework"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for large front-end apps where you want one opinionated, complete toolset.",
+   "links": [
+    "https://angular.dev/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "anki",
    "name": "Anki",
    "cat": "life",
@@ -4301,6 +4353,33 @@
    "from": "record"
   },
   {
+   "id": "axe-core",
+   "name": "axe-core",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "library",
+   "url": "https://github.com/dequelabs/axe-core",
+   "what": "An accessibility testing engine that finds WCAG problems in web pages, used by many other tools.",
+   "why": "Use it in tests or CI to catch common accessibility errors automatically. It cannot find every issue, so test by hand too.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/dequelabs/axe-core",
+   "tags": [
+    "accessibility",
+    "a11y",
+    "testing",
+    "wcag"
+   ],
+   "license": "MPL-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it in tests or CI to catch common accessibility errors automatically. It cannot find every issue, so test by hand too.",
+   "links": [
+    "https://github.com/dequelabs/axe-core"
+   ],
+   "from": "record"
+  },
+  {
    "id": "axolotl",
    "name": "Axolotl",
    "cat": "ai",
@@ -4336,6 +4415,32 @@
    "from": "record",
    "lastPush": "2026-12-07",
    "stars": 12779
+  },
+  {
+   "id": "babel",
+   "name": "Babel",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://babeljs.io/",
+   "what": "A JavaScript compiler that turns modern syntax, JSX and TypeScript into code older environments can run.",
+   "why": "Use it when your toolchain needs syntax transforms or plugins that other compilers do not offer.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://babeljs.io/",
+   "tags": [
+    "compiler",
+    "javascript",
+    "transpiler"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it when your toolchain needs syntax transforms or plugins that other compilers do not offer.",
+   "links": [
+    "https://babeljs.io/"
+   ],
+   "from": "record"
   },
   {
    "id": "backstage",
@@ -4775,6 +4880,32 @@
    "from": "record"
   },
   {
+   "id": "bootstrap",
+   "name": "Bootstrap",
+   "cat": "ui",
+   "group": "Component libraries",
+   "kind": "framework",
+   "url": "https://getbootstrap.com/",
+   "what": "A widely used CSS framework with a responsive grid, ready-made components and JavaScript plugins.",
+   "why": "Use it for quick, consistent layouts, or when you maintain an existing Bootstrap site.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://getbootstrap.com/",
+   "tags": [
+    "css",
+    "components",
+    "responsive"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for quick, consistent layouts, or when you maintain an existing Bootstrap site.",
+   "links": [
+    "https://getbootstrap.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "borgbackup",
    "name": "BorgBackup",
    "cat": "automation",
@@ -4940,6 +5071,32 @@
    "lastPush": "2026-12-05",
    "stars": 48763,
    "icon": "si-bruno"
+  },
+  {
+   "id": "btop",
+   "name": "btop",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://github.com/aristocratos/btop",
+   "what": "A terminal resource monitor showing CPU, memory, disks, network and processes with graphs.",
+   "why": "Use it when you want a good-looking, mouse-friendly system monitor in the terminal.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/aristocratos/btop",
+   "tags": [
+    "monitoring",
+    "cli",
+    "tui"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it when you want a good-looking, mouse-friendly system monitor in the terminal.",
+   "links": [
+    "https://github.com/aristocratos/btop"
+   ],
+   "from": "record"
   },
   {
    "id": "budibase",
@@ -6062,6 +6219,32 @@
    "icon": "si-cloudflareworkers"
   },
   {
+   "id": "cloudflared",
+   "name": "Cloudflare Tunnel (cloudflared)",
+   "cat": "devops",
+   "group": "Networking & VPN",
+   "kind": "tool",
+   "url": "https://github.com/cloudflare/cloudflared",
+   "what": "A client that connects a local service to Cloudflare through an outbound tunnel, with no open inbound ports.",
+   "why": "Use it to expose a self-hosted service safely without opening your router. It needs a Cloudflare account.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/cloudflare/cloudflared",
+   "tags": [
+    "tunnel",
+    "cloudflare",
+    "self-hosted"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to expose a self-hosted service safely without opening your router. It needs a Cloudflare account.",
+   "links": [
+    "https://github.com/cloudflare/cloudflared"
+   ],
+   "from": "record"
+  },
+  {
    "id": "cockroachdb",
    "name": "CockroachDB",
    "cat": "data",
@@ -7032,6 +7215,32 @@
    "from": "record"
   },
   {
+   "id": "curl",
+   "name": "curl",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://curl.se/",
+   "what": "A command-line tool and library for transferring data over HTTP, FTP and many other protocols.",
+   "why": "Use it to test an API, download a file or reproduce a request from a script.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://curl.se/",
+   "tags": [
+    "http",
+    "cli",
+    "networking"
+   ],
+   "license": "curl (MIT-style)",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to test an API, download a file or reproduce a request from a script.",
+   "links": [
+    "https://curl.se/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "cwe",
    "name": "CWE (Common Weakness Enumeration)",
    "cat": "security",
@@ -7088,6 +7297,32 @@
    "desc": "Use it to quickly decode base64, hex or obfuscated strings without writing a script.",
    "links": [
     "https://gchq.github.io/CyberChef/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "cypress",
+   "name": "Cypress",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "framework",
+   "url": "https://www.cypress.io/",
+   "what": "An end-to-end and component testing tool that runs tests inside the browser, with time-travel debugging.",
+   "why": "Use it to test a web app the way a user clicks through it. The test runner is free; the cloud dashboard is paid.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.cypress.io/",
+   "tags": [
+    "testing",
+    "e2e",
+    "browser"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to test a web app the way a user clicks through it. The test runner is free; the cloud dashboard is paid.",
+   "links": [
+    "https://www.cypress.io/"
    ],
    "from": "record"
   },
@@ -8147,6 +8382,33 @@
    "from": "record"
   },
   {
+   "id": "django",
+   "name": "Django",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://www.djangoproject.com/",
+   "what": "A Python web framework with an ORM, admin interface, authentication and security features built in.",
+   "why": "Use it to build database-backed sites quickly, with batteries included and a mature ecosystem.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.djangoproject.com/",
+   "tags": [
+    "python",
+    "web",
+    "framework",
+    "orm"
+   ],
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to build database-backed sites quickly, with batteries included and a mature ecosystem.",
+   "links": [
+    "https://www.djangoproject.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "dlt",
    "name": "dlt",
    "cat": "data",
@@ -8580,6 +8842,32 @@
    "from": "record"
   },
   {
+   "id": "dvc",
+   "name": "DVC",
+   "cat": "data",
+   "group": "Pipelines & modelling",
+   "kind": "tool",
+   "url": "https://dvc.org/",
+   "what": "Version control for data and ML models that works alongside Git, with reproducible pipelines.",
+   "why": "Use it to track large datasets and model files without putting them in Git, and rerun experiments exactly.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://dvc.org/",
+   "tags": [
+    "mlops",
+    "data-versioning",
+    "git"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to track large datasets and model files without putting them in Git, and rerun experiments exactly.",
+   "links": [
+    "https://dvc.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "e2b",
    "name": "E2B",
    "cat": "agents",
@@ -8672,6 +8960,32 @@
    "icon": "elasticsearch"
   },
   {
+   "id": "electron",
+   "name": "Electron",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://www.electronjs.org/",
+   "what": "A framework to build desktop apps with web technologies, bundling Chromium and Node.js.",
+   "why": "Use it to ship a desktop app from a web codebase, accepting a larger download and memory use.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.electronjs.org/",
+   "tags": [
+    "desktop",
+    "javascript",
+    "cross-platform"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to ship a desktop app from a web codebase, accepting a larger download and memory use.",
+   "links": [
+    "https://www.electronjs.org/"
+   ],
+   "from": "record"
+  },
+  {
    "status": "active",
    "source": "https://elevenlabs.io/",
    "id": "elevenlabs",
@@ -8726,6 +9040,32 @@
    "desc": "Use it to learn JavaScript properly, beyond copy-pasting snippets.",
    "links": [
     "https://eloquentjavascript.net/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "emacs",
+   "name": "GNU Emacs",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://www.gnu.org/software/emacs/",
+   "what": "An extensible, customisable text editor programmable in Emacs Lisp, with a very large package ecosystem.",
+   "why": "Use it if you want one environment for code, notes, mail and more, shaped to your own workflow.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.gnu.org/software/emacs/",
+   "tags": [
+    "editor",
+    "lisp",
+    "extensible"
+   ],
+   "license": "GPL-3.0-or-later",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it if you want one environment for code, notes, mail and more, shaped to your own workflow.",
+   "links": [
+    "https://www.gnu.org/software/emacs/"
    ],
    "from": "record"
   },
@@ -9164,6 +9504,33 @@
    "icon": "si-exercism"
   },
   {
+   "id": "express",
+   "name": "Express",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://expressjs.com/",
+   "what": "A minimal and flexible web framework for Node.js with routing and middleware.",
+   "why": "Use it for Node.js APIs and servers; it is the most widely used starting point.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://expressjs.com/",
+   "tags": [
+    "node",
+    "web",
+    "api",
+    "javascript"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for Node.js APIs and servers; it is the most widely used starting point.",
+   "links": [
+    "https://expressjs.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "external-secrets",
    "name": "External Secrets Operator",
    "cat": "devops",
@@ -9301,6 +9668,33 @@
    "from": "record"
   },
   {
+   "id": "fastapi",
+   "name": "FastAPI",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://fastapi.tiangolo.com/",
+   "what": "A Python web framework for building APIs with type hints, automatic validation and generated OpenAPI docs.",
+   "why": "Use it for modern Python APIs, especially async ones and services that front machine learning models.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://fastapi.tiangolo.com/",
+   "tags": [
+    "python",
+    "api",
+    "async",
+    "openapi"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for modern Python APIs, especially async ones and services that front machine learning models.",
+   "links": [
+    "https://fastapi.tiangolo.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "faster-whisper",
    "name": "faster-whisper",
    "cat": "ai",
@@ -9420,6 +9814,33 @@
    "desc": "Use it to test whether you truly understand something before you rely on it.",
    "links": [
     "https://fs.blog/feynman-technique/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "ffmpeg",
+   "name": "FFmpeg",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://ffmpeg.org/",
+   "what": "A command-line toolkit to record, convert, edit and stream audio and video in almost any format.",
+   "why": "Use it for any media conversion, trimming or extraction job, from a script or by hand.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://ffmpeg.org/",
+   "tags": [
+    "video",
+    "audio",
+    "cli",
+    "conversion"
+   ],
+   "license": "LGPL-2.1+ / GPL-2.0+",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for any media conversion, trimming or extraction job, from a script or by hand.",
+   "links": [
+    "https://ffmpeg.org/"
    ],
    "from": "record"
   },
@@ -9609,6 +10030,32 @@
    "icon": "fireworks-ai"
   },
   {
+   "id": "fish-shell",
+   "name": "fish",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://fishshell.com/",
+   "what": "A friendly interactive shell with autosuggestions and syntax highlighting that work out of the box.",
+   "why": "Use it if you want a modern shell that needs almost no configuration.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://fishshell.com/",
+   "tags": [
+    "shell",
+    "cli",
+    "terminal"
+   ],
+   "license": "GPL-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it if you want a modern shell that needs almost no configuration.",
+   "links": [
+    "https://fishshell.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "flan-instruction-finetuning-paper",
    "name": "Scaling Instruction-Finetuned Language Models",
    "cat": "research",
@@ -9778,6 +10225,32 @@
    "from": "record"
   },
   {
+   "id": "flask",
+   "name": "Flask",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://flask.palletsprojects.com/",
+   "what": "A small Python web framework that starts simple and grows with extensions.",
+   "why": "Use it for small APIs and apps where you want to choose your own database and tools.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://flask.palletsprojects.com/",
+   "tags": [
+    "python",
+    "web",
+    "microframework"
+   ],
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for small APIs and apps where you want to choose your own database and tools.",
+   "links": [
+    "https://flask.palletsprojects.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "flowise",
    "name": "Flowise",
    "cat": "agents",
@@ -9839,6 +10312,32 @@
    "desc": "Use it as a lightweight agent on every node to ship logs.",
    "links": [
     "https://fluentbit.io/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "flutter",
+   "name": "Flutter",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://flutter.dev/",
+   "what": "A UI toolkit from Google that builds mobile, web and desktop apps from one Dart codebase.",
+   "why": "Use it to ship the same polished app on several platforms without separate native code.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://flutter.dev/",
+   "tags": [
+    "dart",
+    "mobile",
+    "cross-platform"
+   ],
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to ship the same polished app on several platforms without separate native code.",
+   "links": [
+    "https://flutter.dev/"
    ],
    "from": "record"
   },
@@ -10656,6 +11155,32 @@
    "from": "record"
   },
   {
+   "id": "go-lang",
+   "name": "Go",
+   "cat": "build",
+   "group": "Languages & runtimes",
+   "kind": "tool",
+   "url": "https://go.dev/",
+   "what": "A statically typed, compiled language from Google with simple syntax, fast builds and built-in concurrency.",
+   "why": "Use it for network services, command-line tools and cloud infrastructure, where simplicity and speed matter.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://go.dev/",
+   "tags": [
+    "language",
+    "backend",
+    "concurrency"
+   ],
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for network services, command-line tools and cloud infrastructure, where simplicity and speed matter.",
+   "links": [
+    "https://go.dev/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "google-developer-documentation-style-guide",
    "name": "Google Developer Documentation Style Guide",
    "cat": "life",
@@ -11174,6 +11699,32 @@
    "stars": 33365
   },
   {
+   "id": "graphql",
+   "name": "GraphQL",
+   "cat": "build",
+   "group": "Specs & standards",
+   "kind": "spec",
+   "url": "https://graphql.org/",
+   "what": "A query language and specification for APIs that lets clients ask for exactly the fields they need.",
+   "why": "Use it when many different clients need flexible views of the same data, at the cost of extra server complexity.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://graphql.org/",
+   "tags": [
+    "api",
+    "query-language",
+    "spec"
+   ],
+   "license": "OWFa 1.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it when many different clients need flexible views of the same data, at the cost of extra server complexity.",
+   "links": [
+    "https://graphql.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "graphrag-local-to-global-paper",
    "name": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
    "cat": "research",
@@ -11328,6 +11879,32 @@
    "desc": "Reach for it when you need fast LLM inference through a hosted cloud API; the page states SOC 2 Type II compliance.",
    "from": "record",
    "icon": "groq"
+  },
+  {
+   "id": "grpc",
+   "name": "gRPC",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "framework",
+   "url": "https://grpc.io/",
+   "what": "A high-performance remote procedure call framework using Protocol Buffers over HTTP/2, with many languages supported.",
+   "why": "Use it for service-to-service calls where speed and a strict, shared contract matter.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://grpc.io/",
+   "tags": [
+    "rpc",
+    "protobuf",
+    "microservices"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for service-to-service calls where speed and a strict, shared contract matter.",
+   "links": [
+    "https://grpc.io/"
+   ],
+   "from": "record"
   },
   {
    "id": "grugbrain-dev",
@@ -12239,6 +12816,33 @@
    "icon": "si-homeassistant"
   },
   {
+   "id": "homebrew",
+   "name": "Homebrew",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://brew.sh/",
+   "what": "A package manager for macOS and Linux that installs command-line tools and apps with one command.",
+   "why": "Use it to set up a development machine quickly and keep tools updated.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://brew.sh/",
+   "tags": [
+    "package-manager",
+    "macos",
+    "linux",
+    "cli"
+   ],
+   "license": "BSD-2-Clause",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to set up a development machine quickly and keep tools updated.",
+   "links": [
+    "https://brew.sh/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "homebridge",
    "name": "Homebridge",
    "cat": "automation",
@@ -12355,6 +12959,32 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Read when designing a multi-agent system; it covers delegating to subagents, LLM-as-judge evaluation, stateful error handling and deployment challenges.",
+   "from": "record"
+  },
+  {
+   "id": "htop",
+   "name": "htop",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://htop.dev/",
+   "what": "An interactive process viewer for the terminal, showing CPU, memory and tasks with colour.",
+   "why": "Use it as a friendlier replacement for top when you need to see what is eating your machine.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://htop.dev/",
+   "tags": [
+    "monitoring",
+    "cli",
+    "processes"
+   ],
+   "license": "GPL-2.0-or-later",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it as a friendlier replacement for top when you need to see what is eating your machine.",
+   "links": [
+    "https://htop.dev/"
+   ],
    "from": "record"
   },
   {
@@ -12690,6 +13320,32 @@
    "from": "record"
   },
   {
+   "id": "imagemagick",
+   "name": "ImageMagick",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://imagemagick.org/",
+   "what": "A command-line suite to create, convert, resize and edit images in over 200 formats.",
+   "why": "Use it for batch image work in scripts. Be careful with untrusted input files, since image parsers have had security flaws.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://imagemagick.org/",
+   "tags": [
+    "images",
+    "cli",
+    "conversion"
+   ],
+   "license": "ImageMagick License",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for batch image work in scripts. Be careful with untrusted input files, since image parsers have had security flaws.",
+   "links": [
+    "https://imagemagick.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "imagen-paper",
    "name": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
    "cat": "research",
@@ -12882,6 +13538,33 @@
    "from": "record",
    "lastPush": "2026-12-07",
    "stars": 6105
+  },
+  {
+   "id": "insomnia",
+   "name": "Insomnia",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "tool",
+   "url": "https://insomnia.rest/",
+   "what": "An API client for REST, GraphQL and gRPC with environments, plugins and optional sync.",
+   "why": "Use it as a lighter alternative to Postman, with a free local mode.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://insomnia.rest/",
+   "tags": [
+    "api",
+    "rest",
+    "graphql",
+    "http"
+   ],
+   "license": "Apache-2.0 (core)",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it as a lighter alternative to Postman, with a free local mode.",
+   "links": [
+    "https://insomnia.rest/"
+   ],
+   "from": "record"
   },
   {
    "id": "inspect",
@@ -13077,6 +13760,32 @@
    "icon": "si-istio"
   },
   {
+   "id": "iterm2",
+   "name": "iTerm2",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://iterm2.com/",
+   "what": "A terminal emulator for macOS with split panes, search, profiles and shell integration.",
+   "why": "Use it as a more capable replacement for the default Terminal app on a Mac.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://iterm2.com/",
+   "tags": [
+    "terminal",
+    "macos",
+    "cli"
+   ],
+   "license": "GPL-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it as a more capable replacement for the default Terminal app on a Mac.",
+   "links": [
+    "https://iterm2.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "jaeger",
    "name": "Jaeger",
    "cat": "devops",
@@ -13227,6 +13936,32 @@
    "icon": "si-jenkins"
   },
   {
+   "id": "jest",
+   "name": "Jest",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "framework",
+   "url": "https://jestjs.io/",
+   "what": "A JavaScript testing framework with a built-in test runner, mocks and snapshot testing.",
+   "why": "Use it as the default way to unit test JavaScript and TypeScript, especially in React projects.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://jestjs.io/",
+   "tags": [
+    "testing",
+    "javascript",
+    "unit-tests"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it as the default way to unit test JavaScript and TypeScript, especially in React projects.",
+   "links": [
+    "https://jestjs.io/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "john-the-ripper",
    "name": "John the Ripper",
    "cat": "security",
@@ -13313,6 +14048,32 @@
    "desc": "Use it to inspect API responses and reshape JSON in shell pipelines.",
    "links": [
     "https://jqlang.org/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "jupyter",
+   "name": "Jupyter",
+   "cat": "data",
+   "group": "Data tooling",
+   "kind": "tool",
+   "url": "https://jupyter.org/",
+   "what": "Interactive notebooks that mix code, results and text, for Python and many other languages.",
+   "why": "Use it to explore data, teach, or share an analysis that others can rerun.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://jupyter.org/",
+   "tags": [
+    "notebooks",
+    "python",
+    "data-science"
+   ],
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to explore data, teach, or share an analysis that others can rerun.",
+   "links": [
+    "https://jupyter.org/"
    ],
    "from": "record"
   },
@@ -13803,6 +14564,32 @@
    "from": "record"
   },
   {
+   "id": "kotlin",
+   "name": "Kotlin",
+   "cat": "build",
+   "group": "Languages & runtimes",
+   "kind": "tool",
+   "url": "https://kotlinlang.org/",
+   "what": "A modern, concise language for the JVM, Android and multiplatform apps, developed by JetBrains.",
+   "why": "Use it for Android apps and JVM back ends where you want less boilerplate than Java.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://kotlinlang.org/",
+   "tags": [
+    "language",
+    "android",
+    "jvm"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for Android apps and JVM back ends where you want less boilerplate than Java.",
+   "links": [
+    "https://kotlinlang.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "kserve",
    "name": "KServe",
    "cat": "ai",
@@ -14214,6 +15001,32 @@
    ],
    "from": "record",
    "icon": "si-languagetool"
+  },
+  {
+   "id": "laravel",
+   "name": "Laravel",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://laravel.com/",
+   "what": "A PHP web framework with routing, an ORM, queues, authentication and a large ecosystem.",
+   "why": "Use it for modern PHP applications with clear conventions and good documentation.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://laravel.com/",
+   "tags": [
+    "php",
+    "web",
+    "framework"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for modern PHP applications with clear conventions and good documentation.",
+   "links": [
+    "https://laravel.com/"
+   ],
+   "from": "record"
   },
   {
    "status": "active",
@@ -15867,6 +16680,32 @@
    "icon": "material-ui"
   },
   {
+   "id": "matplotlib",
+   "name": "Matplotlib",
+   "cat": "data",
+   "group": "Data tooling",
+   "kind": "library",
+   "url": "https://matplotlib.org/",
+   "what": "A Python plotting library for static, animated and interactive charts.",
+   "why": "Use it for publication-quality charts and as the base for libraries like Seaborn.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://matplotlib.org/",
+   "tags": [
+    "python",
+    "plotting",
+    "visualization"
+   ],
+   "license": "Matplotlib License (PSF-based)",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for publication-quality charts and as the base for libraries like Seaborn.",
+   "links": [
+    "https://matplotlib.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "mattpocock-skills",
    "name": "Matt Pocock's skills",
    "cat": "agents",
@@ -16956,6 +17795,32 @@
    "from": "record"
   },
   {
+   "id": "mocha",
+   "name": "Mocha",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "framework",
+   "url": "https://mochajs.org/",
+   "what": "A flexible JavaScript test framework for Node.js and the browser.",
+   "why": "Use it when you want a small, unopinionated test runner and choose your own assertions and mocks.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://mochajs.org/",
+   "tags": [
+    "testing",
+    "javascript",
+    "node"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it when you want a small, unopinionated test runner and choose your own assertions and mocks.",
+   "links": [
+    "https://mochajs.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "modal",
    "name": "Modal",
    "cat": "ai",
@@ -17387,6 +18252,33 @@
    "icon": "si-neovim"
   },
   {
+   "id": "nestjs",
+   "name": "NestJS",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://nestjs.com/",
+   "what": "A TypeScript framework for server-side Node.js apps, with modules, dependency injection and decorators.",
+   "why": "Use it when you want an Angular-like, structured architecture for a larger backend.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://nestjs.com/",
+   "tags": [
+    "node",
+    "typescript",
+    "backend",
+    "framework"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it when you want an Angular-like, structured architecture for a larger backend.",
+   "links": [
+    "https://nestjs.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "netdata",
    "name": "Netdata",
    "cat": "devops",
@@ -17550,6 +18442,31 @@
    ],
    "from": "record",
    "icon": "nginx"
+  },
+  {
+   "id": "ngrok",
+   "name": "ngrok",
+   "cat": "devops",
+   "group": "Networking & VPN",
+   "kind": "service",
+   "url": "https://ngrok.com/",
+   "what": "A service that gives a local server a public URL, for demos, webhooks and testing.",
+   "why": "Use it to show a localhost app to someone else or receive webhooks while developing. The free plan has limits.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://ngrok.com/",
+   "tags": [
+    "tunnel",
+    "webhooks",
+    "localhost"
+   ],
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to show a localhost app to someone else or receive webhooks while developing. The free plan has limits.",
+   "links": [
+    "https://ngrok.com/"
+   ],
+   "from": "record"
   },
   {
    "id": "nhs-every-mind-matters",
@@ -17892,6 +18809,59 @@
    "from": "record"
   },
   {
+   "id": "numpy",
+   "name": "NumPy",
+   "cat": "data",
+   "group": "Data tooling",
+   "kind": "library",
+   "url": "https://numpy.org/",
+   "what": "The base Python library for fast arrays and numerical computing, used by most of the data and ML stack.",
+   "why": "Use it whenever you work with numbers in Python. Most other scientific libraries build on it.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://numpy.org/",
+   "tags": [
+    "python",
+    "arrays",
+    "numerical"
+   ],
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it whenever you work with numbers in Python. Most other scientific libraries build on it.",
+   "links": [
+    "https://numpy.org/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "nuxt",
+   "name": "Nuxt",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://nuxt.com/",
+   "what": "A Vue framework for server-rendered and static sites, with file-based routing and a module ecosystem.",
+   "why": "Use it to build Vue applications with server rendering and good defaults.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://nuxt.com/",
+   "tags": [
+    "vue",
+    "ssr",
+    "frontend",
+    "framework"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to build Vue applications with server rendering and good defaults.",
+   "links": [
+    "https://nuxt.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "nx",
    "name": "Nx",
    "cat": "build",
@@ -17983,6 +18953,33 @@
    "license": "Apache-2.0 and MIT",
    "lastPush": "2026-12-03",
    "stars": 7533
+  },
+  {
+   "id": "oh-my-zsh",
+   "name": "Oh My Zsh",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://ohmyz.sh/",
+   "what": "A community framework for managing Zsh configuration, with hundreds of plugins and themes.",
+   "why": "Use it to get a good Zsh setup quickly with git helpers, aliases and a prompt theme.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://ohmyz.sh/",
+   "tags": [
+    "shell",
+    "zsh",
+    "plugins",
+    "terminal"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to get a good Zsh setup quickly with git helpers, aliases and a prompt theme.",
+   "links": [
+    "https://ohmyz.sh/"
+   ],
+   "from": "record"
   },
   {
    "id": "onnx-runtime",
@@ -19052,6 +20049,33 @@
    "icon": "si-owasp"
   },
   {
+   "id": "pa11y",
+   "name": "Pa11y",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "tool",
+   "url": "https://pa11y.org/",
+   "what": "A command-line and CI tool that runs automated accessibility checks on web pages.",
+   "why": "Use it to add an accessibility check to a build pipeline with one command.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://pa11y.org/",
+   "tags": [
+    "accessibility",
+    "a11y",
+    "cli",
+    "ci"
+   ],
+   "license": "LGPL-3.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to add an accessibility check to a build pipeline with one command.",
+   "links": [
+    "https://pa11y.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "packer",
    "name": "Packer",
    "cat": "devops",
@@ -19269,6 +20293,32 @@
    "desc": "Use it to decide where any note or file goes, and to keep your active work visible.",
    "links": [
     "https://fortelabs.com/blog/para/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "parcel",
+   "name": "Parcel",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://parceljs.org/",
+   "what": "A zero-configuration web bundler with a dev server and fast incremental builds.",
+   "why": "Use it to get a working web build with almost no setup.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://parceljs.org/",
+   "tags": [
+    "bundler",
+    "javascript",
+    "zero-config"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to get a working web build with almost no setup.",
+   "links": [
+    "https://parceljs.org/"
    ],
    "from": "record"
   },
@@ -20010,6 +21060,31 @@
    "desc": "Use it to skip writing CRUD endpoints, letting the database define the API.",
    "links": [
     "https://postgrest.org/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "service",
+   "url": "https://www.postman.com/",
+   "what": "An API platform for building, testing, documenting and sharing API requests.",
+   "why": "Use it to try out an API quickly and share request collections with a team. Free for individuals, paid for teams.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://www.postman.com/",
+   "tags": [
+    "api",
+    "testing",
+    "http"
+   ],
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to try out an API quickly and share request collections with a team. Free for individuals, paid for teams.",
+   "links": [
+    "https://www.postman.com/"
    ],
    "from": "record"
   },
@@ -21204,6 +22279,33 @@
    "icon": "ragflow"
   },
   {
+   "id": "rails",
+   "name": "Ruby on Rails",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://rubyonrails.org/",
+   "what": "A full-stack Ruby web framework built around convention over configuration.",
+   "why": "Use it to build and ship a database-backed web product fast with a single small team.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://rubyonrails.org/",
+   "tags": [
+    "ruby",
+    "web",
+    "framework",
+    "full-stack"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to build and ship a database-backed web product fast with a single small team.",
+   "links": [
+    "https://rubyonrails.org/"
+   ],
+   "from": "record"
+  },
+  {
    "status": "active",
    "source": "https://www.ray.io/",
    "id": "ray",
@@ -21313,6 +22415,32 @@
    "desc": "Use it to build your own design system on top of correct accessibility behaviour.",
    "links": [
     "https://react-aria.adobe.com/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "react-native",
+   "name": "React Native",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://reactnative.dev/",
+   "what": "A framework for building native iOS and Android apps with React and JavaScript.",
+   "why": "Use it if your team already knows React and wants real native mobile apps.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://reactnative.dev/",
+   "tags": [
+    "react",
+    "mobile",
+    "javascript"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it if your team already knows React and wants real native mobile apps.",
+   "links": [
+    "https://reactnative.dev/"
    ],
    "from": "record"
   },
@@ -21903,6 +23031,32 @@
    "desc": "Read it because RoPE is used by LLaMA and many open models, and context-extension tricks build on it.",
    "links": [
     "https://arxiv.org/abs/2104.09864"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "rollup",
+   "name": "Rollup",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://rollupjs.org/",
+   "what": "A JavaScript module bundler that produces compact output through tree-shaking.",
+   "why": "Use it to build libraries, where small ES-module output matters more than app features.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://rollupjs.org/",
+   "tags": [
+    "bundler",
+    "javascript",
+    "esm"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to build libraries, where small ES-module output matters more than app features.",
+   "links": [
+    "https://rollupjs.org/"
    ],
    "from": "record"
   },
@@ -23316,6 +24470,33 @@
    "from": "record"
   },
   {
+   "id": "spring-boot",
+   "name": "Spring Boot",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://spring.io/projects/spring-boot",
+   "what": "A Java framework that creates production-ready Spring applications with sensible defaults.",
+   "why": "Use it for Java and Kotlin back-end services, especially in organisations that already run on the JVM.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://spring.io/projects/spring-boot",
+   "tags": [
+    "java",
+    "jvm",
+    "backend",
+    "framework"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it for Java and Kotlin back-end services, especially in organisations that already run on the JVM.",
+   "links": [
+    "https://spring.io/projects/spring-boot"
+   ],
+   "from": "record"
+  },
+  {
    "id": "sqlfluff",
    "name": "SQLFluff",
    "cat": "data",
@@ -24203,6 +25384,32 @@
    "from": "record"
   },
   {
+   "id": "swift",
+   "name": "Swift",
+   "cat": "build",
+   "group": "Languages & runtimes",
+   "kind": "tool",
+   "url": "https://www.swift.org/",
+   "what": "Apple programming language for iOS, macOS and other platforms, also usable on Linux and servers.",
+   "why": "Use it to build native Apple apps, or for command-line tools and server code in Swift.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.swift.org/",
+   "tags": [
+    "language",
+    "ios",
+    "macos"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to build native Apple apps, or for command-line tools and server code in Swift.",
+   "links": [
+    "https://www.swift.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "swin-transformer",
    "name": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
    "cat": "research",
@@ -24534,6 +25741,32 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Useful for testing customer-facing agents on rule-following and multi-turn user interaction; its pass^k metric measures reliability over repeated trials, not just one run.",
+   "from": "record"
+  },
+  {
+   "id": "tauri",
+   "name": "Tauri",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://tauri.app/",
+   "what": "A toolkit for building small, fast desktop and mobile apps with a web front end and a Rust back end.",
+   "why": "Use it as a lighter alternative to Electron that uses the system webview.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://tauri.app/",
+   "tags": [
+    "desktop",
+    "rust",
+    "cross-platform"
+   ],
+   "license": "Apache-2.0 / MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it as a lighter alternative to Electron that uses the system webview.",
+   "links": [
+    "https://tauri.app/"
+   ],
    "from": "record"
   },
   {
@@ -25616,6 +26849,32 @@
    "icon": "si-huggingface"
   },
   {
+   "id": "trpc",
+   "name": "tRPC",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "library",
+   "url": "https://trpc.io/",
+   "what": "A library for building end-to-end typesafe APIs in TypeScript without writing a schema or generating code.",
+   "why": "Use it when your front end and back end are both TypeScript and you want the compiler to catch API mismatches.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://trpc.io/",
+   "tags": [
+    "typescript",
+    "api",
+    "typesafe"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it when your front end and back end are both TypeScript and you want the compiler to catch API mismatches.",
+   "links": [
+    "https://trpc.io/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "trufflehog",
    "name": "TruffleHog",
    "cat": "security",
@@ -26646,6 +27905,32 @@
    "from": "record"
   },
   {
+   "id": "vscode",
+   "name": "Visual Studio Code",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://code.visualstudio.com/",
+   "what": "A free code editor from Microsoft with debugging, Git, extensions and built-in AI assistant support.",
+   "why": "Use it as a general-purpose editor with the largest extension marketplace. The source is MIT; Microsoft builds have their own licence.",
+   "cost": "free",
+   "status": "active",
+   "source": "https://code.visualstudio.com/",
+   "tags": [
+    "editor",
+    "ide",
+    "extensions"
+   ],
+   "license": "MIT source; Microsoft build licence",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it as a general-purpose editor with the largest extension marketplace. The source is MIT; Microsoft builds have their own licence.",
+   "links": [
+    "https://code.visualstudio.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "vscodium",
    "name": "VSCodium",
    "cat": "build",
@@ -26728,6 +28013,31 @@
    ],
    "from": "record",
    "icon": "si-wallabag"
+  },
+  {
+   "id": "warp",
+   "name": "Warp",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://www.warp.dev/",
+   "what": "A modern terminal with command blocks, a text-style editor for commands and built-in AI help.",
+   "why": "Use it if you want a terminal that feels more like an editor. It needs an account to sign in.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://www.warp.dev/",
+   "tags": [
+    "terminal",
+    "ai",
+    "cli"
+   ],
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it if you want a terminal that feels more like an editor. It needs an account to sign in.",
+   "links": [
+    "https://www.warp.dev/"
+   ],
+   "from": "record"
   },
   {
    "id": "wazuh",
@@ -26914,6 +28224,32 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Use it to measure web agents on functional correctness. The abstract reports the best GPT-4 agent reached 14.41% end-to-end success against 78.24% for humans, so it shows how large the gap was.",
+   "from": "record"
+  },
+  {
+   "id": "webpack",
+   "name": "webpack",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://webpack.js.org/",
+   "what": "A module bundler that packages JavaScript, CSS and assets for the browser.",
+   "why": "Use it when a project already depends on it or needs its loader and plugin ecosystem. New projects often start with Vite.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://webpack.js.org/",
+   "tags": [
+    "bundler",
+    "javascript",
+    "build"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it when a project already depends on it or needs its loader and plugin ecosystem. New projects often start with Vite.",
+   "links": [
+    "https://webpack.js.org/"
+   ],
    "from": "record"
   },
   {
@@ -27358,6 +28694,32 @@
    "from": "record"
   },
   {
+   "id": "yt-dlp",
+   "name": "yt-dlp",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://github.com/yt-dlp/yt-dlp",
+   "what": "A command-line downloader for audio and video from many websites, a maintained fork of youtube-dl.",
+   "why": "Use it to save talks, lectures and podcasts for offline viewing. Respect each site terms and copyright.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/yt-dlp/yt-dlp",
+   "tags": [
+    "video",
+    "download",
+    "cli"
+   ],
+   "license": "Unlicense",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it to save talks, lectures and podcasts for offline viewing. Respect each site terms and copyright.",
+   "links": [
+    "https://github.com/yt-dlp/yt-dlp"
+   ],
+   "from": "record"
+  },
+  {
    "id": "yugabytedb",
    "name": "YugabyteDB",
    "cat": "data",
@@ -27617,6 +28979,32 @@
    "desc": "Use it to stop typing long paths when moving around projects.",
    "links": [
     "https://github.com/ajeetdsouza/zoxide"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "zsh",
+   "name": "Zsh",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://www.zsh.org/",
+   "what": "A powerful Unix shell with strong completion, globbing and scripting, and the default on macOS.",
+   "why": "Use it as an interactive shell with plenty of customisation through plugins and themes.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.zsh.org/",
+   "tags": [
+    "shell",
+    "cli",
+    "terminal"
+   ],
+   "license": "MIT-like",
+   "verified": "2026-12-16",
+   "trust": "listed",
+   "desc": "Use it as an interactive shell with plenty of customisation through plugins and themes.",
+   "links": [
+    "https://www.zsh.org/"
    ],
    "from": "record"
   }

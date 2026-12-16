@@ -1,0 +1,21 @@
+{
+  "id": "trpc",
+  "name": "tRPC",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://trpc.io/",
+  "what": "A library for building end-to-end typesafe APIs in TypeScript without writing a schema or generating code.",
+  "why": "Use it when your front end and back end are both TypeScript and you want the compiler to catch API mismatches.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://trpc.io/",
+  "tags": [
+    "typescript",
+    "api",
+    "typesafe"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

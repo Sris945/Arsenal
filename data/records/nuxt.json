@@ -1,0 +1,22 @@
+{
+  "id": "nuxt",
+  "name": "Nuxt",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://nuxt.com/",
+  "what": "A Vue framework for server-rendered and static sites, with file-based routing and a module ecosystem.",
+  "why": "Use it to build Vue applications with server rendering and good defaults.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nuxt.com/",
+  "tags": [
+    "vue",
+    "ssr",
+    "frontend",
+    "framework"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

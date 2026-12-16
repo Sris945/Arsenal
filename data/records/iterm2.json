@@ -1,0 +1,21 @@
+{
+  "id": "iterm2",
+  "name": "iTerm2",
+  "cat": "build",
+  "group": "Editors & terminals",
+  "kind": "tool",
+  "url": "https://iterm2.com/",
+  "what": "A terminal emulator for macOS with split panes, search, profiles and shell integration.",
+  "why": "Use it as a more capable replacement for the default Terminal app on a Mac.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://iterm2.com/",
+  "tags": [
+    "terminal",
+    "macos",
+    "cli"
+  ],
+  "license": "GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

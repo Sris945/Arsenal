@@ -1,0 +1,21 @@
+{
+  "id": "angular",
+  "name": "Angular",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://angular.dev/",
+  "what": "A TypeScript front-end framework from Google with components, routing, forms and a CLI included.",
+  "why": "Use it for large front-end apps where you want one opinionated, complete toolset.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://angular.dev/",
+  "tags": [
+    "typescript",
+    "frontend",
+    "framework"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

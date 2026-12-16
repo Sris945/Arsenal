@@ -1,0 +1,21 @@
+{
+  "id": "babel",
+  "name": "Babel",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://babeljs.io/",
+  "what": "A JavaScript compiler that turns modern syntax, JSX and TypeScript into code older environments can run.",
+  "why": "Use it when your toolchain needs syntax transforms or plugins that other compilers do not offer.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://babeljs.io/",
+  "tags": [
+    "compiler",
+    "javascript",
+    "transpiler"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

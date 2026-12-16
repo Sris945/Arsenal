@@ -1,0 +1,21 @@
+{
+  "id": "vscode",
+  "name": "Visual Studio Code",
+  "cat": "build",
+  "group": "Editors & terminals",
+  "kind": "tool",
+  "url": "https://code.visualstudio.com/",
+  "what": "A free code editor from Microsoft with debugging, Git, extensions and built-in AI assistant support.",
+  "why": "Use it as a general-purpose editor with the largest extension marketplace. The source is MIT; Microsoft builds have their own licence.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://code.visualstudio.com/",
+  "tags": [
+    "editor",
+    "ide",
+    "extensions"
+  ],
+  "license": "MIT source; Microsoft build licence",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

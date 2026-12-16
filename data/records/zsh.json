@@ -1,0 +1,21 @@
+{
+  "id": "zsh",
+  "name": "Zsh",
+  "cat": "build",
+  "group": "Editors & terminals",
+  "kind": "tool",
+  "url": "https://www.zsh.org/",
+  "what": "A powerful Unix shell with strong completion, globbing and scripting, and the default on macOS.",
+  "why": "Use it as an interactive shell with plenty of customisation through plugins and themes.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.zsh.org/",
+  "tags": [
+    "shell",
+    "cli",
+    "terminal"
+  ],
+  "license": "MIT-like",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

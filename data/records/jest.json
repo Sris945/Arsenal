@@ -1,0 +1,21 @@
+{
+  "id": "jest",
+  "name": "Jest",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://jestjs.io/",
+  "what": "A JavaScript testing framework with a built-in test runner, mocks and snapshot testing.",
+  "why": "Use it as the default way to unit test JavaScript and TypeScript, especially in React projects.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://jestjs.io/",
+  "tags": [
+    "testing",
+    "javascript",
+    "unit-tests"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

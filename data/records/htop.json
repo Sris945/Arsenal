@@ -1,0 +1,21 @@
+{
+  "id": "htop",
+  "name": "htop",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://htop.dev/",
+  "what": "An interactive process viewer for the terminal, showing CPU, memory and tasks with colour.",
+  "why": "Use it as a friendlier replacement for top when you need to see what is eating your machine.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://htop.dev/",
+  "tags": [
+    "monitoring",
+    "cli",
+    "processes"
+  ],
+  "license": "GPL-2.0-or-later",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

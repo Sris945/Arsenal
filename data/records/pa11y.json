@@ -1,0 +1,22 @@
+{
+  "id": "pa11y",
+  "name": "Pa11y",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "tool",
+  "url": "https://pa11y.org/",
+  "what": "A command-line and CI tool that runs automated accessibility checks on web pages.",
+  "why": "Use it to add an accessibility check to a build pipeline with one command.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://pa11y.org/",
+  "tags": [
+    "accessibility",
+    "a11y",
+    "cli",
+    "ci"
+  ],
+  "license": "LGPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

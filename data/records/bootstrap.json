@@ -1,0 +1,21 @@
+{
+  "id": "bootstrap",
+  "name": "Bootstrap",
+  "cat": "ui",
+  "group": "Component libraries",
+  "kind": "framework",
+  "url": "https://getbootstrap.com/",
+  "what": "A widely used CSS framework with a responsive grid, ready-made components and JavaScript plugins.",
+  "why": "Use it for quick, consistent layouts, or when you maintain an existing Bootstrap site.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://getbootstrap.com/",
+  "tags": [
+    "css",
+    "components",
+    "responsive"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

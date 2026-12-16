@@ -1,0 +1,22 @@
+{
+  "id": "express",
+  "name": "Express",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://expressjs.com/",
+  "what": "A minimal and flexible web framework for Node.js with routing and middleware.",
+  "why": "Use it for Node.js APIs and servers; it is the most widely used starting point.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://expressjs.com/",
+  "tags": [
+    "node",
+    "web",
+    "api",
+    "javascript"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

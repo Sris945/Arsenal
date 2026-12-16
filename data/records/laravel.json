@@ -1,0 +1,21 @@
+{
+  "id": "laravel",
+  "name": "Laravel",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://laravel.com/",
+  "what": "A PHP web framework with routing, an ORM, queues, authentication and a large ecosystem.",
+  "why": "Use it for modern PHP applications with clear conventions and good documentation.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://laravel.com/",
+  "tags": [
+    "php",
+    "web",
+    "framework"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

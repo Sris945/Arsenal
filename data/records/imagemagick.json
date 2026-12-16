@@ -1,0 +1,21 @@
+{
+  "id": "imagemagick",
+  "name": "ImageMagick",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://imagemagick.org/",
+  "what": "A command-line suite to create, convert, resize and edit images in over 200 formats.",
+  "why": "Use it for batch image work in scripts. Be careful with untrusted input files, since image parsers have had security flaws.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://imagemagick.org/",
+  "tags": [
+    "images",
+    "cli",
+    "conversion"
+  ],
+  "license": "ImageMagick License",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

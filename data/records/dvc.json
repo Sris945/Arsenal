@@ -1,0 +1,21 @@
+{
+  "id": "dvc",
+  "name": "DVC",
+  "cat": "data",
+  "group": "Pipelines & modelling",
+  "kind": "tool",
+  "url": "https://dvc.org/",
+  "what": "Version control for data and ML models that works alongside Git, with reproducible pipelines.",
+  "why": "Use it to track large datasets and model files without putting them in Git, and rerun experiments exactly.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://dvc.org/",
+  "tags": [
+    "mlops",
+    "data-versioning",
+    "git"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

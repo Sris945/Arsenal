@@ -1,0 +1,22 @@
+{
+  "id": "ffmpeg",
+  "name": "FFmpeg",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://ffmpeg.org/",
+  "what": "A command-line toolkit to record, convert, edit and stream audio and video in almost any format.",
+  "why": "Use it for any media conversion, trimming or extraction job, from a script or by hand.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://ffmpeg.org/",
+  "tags": [
+    "video",
+    "audio",
+    "cli",
+    "conversion"
+  ],
+  "license": "LGPL-2.1+ / GPL-2.0+",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

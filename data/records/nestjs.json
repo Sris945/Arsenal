@@ -1,0 +1,22 @@
+{
+  "id": "nestjs",
+  "name": "NestJS",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://nestjs.com/",
+  "what": "A TypeScript framework for server-side Node.js apps, with modules, dependency injection and decorators.",
+  "why": "Use it when you want an Angular-like, structured architecture for a larger backend.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nestjs.com/",
+  "tags": [
+    "node",
+    "typescript",
+    "backend",
+    "framework"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

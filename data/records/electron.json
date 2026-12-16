@@ -1,0 +1,21 @@
+{
+  "id": "electron",
+  "name": "Electron",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://www.electronjs.org/",
+  "what": "A framework to build desktop apps with web technologies, bundling Chromium and Node.js.",
+  "why": "Use it to ship a desktop app from a web codebase, accepting a larger download and memory use.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.electronjs.org/",
+  "tags": [
+    "desktop",
+    "javascript",
+    "cross-platform"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

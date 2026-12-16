@@ -1,0 +1,22 @@
+{
+  "id": "django",
+  "name": "Django",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://www.djangoproject.com/",
+  "what": "A Python web framework with an ORM, admin interface, authentication and security features built in.",
+  "why": "Use it to build database-backed sites quickly, with batteries included and a mature ecosystem.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.djangoproject.com/",
+  "tags": [
+    "python",
+    "web",
+    "framework",
+    "orm"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

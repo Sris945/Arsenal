@@ -4,6 +4,15 @@
  "unknownCount": 13,
  "results": [
   {
+   "id": "1password",
+   "name": "1Password",
+   "url": "https://1password.com/",
+   "status": 200,
+   "finalUrl": "https://1password.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "21st-dev",
    "name": "21st.dev",
    "url": "https://21st.dev/",
@@ -330,6 +339,15 @@
    "url": "https://arxiv.org/abs/2010.11929",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2010.11929",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "angular",
+   "name": "Angular",
+   "url": "https://angular.dev/",
+   "status": 200,
+   "finalUrl": "https://angular.dev/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -772,6 +790,18 @@
    "hostChanged": false
   },
   {
+   "id": "axe-core",
+   "name": "axe-core",
+   "url": "https://github.com/dequelabs/axe-core",
+   "status": 200,
+   "finalUrl": "https://github.com/dequelabs/axe-core",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "axolotl",
    "name": "Axolotl",
    "url": "https://github.com/axolotl-ai-cloud/axolotl",
@@ -781,6 +811,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "babel",
+   "name": "Babel",
+   "url": "https://babeljs.io/",
+   "status": 200,
+   "finalUrl": "https://babeljs.io/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -934,6 +973,15 @@
    "hostChanged": false
   },
   {
+   "id": "bootstrap",
+   "name": "Bootstrap",
+   "url": "https://getbootstrap.com/",
+   "status": 200,
+   "finalUrl": "https://getbootstrap.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "borgbackup",
    "name": "BorgBackup",
    "url": "https://www.borgbackup.org/",
@@ -976,6 +1024,18 @@
    "status": 200,
    "finalUrl": "https://www.usebruno.com/",
    "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "btop",
+   "name": "btop",
+   "url": "https://github.com/aristocratos/btop",
+   "status": 200,
+   "finalUrl": "https://github.com/aristocratos/btop",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
    "hostChanged": false
   },
   {
@@ -1321,6 +1381,18 @@
    "hostChanged": false
   },
   {
+   "id": "cloudflared",
+   "name": "Cloudflare Tunnel (cloudflared)",
+   "url": "https://github.com/cloudflare/cloudflared",
+   "status": 200,
+   "finalUrl": "https://github.com/cloudflare/cloudflared",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "cloudflare-workers",
    "name": "Cloudflare Workers",
    "url": "https://workers.cloudflare.com/",
@@ -1591,6 +1663,15 @@
    "hostChanged": false
   },
   {
+   "id": "curl",
+   "name": "curl",
+   "url": "https://curl.se/",
+   "status": 200,
+   "finalUrl": "https://curl.se/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "cursor-directory",
    "name": "Cursor Directory",
    "url": "https://cursor.directory/",
@@ -1614,6 +1695,15 @@
    "url": "https://gchq.github.io/CyberChef/",
    "status": 200,
    "finalUrl": "https://gchq.github.io/CyberChef/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "cypress",
+   "name": "Cypress",
+   "url": "https://www.cypress.io/",
+   "status": 200,
+   "finalUrl": "https://www.cypress.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -1958,6 +2048,15 @@
    "hostChanged": false
   },
   {
+   "id": "django",
+   "name": "Django",
+   "url": "https://www.djangoproject.com/",
+   "status": 200,
+   "finalUrl": "https://www.djangoproject.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "dlt",
    "name": "dlt",
    "url": "https://dlthub.com/",
@@ -2060,6 +2159,15 @@
    "hostChanged": false
   },
   {
+   "id": "dvc",
+   "name": "DVC",
+   "url": "https://dvc.org/",
+   "status": 200,
+   "finalUrl": "https://dvc.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "e2b",
    "name": "E2B",
    "url": "https://e2b.dev",
@@ -2101,6 +2209,15 @@
    "url": "https://www.elastic.co/elasticsearch",
    "status": 200,
    "finalUrl": "https://www.elastic.co/elasticsearch",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "electron",
+   "name": "Electron",
+   "url": "https://www.electronjs.org/",
+   "status": 200,
+   "finalUrl": "https://www.electronjs.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2280,6 +2397,15 @@
    "hostChanged": false
   },
   {
+   "id": "express",
+   "name": "Express",
+   "url": "https://expressjs.com/",
+   "status": 200,
+   "finalUrl": "https://expressjs.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "external-secrets",
    "name": "External Secrets Operator",
    "url": "https://external-secrets.io/",
@@ -2331,6 +2457,15 @@
    "hostChanged": false
   },
   {
+   "id": "fastapi",
+   "name": "FastAPI",
+   "url": "https://fastapi.tiangolo.com/",
+   "status": 200,
+   "finalUrl": "https://fastapi.tiangolo.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "faster-whisper",
    "name": "faster-whisper",
    "url": "https://github.com/SYSTRAN/faster-whisper",
@@ -2361,6 +2496,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "ffmpeg",
+   "name": "FFmpeg",
+   "url": "https://ffmpeg.org/",
+   "status": 200,
+   "finalUrl": "https://ffmpeg.org/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -2430,6 +2574,15 @@
    "hostChanged": false
   },
   {
+   "id": "fish-shell",
+   "name": "fish",
+   "url": "https://fishshell.com/",
+   "status": 200,
+   "finalUrl": "https://fishshell.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "flash-attention",
    "name": "FlashAttention",
    "url": "https://github.com/Dao-AILab/flash-attention",
@@ -2460,6 +2613,15 @@
    "hostChanged": false
   },
   {
+   "id": "flask",
+   "name": "Flask",
+   "url": "https://flask.palletsprojects.com/",
+   "status": 200,
+   "finalUrl": "https://flask.palletsprojects.com/en/stable/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "flowbite",
    "name": "Flowbite",
    "url": "https://flowbite.com/",
@@ -2483,6 +2645,15 @@
    "url": "https://fluentbit.io/",
    "status": 200,
    "finalUrl": "https://fluentbit.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "flutter",
+   "name": "Flutter",
+   "url": "https://flutter.dev/",
+   "status": 200,
+   "finalUrl": "https://flutter.dev/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -2787,6 +2958,24 @@
    "hostChanged": false
   },
   {
+   "id": "emacs",
+   "name": "GNU Emacs",
+   "url": "https://www.gnu.org/software/emacs/",
+   "status": 200,
+   "finalUrl": "https://www.gnu.org/software/emacs/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "go-lang",
+   "name": "Go",
+   "url": "https://go.dev/",
+   "status": 200,
+   "finalUrl": "https://go.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "google-developer-documentation-style-guide",
    "name": "Google Developer Documentation Style Guide",
    "url": "https://developers.google.com/style",
@@ -2940,6 +3129,15 @@
    "hostChanged": false
   },
   {
+   "id": "graphql",
+   "name": "GraphQL",
+   "url": "https://graphql.org/",
+   "status": 200,
+   "finalUrl": "https://graphql.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "great-expectations",
    "name": "Great Expectations",
    "url": "https://greatexpectations.io/",
@@ -2972,6 +3170,15 @@
    "url": "https://groq.com/",
    "status": 200,
    "finalUrl": "https://groq.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "grpc",
+   "name": "gRPC",
+   "url": "https://grpc.io/",
+   "status": 200,
+   "finalUrl": "https://grpc.io/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3291,6 +3498,15 @@
    "hostChanged": false
   },
   {
+   "id": "homebrew",
+   "name": "Homebrew",
+   "url": "https://brew.sh/",
+   "status": 200,
+   "finalUrl": "https://brew.sh/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "homebridge",
    "name": "Homebridge",
    "url": "https://homebridge.io/",
@@ -3323,6 +3539,15 @@
    "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
    "status": 200,
    "finalUrl": "https://www.anthropic.com/research/multi-agent-research-system",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "htop",
+   "name": "htop",
+   "url": "https://htop.dev/",
+   "status": 200,
+   "finalUrl": "https://htop.dev/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3432,6 +3657,15 @@
    "hostChanged": false
   },
   {
+   "id": "imagemagick",
+   "name": "ImageMagick",
+   "url": "https://imagemagick.org/",
+   "status": 200,
+   "finalUrl": "https://imagemagick.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "dropout-paper",
    "name": "Improving neural networks by preventing co-adaptation of feature detectors",
    "url": "https://arxiv.org/abs/1207.0580",
@@ -3482,6 +3716,15 @@
    "url": "https://www.inngest.com",
    "status": 200,
    "finalUrl": "https://www.inngest.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "insomnia",
+   "name": "Insomnia",
+   "url": "https://insomnia.rest/",
+   "status": 200,
+   "finalUrl": "https://insomnia.rest/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3543,6 +3786,15 @@
    "hostChanged": false
   },
   {
+   "id": "iterm2",
+   "name": "iTerm2",
+   "url": "https://iterm2.com/",
+   "status": 200,
+   "finalUrl": "https://iterm2.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "jaeger",
    "name": "Jaeger",
    "url": "https://www.jaegertracing.io/",
@@ -3594,6 +3846,15 @@
    "hostChanged": false
   },
   {
+   "id": "jest",
+   "name": "Jest",
+   "url": "https://jestjs.io/",
+   "status": 200,
+   "finalUrl": "https://jestjs.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "john-the-ripper",
    "name": "John the Ripper",
    "url": "https://www.openwall.com/john/",
@@ -3626,6 +3887,15 @@
    "url": "https://arxiv.org/abs/2306.05685",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2306.05685",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "jupyter",
+   "name": "Jupyter",
+   "url": "https://jupyter.org/",
+   "status": 200,
+   "finalUrl": "https://jupyter.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -3795,6 +4065,15 @@
    "hostChanged": false
   },
   {
+   "id": "kotlin",
+   "name": "Kotlin",
+   "url": "https://kotlinlang.org/",
+   "status": 200,
+   "finalUrl": "https://kotlinlang.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "krea-ai-gemini-imagen",
    "name": "Krea AI + Gemini Imagen",
    "url": "https://krea.ai/",
@@ -3942,6 +4221,15 @@
    "hostChanged": false
   },
   {
+   "id": "laravel",
+   "name": "Laravel",
+   "url": "https://laravel.com/",
+   "status": 200,
+   "finalUrl": "https://laravel.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "zero-shot-reasoners-paper",
    "name": "Large Language Models are Zero-Shot Reasoners",
    "url": "https://arxiv.org/abs/2205.11916",
@@ -4075,7 +4363,7 @@
    "name": "Lighthouse",
    "url": "https://developer.chrome.com/docs/lighthouse/overview",
    "status": 200,
-   "finalUrl": "https://developer.chrome.com/docs/lighthouse/overview?hl=ko",
+   "finalUrl": "https://developer.chrome.com/docs/lighthouse/overview",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4330,7 +4618,7 @@
    "name": "Machine Learning Crash Course (Google)",
    "url": "https://developers.google.com/machine-learning/crash-course",
    "status": 200,
-   "finalUrl": "https://developers.google.com/machine-learning/crash-course",
+   "finalUrl": "https://developers.google.com/machine-learning/crash-course?hl=bn",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4442,6 +4730,15 @@
    "url": "https://m3.material.io/",
    "status": 200,
    "finalUrl": "https://m3.material.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "matplotlib",
+   "name": "Matplotlib",
+   "url": "https://matplotlib.org/",
+   "status": 200,
+   "finalUrl": "https://matplotlib.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -4771,6 +5068,15 @@
    "hostChanged": false
   },
   {
+   "id": "mocha",
+   "name": "Mocha",
+   "url": "https://mochajs.org/",
+   "status": 200,
+   "finalUrl": "https://mochajs.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "modal",
    "name": "Modal",
    "url": "https://modal.com/",
@@ -4933,6 +5239,15 @@
    "hostChanged": false
   },
   {
+   "id": "nestjs",
+   "name": "NestJS",
+   "url": "https://nestjs.com/",
+   "status": 200,
+   "finalUrl": "https://nestjs.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "netdata",
    "name": "Netdata",
    "url": "https://www.netdata.cloud/",
@@ -5001,6 +5316,15 @@
    "url": "https://nginxproxymanager.com/",
    "status": 200,
    "finalUrl": "https://nginxproxymanager.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "ngrok",
+   "name": "ngrok",
+   "url": "https://ngrok.com/",
+   "status": 200,
+   "finalUrl": "https://ngrok.com/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5110,6 +5434,24 @@
    "hostChanged": false
   },
   {
+   "id": "numpy",
+   "name": "NumPy",
+   "url": "https://numpy.org/",
+   "status": 200,
+   "finalUrl": "https://numpy.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "nuxt",
+   "name": "Nuxt",
+   "url": "https://nuxt.com/",
+   "status": 200,
+   "finalUrl": "https://nuxt.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "nvidia-nim-build-nvidia-com",
    "name": "NVIDIA NIM / build.nvidia.com",
    "url": "https://build.nvidia.com/",
@@ -5146,6 +5488,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "oh-my-zsh",
+   "name": "Oh My Zsh",
+   "url": "https://ohmyz.sh/",
+   "status": 200,
+   "finalUrl": "https://ohmyz.sh/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -5503,6 +5854,15 @@
    "hostChanged": false
   },
   {
+   "id": "pa11y",
+   "name": "Pa11y",
+   "url": "https://pa11y.org/",
+   "status": 200,
+   "finalUrl": "https://pa11y.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "packer",
    "name": "Packer",
    "url": "https://developer.hashicorp.com/packer",
@@ -5553,6 +5913,15 @@
    "url": "https://fortelabs.com/blog/para/",
    "status": 200,
    "finalUrl": "https://fortelabs.com/blog/para/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "parcel",
+   "name": "Parcel",
+   "url": "https://parceljs.org/",
+   "status": 200,
+   "finalUrl": "https://parceljs.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -5850,6 +6219,15 @@
    "finalUrl": "https://docs.postgrest.org/en/v16/",
    "verdict": "ok",
    "hostChanged": true
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "url": "https://www.postman.com/",
+   "status": 200,
+   "finalUrl": "https://www.postman.com/",
+   "verdict": "ok",
+   "hostChanged": false
   },
   {
    "id": "practical-deep-learning-for-coders",
@@ -6251,6 +6629,15 @@
    "hostChanged": false
   },
   {
+   "id": "react-native",
+   "name": "React Native",
+   "url": "https://reactnative.dev/",
+   "status": 200,
+   "finalUrl": "https://reactnative.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "react-reasoning-acting-paper",
    "name": "ReAct: Synergizing Reasoning and Acting in Language Models",
    "url": "https://arxiv.org/abs/2210.03629",
@@ -6452,6 +6839,15 @@
    "hostChanged": false
   },
   {
+   "id": "rollup",
+   "name": "Rollup",
+   "url": "https://rollupjs.org/",
+   "status": 200,
+   "finalUrl": "https://rollupjs.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "roo-code",
    "name": "Roo Code",
    "url": "https://roocode.com",
@@ -6484,6 +6880,15 @@
    "url": "https://arxiv.org/abs/2406.18665",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2406.18665",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "rails",
+   "name": "Ruby on Rails",
+   "url": "https://rubyonrails.org/",
+   "status": 200,
+   "finalUrl": "https://rubyonrails.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -6905,6 +7310,15 @@
    "hostChanged": false
   },
   {
+   "id": "spring-boot",
+   "name": "Spring Boot",
+   "url": "https://spring.io/projects/spring-boot",
+   "status": 200,
+   "finalUrl": "https://spring.io/projects/spring-boot/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "sqlfluff",
    "name": "SQLFluff",
    "url": "https://sqlfluff.com/",
@@ -7214,6 +7628,15 @@
    "hostChanged": false
   },
   {
+   "id": "swift",
+   "name": "Swift",
+   "url": "https://www.swift.org/",
+   "status": 200,
+   "finalUrl": "https://www.swift.org/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "swin-transformer",
    "name": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
    "url": "https://arxiv.org/abs/2103.14030",
@@ -7319,6 +7742,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "tauri",
+   "name": "Tauri",
+   "url": "https://tauri.app/",
+   "status": 200,
+   "finalUrl": "https://tauri.app/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {
@@ -7826,6 +8258,15 @@
    "hostChanged": false
   },
   {
+   "id": "trpc",
+   "name": "tRPC",
+   "url": "https://trpc.io/",
+   "status": 200,
+   "finalUrl": "https://trpc.io/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "trufflehog",
    "name": "TruffleHog",
    "url": "https://github.com/trufflesecurity/trufflehog",
@@ -8118,6 +8559,15 @@
    "hostChanged": false
   },
   {
+   "id": "vscode",
+   "name": "Visual Studio Code",
+   "url": "https://code.visualstudio.com/",
+   "status": 200,
+   "finalUrl": "https://code.visualstudio.com/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "vite",
    "name": "Vite",
    "url": "https://vite.dev/",
@@ -8211,6 +8661,15 @@
    "hostChanged": false
   },
   {
+   "id": "warp",
+   "name": "Warp",
+   "url": "https://www.warp.dev/",
+   "status": 200,
+   "finalUrl": "https://www.warp.dev/",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
    "id": "wazuh",
    "name": "Wazuh",
    "url": "https://wazuh.com/",
@@ -8254,7 +8713,7 @@
    "name": "web.dev",
    "url": "https://web.dev/",
    "status": 200,
-   "finalUrl": "https://web.dev/?hl=hi",
+   "finalUrl": "https://web.dev/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -8263,7 +8722,7 @@
    "name": "web.dev Learn",
    "url": "https://web.dev/learn",
    "status": 200,
-   "finalUrl": "https://web.dev/learn",
+   "finalUrl": "https://web.dev/learn?hl=es-419",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -8282,6 +8741,15 @@
    "url": "https://arxiv.org/abs/2307.13854",
    "status": 200,
    "finalUrl": "https://arxiv.org/abs/2307.13854",
+   "verdict": "ok",
+   "hostChanged": false
+  },
+  {
+   "id": "webpack",
+   "name": "webpack",
+   "url": "https://webpack.js.org/",
+   "status": 200,
+   "finalUrl": "https://webpack.js.org/",
    "verdict": "ok",
    "hostChanged": false
   },
@@ -8448,6 +8916,18 @@
    "hostChanged": false
   },
   {
+   "id": "yt-dlp",
+   "name": "yt-dlp",
+   "url": "https://github.com/yt-dlp/yt-dlp",
+   "status": 200,
+   "finalUrl": "https://github.com/yt-dlp/yt-dlp",
+   "verdict": "ok",
+   "gh": {
+    "apiStatus": 403
+   },
+   "hostChanged": false
+  },
+  {
    "id": "yugabytedb",
    "name": "YugabyteDB",
    "url": "https://www.yugabyte.com/",
@@ -8511,6 +8991,15 @@
    "gh": {
     "apiStatus": 403
    },
+   "hostChanged": false
+  },
+  {
+   "id": "zsh",
+   "name": "Zsh",
+   "url": "https://www.zsh.org/",
+   "status": 200,
+   "finalUrl": "https://www.zsh.org/",
+   "verdict": "ok",
    "hostChanged": false
   },
   {

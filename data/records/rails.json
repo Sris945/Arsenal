@@ -1,0 +1,22 @@
+{
+  "id": "rails",
+  "name": "Ruby on Rails",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://rubyonrails.org/",
+  "what": "A full-stack Ruby web framework built around convention over configuration.",
+  "why": "Use it to build and ship a database-backed web product fast with a single small team.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://rubyonrails.org/",
+  "tags": [
+    "ruby",
+    "web",
+    "framework",
+    "full-stack"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

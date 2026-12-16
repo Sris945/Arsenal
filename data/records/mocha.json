@@ -1,0 +1,21 @@
+{
+  "id": "mocha",
+  "name": "Mocha",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://mochajs.org/",
+  "what": "A flexible JavaScript test framework for Node.js and the browser.",
+  "why": "Use it when you want a small, unopinionated test runner and choose your own assertions and mocks.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://mochajs.org/",
+  "tags": [
+    "testing",
+    "javascript",
+    "node"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

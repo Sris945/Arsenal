@@ -1,0 +1,21 @@
+{
+  "id": "emacs",
+  "name": "GNU Emacs",
+  "cat": "build",
+  "group": "Editors & terminals",
+  "kind": "tool",
+  "url": "https://www.gnu.org/software/emacs/",
+  "what": "An extensible, customisable text editor programmable in Emacs Lisp, with a very large package ecosystem.",
+  "why": "Use it if you want one environment for code, notes, mail and more, shaped to your own workflow.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.gnu.org/software/emacs/",
+  "tags": [
+    "editor",
+    "lisp",
+    "extensible"
+  ],
+  "license": "GPL-3.0-or-later",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

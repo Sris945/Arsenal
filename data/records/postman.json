@@ -1,0 +1,20 @@
+{
+  "id": "postman",
+  "name": "Postman",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "service",
+  "url": "https://www.postman.com/",
+  "what": "An API platform for building, testing, documenting and sharing API requests.",
+  "why": "Use it to try out an API quickly and share request collections with a team. Free for individuals, paid for teams.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.postman.com/",
+  "tags": [
+    "api",
+    "testing",
+    "http"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

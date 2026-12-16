@@ -1,0 +1,21 @@
+{
+  "id": "btop",
+  "name": "btop",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/aristocratos/btop",
+  "what": "A terminal resource monitor showing CPU, memory, disks, network and processes with graphs.",
+  "why": "Use it when you want a good-looking, mouse-friendly system monitor in the terminal.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/aristocratos/btop",
+  "tags": [
+    "monitoring",
+    "cli",
+    "tui"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

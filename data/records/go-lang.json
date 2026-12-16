@@ -1,0 +1,21 @@
+{
+  "id": "go-lang",
+  "name": "Go",
+  "cat": "build",
+  "group": "Languages & runtimes",
+  "kind": "tool",
+  "url": "https://go.dev/",
+  "what": "A statically typed, compiled language from Google with simple syntax, fast builds and built-in concurrency.",
+  "why": "Use it for network services, command-line tools and cloud infrastructure, where simplicity and speed matter.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://go.dev/",
+  "tags": [
+    "language",
+    "backend",
+    "concurrency"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

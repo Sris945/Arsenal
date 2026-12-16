@@ -1,0 +1,21 @@
+{
+  "id": "rollup",
+  "name": "Rollup",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://rollupjs.org/",
+  "what": "A JavaScript module bundler that produces compact output through tree-shaking.",
+  "why": "Use it to build libraries, where small ES-module output matters more than app features.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://rollupjs.org/",
+  "tags": [
+    "bundler",
+    "javascript",
+    "esm"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

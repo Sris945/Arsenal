@@ -1,0 +1,21 @@
+{
+  "id": "tauri",
+  "name": "Tauri",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://tauri.app/",
+  "what": "A toolkit for building small, fast desktop and mobile apps with a web front end and a Rust back end.",
+  "why": "Use it as a lighter alternative to Electron that uses the system webview.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://tauri.app/",
+  "tags": [
+    "desktop",
+    "rust",
+    "cross-platform"
+  ],
+  "license": "Apache-2.0 / MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

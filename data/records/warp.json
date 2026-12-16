@@ -1,0 +1,20 @@
+{
+  "id": "warp",
+  "name": "Warp",
+  "cat": "build",
+  "group": "Editors & terminals",
+  "kind": "tool",
+  "url": "https://www.warp.dev/",
+  "what": "A modern terminal with command blocks, a text-style editor for commands and built-in AI help.",
+  "why": "Use it if you want a terminal that feels more like an editor. It needs an account to sign in.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.warp.dev/",
+  "tags": [
+    "terminal",
+    "ai",
+    "cli"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

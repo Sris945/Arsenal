@@ -1,0 +1,21 @@
+{
+  "id": "react-native",
+  "name": "React Native",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://reactnative.dev/",
+  "what": "A framework for building native iOS and Android apps with React and JavaScript.",
+  "why": "Use it if your team already knows React and wants real native mobile apps.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://reactnative.dev/",
+  "tags": [
+    "react",
+    "mobile",
+    "javascript"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

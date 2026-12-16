@@ -1,0 +1,20 @@
+{
+  "id": "ngrok",
+  "name": "ngrok",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "service",
+  "url": "https://ngrok.com/",
+  "what": "A service that gives a local server a public URL, for demos, webhooks and testing.",
+  "why": "Use it to show a localhost app to someone else or receive webhooks while developing. The free plan has limits.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://ngrok.com/",
+  "tags": [
+    "tunnel",
+    "webhooks",
+    "localhost"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}
