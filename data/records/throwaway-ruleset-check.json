@@ -1,0 +1,20 @@
+{
+  "id": "throwaway-ruleset-check",
+  "name": "Throwaway Ruleset Check",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://example.com/throwaway-ruleset-check",
+  "what": "A placeholder record used only to test the pull request rules.",
+  "why": "Delete this: it exists for a few minutes to test automation.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://example.com/throwaway-ruleset-check",
+  "tags": [
+    "testing",
+    "placeholder"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}
