@@ -1,0 +1,20 @@
+{
+  "id": "throwaway-ai-review",
+  "name": "Throwaway AI Review Test",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://example.com/throwaway-ai-review",
+  "what": "A placeholder record used only to test the pull request workflows.",
+  "why": "Delete this: it exists for a few minutes to test automation.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://example.com/throwaway-ai-review",
+  "tags": [
+    "testing",
+    "placeholder"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}
