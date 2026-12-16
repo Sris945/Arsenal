@@ -1,0 +1,32 @@
+{
+  "id": "flan-zero-shot-paper",
+  "name": "Finetuned Language Models Are Zero-Shot Learners",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2109.01652",
+  "what": "Shows that fine-tuning a language model on many tasks phrased as instructions improves zero-shot performance on unseen tasks.",
+  "why": "Read it for an early, influential result on instruction tuning that modern assistants build on.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2109.01652",
+  "tags": [
+    "instruction-tuning",
+    "zero-shot",
+    "google"
+  ],
+  "year": 2021,
+  "authors": [
+    "Jason Wei",
+    "Maarten Bosma",
+    "Vincent Y. Zhao",
+    "Kelvin Guu",
+    "Adams Wei Yu",
+    "Brian Lester",
+    "Nan Du",
+    "Andrew M. Dai",
+    "Quoc V. Le"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

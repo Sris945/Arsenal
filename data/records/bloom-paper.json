@@ -1,0 +1,24 @@
+{
+  "id": "bloom-paper",
+  "name": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2211.05100",
+  "what": "Describes BLOOM, a 176-billion-parameter multilingual model built in the open by the BigScience collaboration.",
+  "why": "Read it for how an open, many-institution effort trains and documents a large model.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2211.05100",
+  "tags": [
+    "llm",
+    "multilingual",
+    "open-models"
+  ],
+  "year": 2022,
+  "authors": [
+    "BigScience Workshop"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

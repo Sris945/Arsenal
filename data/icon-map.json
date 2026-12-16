@@ -253,5 +253,8 @@
  "homebridge": "si-homebridge",
  "esphome": "si-esphome",
  "zigbee2mqtt": "si-zigbee2mqtt",
- "autohotkey": "si-autohotkey"
+ "autohotkey": "si-autohotkey",
+ "keepassxc": "si-keepassxc",
+ "bitwarden": "si-bitwarden",
+ "hackthebox": "si-hackthebox"
 }

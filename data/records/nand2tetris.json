@@ -1,0 +1,20 @@
+{
+  "id": "nand2tetris",
+  "name": "Nand2Tetris",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://www.nand2tetris.org/",
+  "what": "A free course where you build a working computer from logic gates up to a game running on it.",
+  "why": "Use it to understand every layer of a computer, from hardware to software, by building it.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://www.nand2tetris.org/",
+  "tags": [
+    "computer-architecture",
+    "hardware",
+    "fundamentals"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

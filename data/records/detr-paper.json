@@ -1,0 +1,29 @@
+{
+  "id": "detr-paper",
+  "name": "End-to-End Object Detection with Transformers",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2005.12872",
+  "what": "Frames object detection as direct set prediction with a Transformer, removing anchors and non-maximum suppression.",
+  "why": "Read it for a clean end-to-end detector and the object-query idea that later models reuse.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2005.12872",
+  "tags": [
+    "detection",
+    "vision",
+    "transformers"
+  ],
+  "year": 2020,
+  "authors": [
+    "Nicolas Carion",
+    "Francisco Massa",
+    "Gabriel Synnaeve",
+    "Nicolas Usunier",
+    "Alexander Kirillov",
+    "Sergey Zagoruyko"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

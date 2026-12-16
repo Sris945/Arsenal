@@ -1,0 +1,35 @@
+{
+  "id": "anthropic-hh-rlhf",
+  "name": "Training a Helpful and Harmless Assistant with RLHF",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2204.05862",
+  "what": "Shows how to train a helpful and harmless assistant using reinforcement learning from human feedback, with data and analysis.",
+  "why": "Read it for an early, detailed look at RLHF, the helpfulness and harmlessness trade-off, and red-team data.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2204.05862",
+  "tags": [
+    "rlhf",
+    "alignment",
+    "anthropic"
+  ],
+  "year": 2022,
+  "authors": [
+    "Yuntao Bai",
+    "Andy Jones",
+    "Kamal Ndousse",
+    "Amanda Askell",
+    "Anna Chen",
+    "Nova DasSarma",
+    "Dawn Drain",
+    "Stanislav Fort",
+    "Deep Ganguli",
+    "Tom Henighan",
+    "Nicholas Joseph",
+    "Saurav Kadavath"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

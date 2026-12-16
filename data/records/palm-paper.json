@@ -1,0 +1,35 @@
+{
+  "id": "palm-paper",
+  "name": "PaLM: Scaling Language Modeling with Pathways",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2204.02311",
+  "what": "A 540-billion-parameter dense language model trained with Google's Pathways system, showing strong few-shot results.",
+  "why": "Read it as a landmark scaling study and for its analysis of how abilities change with size.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2204.02311",
+  "tags": [
+    "llm",
+    "scaling",
+    "google"
+  ],
+  "year": 2022,
+  "authors": [
+    "Aakanksha Chowdhery",
+    "Sharan Narang",
+    "Jacob Devlin",
+    "Maarten Bosma",
+    "Gaurav Mishra",
+    "Adam Roberts",
+    "Paul Barham",
+    "Hyung Won Chung",
+    "Charles Sutton",
+    "Sebastian Gehrmann",
+    "Parker Schuh",
+    "Kensen Shi"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

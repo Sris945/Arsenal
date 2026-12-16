@@ -1,0 +1,20 @@
+{
+  "id": "bitwarden",
+  "name": "Bitwarden",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "service",
+  "url": "https://bitwarden.com/",
+  "what": "An open-source password manager with browser and mobile apps, free for personal use and self-hostable.",
+  "why": "Use it as an easy synced password manager for you or a team.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://bitwarden.com/",
+  "tags": [
+    "passwords",
+    "open-source",
+    "sync"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

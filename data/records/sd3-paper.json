@@ -1,0 +1,35 @@
+{
+  "id": "sd3-paper",
+  "name": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2403.03206",
+  "what": "Describes Stable Diffusion 3, which uses rectified flow training and a multimodal Transformer for text-to-image generation.",
+  "why": "Read it for the current direction of open image models after U-Net diffusion.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2403.03206",
+  "tags": [
+    "stable-diffusion",
+    "rectified-flow",
+    "text-to-image"
+  ],
+  "year": 2024,
+  "authors": [
+    "Patrick Esser",
+    "Sumith Kulal",
+    "Andreas Blattmann",
+    "Rahim Entezari",
+    "Jonas Müller",
+    "Harry Saini",
+    "Yam Levi",
+    "Dominik Lorenz",
+    "Axel Sauer",
+    "Frederic Boesel",
+    "Dustin Podell",
+    "Tim Dockhorn"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

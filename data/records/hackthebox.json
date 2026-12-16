@@ -1,0 +1,20 @@
+{
+  "id": "hackthebox",
+  "name": "Hack The Box",
+  "cat": "security",
+  "group": "Training & CTF",
+  "kind": "service",
+  "url": "https://www.hackthebox.com/",
+  "what": "A hands-on platform with hackable machines, labs and learning paths for practising offensive and defensive security.",
+  "why": "Use it to practise in a legal lab. A free tier exists, with paid plans for more content.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.hackthebox.com/",
+  "tags": [
+    "ctf",
+    "labs",
+    "pentest"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

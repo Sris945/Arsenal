@@ -1,0 +1,34 @@
+{
+  "id": "how-far-can-camels-go",
+  "name": "How Far Can Camels Go? The State of Instruction Tuning",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2306.04751",
+  "what": "Compares open instruction-tuning datasets and base models and releases models fine-tuned on a mix of them.",
+  "why": "Read it for evidence on which instruction datasets help and how open models compare to proprietary ones.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2306.04751",
+  "tags": [
+    "instruction-tuning",
+    "open-models",
+    "datasets"
+  ],
+  "year": 2023,
+  "authors": [
+    "Yizhong Wang",
+    "Hamish Ivison",
+    "Pradeep Dasigi",
+    "Jack Hessel",
+    "Tushar Khot",
+    "Khyathi Raghavi Chandu",
+    "David Wadden",
+    "Kelsey MacMillan",
+    "Noah A. Smith",
+    "Iz Beltagy",
+    "Hannaneh Hajishirzi"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

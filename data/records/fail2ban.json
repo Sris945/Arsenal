@@ -1,0 +1,21 @@
+{
+  "id": "fail2ban",
+  "name": "Fail2ban",
+  "cat": "security",
+  "group": "Detection & monitoring",
+  "kind": "tool",
+  "url": "https://github.com/fail2ban/fail2ban",
+  "what": "Watches log files and bans IP addresses that show repeated failed logins or abuse.",
+  "why": "Use it on a small server to stop brute-force attempts against SSH and web logins.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/fail2ban/fail2ban",
+  "tags": [
+    "logs",
+    "ssh",
+    "firewall"
+  ],
+  "license": "GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

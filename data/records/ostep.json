@@ -1,0 +1,20 @@
+{
+  "id": "ostep",
+  "name": "Operating Systems: Three Easy Pieces",
+  "cat": "learning",
+  "group": "References",
+  "kind": "guide",
+  "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+  "what": "A free online textbook on operating systems, organised around virtualisation, concurrency and persistence.",
+  "why": "Use it for a readable, well-regarded explanation of how an OS works under your programs.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+  "tags": [
+    "os",
+    "textbook",
+    "concurrency"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "zero-paper",
+  "name": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1910.02054",
+  "what": "Partitions optimiser state, gradients and parameters across GPUs so models far larger than one device's memory can be trained.",
+  "why": "Read it to understand ZeRO, the idea behind DeepSpeed and sharded data-parallel training.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1910.02054",
+  "tags": [
+    "training",
+    "distributed",
+    "memory"
+  ],
+  "year": 2019,
+  "authors": [
+    "Samyam Rajbhandari",
+    "Jeff Rasley",
+    "Olatunji Ruwase",
+    "Yuxiong He"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

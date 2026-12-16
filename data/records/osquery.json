@@ -1,0 +1,21 @@
+{
+  "id": "osquery",
+  "name": "osquery",
+  "cat": "security",
+  "group": "Detection & monitoring",
+  "kind": "tool",
+  "url": "https://osquery.io/",
+  "what": "Lets you ask a machine questions in SQL, such as running processes, open ports and installed software.",
+  "why": "Use it to inventory and monitor a fleet of laptops or servers with ordinary queries.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://osquery.io/",
+  "tags": [
+    "sql",
+    "endpoint",
+    "monitoring"
+  ],
+  "license": "Apache-2.0 / GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

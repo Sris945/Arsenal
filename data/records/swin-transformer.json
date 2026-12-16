@@ -1,0 +1,31 @@
+{
+  "id": "swin-transformer",
+  "name": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2103.14030",
+  "what": "A vision Transformer that computes attention in shifted local windows, giving a hierarchical backbone for dense tasks.",
+  "why": "Read it to see how Transformers were adapted to detection and segmentation, not just classification.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2103.14030",
+  "tags": [
+    "vision",
+    "transformers",
+    "backbone"
+  ],
+  "year": 2021,
+  "authors": [
+    "Ze Liu",
+    "Yutong Lin",
+    "Yue Cao",
+    "Han Hu",
+    "Yixuan Wei",
+    "Zheng Zhang",
+    "Stephen Lin",
+    "Baining Guo"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "gqa-paper",
+  "name": "GQA: Training Generalized Multi-Query Transformer Models",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.13245",
+  "what": "Shows how to convert multi-head attention models to grouped-query attention, cutting memory use in inference with little quality loss.",
+  "why": "Read it to understand the KV-cache saving used in LLaMA 2 70B and many newer models.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2305.13245",
+  "tags": [
+    "attention",
+    "inference",
+    "kv-cache"
+  ],
+  "year": 2023,
+  "authors": [
+    "Joshua Ainslie",
+    "James Lee-Thorp",
+    "Michiel de Jong",
+    "Yury Zemlyanskiy",
+    "Federico Lebrón",
+    "Sumit Sanghai"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

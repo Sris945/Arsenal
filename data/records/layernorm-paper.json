@@ -1,0 +1,26 @@
+{
+  "id": "layernorm-paper",
+  "name": "Layer Normalization",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1607.06450",
+  "what": "Normalises activations across the features of each example, which works for recurrent networks and later Transformers.",
+  "why": "Read it for the normalisation inside almost every Transformer.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1607.06450",
+  "tags": [
+    "normalization",
+    "training",
+    "transformers"
+  ],
+  "year": 2016,
+  "authors": [
+    "Jimmy Lei Ba",
+    "Jamie Ryan Kiros",
+    "Geoffrey E. Hinton"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "bahdanau-attention",
+  "name": "Neural Machine Translation by Jointly Learning to Align and Translate",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1409.0473",
+  "what": "Introduces attention for neural machine translation, letting the decoder look back at the most relevant source words instead of one fixed vector.",
+  "why": "Read it to see where attention began, a few years before the Transformer made it the whole model.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1409.0473",
+  "tags": [
+    "attention",
+    "translation",
+    "seq2seq"
+  ],
+  "year": 2014,
+  "authors": [
+    "Dzmitry Bahdanau",
+    "Kyunghyun Cho",
+    "Yoshua Bengio"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "openllmetry",
+  "name": "OpenLLMetry",
+  "cat": "agents",
+  "group": "Agent observability",
+  "kind": "library",
+  "url": "https://github.com/traceloop/openllmetry",
+  "what": "OpenTelemetry-based instrumentation that traces LLM calls, vector databases and frameworks.",
+  "why": "Use it to send LLM traces to the observability backend you already run.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/traceloop/openllmetry",
+  "tags": [
+    "observability",
+    "opentelemetry",
+    "llm"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

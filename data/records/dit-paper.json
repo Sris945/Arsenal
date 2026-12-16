@@ -1,0 +1,25 @@
+{
+  "id": "dit-paper",
+  "name": "Scalable Diffusion Models with Transformers",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2212.09748",
+  "what": "Replaces the U-Net in diffusion models with a plain Transformer and shows quality improves as it scales.",
+  "why": "Read it because Transformer-based diffusion now powers many image and video generators.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2212.09748",
+  "tags": [
+    "diffusion",
+    "transformers",
+    "scaling"
+  ],
+  "year": 2022,
+  "authors": [
+    "William Peebles",
+    "Saining Xie"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "portswigger-web-security-academy",
+  "name": "Web Security Academy",
+  "cat": "security",
+  "group": "Training & CTF",
+  "kind": "course",
+  "url": "https://portswigger.net/web-security",
+  "what": "PortSwigger's free, interactive course on web vulnerabilities, with explanations and online labs.",
+  "why": "Use it as the best free way to learn SQL injection, XSS and other web flaws by doing.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://portswigger.net/web-security",
+  "tags": [
+    "web",
+    "training",
+    "labs"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

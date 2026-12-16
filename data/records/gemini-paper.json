@@ -1,0 +1,24 @@
+{
+  "id": "gemini-paper",
+  "name": "Gemini: A Family of Highly Capable Multimodal Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2312.11805",
+  "what": "Introduces Google's Gemini family of multimodal models that handle text, images, audio and video.",
+  "why": "Read it for a vendor report on a natively multimodal model and how it was evaluated.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2312.11805",
+  "tags": [
+    "llm",
+    "multimodal",
+    "google"
+  ],
+  "year": 2023,
+  "authors": [
+    "Gemini Team, Google"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

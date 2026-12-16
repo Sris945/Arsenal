@@ -1,0 +1,26 @@
+{
+  "id": "ddim-paper",
+  "name": "Denoising Diffusion Implicit Models",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2010.02502",
+  "what": "Speeds up diffusion sampling with a deterministic process that needs far fewer steps than DDPM.",
+  "why": "Read it to see how image generation got fast enough to be practical.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2010.02502",
+  "tags": [
+    "diffusion",
+    "sampling",
+    "generative"
+  ],
+  "year": 2020,
+  "authors": [
+    "Jiaming Song",
+    "Chenlin Meng",
+    "Stefano Ermon"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

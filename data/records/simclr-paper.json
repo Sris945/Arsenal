@@ -1,0 +1,27 @@
+{
+  "id": "simclr-paper",
+  "name": "A Simple Framework for Contrastive Learning of Visual Representations",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2002.05709",
+  "what": "A simple contrastive learning recipe that learns image features from augmented views without labels.",
+  "why": "Read it to understand contrastive self-supervised learning and which choices, such as augmentations and batch size, matter.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2002.05709",
+  "tags": [
+    "contrastive",
+    "self-supervised",
+    "vision"
+  ],
+  "year": 2020,
+  "authors": [
+    "Ting Chen",
+    "Simon Kornblith",
+    "Mohammad Norouzi",
+    "Geoffrey Hinton"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

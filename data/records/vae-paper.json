@@ -1,0 +1,25 @@
+{
+  "id": "vae-paper",
+  "name": "Auto-Encoding Variational Bayes",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1312.6114",
+  "what": "Introduces the variational autoencoder, which learns latent-variable models by optimising a bound with the reparameterisation trick.",
+  "why": "Read it for the foundation of latent spaces, still used inside modern image generators.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1312.6114",
+  "tags": [
+    "vae",
+    "generative",
+    "latent"
+  ],
+  "year": 2013,
+  "authors": [
+    "Diederik P Kingma",
+    "Max Welling"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

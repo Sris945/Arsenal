@@ -1,0 +1,26 @@
+{
+  "id": "alibi-paper",
+  "name": "Train Short, Test Long: Attention with Linear Biases (ALiBi)",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2108.12409",
+  "what": "Replaces position embeddings with a distance-based bias in attention, letting models handle longer inputs than they trained on.",
+  "why": "Read it when you care about context-length extrapolation and a very simple position scheme.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2108.12409",
+  "tags": [
+    "position",
+    "context-length",
+    "attention"
+  ],
+  "year": 2021,
+  "authors": [
+    "Ofir Press",
+    "Noah A. Smith",
+    "Mike Lewis"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

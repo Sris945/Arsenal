@@ -1,0 +1,31 @@
+{
+  "id": "gpqa-paper",
+  "name": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2311.12022",
+  "what": "A hard multiple-choice science benchmark written by domain experts so that web searches do not easily solve it.",
+  "why": "Read it to understand a widely quoted benchmark and why \"Google-proof\" questions matter for evaluation.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2311.12022",
+  "tags": [
+    "benchmark",
+    "evaluation",
+    "science"
+  ],
+  "year": 2023,
+  "authors": [
+    "David Rein",
+    "Betty Li Hou",
+    "Asa Cooper Stickland",
+    "Jackson Petty",
+    "Richard Yuanzhe Pang",
+    "Julien Dirani",
+    "Julian Michael",
+    "Samuel R. Bowman"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

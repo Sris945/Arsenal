@@ -1,0 +1,28 @@
+{
+  "id": "realm-paper",
+  "name": "REALM: Retrieval-Augmented Language Model Pre-Training",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2002.08909",
+  "what": "Pre-trains a language model together with a retriever so it learns to fetch documents from a large corpus.",
+  "why": "Read it as an early step toward retrieval-augmented generation, with a learned retriever.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2002.08909",
+  "tags": [
+    "retrieval",
+    "pre-training",
+    "rag"
+  ],
+  "year": 2020,
+  "authors": [
+    "Kelvin Guu",
+    "Kenton Lee",
+    "Zora Tung",
+    "Panupong Pasupat",
+    "Ming-Wei Chang"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

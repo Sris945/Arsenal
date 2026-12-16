@@ -1,0 +1,21 @@
+{
+  "id": "keepassxc",
+  "name": "KeePassXC",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://keepassxc.org/",
+  "what": "A free, offline, cross-platform password manager that stores your vault in a local encrypted file.",
+  "why": "Use it when you want full control of your password database with no cloud account.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://keepassxc.org/",
+  "tags": [
+    "passwords",
+    "offline",
+    "encryption"
+  ],
+  "license": "GPL-2.0 / GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

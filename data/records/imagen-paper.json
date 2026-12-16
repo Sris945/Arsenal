@@ -1,0 +1,35 @@
+{
+  "id": "imagen-paper",
+  "name": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2205.11487",
+  "what": "A text-to-image diffusion model that pairs a large frozen text encoder with cascaded image generators.",
+  "why": "Read it for the finding that a stronger language model helps more than a bigger image model.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2205.11487",
+  "tags": [
+    "text-to-image",
+    "diffusion",
+    "google"
+  ],
+  "year": 2022,
+  "authors": [
+    "Chitwan Saharia",
+    "William Chan",
+    "Saurabh Saxena",
+    "Lala Li",
+    "Jay Whang",
+    "Emily Denton",
+    "Seyed Kamyar Seyed Ghasemipour",
+    "Burcu Karagol Ayan",
+    "S. Sara Mahdavi",
+    "Rapha Gontijo Lopes",
+    "Tim Salimans",
+    "Jonathan Ho"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

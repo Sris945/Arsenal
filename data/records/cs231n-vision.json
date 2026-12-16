@@ -1,0 +1,20 @@
+{
+  "id": "cs231n-vision",
+  "name": "Stanford CS231n: Deep Learning for Computer Vision",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://cs231n.stanford.edu/",
+  "what": "Stanford's course on convolutional networks and visual recognition, with notes and assignments.",
+  "why": "Use it for a clear, hands-on introduction to deep learning for images.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://cs231n.stanford.edu/",
+  "tags": [
+    "vision",
+    "deep-learning",
+    "stanford"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "glm-130b-paper",
+  "name": "GLM-130B: An Open Bilingual Pre-trained Model",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2210.02414",
+  "what": "Describes an open bilingual English and Chinese 130-billion-parameter model and how it was trained and quantised.",
+  "why": "Read it for the training lessons and the INT4 inference story for a very large open model.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2210.02414",
+  "tags": [
+    "llm",
+    "bilingual",
+    "quantization"
+  ],
+  "year": 2022,
+  "authors": [
+    "Aohan Zeng",
+    "Xiao Liu",
+    "Zhengxiao Du",
+    "Zihan Wang",
+    "Hanyu Lai",
+    "Ming Ding",
+    "Zhuoyi Yang",
+    "Yifan Xu",
+    "Wendi Zheng",
+    "Xiao Xia",
+    "Weng Lam Tam",
+    "Zixuan Ma"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

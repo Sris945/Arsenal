@@ -1,0 +1,25 @@
+{
+  "id": "rmsnorm-paper",
+  "name": "Root Mean Square Layer Normalization",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1910.07467",
+  "what": "A normalisation layer that rescales by the root mean square only, which is simpler and faster than LayerNorm.",
+  "why": "Read it to understand the norm used in LLaMA-style models and why dropping mean-centering works.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1910.07467",
+  "tags": [
+    "normalization",
+    "transformers",
+    "efficiency"
+  ],
+  "year": 2019,
+  "authors": [
+    "Biao Zhang",
+    "Rico Sennrich"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

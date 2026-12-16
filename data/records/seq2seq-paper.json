@@ -1,0 +1,26 @@
+{
+  "id": "seq2seq-paper",
+  "name": "Sequence to Sequence Learning with Neural Networks",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1409.3215",
+  "what": "Shows that an encoder LSTM and a decoder LSTM can translate sentences end to end, the template for sequence-to-sequence learning.",
+  "why": "Read it for the encoder-decoder idea that attention and Transformers later improved on.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1409.3215",
+  "tags": [
+    "seq2seq",
+    "lstm",
+    "translation"
+  ],
+  "year": 2014,
+  "authors": [
+    "Ilya Sutskever",
+    "Oriol Vinyals",
+    "Quoc V. Le"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

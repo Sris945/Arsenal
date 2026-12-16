@@ -1,0 +1,35 @@
+{
+  "id": "sparks-of-agi",
+  "name": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+  "cat": "research",
+  "group": "Evaluation & alignment",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2303.12712",
+  "what": "A detailed early evaluation of GPT-4 across maths, coding, vision and reasoning, with claims about general intelligence.",
+  "why": "Read it as a widely debated qualitative evaluation, and read critiques alongside it.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2303.12712",
+  "tags": [
+    "gpt-4",
+    "evaluation",
+    "agi"
+  ],
+  "year": 2023,
+  "authors": [
+    "Sébastien Bubeck",
+    "Varun Chandrasekaran",
+    "Ronen Eldan",
+    "Johannes Gehrke",
+    "Eric Horvitz",
+    "Ece Kamar",
+    "Peter Lee",
+    "Yin Tat Lee",
+    "Yuanzhi Li",
+    "Scott Lundberg",
+    "Harsha Nori",
+    "Hamid Palangi"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

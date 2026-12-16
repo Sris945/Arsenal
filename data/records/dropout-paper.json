@@ -1,0 +1,28 @@
+{
+  "id": "dropout-paper",
+  "name": "Improving neural networks by preventing co-adaptation of feature detectors",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1207.0580",
+  "what": "Shows that randomly omitting half the feature detectors during training reduces overfitting in neural networks.",
+  "why": "Read it for the original dropout idea, a standard regulariser ever since.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1207.0580",
+  "tags": [
+    "dropout",
+    "regularization",
+    "training"
+  ],
+  "year": 2012,
+  "authors": [
+    "Geoffrey E. Hinton",
+    "Nitish Srivastava",
+    "Alex Krizhevsky",
+    "Ilya Sutskever",
+    "Ruslan R. Salakhutdinov"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

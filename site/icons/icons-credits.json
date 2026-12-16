@@ -2746,5 +2746,41 @@
     "url": "https://github.com/simple-icons/simple-icons",
     "trademark": true,
     "markUrl": "https://www.autohotkey.com/"
+  },
+  {
+    "file": "si-keepassxc.svg",
+    "icon": "simple-icons:keepassxc",
+    "name": "KeePassXC",
+    "kind": "mono",
+    "source": "simple-icons/simple-icons",
+    "author": "Simple Icons Collaborators",
+    "licence": "CC0-1.0",
+    "url": "https://github.com/simple-icons/simple-icons",
+    "trademark": true,
+    "markUrl": "https://keepassxc.org/"
+  },
+  {
+    "file": "si-bitwarden.svg",
+    "icon": "simple-icons:bitwarden",
+    "name": "Bitwarden",
+    "kind": "mono",
+    "source": "simple-icons/simple-icons",
+    "author": "Simple Icons Collaborators",
+    "licence": "CC0-1.0",
+    "url": "https://github.com/simple-icons/simple-icons",
+    "trademark": true,
+    "markUrl": "https://bitwarden.com/"
+  },
+  {
+    "file": "si-hackthebox.svg",
+    "icon": "simple-icons:hackthebox",
+    "name": "Hack The Box",
+    "kind": "mono",
+    "source": "simple-icons/simple-icons",
+    "author": "Simple Icons Collaborators",
+    "licence": "CC0-1.0",
+    "url": "https://github.com/simple-icons/simple-icons",
+    "trademark": true,
+    "markUrl": "https://www.hackthebox.com/"
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "id": "roformer-rope",
+  "name": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2104.09864",
+  "what": "Introduces rotary position embeddings, which encode position by rotating query and key vectors.",
+  "why": "Read it because RoPE is used by LLaMA and many open models, and context-extension tricks build on it.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2104.09864",
+  "tags": [
+    "position",
+    "rope",
+    "transformers"
+  ],
+  "year": 2021,
+  "authors": [
+    "Jianlin Su",
+    "Yu Lu",
+    "Shengfeng Pan",
+    "Ahmed Murtadha",
+    "Bo Wen",
+    "Yunfeng Liu"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

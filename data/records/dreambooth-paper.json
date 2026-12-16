@@ -1,0 +1,29 @@
+{
+  "id": "dreambooth-paper",
+  "name": "DreamBooth: Fine Tuning Text-to-Image Diffusion Models",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2208.12242",
+  "what": "Fine-tunes a text-to-image model on a handful of photos so it can place a specific subject in new scenes.",
+  "why": "Read it for the personalisation method behind many custom image models.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2208.12242",
+  "tags": [
+    "diffusion",
+    "fine-tuning",
+    "personalization"
+  ],
+  "year": 2022,
+  "authors": [
+    "Nataniel Ruiz",
+    "Yuanzhen Li",
+    "Varun Jampani",
+    "Yael Pritch",
+    "Michael Rubinstein",
+    "Kfir Aberman"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

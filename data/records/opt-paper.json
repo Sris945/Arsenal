@@ -1,0 +1,35 @@
+{
+  "id": "opt-paper",
+  "name": "OPT: Open Pre-trained Transformer Language Models",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2205.01068",
+  "what": "Releases a suite of open decoder-only language models from 125M to 175B parameters along with training logs.",
+  "why": "Read it for an open replication of GPT-3-scale training and the candid logbook of what went wrong.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2205.01068",
+  "tags": [
+    "llm",
+    "open-models",
+    "meta"
+  ],
+  "year": 2022,
+  "authors": [
+    "Susan Zhang",
+    "Stephen Roller",
+    "Naman Goyal",
+    "Mikel Artetxe",
+    "Moya Chen",
+    "Shuohui Chen",
+    "Christopher Dewan",
+    "Mona Diab",
+    "Xian Li",
+    "Xi Victoria Lin",
+    "Todor Mihaylov",
+    "Myle Ott"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

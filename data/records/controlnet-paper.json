@@ -1,0 +1,26 @@
+{
+  "id": "controlnet-paper",
+  "name": "Adding Conditional Control to Text-to-Image Diffusion Models",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2302.05543",
+  "what": "Adds spatial controls such as edges, poses and depth maps to a pre-trained diffusion model without retraining it.",
+  "why": "Read it for the trick that made image generation steerable, now common in Stable Diffusion workflows.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2302.05543",
+  "tags": [
+    "diffusion",
+    "control",
+    "stable-diffusion"
+  ],
+  "year": 2023,
+  "authors": [
+    "Lvmin Zhang",
+    "Anyi Rao",
+    "Maneesh Agrawala"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

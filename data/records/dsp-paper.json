@@ -1,0 +1,30 @@
+{
+  "id": "dsp-paper",
+  "name": "Demonstrate-Search-Predict: Composing Retrieval and LMs",
+  "cat": "research",
+  "group": "Retrieval (RAG)",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2212.14024",
+  "what": "A framework that composes retrieval and language models through programs that pass text between them.",
+  "why": "Read it for the ideas that grew into DSPy and for structured multi-step retrieval pipelines.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2212.14024",
+  "tags": [
+    "retrieval",
+    "dspy",
+    "pipelines"
+  ],
+  "year": 2022,
+  "authors": [
+    "Omar Khattab",
+    "Keshav Santhanam",
+    "Xiang Lisa Li",
+    "David Hall",
+    "Percy Liang",
+    "Christopher Potts",
+    "Matei Zaharia"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

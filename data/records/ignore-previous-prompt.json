@@ -1,0 +1,25 @@
+{
+  "id": "ignore-previous-prompt",
+  "name": "Ignore Previous Prompt: Attack Techniques For Language Models",
+  "cat": "research",
+  "group": "Security & safety",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2211.09527",
+  "what": "Studies goal hijacking and prompt leaking attacks on GPT-3 and shows how easily instructions can be overridden.",
+  "why": "Read it for an early formal look at prompt injection and its two main attack types.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2211.09527",
+  "tags": [
+    "prompt-injection",
+    "security",
+    "llm"
+  ],
+  "year": 2022,
+  "authors": [
+    "Fábio Perez",
+    "Ian Ribeiro"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

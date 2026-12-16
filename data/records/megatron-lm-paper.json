@@ -1,0 +1,29 @@
+{
+  "id": "megatron-lm-paper",
+  "name": "Megatron-LM: Training Multi-Billion Parameter Language Models",
+  "cat": "research",
+  "group": "Efficiency & serving",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1909.08053",
+  "what": "Shows tensor (intra-layer) model parallelism for training multi-billion-parameter Transformers across many GPUs.",
+  "why": "Read it for the standard way to split a Transformer layer across GPUs.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1909.08053",
+  "tags": [
+    "training",
+    "parallelism",
+    "nvidia"
+  ],
+  "year": 2019,
+  "authors": [
+    "Mohammad Shoeybi",
+    "Mostofa Patwary",
+    "Raul Puri",
+    "Patrick LeGresley",
+    "Jared Casper",
+    "Bryan Catanzaro"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

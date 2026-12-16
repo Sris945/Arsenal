@@ -1,0 +1,20 @@
+{
+  "id": "crafting-interpreters",
+  "name": "Crafting Interpreters",
+  "cat": "learning",
+  "group": "References",
+  "kind": "guide",
+  "url": "https://craftinginterpreters.com/",
+  "what": "A free book that walks you through building two complete interpreters for a small language.",
+  "why": "Use it to learn how languages work by building one, with clear explanations and working code.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://craftinginterpreters.com/",
+  "tags": [
+    "compilers",
+    "interpreters",
+    "book"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

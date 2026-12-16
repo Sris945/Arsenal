@@ -1,0 +1,28 @@
+{
+  "id": "dalle2-paper",
+  "name": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2204.06125",
+  "what": "Generates images from text by predicting a CLIP image embedding and then decoding it with a diffusion model.",
+  "why": "Read it for the two-stage prior-plus-decoder design behind DALL-E 2.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2204.06125",
+  "tags": [
+    "text-to-image",
+    "diffusion",
+    "clip"
+  ],
+  "year": 2022,
+  "authors": [
+    "Aditya Ramesh",
+    "Prafulla Dhariwal",
+    "Alex Nichol",
+    "Casey Chu",
+    "Mark Chen"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

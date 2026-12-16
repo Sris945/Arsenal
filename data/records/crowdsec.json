@@ -1,0 +1,21 @@
+{
+  "id": "crowdsec",
+  "name": "CrowdSec",
+  "cat": "security",
+  "group": "Detection & monitoring",
+  "kind": "tool",
+  "url": "https://www.crowdsec.net/",
+  "what": "A collaborative intrusion-prevention tool that reads logs, blocks attackers and shares blocklists with other users.",
+  "why": "Use it as a modern, easy-to-run alternative to fail2ban on servers and reverse proxies.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.crowdsec.net/",
+  "tags": [
+    "ips",
+    "logs",
+    "blocklist"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "mae-paper",
+  "name": "Masked Autoencoders Are Scalable Vision Learners",
+  "cat": "research",
+  "group": "Vision & generative models",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2111.06377",
+  "what": "Trains vision Transformers by masking most image patches and reconstructing them, a simple and scalable self-supervised method.",
+  "why": "Read it for how masked modelling, familiar from BERT, carries over to images.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2111.06377",
+  "tags": [
+    "self-supervised",
+    "vision",
+    "masking"
+  ],
+  "year": 2021,
+  "authors": [
+    "Kaiming He",
+    "Xinlei Chen",
+    "Saining Xie",
+    "Yanghao Li",
+    "Piotr Dollár",
+    "Ross Girshick"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

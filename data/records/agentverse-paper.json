@@ -1,0 +1,35 @@
+{
+  "id": "agentverse-paper",
+  "name": "AgentVerse: Facilitating Multi-Agent Collaboration",
+  "cat": "research",
+  "group": "Agents & coding",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2308.10848",
+  "what": "A framework where several LLM agents collaborate as a group, adjusting roles as they work, with studies of emergent behaviour.",
+  "why": "Read it for a worked example of multi-agent teamwork beyond a single agent loop.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/2308.10848",
+  "tags": [
+    "multi-agent",
+    "collaboration",
+    "llm"
+  ],
+  "year": 2023,
+  "authors": [
+    "Weize Chen",
+    "Yusheng Su",
+    "Jingwei Zuo",
+    "Cheng Yang",
+    "Chenfei Yuan",
+    "Chi-Min Chan",
+    "Heyang Yu",
+    "Yaxi Lu",
+    "Yi-Hsin Hung",
+    "Chen Qian",
+    "Yujia Qin",
+    "Xin Cong"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

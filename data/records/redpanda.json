@@ -7,7 +7,7 @@
   "url": "https://www.redpanda.com/",
   "what": "A Kafka-compatible streaming platform written in C++ that runs as a single binary with no ZooKeeper.",
   "why": "Use it when you want the Kafka API with simpler operations and lower latency.",
-  "cost": "freemium",
+  "cost": "source-available",
   "status": "active",
   "source": "https://www.redpanda.com/",
   "tags": [
@@ -15,7 +15,7 @@
     "streaming",
     "redpanda"
   ],
-  "license": "BSL-1.1",
+  "license": "Redpanda Community Edition License",
   "verified": "2026-12-16",
   "trust": "listed"
 }

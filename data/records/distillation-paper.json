@@ -1,0 +1,26 @@
+{
+  "id": "distillation-paper",
+  "name": "Distilling the Knowledge in a Neural Network",
+  "cat": "research",
+  "group": "Foundations",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/1503.02531",
+  "what": "Shows how a small model can be trained to imitate a large one using the large model's softened outputs.",
+  "why": "Read it for the origin of knowledge distillation, now used to make small, cheap models.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://arxiv.org/abs/1503.02531",
+  "tags": [
+    "distillation",
+    "compression",
+    "training"
+  ],
+  "year": 2015,
+  "authors": [
+    "Geoffrey Hinton",
+    "Oriol Vinyals",
+    "Jeff Dean"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

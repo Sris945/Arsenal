@@ -1,0 +1,20 @@
+{
+  "id": "full-stack-deep-learning",
+  "name": "Full Stack Deep Learning",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://fullstackdeeplearning.com/",
+  "what": "A free course on building and deploying real deep-learning and LLM applications, beyond model training.",
+  "why": "Use it for the practical side: data, tooling, deployment and product thinking.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://fullstackdeeplearning.com/",
+  "tags": [
+    "mlops",
+    "llm",
+    "deployment"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

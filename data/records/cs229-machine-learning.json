@@ -1,0 +1,20 @@
+{
+  "id": "cs229-machine-learning",
+  "name": "Stanford CS229: Machine Learning",
+  "cat": "learning",
+  "group": "Courses",
+  "kind": "course",
+  "url": "https://cs229.stanford.edu/",
+  "what": "Stanford's classic machine-learning course, with lecture notes, problem sets and recorded lectures online.",
+  "why": "Use it for the maths-first foundation behind supervised learning, SVMs and probabilistic models.",
+  "cost": "free",
+  "status": "active",
+  "source": "https://cs229.stanford.edu/",
+  "tags": [
+    "machine-learning",
+    "stanford",
+    "maths"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}
