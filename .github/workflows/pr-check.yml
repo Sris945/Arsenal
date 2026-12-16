@@ -1,10 +1,12 @@
 name: PR check
 
-# pull_request_target runs THIS file as it is on main, so a pull request cannot rewrite it to make itself pass.
-# That is only safe because nothing from the pull request is ever executed: its files are read as data,
-# every script comes from the base commit, the token is read-only and no secrets are used. Keep it that way.
+# Trigger is pull_request (not pull_request_target): fork PRs get a read-only token and no secrets.
+# The gate scripts run from the BASE commit, so a PR cannot change the rules it is judged by.
+# Known limit: GitHub reads this workflow file from the PR, so a PR that edits it can skip its own check.
+# Read the Files tab before merging anything that touches .github/. (pull_request_target would fix that,
+# but it failed to start in this repo, see the history of this file.)
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
 
 permissions:
@@ -15,12 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4 # the pull request merged into main: data only, never run
+      - uses: actions/checkout@v4
         with:
-          ref: refs/pull/${{ github.event.number }}/merge
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/checkout@v4 # the trusted scripts, from the base commit
+      - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           path: trusted
