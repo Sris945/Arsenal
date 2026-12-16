@@ -1,0 +1,21 @@
+{
+  "id": "grist",
+  "name": "Grist",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://www.getgrist.com/",
+  "what": "A relational spreadsheet that mixes spreadsheet formulas with database tables and Python formulas.",
+  "why": "Use it when a spreadsheet has outgrown itself but a full database app is overkill.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.getgrist.com/",
+  "tags": [
+    "spreadsheet",
+    "database",
+    "no-code"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

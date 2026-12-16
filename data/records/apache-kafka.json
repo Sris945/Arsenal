@@ -1,0 +1,21 @@
+{
+  "id": "apache-kafka",
+  "name": "Apache Kafka",
+  "cat": "data",
+  "group": "Streaming & messaging",
+  "kind": "service",
+  "url": "https://kafka.apache.org/",
+  "what": "A distributed event log used to move large streams of data between services in real time.",
+  "why": "Use it when many systems must publish and replay events reliably at high volume.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://kafka.apache.org/",
+  "tags": [
+    "kafka",
+    "streaming",
+    "events"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

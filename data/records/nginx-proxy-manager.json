@@ -1,0 +1,21 @@
+{
+  "id": "nginx-proxy-manager",
+  "name": "Nginx Proxy Manager",
+  "cat": "devops",
+  "group": "Web servers & proxies",
+  "kind": "tool",
+  "url": "https://nginxproxymanager.com/",
+  "what": "A web UI that manages nginx reverse proxies and free Let's Encrypt certificates with no config files.",
+  "why": "Use it on a home server to put several apps behind HTTPS with a few clicks.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nginxproxymanager.com/",
+  "tags": [
+    "nginx",
+    "proxy",
+    "self-hosted"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

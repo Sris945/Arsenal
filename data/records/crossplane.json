@@ -1,0 +1,21 @@
+{
+  "id": "crossplane",
+  "name": "Crossplane",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://www.crossplane.io/",
+  "what": "Lets you provision and manage cloud resources through Kubernetes APIs and custom resources.",
+  "why": "Use it to build your own internal platform where teams request infrastructure through manifests.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.crossplane.io/",
+  "tags": [
+    "kubernetes",
+    "iac",
+    "platform"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

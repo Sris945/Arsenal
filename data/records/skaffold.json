@@ -1,0 +1,21 @@
+{
+  "id": "skaffold",
+  "name": "Skaffold",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "tool",
+  "url": "https://skaffold.dev/",
+  "what": "A command-line tool from Google that automates the build, push and deploy loop for Kubernetes apps.",
+  "why": "Use it to get a fast edit-and-redeploy loop while developing for a cluster.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://skaffold.dev/",
+  "tags": [
+    "kubernetes",
+    "development",
+    "ci"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

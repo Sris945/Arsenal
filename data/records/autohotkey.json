@@ -1,0 +1,21 @@
+{
+  "id": "autohotkey",
+  "name": "AutoHotkey",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://www.autohotkey.com/",
+  "what": "A scripting language for Windows that automates keystrokes, clicks, windows and hotkeys.",
+  "why": "Use it to remove repetitive desktop tasks on Windows with a few lines of script.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.autohotkey.com/",
+  "tags": [
+    "windows",
+    "scripting",
+    "hotkeys"
+  ],
+  "license": "GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

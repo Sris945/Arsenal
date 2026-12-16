@@ -1,0 +1,21 @@
+{
+  "id": "lazydocker",
+  "name": "lazydocker",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://github.com/jesseduffield/lazydocker",
+  "what": "A terminal UI for Docker and Docker Compose that shows containers, logs and stats in one screen.",
+  "why": "Use it to inspect and restart containers quickly without remembering docker commands.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/jesseduffield/lazydocker",
+  "tags": [
+    "docker",
+    "tui",
+    "containers"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

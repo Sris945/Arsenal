@@ -1,0 +1,21 @@
+{
+  "id": "etcd",
+  "name": "etcd",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://etcd.io/",
+  "what": "A strongly consistent distributed key-value store, best known as the brain of Kubernetes.",
+  "why": "Use it to hold small, critical configuration and coordination data across machines.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://etcd.io/",
+  "tags": [
+    "etcd",
+    "key-value",
+    "distributed"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

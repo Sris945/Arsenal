@@ -1,0 +1,21 @@
+{
+  "id": "conductor",
+  "name": "Conductor",
+  "cat": "automation",
+  "group": "Workflow engines",
+  "kind": "tool",
+  "url": "https://conductor-oss.org/",
+  "what": "A workflow orchestration engine, originally from Netflix, for microservice and long-running processes.",
+  "why": "Use it when business processes span many services and need to be modelled and monitored.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://conductor-oss.org/",
+  "tags": [
+    "workflows",
+    "microservices",
+    "orchestration"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

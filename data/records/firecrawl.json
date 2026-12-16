@@ -1,0 +1,21 @@
+{
+  "id": "firecrawl",
+  "name": "Firecrawl",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "service",
+  "url": "https://www.firecrawl.dev/",
+  "what": "Turns websites into clean Markdown or structured data through an API, aimed at feeding LLMs.",
+  "why": "Use it to crawl a site into LLM-ready text without building your own scraper.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.firecrawl.dev/",
+  "tags": [
+    "scraping",
+    "llm",
+    "api"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

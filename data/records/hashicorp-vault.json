@@ -1,0 +1,21 @@
+{
+  "id": "hashicorp-vault",
+  "name": "HashiCorp Vault",
+  "cat": "devops",
+  "group": "Config & secrets",
+  "kind": "tool",
+  "url": "https://www.vaultproject.io/",
+  "what": "A secrets manager that stores, rotates and tightly controls access to passwords, keys and certificates.",
+  "why": "Use it when many services need short-lived credentials and an audit trail of who read what.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://www.vaultproject.io/",
+  "tags": [
+    "secrets",
+    "security",
+    "hashicorp"
+  ],
+  "license": "BSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

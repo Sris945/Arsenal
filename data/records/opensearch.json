@@ -1,0 +1,21 @@
+{
+  "id": "opensearch",
+  "name": "OpenSearch",
+  "cat": "data",
+  "group": "Search",
+  "kind": "service",
+  "url": "https://opensearch.org/",
+  "what": "A community-driven fork of Elasticsearch and Kibana under the Apache licence, backed by AWS.",
+  "why": "Use it when you want an Elasticsearch-style engine with a permissive, fully open licence.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://opensearch.org/",
+  "tags": [
+    "search",
+    "opensearch",
+    "analytics"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

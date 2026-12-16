@@ -1,0 +1,21 @@
+{
+  "id": "flyway",
+  "name": "Flyway",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://www.red-gate.com/products/flyway/",
+  "what": "A database migration tool that applies versioned SQL scripts in order, from the command line or your build.",
+  "why": "Use it to keep schema changes in version control and applied the same way everywhere.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.red-gate.com/products/flyway/",
+  "tags": [
+    "migrations",
+    "sql",
+    "java"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

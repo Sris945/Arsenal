@@ -1,0 +1,20 @@
+{
+  "id": "fly-io",
+  "name": "Fly.io",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "service",
+  "url": "https://fly.io/",
+  "what": "Runs your containers on small virtual machines in many regions, close to your users.",
+  "why": "Use it to deploy an app with a Dockerfile and have it live in several regions. Personal accounts get a small monthly free allowance.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://fly.io/",
+  "tags": [
+    "hosting",
+    "containers",
+    "edge"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

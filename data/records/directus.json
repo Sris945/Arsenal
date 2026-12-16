@@ -1,0 +1,21 @@
+{
+  "id": "directus",
+  "name": "Directus",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://directus.io/",
+  "what": "A headless data platform that wraps any SQL database with an instant API and an admin app.",
+  "why": "Use it to add an admin panel and REST or GraphQL API on top of an existing database.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://directus.io/",
+  "tags": [
+    "headless",
+    "cms",
+    "api"
+  ],
+  "license": "BSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

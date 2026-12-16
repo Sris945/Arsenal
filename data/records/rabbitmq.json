@@ -1,0 +1,21 @@
+{
+  "id": "rabbitmq",
+  "name": "RabbitMQ",
+  "cat": "data",
+  "group": "Streaming & messaging",
+  "kind": "service",
+  "url": "https://www.rabbitmq.com/",
+  "what": "A popular message broker that routes tasks and events between apps using queues and exchanges.",
+  "why": "Use it for background jobs and service-to-service messaging with flexible routing rules.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.rabbitmq.com/",
+  "tags": [
+    "rabbitmq",
+    "queue",
+    "messaging"
+  ],
+  "license": "MPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

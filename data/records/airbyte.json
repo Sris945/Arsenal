@@ -1,0 +1,20 @@
+{
+  "id": "airbyte",
+  "name": "Airbyte",
+  "cat": "data",
+  "group": "Pipelines & modelling",
+  "kind": "tool",
+  "url": "https://airbyte.com/",
+  "what": "A data-integration platform with hundreds of connectors that sync data from apps and databases into a warehouse.",
+  "why": "Use it to move data from SaaS tools and databases without writing each connector yourself.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://airbyte.com/",
+  "tags": [
+    "etl",
+    "elt",
+    "connectors"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

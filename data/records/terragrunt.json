@@ -1,0 +1,21 @@
+{
+  "id": "terragrunt",
+  "name": "Terragrunt",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://terragrunt.com/",
+  "what": "A thin wrapper for Terraform and OpenTofu that keeps configs DRY and manages many environments.",
+  "why": "Use it when the same modules are repeated across many accounts, regions or stages.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://terragrunt.com/",
+  "tags": [
+    "terraform",
+    "iac",
+    "wrapper"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

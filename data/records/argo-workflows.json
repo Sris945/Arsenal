@@ -1,0 +1,21 @@
+{
+  "id": "argo-workflows",
+  "name": "Argo Workflows",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "tool",
+  "url": "https://argoproj.github.io/workflows/",
+  "what": "A Kubernetes-native engine for running multi-step jobs and pipelines as containers, in order or in parallel.",
+  "why": "Use it for batch, ML and data jobs that already live on a Kubernetes cluster.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://argoproj.github.io/workflows/",
+  "tags": [
+    "kubernetes",
+    "workflows",
+    "batch"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

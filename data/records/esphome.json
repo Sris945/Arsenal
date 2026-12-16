@@ -1,0 +1,20 @@
+{
+  "id": "esphome",
+  "name": "ESPHome",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://esphome.io/",
+  "what": "Builds firmware for ESP32 and similar chips from simple YAML files, with tight Home Assistant integration.",
+  "why": "Use it to make your own cheap sensors and switches for a smart home with no C code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://esphome.io/",
+  "tags": [
+    "esp32",
+    "iot",
+    "home-assistant"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

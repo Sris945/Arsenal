@@ -1,0 +1,21 @@
+{
+  "id": "redpanda",
+  "name": "Redpanda",
+  "cat": "data",
+  "group": "Streaming & messaging",
+  "kind": "service",
+  "url": "https://www.redpanda.com/",
+  "what": "A Kafka-compatible streaming platform written in C++ that runs as a single binary with no ZooKeeper.",
+  "why": "Use it when you want the Kafka API with simpler operations and lower latency.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.redpanda.com/",
+  "tags": [
+    "kafka",
+    "streaming",
+    "redpanda"
+  ],
+  "license": "BSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

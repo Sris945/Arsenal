@@ -1,0 +1,21 @@
+{
+  "id": "mariadb",
+  "name": "MariaDB",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://mariadb.org/",
+  "what": "A community fork of MySQL that stays open source and is a drop-in replacement for most MySQL setups.",
+  "why": "Use it when you want MySQL compatibility under a community-run project.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://mariadb.org/",
+  "tags": [
+    "mariadb",
+    "sql",
+    "mysql"
+  ],
+  "license": "GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

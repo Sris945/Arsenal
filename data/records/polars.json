@@ -1,0 +1,21 @@
+{
+  "id": "polars",
+  "name": "Polars",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "library",
+  "url": "https://pola.rs/",
+  "what": "A fast DataFrame library written in Rust with Python bindings, using lazy queries and all CPU cores.",
+  "why": "Use it when pandas gets slow or runs out of memory on mid-sized local data.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://pola.rs/",
+  "tags": [
+    "dataframe",
+    "python",
+    "rust"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

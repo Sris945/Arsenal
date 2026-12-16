@@ -1,0 +1,21 @@
+{
+  "id": "crawlee",
+  "name": "Crawlee",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "library",
+  "url": "https://crawlee.dev/",
+  "what": "A web scraping and browser automation library for Node.js and Python with queues, proxies and retries.",
+  "why": "Use it to build reliable crawlers without hand-writing the retry and proxy plumbing.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://crawlee.dev/",
+  "tags": [
+    "scraping",
+    "crawler",
+    "automation"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

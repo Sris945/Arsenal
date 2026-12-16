@@ -1,0 +1,21 @@
+{
+  "id": "memcached",
+  "name": "Memcached",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://memcached.org/",
+  "what": "A simple, very fast in-memory cache that stores key-value data to take load off a database.",
+  "why": "Use it when you need a plain cache with no extra data types and the least moving parts.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://memcached.org/",
+  "tags": [
+    "cache",
+    "memory",
+    "key-value"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

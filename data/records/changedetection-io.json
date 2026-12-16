@@ -1,0 +1,21 @@
+{
+  "id": "changedetection-io",
+  "name": "changedetection.io",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "tool",
+  "url": "https://changedetection.io/",
+  "what": "A self-hostable tool that watches web pages and alerts you when the content changes.",
+  "why": "Use it to track price drops, restocks or edits to a page without writing a scraper.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://changedetection.io/",
+  "tags": [
+    "monitoring",
+    "web",
+    "alerts"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

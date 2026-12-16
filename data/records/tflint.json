@@ -1,0 +1,21 @@
+{
+  "id": "tflint",
+  "name": "TFLint",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://github.com/terraform-linters/tflint",
+  "what": "A pluggable linter for Terraform that catches errors and bad practice before you apply.",
+  "why": "Run it in CI to find invalid instance types, deprecated syntax and unused variables early.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/terraform-linters/tflint",
+  "tags": [
+    "terraform",
+    "linter",
+    "iac"
+  ],
+  "license": "MPL-2.0; some files BUSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

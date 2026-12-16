@@ -1,0 +1,21 @@
+{
+  "id": "netdata",
+  "name": "Netdata",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://www.netdata.cloud/",
+  "what": "Real-time monitoring that auto-discovers a machine's metrics and shows them on a live dashboard.",
+  "why": "Use it for instant per-second visibility on a server with almost no setup.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.netdata.cloud/",
+  "tags": [
+    "monitoring",
+    "metrics",
+    "realtime"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

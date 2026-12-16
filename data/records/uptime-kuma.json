@@ -1,0 +1,21 @@
+{
+  "id": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://uptime.kuma.pet/",
+  "what": "A self-hosted monitoring tool that pings sites and services and sends alerts when they go down.",
+  "why": "Use it as a free, friendly status monitor for your own sites and home server.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://uptime.kuma.pet/",
+  "tags": [
+    "monitoring",
+    "uptime",
+    "self-hosted"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

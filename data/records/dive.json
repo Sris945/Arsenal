@@ -1,0 +1,21 @@
+{
+  "id": "dive",
+  "name": "dive",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://github.com/wagoodman/dive",
+  "what": "A tool for exploring each layer of a Docker image to find wasted space and slim it down.",
+  "why": "Use it when an image is larger than it should be and you want to see which layer is to blame.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/wagoodman/dive",
+  "tags": [
+    "docker",
+    "images",
+    "optimization"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

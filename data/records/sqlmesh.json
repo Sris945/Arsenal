@@ -1,0 +1,21 @@
+{
+  "id": "sqlmesh",
+  "name": "SQLMesh",
+  "cat": "data",
+  "group": "Pipelines & modelling",
+  "kind": "tool",
+  "url": "https://sqlmesh.readthedocs.io/",
+  "what": "A data-transformation framework that versions SQL models, previews changes and avoids needless recomputation.",
+  "why": "Look at it as an alternative to dbt when you want safer changes and virtual environments.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://sqlmesh.readthedocs.io/",
+  "tags": [
+    "sql",
+    "transformation",
+    "dbt-alternative"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

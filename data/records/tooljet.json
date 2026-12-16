@@ -1,0 +1,21 @@
+{
+  "id": "tooljet",
+  "name": "ToolJet",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://www.tooljet.com/",
+  "what": "A low-code platform for building internal tools by dragging components and connecting data sources.",
+  "why": "Use it as an open-source alternative to Retool for dashboards and admin panels.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.tooljet.com/",
+  "tags": [
+    "low-code",
+    "internal-tools",
+    "dashboards"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

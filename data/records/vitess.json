@@ -1,0 +1,21 @@
+{
+  "id": "vitess",
+  "name": "Vitess",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "tool",
+  "url": "https://vitess.io/",
+  "what": "A database clustering system that shards and scales MySQL, born at YouTube and now a CNCF project.",
+  "why": "Look at it when a MySQL database has grown past one machine and needs sharding.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://vitess.io/",
+  "tags": [
+    "mysql",
+    "sharding",
+    "scaling"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

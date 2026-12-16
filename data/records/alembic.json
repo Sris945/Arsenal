@@ -1,0 +1,21 @@
+{
+  "id": "alembic",
+  "name": "Alembic",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "library",
+  "url": "https://alembic.sqlalchemy.org/",
+  "what": "The schema-migration tool for SQLAlchemy that tracks database changes as versioned Python scripts.",
+  "why": "Use it to evolve a Python app database safely, with upgrade and downgrade steps.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://alembic.sqlalchemy.org/",
+  "tags": [
+    "python",
+    "migrations",
+    "sqlalchemy"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

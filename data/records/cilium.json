@@ -1,0 +1,21 @@
+{
+  "id": "cilium",
+  "name": "Cilium",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://cilium.io/",
+  "what": "Kubernetes networking, security and observability built on eBPF inside the Linux kernel.",
+  "why": "Use it as a fast cluster network layer with network policies and flow visibility.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://cilium.io/",
+  "tags": [
+    "ebpf",
+    "kubernetes",
+    "networking"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

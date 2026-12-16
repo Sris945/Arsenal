@@ -1,0 +1,21 @@
+{
+  "id": "jaeger",
+  "name": "Jaeger",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://www.jaegertracing.io/",
+  "what": "An open-source distributed tracing system that shows how a request moves through many services.",
+  "why": "Use it to find which service in a chain is slow or failing.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.jaegertracing.io/",
+  "tags": [
+    "tracing",
+    "observability",
+    "cncf"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "meilisearch",
+  "name": "Meilisearch",
+  "cat": "data",
+  "group": "Search",
+  "kind": "service",
+  "url": "https://www.meilisearch.com/",
+  "what": "A fast, typo-tolerant search engine with a simple API, aimed at search-as-you-type in apps and sites.",
+  "why": "Use it to add good site search in an afternoon without tuning a heavy engine.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.meilisearch.com/",
+  "tags": [
+    "search",
+    "typo-tolerant",
+    "api"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

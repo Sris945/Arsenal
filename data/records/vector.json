@@ -1,0 +1,21 @@
+{
+  "id": "vector",
+  "name": "Vector",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://vector.dev/",
+  "what": "A high-performance pipeline for collecting, transforming and routing logs and metrics, written in Rust.",
+  "why": "Use it to ship logs from servers to any backend and clean them up on the way.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://vector.dev/",
+  "tags": [
+    "logs",
+    "pipeline",
+    "rust"
+  ],
+  "license": "MPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

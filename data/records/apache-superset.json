@@ -1,0 +1,21 @@
+{
+  "id": "apache-superset",
+  "name": "Apache Superset",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "tool",
+  "url": "https://superset.apache.org/",
+  "what": "An open-source business-intelligence tool for exploring data and building dashboards from SQL.",
+  "why": "Use it as a free, self-hostable alternative to Tableau or Looker.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://superset.apache.org/",
+  "tags": [
+    "bi",
+    "dashboards",
+    "sql"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

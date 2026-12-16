@@ -1,0 +1,21 @@
+{
+  "id": "kestra",
+  "name": "Kestra",
+  "cat": "automation",
+  "group": "Workflow engines",
+  "kind": "tool",
+  "url": "https://kestra.io/",
+  "what": "An open-source orchestration platform where workflows are written in YAML and run on a schedule or event.",
+  "why": "Use it to orchestrate data and ops jobs declaratively, with a UI to run and monitor them.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://kestra.io/",
+  "tags": [
+    "orchestration",
+    "yaml",
+    "workflows"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

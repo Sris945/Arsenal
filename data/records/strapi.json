@@ -1,0 +1,21 @@
+{
+  "id": "strapi",
+  "name": "Strapi",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://strapi.io/",
+  "what": "An open-source headless CMS written in Node.js that generates an admin panel and API from content types.",
+  "why": "Use it when a site or app needs editors to manage content through a friendly interface.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://strapi.io/",
+  "tags": [
+    "cms",
+    "headless",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

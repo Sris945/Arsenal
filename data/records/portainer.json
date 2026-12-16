@@ -1,0 +1,21 @@
+{
+  "id": "portainer",
+  "name": "Portainer",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://www.portainer.io/",
+  "what": "A web UI for managing Docker and Kubernetes environments, with a free community edition.",
+  "why": "Use it to manage containers on a home server or small team without living in the terminal.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.portainer.io/",
+  "tags": [
+    "docker",
+    "gui",
+    "management"
+  ],
+  "license": "Zlib",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

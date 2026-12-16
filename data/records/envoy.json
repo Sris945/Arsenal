@@ -1,0 +1,21 @@
+{
+  "id": "envoy",
+  "name": "Envoy",
+  "cat": "devops",
+  "group": "Web servers & proxies",
+  "kind": "tool",
+  "url": "https://www.envoyproxy.io/",
+  "what": "A high-performance edge and service proxy that is the data plane behind many service meshes.",
+  "why": "Know it because Istio and many gateways use it; use it directly for advanced routing.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.envoyproxy.io/",
+  "tags": [
+    "proxy",
+    "service-mesh",
+    "cncf"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "render",
+  "name": "Render",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "service",
+  "url": "https://render.com/",
+  "what": "A cloud platform for web services, databases, cron jobs and static sites with git-based deploys.",
+  "why": "Use it as a simpler, Heroku-style host for full-stack apps.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://render.com/",
+  "tags": [
+    "hosting",
+    "paas",
+    "deploy"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "pocketbase",
+  "name": "PocketBase",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "tool",
+  "url": "https://pocketbase.io/",
+  "what": "A single-file backend with an embedded SQLite database, auth, file storage and an admin UI.",
+  "why": "Use it to stand up a small app backend in minutes without running a database server.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://pocketbase.io/",
+  "tags": [
+    "pocketbase",
+    "backend",
+    "sqlite"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

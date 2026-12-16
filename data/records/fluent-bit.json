@@ -1,0 +1,21 @@
+{
+  "id": "fluent-bit",
+  "name": "Fluent Bit",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://fluentbit.io/",
+  "what": "A small, fast log and metrics collector that forwards data to many destinations, common in Kubernetes.",
+  "why": "Use it as a lightweight agent on every node to ship logs.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://fluentbit.io/",
+  "tags": [
+    "logs",
+    "agent",
+    "kubernetes"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

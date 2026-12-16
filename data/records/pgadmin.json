@@ -1,0 +1,21 @@
+{
+  "id": "pgadmin",
+  "name": "pgAdmin",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://www.pgadmin.org/",
+  "what": "The official open-source web and desktop admin tool for PostgreSQL, with a query editor and server dashboard.",
+  "why": "Use it for a free, Postgres-specific client with schema browsing and query plans.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.pgadmin.org/",
+  "tags": [
+    "postgres",
+    "admin",
+    "gui"
+  ],
+  "license": "PostgreSQL",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

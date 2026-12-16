@@ -1,0 +1,21 @@
+{
+  "id": "apache-iceberg",
+  "name": "Apache Iceberg",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "spec",
+  "url": "https://iceberg.apache.org/",
+  "what": "An open table format for huge analytic tables, with schema changes, snapshots and many engines supported.",
+  "why": "Use it when several engines, such as Spark, Trino and DuckDB, must share the same lake tables.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://iceberg.apache.org/",
+  "tags": [
+    "iceberg",
+    "lakehouse",
+    "table-format"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

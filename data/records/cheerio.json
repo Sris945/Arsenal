@@ -1,0 +1,21 @@
+{
+  "id": "cheerio",
+  "name": "Cheerio",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "library",
+  "url": "https://cheerio.js.org/",
+  "what": "A fast jQuery-style library for parsing and querying HTML on the server in Node.js.",
+  "why": "Use it to scrape static pages in JavaScript without launching a browser.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://cheerio.js.org/",
+  "tags": [
+    "nodejs",
+    "html",
+    "parsing"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

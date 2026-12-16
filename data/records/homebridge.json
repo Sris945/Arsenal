@@ -1,0 +1,21 @@
+{
+  "id": "homebridge",
+  "name": "Homebridge",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://homebridge.io/",
+  "what": "A small server that adds smart-home devices that lack HomeKit support to Apple Home.",
+  "why": "Use it to bring cheap smart plugs and cameras into HomeKit and Siri.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://homebridge.io/",
+  "tags": [
+    "homekit",
+    "smart-home",
+    "nodejs"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

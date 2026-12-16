@@ -1,0 +1,21 @@
+{
+  "id": "loki",
+  "name": "Grafana Loki",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://grafana.com/oss/loki/",
+  "what": "A log aggregation system that indexes only labels, making it cheap to run and a natural fit with Grafana.",
+  "why": "Use it for searchable logs from containers without the cost of full-text indexing.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://grafana.com/oss/loki/",
+  "tags": [
+    "logs",
+    "grafana",
+    "observability"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

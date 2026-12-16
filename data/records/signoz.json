@@ -1,0 +1,21 @@
+{
+  "id": "signoz",
+  "name": "SigNoz",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://signoz.io/",
+  "what": "An open-source observability platform for logs, metrics and traces built on OpenTelemetry.",
+  "why": "Use it as a self-hostable alternative to Datadog with OpenTelemetry at its core.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://signoz.io/",
+  "tags": [
+    "observability",
+    "opentelemetry",
+    "apm"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

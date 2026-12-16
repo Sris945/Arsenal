@@ -1,0 +1,20 @@
+{
+  "id": "netlify",
+  "name": "Netlify",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "service",
+  "url": "https://www.netlify.com/",
+  "what": "A hosting platform for static and Jamstack sites with git deploys, forms, functions and previews.",
+  "why": "Use it for sites that do not need a server, with a generous free tier.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.netlify.com/",
+  "tags": [
+    "hosting",
+    "jamstack",
+    "deploy"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

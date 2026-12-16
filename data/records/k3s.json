@@ -1,0 +1,21 @@
+{
+  "id": "k3s",
+  "name": "K3s",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://k3s.io/",
+  "what": "A lightweight, certified Kubernetes distribution packed into a single small binary, for edge and small servers.",
+  "why": "Use it to run real Kubernetes on a Raspberry Pi, a VPS or an edge box.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://k3s.io/",
+  "tags": [
+    "kubernetes",
+    "lightweight",
+    "edge"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sqlfluff",
+  "name": "SQLFluff",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://sqlfluff.com/",
+  "what": "A linter and auto-formatter for SQL that supports many dialects and dbt templates.",
+  "why": "Use it in CI so SQL in a team repo stays consistent and reviewable.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://sqlfluff.com/",
+  "tags": [
+    "sql",
+    "linter",
+    "formatter"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

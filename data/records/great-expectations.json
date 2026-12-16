@@ -1,0 +1,21 @@
+{
+  "id": "great-expectations",
+  "name": "Great Expectations",
+  "cat": "data",
+  "group": "Pipelines & modelling",
+  "kind": "library",
+  "url": "https://greatexpectations.io/",
+  "what": "A Python framework for writing data-quality tests that check tables and pipelines against clear rules.",
+  "why": "Use it to catch bad data, such as nulls or out-of-range values, before it reaches reports.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://greatexpectations.io/",
+  "tags": [
+    "data-quality",
+    "testing",
+    "python"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

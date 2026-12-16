@@ -1,0 +1,21 @@
+{
+  "id": "delta-lake",
+  "name": "Delta Lake",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "spec",
+  "url": "https://delta.io/",
+  "what": "An open table format that adds transactions and versioning on top of files in a data lake.",
+  "why": "Use it to get reliable updates and time travel on Parquet data stored in object storage.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://delta.io/",
+  "tags": [
+    "lakehouse",
+    "table-format",
+    "spark"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "streamlit",
+  "name": "Streamlit",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "framework",
+  "url": "https://streamlit.io/",
+  "what": "A Python framework that turns a script into an interactive web app with widgets and charts.",
+  "why": "Use it to share a data or ML demo as a web app without learning front-end code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://streamlit.io/",
+  "tags": [
+    "python",
+    "dashboards",
+    "data-apps"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "infisical",
+  "name": "Infisical",
+  "cat": "devops",
+  "group": "Config & secrets",
+  "kind": "tool",
+  "url": "https://infisical.com/",
+  "what": "An open-source platform for managing secrets across apps, with sync to CI and cloud providers.",
+  "why": "Use it as a friendlier, self-hostable way to keep environment variables out of repos.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://infisical.com/",
+  "tags": [
+    "secrets",
+    "env",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hatchet",
+  "name": "Hatchet",
+  "cat": "automation",
+  "group": "Workflow engines",
+  "kind": "tool",
+  "url": "https://hatchet.run/",
+  "what": "A task queue and workflow engine for distributed background jobs with concurrency and rate limits.",
+  "why": "Use it as a simpler alternative to Celery or Temporal for durable background work.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://hatchet.run/",
+  "tags": [
+    "task-queue",
+    "workflows",
+    "background-jobs"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

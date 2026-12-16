@@ -1,0 +1,20 @@
+{
+  "id": "tailscale",
+  "name": "Tailscale",
+  "cat": "devops",
+  "group": "Web servers & proxies",
+  "kind": "service",
+  "url": "https://tailscale.com/",
+  "what": "A mesh VPN built on WireGuard that connects your devices and servers into one private network.",
+  "why": "Use it to reach a home server or dev box from anywhere without opening router ports. Free for personal use.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://tailscale.com/",
+  "tags": [
+    "vpn",
+    "wireguard",
+    "networking"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

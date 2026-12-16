@@ -1,0 +1,21 @@
+{
+  "id": "ntfy",
+  "name": "ntfy",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://ntfy.sh/",
+  "what": "A simple pub-sub notification service: send a push notification to your phone with one HTTP request.",
+  "why": "Use it to get an alert from any script, cron job or server with a single curl command.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://ntfy.sh/",
+  "tags": [
+    "notifications",
+    "push",
+    "http"
+  ],
+  "license": "Apache-2.0 / GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

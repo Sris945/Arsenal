@@ -1,0 +1,21 @@
+{
+  "id": "metabase",
+  "name": "Metabase",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "tool",
+  "url": "https://www.metabase.com/",
+  "what": "A friendly business-intelligence tool that lets non-engineers ask questions of a database and share charts.",
+  "why": "Use it to give a team self-serve dashboards on top of your existing database in minutes.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.metabase.com/",
+  "tags": [
+    "bi",
+    "dashboards",
+    "analytics"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "turso",
+  "name": "Turso",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://turso.tech/",
+  "what": "A hosted SQLite-compatible database built on libSQL, designed to run close to users at the edge.",
+  "why": "Use it when you like SQLite but need a hosted, replicated version for a deployed app.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://turso.tech/",
+  "tags": [
+    "sqlite",
+    "libsql",
+    "edge"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

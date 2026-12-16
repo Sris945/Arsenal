@@ -1,0 +1,21 @@
+{
+  "id": "espanso",
+  "name": "Espanso",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://espanso.org/",
+  "what": "A cross-platform text expander that replaces short triggers with longer text, dates or script output.",
+  "why": "Use it to stop retyping email replies and code snippets.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://espanso.org/",
+  "tags": [
+    "text-expander",
+    "productivity",
+    "cross-platform"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "haproxy",
+  "name": "HAProxy",
+  "cat": "devops",
+  "group": "Web servers & proxies",
+  "kind": "tool",
+  "url": "https://www.haproxy.org/",
+  "what": "A very fast, reliable load balancer and proxy for TCP and HTTP traffic.",
+  "why": "Use it to spread traffic across servers with health checks and fine control.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.haproxy.org/",
+  "tags": [
+    "load-balancer",
+    "proxy",
+    "tcp"
+  ],
+  "license": "GPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

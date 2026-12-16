@@ -1,0 +1,21 @@
+{
+  "id": "tekton",
+  "name": "Tekton",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "framework",
+  "url": "https://tekton.dev/",
+  "what": "A Kubernetes-native framework for building CI/CD pipelines out of reusable tasks.",
+  "why": "Use it when you want pipelines that run as Kubernetes resources and are portable across clusters.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://tekton.dev/",
+  "tags": [
+    "kubernetes",
+    "ci",
+    "pipelines"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

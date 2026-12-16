@@ -1,0 +1,21 @@
+{
+  "id": "puppeteer",
+  "name": "Puppeteer",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "library",
+  "url": "https://pptr.dev/",
+  "what": "A Node.js library from the Chrome team that controls a headless browser to test, scrape and screenshot pages.",
+  "why": "Use it to automate Chrome from JavaScript, for scraping, PDFs and end-to-end checks.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://pptr.dev/",
+  "tags": [
+    "browser",
+    "automation",
+    "nodejs"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

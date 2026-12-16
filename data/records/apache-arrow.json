@@ -1,0 +1,21 @@
+{
+  "id": "apache-arrow",
+  "name": "Apache Arrow",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "spec",
+  "url": "https://arrow.apache.org/",
+  "what": "A columnar in-memory data format and libraries that let tools share data without copying or converting.",
+  "why": "Know it because DuckDB, Polars and pandas use it to exchange data fast.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://arrow.apache.org/",
+  "tags": [
+    "arrow",
+    "columnar",
+    "format"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

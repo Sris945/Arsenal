@@ -1,0 +1,21 @@
+{
+  "id": "nats",
+  "name": "NATS",
+  "cat": "data",
+  "group": "Streaming & messaging",
+  "kind": "service",
+  "url": "https://nats.io/",
+  "what": "A lightweight, fast messaging system for services, with persistence and streaming through JetStream.",
+  "why": "Use it for simple, low-latency messaging between services without running a heavy broker.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nats.io/",
+  "tags": [
+    "nats",
+    "messaging",
+    "streaming"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

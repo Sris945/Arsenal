@@ -1,0 +1,21 @@
+{
+  "id": "containerd",
+  "name": "containerd",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://containerd.io/",
+  "what": "The container runtime that sits under Docker and Kubernetes and handles pulling images and running containers.",
+  "why": "Know it as the engine under most clusters; use it directly when you build platforms.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://containerd.io/",
+  "tags": [
+    "containers",
+    "runtime",
+    "cncf"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

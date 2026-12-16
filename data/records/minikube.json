@@ -1,0 +1,21 @@
+{
+  "id": "minikube",
+  "name": "minikube",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://minikube.sigs.k8s.io/",
+  "what": "A tool that runs a single-node Kubernetes cluster on your laptop for learning and development.",
+  "why": "Use it to learn Kubernetes or try a manifest before it goes anywhere near a real cluster.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://minikube.sigs.k8s.io/",
+  "tags": [
+    "kubernetes",
+    "local",
+    "learning"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

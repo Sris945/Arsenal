@@ -1,0 +1,21 @@
+{
+  "id": "cassandra",
+  "name": "Apache Cassandra",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://cassandra.apache.org/",
+  "what": "A distributed wide-column database built for high write volume and no single point of failure.",
+  "why": "Look at it for huge, always-on workloads like event logs or time-ordered data across regions.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://cassandra.apache.org/",
+  "tags": [
+    "cassandra",
+    "nosql",
+    "distributed"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

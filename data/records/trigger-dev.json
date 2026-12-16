@@ -1,0 +1,21 @@
+{
+  "id": "trigger-dev",
+  "name": "Trigger.dev",
+  "cat": "automation",
+  "group": "Workflow engines",
+  "kind": "tool",
+  "url": "https://trigger.dev/",
+  "what": "An open-source platform for long-running background jobs in TypeScript, with retries and no timeouts.",
+  "why": "Use it to run AI and background tasks from a Next.js app without managing queues.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://trigger.dev/",
+  "tags": [
+    "background-jobs",
+    "typescript",
+    "serverless"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

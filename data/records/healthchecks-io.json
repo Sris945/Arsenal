@@ -1,0 +1,21 @@
+{
+  "id": "healthchecks-io",
+  "name": "Healthchecks.io",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "service",
+  "url": "https://healthchecks.io/",
+  "what": "A cron-job monitor: your scheduled job pings a URL, and you get an alert if a ping is missing.",
+  "why": "Use it to find out when a backup or scheduled script silently stops running.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://healthchecks.io/",
+  "tags": [
+    "cron",
+    "monitoring",
+    "alerts"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

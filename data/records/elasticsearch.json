@@ -1,0 +1,20 @@
+{
+  "id": "elasticsearch",
+  "name": "Elasticsearch",
+  "cat": "data",
+  "group": "Search",
+  "kind": "service",
+  "url": "https://www.elastic.co/elasticsearch",
+  "what": "A distributed search and analytics engine for full-text search, logs and metrics over large data.",
+  "why": "Use it when you need powerful text search and aggregations and can run or pay for a cluster.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.elastic.co/elasticsearch",
+  "tags": [
+    "search",
+    "elastic",
+    "analytics"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

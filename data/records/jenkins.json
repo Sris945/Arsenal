@@ -1,0 +1,21 @@
+{
+  "id": "jenkins",
+  "name": "Jenkins",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "tool",
+  "url": "https://www.jenkins.io/",
+  "what": "The long-running open-source automation server for building, testing and deploying, with thousands of plugins.",
+  "why": "You will meet it in older and larger companies; use it when you need a self-hosted, highly customisable CI.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.jenkins.io/",
+  "tags": [
+    "jenkins",
+    "ci",
+    "automation"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

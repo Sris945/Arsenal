@@ -1,0 +1,20 @@
+{
+  "id": "cloudflare-workers",
+  "name": "Cloudflare Workers",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "service",
+  "url": "https://workers.cloudflare.com/",
+  "what": "Serverless functions that run on Cloudflare's edge network close to users, with storage and database options.",
+  "why": "Use it for fast APIs and sites with a free tier and no cold-start servers to manage.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://workers.cloudflare.com/",
+  "tags": [
+    "serverless",
+    "edge",
+    "cloudflare"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

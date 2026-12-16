@@ -1,0 +1,21 @@
+{
+  "id": "prefect",
+  "name": "Prefect",
+  "cat": "data",
+  "group": "Pipelines & modelling",
+  "kind": "tool",
+  "url": "https://www.prefect.io/",
+  "what": "A Python workflow orchestrator where you add decorators to functions and get scheduling, retries and a UI.",
+  "why": "Use it to make scripts reliable with little rewriting, locally or on a managed cloud.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.prefect.io/",
+  "tags": [
+    "orchestration",
+    "python",
+    "pipelines"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

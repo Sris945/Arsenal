@@ -1,0 +1,21 @@
+{
+  "id": "packer",
+  "name": "Packer",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://developer.hashicorp.com/packer",
+  "what": "Builds identical machine images for many platforms from a single template.",
+  "why": "Use it to bake reusable server images instead of configuring each machine after it boots.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://developer.hashicorp.com/packer",
+  "tags": [
+    "images",
+    "iac",
+    "hashicorp"
+  ],
+  "license": "BSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

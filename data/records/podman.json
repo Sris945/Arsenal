@@ -1,0 +1,21 @@
+{
+  "id": "podman",
+  "name": "Podman",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://podman.io/",
+  "what": "A daemonless container engine that is compatible with Docker commands and can run containers without root.",
+  "why": "Use it when you want Docker-style workflows without a background daemon or root privileges.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://podman.io/",
+  "tags": [
+    "containers",
+    "docker-alternative",
+    "rootless"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

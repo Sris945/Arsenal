@@ -1,0 +1,21 @@
+{
+  "id": "hammerspoon",
+  "name": "Hammerspoon",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://www.hammerspoon.org/",
+  "what": "A macOS automation tool that lets you script windows, hotkeys and system events in JavaScript (v2) or Lua (v1).",
+  "why": "Use it to script a Mac, such as window layouts and custom shortcuts, in a real language.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.hammerspoon.org/",
+  "tags": [
+    "macos",
+    "javascript",
+    "automation"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

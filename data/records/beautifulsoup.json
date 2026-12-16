@@ -1,0 +1,21 @@
+{
+  "id": "beautifulsoup",
+  "name": "Beautiful Soup",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "library",
+  "url": "https://www.crummy.com/software/BeautifulSoup/",
+  "what": "A Python library for pulling data out of HTML and XML pages with simple, forgiving parsing.",
+  "why": "Use it for quick scrapers when a page does not need a browser to render.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.crummy.com/software/BeautifulSoup/",
+  "tags": [
+    "python",
+    "html",
+    "parsing"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

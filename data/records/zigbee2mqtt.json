@@ -1,0 +1,21 @@
+{
+  "id": "zigbee2mqtt",
+  "name": "Zigbee2MQTT",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://www.zigbee2mqtt.io/",
+  "what": "Lets you use Zigbee devices without vendor hubs by bridging them to MQTT with a USB adapter.",
+  "why": "Use it to control hundreds of brands of lights and sensors locally with no cloud account.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.zigbee2mqtt.io/",
+  "tags": [
+    "zigbee",
+    "mqtt",
+    "smart-home"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

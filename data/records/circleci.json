@@ -1,0 +1,20 @@
+{
+  "id": "circleci",
+  "name": "CircleCI",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "service",
+  "url": "https://circleci.com/",
+  "what": "A hosted continuous-integration service that runs builds and tests from a YAML file in your repo.",
+  "why": "Use it when you want fast hosted CI with good caching and are not tied to GitHub Actions.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://circleci.com/",
+  "tags": [
+    "ci",
+    "cd",
+    "hosted"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

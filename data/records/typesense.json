@@ -1,0 +1,21 @@
+{
+  "id": "typesense",
+  "name": "Typesense",
+  "cat": "data",
+  "group": "Search",
+  "kind": "service",
+  "url": "https://typesense.org/",
+  "what": "An open-source, in-memory search engine that is easy to run and tuned for instant, typo-tolerant results.",
+  "why": "Use it as a simpler self-hostable alternative to Elasticsearch for product and docs search.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://typesense.org/",
+  "tags": [
+    "search",
+    "typesense",
+    "self-hosted"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

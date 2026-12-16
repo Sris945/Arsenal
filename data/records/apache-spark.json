@@ -1,0 +1,21 @@
+{
+  "id": "apache-spark",
+  "name": "Apache Spark",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "tool",
+  "url": "https://spark.apache.org/",
+  "what": "An engine for large-scale data processing with SQL, DataFrames, streaming and machine learning in one API.",
+  "why": "Use it when data no longer fits on one machine and you need distributed batch or streaming jobs.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://spark.apache.org/",
+  "tags": [
+    "spark",
+    "big-data",
+    "processing"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

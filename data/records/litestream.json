@@ -1,0 +1,21 @@
+{
+  "id": "litestream",
+  "name": "Litestream",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "tool",
+  "url": "https://litestream.io/",
+  "what": "Streams SQLite changes to cloud storage in the background so you can restore a database after a failure.",
+  "why": "Use it to make a single-server SQLite app safe, with cheap continuous backups.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://litestream.io/",
+  "tags": [
+    "sqlite",
+    "backup",
+    "replication"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

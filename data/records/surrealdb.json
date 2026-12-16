@@ -1,0 +1,21 @@
+{
+  "id": "surrealdb",
+  "name": "SurrealDB",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://surrealdb.com/",
+  "what": "A multi-model database that combines documents, graphs and relational queries behind one SQL-like language.",
+  "why": "Try it for apps that mix graph-style links and documents and want one datastore for both.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://surrealdb.com/",
+  "tags": [
+    "surrealdb",
+    "graph",
+    "multi-model"
+  ],
+  "license": "BSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

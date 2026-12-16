@@ -1,0 +1,20 @@
+{
+  "id": "gitlab-ci",
+  "name": "GitLab CI/CD",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "service",
+  "url": "https://docs.gitlab.com/ci/",
+  "what": "The built-in pipeline system in GitLab, configured with a .gitlab-ci.yml file and shared runners.",
+  "why": "Use it when your code is on GitLab and you want repo, pipelines and registry in one place.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://docs.gitlab.com/ci/",
+  "tags": [
+    "gitlab",
+    "ci",
+    "pipelines"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

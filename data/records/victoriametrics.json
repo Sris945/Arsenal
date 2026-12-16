@@ -1,0 +1,21 @@
+{
+  "id": "victoriametrics",
+  "name": "VictoriaMetrics",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://victoriametrics.com/",
+  "what": "A fast, resource-light time-series database that is Prometheus-compatible and scales to large setups.",
+  "why": "Use it as long-term storage for Prometheus metrics when Prometheus alone gets heavy.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://victoriametrics.com/",
+  "tags": [
+    "metrics",
+    "prometheus",
+    "time-series"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}
