@@ -1,0 +1,18 @@
+{
+ "id": "react-js",
+ "name": "Throwaway react-js",
+ "cat": "build",
+ "group": "Dev tooling",
+ "kind": "tool",
+ "url": "https://example.org/react-again",
+ "what": "A throwaway record used only to test the PR check.",
+ "why": "Opened to test the check, then closed without merging.",
+ "cost": "free",
+ "status": "active",
+ "verified": "2026-12-16",
+ "source": "https://example.com/react-js",
+ "tags": [
+  "audit",
+  "test"
+ ]
+}
