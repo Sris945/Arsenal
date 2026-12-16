@@ -382,3 +382,4 @@ async function decorate() {
   sync();
 })();
 start();
+// throwaway
