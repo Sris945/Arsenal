@@ -1,0 +1,21 @@
+{
+  "id": "scrapy",
+  "name": "Scrapy",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "framework",
+  "url": "https://scrapy.org/",
+  "what": "A Python framework for crawling websites and extracting structured data at scale.",
+  "why": "Use it for serious crawls that need queues, retries, throttling and pipelines, beyond a one-off script.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://scrapy.org/",
+  "tags": [
+    "scrapy",
+    "scraping",
+    "python"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

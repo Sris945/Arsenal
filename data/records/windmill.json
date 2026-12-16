@@ -1,7 +1,7 @@
 {
   "id": "windmill",
   "name": "Windmill",
-  "cat": "agents",
+  "cat": "automation",
   "group": "Workflow engines",
   "kind": "tool",
   "url": "https://windmill.dev",

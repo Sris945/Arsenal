@@ -1,0 +1,21 @@
+{
+  "id": "opentelemetry",
+  "name": "OpenTelemetry",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "spec",
+  "url": "https://opentelemetry.io/",
+  "what": "A vendor-neutral standard and set of SDKs for collecting traces, metrics and logs from your code.",
+  "why": "Instrument once with it, then send the data to whichever backend you choose now or later.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://opentelemetry.io/",
+  "tags": [
+    "opentelemetry",
+    "tracing",
+    "observability"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

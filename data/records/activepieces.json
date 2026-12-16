@@ -1,7 +1,7 @@
 {
   "id": "activepieces",
   "name": "Activepieces",
-  "cat": "agents",
+  "cat": "automation",
   "group": "Workflow engines",
   "kind": "tool",
   "url": "https://www.activepieces.com",

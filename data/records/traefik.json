@@ -1,0 +1,21 @@
+{
+  "id": "traefik",
+  "name": "Traefik",
+  "cat": "devops",
+  "group": "Web servers & proxies",
+  "kind": "tool",
+  "url": "https://traefik.io/traefik/",
+  "what": "A reverse proxy and load balancer that configures itself from Docker and Kubernetes labels.",
+  "why": "Use it to route traffic to containers and get automatic HTTPS without editing config files by hand.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://traefik.io/traefik/",
+  "tags": [
+    "proxy",
+    "docker",
+    "https"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

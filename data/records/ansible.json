@@ -1,0 +1,21 @@
+{
+  "id": "ansible",
+  "name": "Ansible",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://www.ansible.com/",
+  "what": "Automates server setup and deployments with agentless YAML playbooks that run over SSH.",
+  "why": "Use it to configure fleets of machines repeatably without installing an agent on each one.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.ansible.com/",
+  "tags": [
+    "ansible",
+    "automation",
+    "configuration"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

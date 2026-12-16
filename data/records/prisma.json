@@ -1,0 +1,21 @@
+{
+  "id": "prisma",
+  "name": "Prisma ORM",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "library",
+  "url": "https://www.prisma.io/orm",
+  "what": "A TypeScript ORM with a schema file, migrations and a generated type-safe client.",
+  "why": "Use it when you want a schema-first workflow with migrations and autocomplete across your whole data layer.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.prisma.io/orm",
+  "tags": [
+    "orm",
+    "typescript",
+    "migrations"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

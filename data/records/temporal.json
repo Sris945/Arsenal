@@ -1,7 +1,7 @@
 {
   "id": "temporal",
   "name": "Temporal",
-  "cat": "agents",
+  "cat": "automation",
   "group": "Workflow engines",
   "kind": "tool",
   "url": "https://temporal.io",

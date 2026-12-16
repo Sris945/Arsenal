@@ -1,0 +1,21 @@
+{
+  "id": "mongodb",
+  "name": "MongoDB",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://www.mongodb.com/",
+  "what": "A document database that stores JSON-like records, with a managed cloud service called Atlas.",
+  "why": "Use it when records vary in shape and you want to store and query them as documents.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://www.mongodb.com/",
+  "tags": [
+    "mongodb",
+    "nosql",
+    "documents"
+  ],
+  "license": "SSPL",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

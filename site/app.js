@@ -47,7 +47,8 @@ paintTheme();
 
 const BLURB = { build: 'Editors, frameworks and app builders', ui: 'Components, generators and design references', ai: 'Assistants, models and local runners',
   agents: 'Skills, MCP servers and agent tooling', research: 'Papers and patents worth rereading', security: 'Security tools and references',
-  learning: 'Courses, cheat sheets and guides', life: 'Notes for living well', saves: 'Links saved for later' };
+  learning: 'Courses, cheat sheets and guides', life: 'Notes for living well', saves: 'Links saved for later',
+  data: 'Databases, warehouses and data pipelines', devops: 'Containers, infrastructure and observability', automation: 'Workflow builders, scrapers and no-code tools' };
 
 /* cards */
 // a real brand icon where the kit has one, else the first letter on the same tile

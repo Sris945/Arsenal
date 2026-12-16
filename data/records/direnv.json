@@ -1,8 +1,8 @@
 {
   "id": "direnv",
   "name": "direnv",
-  "cat": "build",
-  "group": "Dev tooling",
+  "cat": "devops",
+  "group": "Config & secrets",
   "kind": "tool",
   "url": "https://direnv.net",
   "links": [

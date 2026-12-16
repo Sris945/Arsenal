@@ -1,0 +1,20 @@
+{
+  "id": "apify",
+  "name": "Apify",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "service",
+  "url": "https://apify.com/",
+  "what": "A platform for running web scrapers and automations, called Actors, in the cloud, with a store of ready-made ones.",
+  "why": "Use it to get data from a site without building and hosting the scraper yourself.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://apify.com/",
+  "tags": [
+    "apify",
+    "scraping",
+    "cloud"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

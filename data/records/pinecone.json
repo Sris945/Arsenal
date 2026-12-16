@@ -3,7 +3,7 @@
   "source": "https://www.pinecone.io/",
   "id": "pinecone",
   "name": "Pinecone",
-  "cat": "ai",
+  "cat": "data",
   "group": "Vector databases",
   "kind": "service",
   "url": "https://www.pinecone.io/",

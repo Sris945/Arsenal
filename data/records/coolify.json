@@ -1,0 +1,21 @@
+{
+  "id": "coolify",
+  "name": "Coolify",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "tool",
+  "url": "https://coolify.io/",
+  "what": "A self-hosted platform for deploying apps and databases on your own server, like a Heroku you run yourself.",
+  "why": "Use it to get push-to-deploy on a cheap VPS without a managed platform bill.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://coolify.io/",
+  "tags": [
+    "self-hosted",
+    "deployment",
+    "paas"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

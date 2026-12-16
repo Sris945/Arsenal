@@ -1,0 +1,20 @@
+{
+  "id": "pipedream",
+  "name": "Pipedream",
+  "cat": "automation",
+  "group": "Integration platforms",
+  "kind": "service",
+  "url": "https://pipedream.com/",
+  "what": "Low-code workflows that mix prebuilt app triggers with your own Node.js or Python steps.",
+  "why": "Use it when no-code tools stop short and you want to drop into real code for one step.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://pipedream.com/",
+  "tags": [
+    "pipedream",
+    "integrations",
+    "serverless"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

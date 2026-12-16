@@ -1,8 +1,8 @@
 {
   "id": "development-containers-specification",
   "name": "Development Containers specification",
-  "cat": "build",
-  "group": "Specs & standards",
+  "cat": "devops",
+  "group": "Containers & orchestration",
   "kind": "spec",
   "url": "https://containers.dev/",
   "links": [

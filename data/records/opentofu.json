@@ -1,0 +1,21 @@
+{
+  "id": "opentofu",
+  "name": "OpenTofu",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://opentofu.org/",
+  "what": "A community fork of Terraform run by the Linux Foundation, under an open-source licence.",
+  "why": "Use it when you want Terraform-style workflows without the business-source licence.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://opentofu.org/",
+  "tags": [
+    "opentofu",
+    "iac",
+    "terraform"
+  ],
+  "license": "MPL-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

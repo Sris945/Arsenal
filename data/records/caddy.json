@@ -1,8 +1,8 @@
 {
   "id": "caddy",
   "name": "Caddy",
-  "cat": "build",
-  "group": "Dev tooling",
+  "cat": "devops",
+  "group": "Web servers & proxies",
   "kind": "tool",
   "url": "https://caddyserver.com",
   "links": [

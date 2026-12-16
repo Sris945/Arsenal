@@ -1,8 +1,8 @@
 {
   "id": "renovate",
   "name": "Renovate",
-  "cat": "build",
-  "group": "CI & workflow",
+  "cat": "devops",
+  "group": "CI & delivery",
   "kind": "tool",
   "url": "https://docs.renovatebot.com/",
   "links": [

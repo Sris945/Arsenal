@@ -1,0 +1,21 @@
+{
+  "id": "grafana",
+  "name": "Grafana",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://grafana.com/oss/grafana/",
+  "what": "Dashboards for metrics, logs and traces drawn from many data sources, self-hosted or in the cloud.",
+  "why": "Use it to turn Prometheus and other data into dashboards and alerts your team actually looks at.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://grafana.com/oss/grafana/",
+  "tags": [
+    "grafana",
+    "dashboards",
+    "monitoring"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

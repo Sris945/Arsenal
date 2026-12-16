@@ -1,0 +1,21 @@
+{
+  "id": "sqlite",
+  "name": "SQLite",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "library",
+  "url": "https://www.sqlite.org/",
+  "what": "A small, serverless SQL database engine that lives in one file and is embedded in apps, phones and browsers.",
+  "why": "Use it for local apps, tests and small sites where running a separate database server would be overkill.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.sqlite.org/",
+  "tags": [
+    "sqlite",
+    "sql",
+    "embedded"
+  ],
+  "license": "Public domain",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

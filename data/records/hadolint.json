@@ -1,8 +1,8 @@
 {
   "id": "hadolint",
   "name": "Hadolint",
-  "cat": "build",
-  "group": "Dev tooling",
+  "cat": "devops",
+  "group": "Containers & orchestration",
   "kind": "tool",
   "url": "https://github.com/hadolint/hadolint",
   "links": [

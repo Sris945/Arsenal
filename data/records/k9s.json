@@ -1,0 +1,21 @@
+{
+  "id": "k9s",
+  "name": "K9s",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://k9scli.io/",
+  "what": "A terminal UI for browsing and managing a Kubernetes cluster without typing kubectl for every step.",
+  "why": "Use it to inspect pods, read logs and shell into containers quickly while debugging a cluster.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://k9scli.io/",
+  "tags": [
+    "kubernetes",
+    "tui",
+    "debugging"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

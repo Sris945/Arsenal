@@ -1,0 +1,21 @@
+{
+  "id": "argo-cd",
+  "name": "Argo CD",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "tool",
+  "url": "https://argo-cd.readthedocs.io/",
+  "what": "Keeps a Kubernetes cluster in sync with manifests stored in Git, a practice called GitOps.",
+  "why": "Use it when you want deployments to be pull requests, with Git as the record of what runs.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://argo-cd.readthedocs.io/",
+  "tags": [
+    "gitops",
+    "kubernetes",
+    "deployment"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

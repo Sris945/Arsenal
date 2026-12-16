@@ -1,0 +1,21 @@
+{
+  "id": "terraform",
+  "name": "Terraform",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://www.terraform.io/",
+  "what": "Describes cloud infrastructure in HCL files and applies the changes while tracking what exists in a state file.",
+  "why": "Use it to create and change servers, networks and services from reviewed code, not by clicking in a console.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://www.terraform.io/",
+  "tags": [
+    "terraform",
+    "iac",
+    "cloud"
+  ],
+  "license": "BUSL-1.1",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

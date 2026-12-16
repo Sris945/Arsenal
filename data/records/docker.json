@@ -1,0 +1,20 @@
+{
+  "id": "docker",
+  "name": "Docker",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://www.docker.com/",
+  "what": "Packages an app and its dependencies into a container so it runs the same on a laptop, a server or CI.",
+  "why": "Use it to make builds and local setups reproducible. Docker Desktop has paid tiers for larger companies.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.docker.com/",
+  "tags": [
+    "docker",
+    "containers",
+    "devops"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

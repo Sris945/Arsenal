@@ -1,0 +1,21 @@
+{
+  "id": "nginx",
+  "name": "nginx",
+  "cat": "devops",
+  "group": "Web servers & proxies",
+  "kind": "tool",
+  "url": "https://nginx.org/",
+  "what": "A fast web server and reverse proxy used for static sites, TLS termination and load balancing.",
+  "why": "Use it in front of an app to serve files, terminate HTTPS and balance load.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nginx.org/",
+  "tags": [
+    "nginx",
+    "proxy",
+    "web-server"
+  ],
+  "license": "BSD-2-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "apache-airflow",
+  "name": "Apache Airflow",
+  "cat": "data",
+  "group": "Pipelines & modelling",
+  "kind": "tool",
+  "url": "https://airflow.apache.org/",
+  "what": "A platform for writing, scheduling and monitoring data pipelines as Python code.",
+  "why": "Use it when jobs have dependencies, retries and schedules that cron can no longer manage.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://airflow.apache.org/",
+  "tags": [
+    "airflow",
+    "etl",
+    "python"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

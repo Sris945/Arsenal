@@ -1,0 +1,20 @@
+{
+  "id": "ifttt",
+  "name": "IFTTT",
+  "cat": "automation",
+  "group": "Integration platforms",
+  "kind": "service",
+  "url": "https://ifttt.com/",
+  "what": "Simple if-this-then-that applets that link apps, services and smart-home devices.",
+  "why": "Use it for small personal automations where setup should take a minute.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://ifttt.com/",
+  "tags": [
+    "ifttt",
+    "applets",
+    "smart-home"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

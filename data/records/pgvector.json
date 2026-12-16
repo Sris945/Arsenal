@@ -1,7 +1,7 @@
 {
   "id": "pgvector",
   "name": "pgvector",
-  "cat": "ai",
+  "cat": "data",
   "group": "Vector databases",
   "kind": "library",
   "url": "https://github.com/pgvector/pgvector",

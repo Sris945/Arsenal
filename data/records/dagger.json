@@ -1,8 +1,8 @@
 {
   "id": "dagger",
   "name": "Dagger",
-  "cat": "build",
-  "group": "CI & workflow",
+  "cat": "devops",
+  "group": "CI & delivery",
   "kind": "tool",
   "url": "https://dagger.io/",
   "links": [

@@ -1,0 +1,21 @@
+{
+  "id": "appsmith",
+  "name": "Appsmith",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://www.appsmith.com/",
+  "what": "An open-source platform for building internal tools and admin panels with widgets, queries and JavaScript.",
+  "why": "Use it when you want a self-hostable alternative to Retool for dashboards on your own data.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.appsmith.com/",
+  "tags": [
+    "appsmith",
+    "internal-tools",
+    "low-code"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

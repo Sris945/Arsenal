@@ -1,0 +1,20 @@
+{
+  "id": "airtable",
+  "name": "Airtable",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "service",
+  "url": "https://airtable.com/",
+  "what": "A spreadsheet-style database with views, forms and automations, used to build lightweight apps.",
+  "why": "Use it to track structured work with a team that prefers a friendly interface over SQL.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://airtable.com/",
+  "tags": [
+    "airtable",
+    "no-code",
+    "database"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

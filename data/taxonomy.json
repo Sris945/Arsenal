@@ -4,6 +4,9 @@
     "ui": "UI & Design",
     "ai": "AI platforms",
     "agents": "Agents & skills",
+    "data": "Data & Databases",
+    "devops": "DevOps & Cloud",
+    "automation": "Automation & No-code",
     "research": "Research",
     "security": "Security",
     "learning": "Learning",
@@ -11,40 +14,186 @@
     "saves": "Saves"
   },
   "groups": {
-    "build/Coding assistants": ["claude-code-cli", "cursor", "kiro-trae", "zed"],
-    "build/Vibe coding": ["bolt-new", "lovable", "manus-emergent-rocket-new-hostinger-horizons-firebase-studio-opencode-ai", "replit", "v0-by-vercel"],
-    "build/Chatbots": ["chatgpt", "claude", "deepseek-grok-meta-ai", "gemini", "github-copilot-poe", "perplexity"],
-    "build/Local LLMs": ["huggingface-starcoder", "lm-studio", "ollama", "personaplex-7b"],
-    "build/Automation": ["make-integromat", "n8n", "zapier-uipath-power-automate"],
-    "build/Debugging": ["gwen-bot-local", "sentry"],
-    "build/Workspace": ["notion", "obsidian", "gamma-presentations-ai", "wispr-flow"],
-    "build/Media generation": ["kling-ai-magiclight-ai", "krea-ai-gemini-imagen", "higgsfield", "viblo"],
-
-    "ui/Web stack & motion": ["react-js", "astro", "anime-js", "atropos"],
-    "ui/Design tools": ["figma", "canva-google-stitch", "whimsical-miro"],
-    "ui/Component libraries": ["react-components", "uiverse", "skiper-ui", "ui-layouts", "aceternity-ui", "animmasterlib", "flowbite", "flyonui", "justd", "mantine", "park-ui", "react-bits", "shadcn-ui", "react-haiku", "rosen-charts", "splide", "boxslider-phil-parsons-slider"],
-    "ui/CSS tools": ["css-pro-3d-buttons", "css-bud-glow-generator", "fancy-border-radius", "css-grid-generator", "glassmorphism-generator", "css-loaders", "loadership", "ui-colors"],
-    "ui/Inspiration & research": ["calltoinspiration", "refero-styles"],
-
-    "ai/Platforms & self-hosting": ["anythingllm", "atxp-chat", "comfyui", "dify", "langflow", "librechat", "nvidia-nim-build-nvidia-com", "perplexica", "vercel-ai-accelerator", "gemini-notebook-notebooklm"],
-
-    "agents/Skills & rules": ["taste-skill", "image-to-code", "web-design-guidelines", "awesome-design-skills", "antigravity-awesome-skills", "skills-sh", "cursor-directory", "playwright-cli"],
-    "agents/Agents & orchestration": ["agency-agents", "hermes-agent", "pilotdeck", "autoresearch-karpathy", "mantis-hack", "mempalace"],
-    "agents/Ecosystem lists": ["awesome-claude-code", "awesome-llm-apps"],
-
-    "research/Papers": ["attention-is-all-you-need", "deep-residual-learning-for-image-recognition", "the-lottery-ticket-hypothesis", "understanding-deep-learning-requires-rethinking-generalization"],
-    "research/Patents": ["apple-airpods-biosignal-patent", "us-patent-10-786-570-ferritin-nanoparticles", "us-patent-2022-0002159-graphene-oxide-cloud-seeding"],
-    "research/Tools & ML code": ["urban-export", "evolving-ai-master-hyperrealistic-prompt", "train-llm-from-scratch", "qlib"],
-
-    "security/Tools & OSINT": ["seclists", "osiris-oss-palantir", "wuzen-panel-android-apk-builder"],
-    "security/Networking & OS": ["wpa3-deauth-attack-context", "windows-11-godmode"],
-
-    "learning/Courses & certs": ["ai-agents-for-beginners", "qualcomm-academy-free-ai-cert", "ibm-quantum"],
-    "learning/References": ["8-leetcode-patterns-80-of-problems", "database-iceberg", "time-complexity-cheat-sheet"],
-    "learning/ML principles": ["overfit-deliberately-before-you-do-anything-else", "your-baseline-should-embarrass-you", "loss-curves-are-diagnostic-tools-not-progress-bars", "data-augmentation-is-regularization-use-it-like-one", "the-model-you-can-explain-ships-the-one-you-can-t-does-not"],
-
-    "life/Systems": ["6-framework-productivity-cheat-sheet"],
-
-    "saves/Saves": ["blade-of-the-guardians-biao-ren", "moewalls", "gaurav-s-viral-life-advice-thread", "mbti-result-intp-intj", "fmhy-free-media-heckyeah"]
+    "build/Coding assistants": [
+      "claude-code-cli",
+      "cursor",
+      "kiro-trae",
+      "zed"
+    ],
+    "build/Vibe coding": [
+      "bolt-new",
+      "lovable",
+      "manus-emergent-rocket-new-hostinger-horizons-firebase-studio-opencode-ai",
+      "replit",
+      "v0-by-vercel"
+    ],
+    "build/Chatbots": [
+      "chatgpt",
+      "claude",
+      "deepseek-grok-meta-ai",
+      "gemini",
+      "github-copilot-poe",
+      "perplexity"
+    ],
+    "build/Local LLMs": [
+      "huggingface-starcoder",
+      "lm-studio",
+      "ollama",
+      "personaplex-7b"
+    ],
+    "build/Automation": [
+      "make-integromat",
+      "zapier-uipath-power-automate"
+    ],
+    "build/Debugging": [
+      "gwen-bot-local",
+      "sentry"
+    ],
+    "build/Workspace": [
+      "notion",
+      "obsidian",
+      "gamma-presentations-ai",
+      "wispr-flow"
+    ],
+    "build/Media generation": [
+      "kling-ai-magiclight-ai",
+      "krea-ai-gemini-imagen",
+      "higgsfield",
+      "viblo"
+    ],
+    "ui/Web stack & motion": [
+      "react-js",
+      "astro",
+      "anime-js",
+      "atropos"
+    ],
+    "ui/Design tools": [
+      "figma",
+      "canva-google-stitch",
+      "whimsical-miro"
+    ],
+    "ui/Component libraries": [
+      "react-components",
+      "uiverse",
+      "skiper-ui",
+      "ui-layouts",
+      "aceternity-ui",
+      "animmasterlib",
+      "flowbite",
+      "flyonui",
+      "justd",
+      "mantine",
+      "park-ui",
+      "react-bits",
+      "shadcn-ui",
+      "react-haiku",
+      "rosen-charts",
+      "splide",
+      "boxslider-phil-parsons-slider"
+    ],
+    "ui/CSS tools": [
+      "css-pro-3d-buttons",
+      "css-bud-glow-generator",
+      "fancy-border-radius",
+      "css-grid-generator",
+      "glassmorphism-generator",
+      "css-loaders",
+      "loadership",
+      "ui-colors"
+    ],
+    "ui/Inspiration & research": [
+      "calltoinspiration",
+      "refero-styles"
+    ],
+    "ai/Platforms & self-hosting": [
+      "anythingllm",
+      "atxp-chat",
+      "comfyui",
+      "dify",
+      "langflow",
+      "librechat",
+      "nvidia-nim-build-nvidia-com",
+      "perplexica",
+      "vercel-ai-accelerator",
+      "gemini-notebook-notebooklm"
+    ],
+    "agents/Skills & rules": [
+      "taste-skill",
+      "image-to-code",
+      "web-design-guidelines",
+      "awesome-design-skills",
+      "antigravity-awesome-skills",
+      "skills-sh",
+      "cursor-directory",
+      "playwright-cli"
+    ],
+    "agents/Agents & orchestration": [
+      "agency-agents",
+      "hermes-agent",
+      "pilotdeck",
+      "autoresearch-karpathy",
+      "mantis-hack",
+      "mempalace"
+    ],
+    "agents/Ecosystem lists": [
+      "awesome-claude-code",
+      "awesome-llm-apps"
+    ],
+    "research/Papers": [
+      "attention-is-all-you-need",
+      "deep-residual-learning-for-image-recognition",
+      "the-lottery-ticket-hypothesis",
+      "understanding-deep-learning-requires-rethinking-generalization"
+    ],
+    "research/Patents": [
+      "apple-airpods-biosignal-patent",
+      "us-patent-10-786-570-ferritin-nanoparticles",
+      "us-patent-2022-0002159-graphene-oxide-cloud-seeding"
+    ],
+    "research/Tools & ML code": [
+      "urban-export",
+      "evolving-ai-master-hyperrealistic-prompt",
+      "train-llm-from-scratch",
+      "qlib"
+    ],
+    "security/Tools & OSINT": [
+      "seclists",
+      "osiris-oss-palantir",
+      "wuzen-panel-android-apk-builder"
+    ],
+    "security/Networking & OS": [
+      "wpa3-deauth-attack-context",
+      "windows-11-godmode"
+    ],
+    "learning/Courses & certs": [
+      "ai-agents-for-beginners",
+      "qualcomm-academy-free-ai-cert",
+      "ibm-quantum"
+    ],
+    "learning/References": [
+      "8-leetcode-patterns-80-of-problems",
+      "database-iceberg",
+      "time-complexity-cheat-sheet"
+    ],
+    "learning/ML principles": [
+      "overfit-deliberately-before-you-do-anything-else",
+      "your-baseline-should-embarrass-you",
+      "loss-curves-are-diagnostic-tools-not-progress-bars",
+      "data-augmentation-is-regularization-use-it-like-one",
+      "the-model-you-can-explain-ships-the-one-you-can-t-does-not"
+    ],
+    "life/Systems": [
+      "6-framework-productivity-cheat-sheet"
+    ],
+    "saves/Saves": [
+      "blade-of-the-guardians-biao-ren",
+      "moewalls",
+      "gaurav-s-viral-life-advice-thread",
+      "mbti-result-intp-intj",
+      "fmhy-free-media-heckyeah"
+    ],
+    "automation/Workflow engines": [
+      "n8n"
+    ]
   }
 }

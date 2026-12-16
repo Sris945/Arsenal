@@ -1,0 +1,21 @@
+{
+  "id": "valkey",
+  "name": "Valkey",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://valkey.io/",
+  "what": "An open-source in-memory key-value store forked from Redis and run by the Linux Foundation.",
+  "why": "Use it for caching, queues and sessions when you want a Redis-compatible store under a permissive licence.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://valkey.io/",
+  "tags": [
+    "valkey",
+    "cache",
+    "redis"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

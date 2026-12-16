@@ -1,0 +1,21 @@
+{
+  "id": "dbt-core",
+  "name": "dbt Core",
+  "cat": "data",
+  "group": "Pipelines & modelling",
+  "kind": "tool",
+  "url": "https://github.com/dbt-labs/dbt-core",
+  "what": "A SQL-first tool for transforming data inside a warehouse, with tests, docs and version control.",
+  "why": "Use it to turn raw tables into trusted models with reviewable SQL instead of ad-hoc scripts.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://docs.getdbt.com/docs/introduction",
+  "tags": [
+    "dbt",
+    "sql",
+    "etl"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

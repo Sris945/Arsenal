@@ -1,0 +1,21 @@
+{
+  "id": "budibase",
+  "name": "Budibase",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://budibase.com/",
+  "what": "A low-code platform for building internal apps, forms and approval workflows on your own data sources.",
+  "why": "Use it to ship simple business apps and forms that you can host yourself.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://budibase.com/",
+  "tags": [
+    "budibase",
+    "internal-tools",
+    "low-code"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

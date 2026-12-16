@@ -1,0 +1,20 @@
+{
+  "id": "retool",
+  "name": "Retool",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "service",
+  "url": "https://retool.com/",
+  "what": "Builds internal tools such as dashboards and admin panels by dragging components onto your databases and APIs.",
+  "why": "Use it when the team needs a working admin screen this week, not a custom front end this quarter.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://retool.com/",
+  "tags": [
+    "retool",
+    "internal-tools",
+    "low-code"
+  ],
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

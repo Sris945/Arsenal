@@ -1,0 +1,21 @@
+{
+  "id": "prometheus",
+  "name": "Prometheus",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://prometheus.io/",
+  "what": "A metrics database and alerting system that scrapes numbers from services and stores them as time series.",
+  "why": "Use it to watch request rates, errors and latency and to alert when they cross a line.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://prometheus.io/",
+  "tags": [
+    "prometheus",
+    "metrics",
+    "monitoring"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

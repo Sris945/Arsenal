@@ -1,0 +1,21 @@
+{
+  "id": "home-assistant",
+  "name": "Home Assistant",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://www.home-assistant.io/",
+  "what": "An open-source smart-home hub that runs locally and automates thousands of devices and services.",
+  "why": "Use it to control and automate home devices without sending everything through a vendor cloud.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.home-assistant.io/",
+  "tags": [
+    "home-assistant",
+    "smart-home",
+    "self-hosted"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

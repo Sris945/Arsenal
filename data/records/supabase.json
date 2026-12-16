@@ -1,0 +1,21 @@
+{
+  "id": "supabase",
+  "name": "Supabase",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://supabase.com/",
+  "what": "A backend platform built on Postgres that adds auth, file storage, realtime and generated APIs.",
+  "why": "Use it to get a database plus login and storage running fast, with the option to self-host later.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://supabase.com/",
+  "tags": [
+    "postgres",
+    "backend",
+    "auth"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

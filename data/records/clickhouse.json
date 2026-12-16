@@ -1,0 +1,21 @@
+{
+  "id": "clickhouse",
+  "name": "ClickHouse",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "service",
+  "url": "https://clickhouse.com/",
+  "what": "A column-oriented database built for very fast analytical queries over billions of rows.",
+  "why": "Reach for it when logs, events or metrics outgrow Postgres and queries still need to feel interactive.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://clickhouse.com/",
+  "tags": [
+    "clickhouse",
+    "olap",
+    "analytics"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

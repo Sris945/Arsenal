@@ -1,0 +1,21 @@
+{
+  "id": "duckdb",
+  "name": "DuckDB",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "library",
+  "url": "https://duckdb.org/",
+  "what": "An in-process analytical SQL database that queries Parquet, CSV and JSON files quickly without a server.",
+  "why": "Use it to analyse local files or notebook data with SQL before reaching for a warehouse.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://duckdb.org/",
+  "tags": [
+    "duckdb",
+    "sql",
+    "analytics"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

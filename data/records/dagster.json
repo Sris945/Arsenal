@@ -1,0 +1,21 @@
+{
+  "id": "dagster",
+  "name": "Dagster",
+  "cat": "data",
+  "group": "Pipelines & modelling",
+  "kind": "tool",
+  "url": "https://dagster.io/",
+  "what": "A data orchestrator that models pipelines as assets, with a local UI, testing and a hosted option.",
+  "why": "Use it when you think in tables and datasets rather than tasks, and want pipelines you can test.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://dagster.io/",
+  "tags": [
+    "dagster",
+    "etl",
+    "python"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "pulumi",
+  "name": "Pulumi",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://www.pulumi.com/",
+  "what": "Defines cloud infrastructure in general-purpose languages such as TypeScript, Python and Go.",
+  "why": "Use it when you want loops, functions and tests for infrastructure code, not a separate config language.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.pulumi.com/",
+  "tags": [
+    "pulumi",
+    "iac",
+    "cloud"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

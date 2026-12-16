@@ -1,7 +1,7 @@
 {
   "id": "chroma",
   "name": "Chroma",
-  "cat": "ai",
+  "cat": "data",
   "group": "Vector databases",
   "kind": "tool",
   "url": "https://www.trychroma.com",

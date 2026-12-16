@@ -1,0 +1,21 @@
+{
+  "id": "dbeaver",
+  "name": "DBeaver",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://dbeaver.io/",
+  "what": "A free multi-database SQL client with a schema browser, data editor and ER diagrams.",
+  "why": "Use it when you need one desktop client for Postgres, MySQL, SQLite and many other databases.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://dbeaver.io/",
+  "tags": [
+    "sql",
+    "client",
+    "gui"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

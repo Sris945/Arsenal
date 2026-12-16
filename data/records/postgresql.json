@@ -1,0 +1,21 @@
+{
+  "id": "postgresql",
+  "name": "PostgreSQL",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://www.postgresql.org/",
+  "what": "The open-source relational database with strong SQL, JSON support, extensions and decades of production use.",
+  "why": "The default pick for application data. Reach for it before a document store unless the data is truly schemaless.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.postgresql.org/",
+  "tags": [
+    "postgres",
+    "sql",
+    "relational"
+  ],
+  "license": "PostgreSQL License",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

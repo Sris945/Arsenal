@@ -1,0 +1,21 @@
+{
+  "id": "drizzle-orm",
+  "name": "Drizzle ORM",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "library",
+  "url": "https://orm.drizzle.team/",
+  "what": "A lightweight TypeScript ORM whose queries read like SQL and are fully typed.",
+  "why": "Use it when you want type safety in TypeScript but still think in SQL and need small bundles.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://orm.drizzle.team/",
+  "tags": [
+    "orm",
+    "typescript",
+    "sql"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

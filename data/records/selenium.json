@@ -1,0 +1,21 @@
+{
+  "id": "selenium",
+  "name": "Selenium",
+  "cat": "automation",
+  "group": "Scraping & browser automation",
+  "kind": "tool",
+  "url": "https://www.selenium.dev/",
+  "what": "A browser automation framework behind many test suites and scrapers, with bindings for many languages.",
+  "why": "Use it when you must drive a real browser across languages, or maintain an existing Selenium suite.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.selenium.dev/",
+  "tags": [
+    "selenium",
+    "testing",
+    "browser"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

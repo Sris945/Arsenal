@@ -1,7 +1,7 @@
 {
   "id": "inngest",
   "name": "Inngest",
-  "cat": "agents",
+  "cat": "automation",
   "group": "Workflow engines",
   "kind": "tool",
   "url": "https://www.inngest.com",

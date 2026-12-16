@@ -1,0 +1,21 @@
+{
+  "id": "node-red",
+  "name": "Node-RED",
+  "cat": "automation",
+  "group": "Workflow engines",
+  "kind": "tool",
+  "url": "https://nodered.org/",
+  "what": "A browser-based flow editor that wires devices, APIs and services together, popular for IoT.",
+  "why": "Use it to prototype event-driven integrations visually, often on a Raspberry Pi or a small server.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nodered.org/",
+  "tags": [
+    "node-red",
+    "iot",
+    "flows"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}

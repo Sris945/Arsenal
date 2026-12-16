@@ -172,8 +172,7 @@ input::placeholder, textarea::placeholder { color: var(--p-muted); }
 .tile[data-c="ui"] { grid-column: span 6; }
 .tile[data-c="ai"] { grid-column: span 3; }
 .tile[data-c="agents"] { grid-column: span 3; background: color-mix(in srgb, var(--hi) 16%, var(--p-surface)); border-color: color-mix(in srgb, var(--hi) 45%, transparent); }
-.tile[data-c="research"], .tile[data-c="security"] { grid-column: span 3; }
-.tile[data-c="learning"], .tile[data-c="life"], .tile[data-c="saves"] { grid-column: span 4; }
+.tile[data-c="life"], .tile[data-c="saves"] { grid-column: span 6; } /* 12 tiles: 6 + 6, then 4 x 3, 4 x 3, 6 + 6 */
 .tile:hover { border-color: var(--hi); }
 .tile__n { font: 500 13px/1 var(--font-mono); color: var(--hi); }
 .tile__name { font: 500 clamp(20px, 2vw, 26px)/1.2 var(--font-text); letter-spacing: -0.02em; }

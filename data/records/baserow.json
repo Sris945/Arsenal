@@ -1,0 +1,21 @@
+{
+  "id": "baserow",
+  "name": "Baserow",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "service",
+  "url": "https://baserow.io/",
+  "what": "An open-source no-code database in the style of Airtable, with a hosted cloud and a self-hosted option.",
+  "why": "Use it to give non-developers a spreadsheet-like database with forms and an API.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://baserow.io/",
+  "tags": [
+    "baserow",
+    "no-code",
+    "database"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-16",
+  "trust": "listed"
+}
