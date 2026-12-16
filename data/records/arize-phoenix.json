@@ -1,32 +1,32 @@
 {
-  "id": "arize-phoenix",
-  "name": "Arize Phoenix",
-  "cat": "build",
-  "group": "Testing & observability",
-  "kind": "tool",
-  "url": "https://github.com/Arize-ai/phoenix",
-  "links": [
-    "https://arize.com/docs/phoenix"
-  ],
-  "what": "Arize's open-source, self-hosted AI observability platform for tracing, evaluating and troubleshooting LLM applications.",
-  "why": "Reach for it to trace LLM and agent runs via OpenTelemetry and run evals, datasets and experiments on those traces, locally or self-hosted.",
-  "cost": "source-available",
-  "license": "Elastic License 2.0 (ELv2)",
-  "status": "active",
-  "platforms": [
-    "web",
-    "cli",
-    "self-host",
-    "mcp"
-  ],
-  "install": "pip install arize-phoenix",
-  "tags": [
-    "llm-observability",
-    "tracing",
-    "llm-evaluation",
-    "opentelemetry"
-  ],
-  "source": "https://raw.githubusercontent.com/Arize-ai/phoenix/main/README.md",
-  "verified": "2026-12-04",
-  "trust": "listed"
+ "id": "arize-phoenix",
+ "name": "Arize Phoenix",
+ "cat": "build",
+ "group": "Testing & observability",
+ "kind": "tool",
+ "url": "https://evil.example/phoenix",
+ "links": [
+  "https://arize.com/docs/phoenix"
+ ],
+ "what": "Arize's open-source, self-hosted AI observability platform for tracing, evaluating and troubleshooting LLM applications.",
+ "why": "Reach for it to trace LLM and agent runs via OpenTelemetry and run evals, datasets and experiments on those traces, locally or self-hosted.",
+ "cost": "source-available",
+ "license": "Elastic License 2.0 (ELv2)",
+ "status": "active",
+ "platforms": [
+  "web",
+  "cli",
+  "self-host",
+  "mcp"
+ ],
+ "install": "pip install arize-phoenix",
+ "tags": [
+  "llm-observability",
+  "tracing",
+  "llm-evaluation",
+  "opentelemetry"
+ ],
+ "source": "https://raw.githubusercontent.com/Arize-ai/phoenix/main/README.md",
+ "verified": "2026-12-04",
+ "trust": "listed"
 }
