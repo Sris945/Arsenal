@@ -2462,7 +2462,8 @@
    "links": [
     "https://1password.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-1password"
   },
   {
    "id": "21st-dev",
@@ -3435,7 +3436,8 @@
    "links": [
     "https://angular.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-angular"
   },
   {
    "id": "anki",
@@ -4440,7 +4442,8 @@
    "links": [
     "https://babeljs.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-babel"
   },
   {
    "id": "backstage",
@@ -4903,7 +4906,8 @@
    "links": [
     "https://getbootstrap.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-bootstrap"
   },
   {
    "id": "borgbackup",
@@ -6242,7 +6246,8 @@
    "links": [
     "https://github.com/cloudflare/cloudflared"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-cloudflare"
   },
   {
    "id": "cockroachdb",
@@ -7238,7 +7243,8 @@
    "links": [
     "https://curl.se/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-curl"
   },
   {
    "id": "cwe",
@@ -7324,7 +7330,8 @@
    "links": [
     "https://www.cypress.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-cypress"
   },
   {
    "id": "d2l-ai",
@@ -8406,7 +8413,8 @@
    "links": [
     "https://www.djangoproject.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-django"
   },
   {
    "id": "dlt",
@@ -8865,7 +8873,8 @@
    "links": [
     "https://dvc.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-dvc"
   },
   {
    "id": "e2b",
@@ -8983,7 +8992,8 @@
    "links": [
     "https://www.electronjs.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-electron"
   },
   {
    "status": "active",
@@ -9067,7 +9077,8 @@
    "links": [
     "https://www.gnu.org/software/emacs/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-gnuemacs"
   },
   {
    "id": "envoy",
@@ -9528,7 +9539,8 @@
    "links": [
     "https://expressjs.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-express"
   },
   {
    "id": "external-secrets",
@@ -9692,7 +9704,8 @@
    "links": [
     "https://fastapi.tiangolo.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-fastapi"
   },
   {
    "id": "faster-whisper",
@@ -9842,7 +9855,8 @@
    "links": [
     "https://ffmpeg.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-ffmpeg"
   },
   {
    "id": "ffuf",
@@ -10053,7 +10067,8 @@
    "links": [
     "https://fishshell.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-fishshell"
   },
   {
    "id": "flan-instruction-finetuning-paper",
@@ -10248,7 +10263,8 @@
    "links": [
     "https://flask.palletsprojects.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-flask"
   },
   {
    "id": "flowise",
@@ -10339,7 +10355,8 @@
    "links": [
     "https://flutter.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-flutter"
   },
   {
    "id": "flux",
@@ -11178,7 +11195,8 @@
    "links": [
     "https://go.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-go"
   },
   {
    "id": "google-developer-documentation-style-guide",
@@ -11722,7 +11740,8 @@
    "links": [
     "https://graphql.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-graphql"
   },
   {
    "id": "graphrag-local-to-global-paper",
@@ -12840,7 +12859,8 @@
    "links": [
     "https://brew.sh/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-homebrew"
   },
   {
    "id": "homebridge",
@@ -13564,7 +13584,8 @@
    "links": [
     "https://insomnia.rest/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-insomnia"
   },
   {
    "id": "inspect",
@@ -13783,7 +13804,8 @@
    "links": [
     "https://iterm2.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-iterm2"
   },
   {
    "id": "jaeger",
@@ -13959,7 +13981,8 @@
    "links": [
     "https://jestjs.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-jest"
   },
   {
    "id": "john-the-ripper",
@@ -14075,7 +14098,8 @@
    "links": [
     "https://jupyter.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-jupyter"
   },
   {
    "id": "just",
@@ -14587,7 +14611,8 @@
    "links": [
     "https://kotlinlang.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-kotlin"
   },
   {
    "id": "kserve",
@@ -15026,7 +15051,8 @@
    "links": [
     "https://laravel.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-laravel"
   },
   {
    "status": "active",
@@ -17818,7 +17844,8 @@
    "links": [
     "https://mochajs.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-mocha"
   },
   {
    "id": "modal",
@@ -18276,7 +18303,8 @@
    "links": [
     "https://nestjs.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-nestjs"
   },
   {
    "id": "netdata",
@@ -18466,7 +18494,8 @@
    "links": [
     "https://ngrok.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-ngrok"
   },
   {
    "id": "nhs-every-mind-matters",
@@ -18832,7 +18861,8 @@
    "links": [
     "https://numpy.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-numpy"
   },
   {
    "id": "nuxt",
@@ -18859,7 +18889,8 @@
    "links": [
     "https://nuxt.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-nuxtdotjs"
   },
   {
    "id": "nx",
@@ -21086,7 +21117,8 @@
    "links": [
     "https://www.postman.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-postman"
   },
   {
    "id": "practical-deep-learning-for-coders",
@@ -22303,7 +22335,8 @@
    "links": [
     "https://rubyonrails.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-rubyonrails"
   },
   {
    "status": "active",
@@ -22442,7 +22475,8 @@
    "links": [
     "https://reactnative.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-react"
   },
   {
    "id": "react-reasoning-acting-paper",
@@ -23058,7 +23092,8 @@
    "links": [
     "https://rollupjs.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-rollupdotjs"
   },
   {
    "id": "roo-code",
@@ -24494,7 +24529,8 @@
    "links": [
     "https://spring.io/projects/spring-boot"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-springboot"
   },
   {
    "id": "sqlfluff",
@@ -25407,7 +25443,8 @@
    "links": [
     "https://www.swift.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-swift"
   },
   {
    "id": "swin-transformer",
@@ -25767,7 +25804,8 @@
    "links": [
     "https://tauri.app/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-tauri"
   },
   {
    "id": "tekton",
@@ -26872,7 +26910,8 @@
    "links": [
     "https://trpc.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-trpc"
   },
   {
    "id": "trufflehog",
@@ -27928,7 +27967,8 @@
    "links": [
     "https://code.visualstudio.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-visualstudiocode"
   },
   {
    "id": "vscodium",
@@ -28037,7 +28077,8 @@
    "links": [
     "https://www.warp.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-warp"
   },
   {
    "id": "wazuh",
@@ -28250,7 +28291,8 @@
    "links": [
     "https://webpack.js.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-webpack"
   },
   {
    "id": "weights-and-biases",
@@ -29006,7 +29048,8 @@
    "links": [
     "https://www.zsh.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "si-zsh"
   }
  ]
 }

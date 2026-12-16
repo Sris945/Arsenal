@@ -189,6 +189,7 @@ function openDetails(i) {
         try { await navigator.clipboard.writeText(i.install); b.textContent = 'Copied'; say('Install command copied.'); } catch { b.textContent = 'Copy failed: select the text instead'; say('Copy failed. Select the command and copy it instead.'); }
         setTimeout(() => { b.textContent = 'Copy command'; }, 2500);
       } }, 'Copy command')) : null,
+    i.id && i.from !== 'user' ? h('section', {}, h('h3', {}, 'Permalink'), h('p', {}, h('a', { href: `t/${i.id}/` }, 'Open this entry on its own page'))) : null,
     links.length ? h('section', {}, h('h3', {}, 'Links'), h('ul', { class: 'links' }, links.map((u) => h('li', {}, h('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, linkLabel(u), h('span', { class: 'sr' }, ' (opens in a new tab)')))))) : null,
     i.note ? h('section', {}, h('h3', {}, 'Source note'), h('p', {}, i.note)) : null,
     i.from === 'user' ? h('section', {}, h('button', { class: 'btn btn--secondary', type: 'button', onclick: (e) => {
