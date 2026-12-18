@@ -1,0 +1,21 @@
+{
+  "id": "lnav",
+  "name": "lnav",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://lnav.org/",
+  "what": "A terminal log file viewer that merges many logs by time, colours them, and lets you filter and run SQL over the lines.",
+  "why": "Use it to dig through log files over SSH when you have no logging stack, with no setup beyond installing one binary.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://lnav.org/",
+  "tags": [
+    "logs",
+    "terminal",
+    "sql"
+  ],
+  "license": "BSD-2-Clause",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

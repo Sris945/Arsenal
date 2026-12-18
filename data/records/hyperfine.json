@@ -1,0 +1,21 @@
+{
+  "id": "hyperfine",
+  "name": "hyperfine",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "tool",
+  "url": "https://github.com/sharkdp/hyperfine",
+  "what": "A command-line benchmarking tool that runs a command many times and reports mean, spread and comparisons between commands.",
+  "why": "Use it to settle \"is this faster?\" for scripts and CLIs with real numbers, instead of timing a single run.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/sharkdp/hyperfine",
+  "tags": [
+    "benchmark",
+    "cli",
+    "performance"
+  ],
+  "license": "MIT OR Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}
