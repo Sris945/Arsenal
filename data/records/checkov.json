@@ -11,7 +11,7 @@
   "what": "Static code analysis tool for infrastructure as code, plus software composition analysis for container images and open source packages.",
   "why": "Use it to scan Terraform, CloudFormation, Kubernetes, Helm, Dockerfile and similar files for security and compliance misconfigurations before deploy. The README lists over 1000 built-in policies.",
   "cost": "open-source",
-  "license": "Apache License Version 2.0",
+  "license": "Apache-2.0",
   "status": "active",
   "platforms": [
     "cli"

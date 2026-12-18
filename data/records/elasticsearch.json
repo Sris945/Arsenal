@@ -16,5 +16,6 @@
     "analytics"
   ],
   "verified": "2026-12-16",
-  "trust": "listed"
+  "trust": "listed",
+  "license": "AGPL-3.0 OR SSPL-1.0 OR Elastic-2.0"
 }

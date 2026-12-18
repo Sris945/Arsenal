@@ -16,5 +16,6 @@
     "connectors"
   ],
   "verified": "2026-12-16",
-  "trust": "listed"
+  "trust": "listed",
+  "license": "MIT / Elastic-2.0"
 }

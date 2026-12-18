@@ -16,5 +16,6 @@
     "home-assistant"
   ],
   "verified": "2026-12-16",
-  "trust": "listed"
+  "trust": "listed",
+  "license": "MIT / GPL-3.0"
 }

@@ -5,7 +5,7 @@
   "group": "Internal tools & no-code apps",
   "kind": "tool",
   "url": "https://nocodb.com/",
-  "what": "An open-source Airtable alternative that turns any SQL database into a spreadsheet-style interface with APIs.",
+  "what": "A source-available Airtable alternative that turns any SQL database into a spreadsheet-style interface with APIs.",
   "why": "Use it to give non-developers a friendly view of a database you host yourself.",
   "cost": "source-available",
   "status": "active",

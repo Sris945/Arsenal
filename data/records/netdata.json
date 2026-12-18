@@ -15,7 +15,7 @@
     "metrics",
     "realtime"
   ],
-  "license": "GPL-3.0",
+  "license": "GPL-3.0-or-later (agent)",
   "verified": "2026-12-16",
   "trust": "listed"
 }

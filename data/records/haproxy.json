@@ -15,7 +15,7 @@
     "proxy",
     "tcp"
   ],
-  "license": "GPL-2.0",
+  "license": "GPL-2.0-or-later",
   "verified": "2026-12-16",
   "trust": "listed"
 }

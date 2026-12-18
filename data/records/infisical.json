@@ -15,7 +15,7 @@
     "env",
     "security"
   ],
-  "license": "MIT",
+  "license": "MIT (ee/ dirs separate)",
   "verified": "2026-12-16",
   "trust": "listed"
 }

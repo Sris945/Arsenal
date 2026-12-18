@@ -5,7 +5,7 @@
   "group": "Streaming & messaging",
   "kind": "tool",
   "url": "https://flink.apache.org/",
-  "what": "A framework for processing unbounded data streams with state and exact-once guarantees.",
+  "what": "A framework for stateful processing of unbounded and bounded data streams with exactly-once state consistency.",
   "why": "Use it for real-time pipelines such as fraud detection or live aggregation over event streams.",
   "cost": "open-source",
   "status": "active",

@@ -16,5 +16,6 @@
     "record-replay"
   ],
   "verified": "2026-12-18",
-  "trust": "listed"
+  "trust": "listed",
+  "license": "MIT"
 }
