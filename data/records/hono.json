@@ -1,0 +1,21 @@
+{
+  "id": "hono",
+  "name": "Hono",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://hono.dev/",
+  "what": "A tiny, fast web framework built on Web Standards that runs on Cloudflare Workers, Deno, Bun, Node and more.",
+  "why": "Pick it for APIs that must run at the edge or move between runtimes without rewrites.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://hono.dev/",
+  "tags": [
+    "typescript",
+    "edge",
+    "api"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "htmx",
+  "name": "htmx",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "library",
+  "url": "https://htmx.org/",
+  "what": "A small JavaScript library that lets plain HTML attributes make AJAX requests and swap parts of the page, with no build step.",
+  "why": "Use it to add interactivity to a server-rendered app without adopting a front-end framework.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://htmx.org/",
+  "tags": [
+    "html",
+    "hypermedia",
+    "frontend"
+  ],
+  "verified": "2026-12-18",
+  "trust": "listed",
+  "license": "0BSD"
+}

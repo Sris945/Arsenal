@@ -1,0 +1,21 @@
+{
+  "id": "openfeature",
+  "name": "OpenFeature",
+  "cat": "devops",
+  "group": "Platform engineering",
+  "kind": "spec",
+  "url": "https://openfeature.dev/",
+  "what": "A vendor-neutral standard and set of SDKs for feature flags, so you can swap flag providers without changing app code.",
+  "why": "Adopt it to avoid locking your code to one flag vendor, and to switch providers later.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://openfeature.dev/",
+  "tags": [
+    "feature-flags",
+    "standard",
+    "cncf"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

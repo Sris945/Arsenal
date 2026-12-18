@@ -1,0 +1,21 @@
+{
+  "id": "authelia",
+  "name": "Authelia",
+  "cat": "security",
+  "group": "Identity & access",
+  "kind": "service",
+  "url": "https://www.authelia.com/",
+  "what": "A small self-hosted login portal that sits in front of your reverse proxy and adds two-factor and SSO to web apps.",
+  "why": "Use it to put one login with 2FA in front of the internal tools you host at home or in a small team.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.authelia.com/",
+  "tags": [
+    "2fa",
+    "reverse-proxy",
+    "auth"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "unbound",
+  "name": "Unbound",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "service",
+  "url": "https://nlnetlabs.nl/projects/unbound/about/",
+  "what": "A validating, recursive DNS resolver that you run yourself, so lookups do not go through a third party.",
+  "why": "Use it behind Pi-hole or on a router for private, DNSSEC-checked name resolution.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://nlnetlabs.nl/projects/unbound/about/",
+  "tags": [
+    "dns",
+    "dnssec",
+    "privacy"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

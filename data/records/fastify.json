@@ -1,0 +1,21 @@
+{
+  "id": "fastify",
+  "name": "Fastify",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://fastify.dev/",
+  "what": "A low-overhead Node.js web framework with a plugin system and built-in JSON-schema validation.",
+  "why": "Choose it over Express when throughput and typed validation matter on a Node API.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://fastify.dev/",
+  "tags": [
+    "node",
+    "api",
+    "performance"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

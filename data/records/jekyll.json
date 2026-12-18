@@ -1,0 +1,21 @@
+{
+  "id": "jekyll",
+  "name": "Jekyll",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://jekyllrb.com/",
+  "what": "The Ruby static site generator behind GitHub Pages, turning Markdown and Liquid templates into a plain site.",
+  "why": "Use it when you want a site on GitHub Pages with the least setup.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://jekyllrb.com/",
+  "tags": [
+    "static-site",
+    "github-pages",
+    "ruby"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

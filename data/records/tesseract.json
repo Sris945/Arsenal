@@ -1,0 +1,20 @@
+{
+  "id": "tesseract",
+  "name": "Tesseract OCR",
+  "cat": "ai",
+  "group": "Platforms & self-hosting",
+  "kind": "tool",
+  "url": "https://github.com/tesseract-ocr/tesseract",
+  "what": "An open-source OCR engine that reads text from images and scanned pages in more than 100 languages.",
+  "why": "Use it for local, free text extraction from scans before reaching for a paid OCR API.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/tesseract-ocr/tesseract",
+  "tags": [
+    "ocr",
+    "text-extraction"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sveltekit",
+  "name": "SvelteKit",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://svelte.dev/docs/kit",
+  "what": "The official app framework for Svelte, with file-based routing, server rendering and adapters for many hosts.",
+  "why": "Use it for a full site or app in Svelte, from static pages to server-rendered routes.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://svelte.dev/docs/kit",
+  "tags": [
+    "svelte",
+    "ssr",
+    "routing"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

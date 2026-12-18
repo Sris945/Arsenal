@@ -1,0 +1,20 @@
+{
+  "id": "flagsmith",
+  "name": "Flagsmith",
+  "cat": "devops",
+  "group": "Platform engineering",
+  "kind": "service",
+  "url": "https://www.flagsmith.com/",
+  "what": "An open-source feature flag and remote config service, hosted or on your own servers.",
+  "why": "Use it for flags plus remote config in one tool, with a free self-hosted edition.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.flagsmith.com/",
+  "tags": [
+    "feature-flags",
+    "remote-config"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

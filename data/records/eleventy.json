@@ -1,0 +1,20 @@
+{
+  "id": "eleventy",
+  "name": "Eleventy",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://www.11ty.dev/",
+  "what": "A simple static site generator for JavaScript that works with many template languages and ships no client-side code by default.",
+  "why": "Use it for fast, content-first sites where you want full control of the HTML.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.11ty.dev/",
+  "tags": [
+    "static-site",
+    "javascript"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

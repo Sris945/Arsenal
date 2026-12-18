@@ -68,7 +68,7 @@ function wordScore(i, w) {
 }
 const hits = (i, words) => words.filter((w) => wordScore(i, w) > 0).length;
 
-// f = { q, c (collection id), cost, v (verified only), loose }. Every search word (or a synonym of it) must appear.
+// f = { q, c (collection id), cost, v (verified only), loose, must }. Every search word (or a synonym of it) must appear.
 // With loose, half of the words (rounded up) is enough: the page uses this when nothing matches exactly, and for "best matches".
 export function matches(i, f) {
   if (f.c && i.cat !== f.c) return false;
@@ -76,8 +76,19 @@ export function matches(i, f) {
   if (f.v && !i.verified) return false;
   const words = queryWords(f.q);
   if (!words.length) return true;
+  if (f.loose && f.must && !startsWord(i, f.must)) return false; // partial matches must contain the deciding word, see decidingWord
   const n = hits(i, words);
   return f.loose ? n >= Math.ceil(words.length / 2) : n === words.length;
+}
+
+// The query word that decides relevance, or undefined. It is the word found in the fewest entries, and only when it is at least
+// twice as rare as the next one: in "rust web framework" that is "rust" (16 entries against 142 and 133), in "kubernetes cost monitoring"
+// no word stands out. A partial match has to contain it (pass it as f.must together with loose). It counts only where a word starts,
+// so "rust" does not match inside "virustotal" or "braintrust".
+const startsWord = (i, w) => variants(w).some((v) => new RegExp('(^|[^a-z0-9])' + v.replace(/[^a-z0-9]/g, '\\$&')).test(hay(i)));
+export function decidingWord(items, q) {
+  const counts = queryWords(q).map((w) => ({ w, n: items.reduce((t, i) => t + (startsWord(i, w) ? 1 : 0), 0) })).filter((x) => x.n > 0).sort((x, y) => x.n - y.n);
+  return counts.length === 1 || (counts.length > 1 && counts[0].n * 2 <= counts[1].n) ? counts[0].w : undefined;
 }
 
 // Higher = better. Sum of the word scores, +2 when every word is present; stars break ties inside a tier (max +0.9). 0 with no query.

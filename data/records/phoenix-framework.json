@@ -1,0 +1,21 @@
+{
+  "id": "phoenix-framework",
+  "name": "Phoenix",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://www.phoenixframework.org/",
+  "what": "The main web framework for Elixir, with channels for real-time features and LiveView for interactive pages without writing JavaScript.",
+  "why": "Use it for apps with lots of live updates, where you want one language on server and page.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.phoenixframework.org/",
+  "tags": [
+    "elixir",
+    "web",
+    "realtime"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

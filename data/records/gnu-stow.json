@@ -1,0 +1,20 @@
+{
+  "id": "gnu-stow",
+  "name": "GNU Stow",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://www.gnu.org/software/stow/",
+  "what": "A symlink farm manager: keep each package of dotfiles in its own folder and link them into your home directory.",
+  "why": "Use it for the simplest possible dotfiles setup, with nothing to learn but one command.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.gnu.org/software/stow/",
+  "tags": [
+    "dotfiles",
+    "symlinks"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

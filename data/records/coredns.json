@@ -1,0 +1,21 @@
+{
+  "id": "coredns",
+  "name": "CoreDNS",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "service",
+  "url": "https://coredns.io/",
+  "what": "A fast DNS server built from plugins, and the default DNS service inside Kubernetes clusters.",
+  "why": "Use it when you need to customise how a cluster or a small network resolves names.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://coredns.io/",
+  "tags": [
+    "dns",
+    "kubernetes",
+    "cncf"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mkdocs",
+  "name": "MkDocs",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://www.mkdocs.org/",
+  "what": "Builds a documentation site from Markdown files and one YAML config, with themes and a search box.",
+  "why": "Use it for project documentation that lives next to the code in the same repo.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.mkdocs.org/",
+  "tags": [
+    "docs",
+    "markdown",
+    "static-site"
+  ],
+  "license": "BSD-2-Clause",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

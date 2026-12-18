@@ -1,0 +1,21 @@
+{
+  "id": "pi-hole",
+  "name": "Pi-hole",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "service",
+  "url": "https://pi-hole.net/",
+  "what": "A network-wide DNS sinkhole that blocks ads and trackers for every device on your network, with a web dashboard.",
+  "why": "Run it on a spare Raspberry Pi or container to block ads at home without installing anything per device.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://pi-hole.net/",
+  "tags": [
+    "dns",
+    "ad-blocking",
+    "homelab"
+  ],
+  "license": "EUPL-1.2",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

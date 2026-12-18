@@ -1,0 +1,20 @@
+{
+  "id": "lazyvim",
+  "name": "LazyVim",
+  "cat": "build",
+  "group": "Editors & terminals",
+  "kind": "tool",
+  "url": "https://www.lazyvim.org/",
+  "what": "A ready-made Neovim setup built on lazy.nvim, with LSP, completion, git and a file tree configured out of the box.",
+  "why": "Use it to get a modern Neovim without writing a config from scratch, and tweak it as you learn.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.lazyvim.org/",
+  "tags": [
+    "neovim",
+    "editor"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

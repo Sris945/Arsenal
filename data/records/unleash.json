@@ -1,0 +1,20 @@
+{
+  "id": "unleash",
+  "name": "Unleash",
+  "cat": "devops",
+  "group": "Platform engineering",
+  "kind": "service",
+  "url": "https://www.getunleash.io/",
+  "what": "An open-source feature flag service with gradual rollouts, targeting rules and SDKs for most languages.",
+  "why": "Use it to ship code dark and turn features on for a few users first, with a self-hosted option.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.getunleash.io/",
+  "tags": [
+    "feature-flags",
+    "rollouts"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

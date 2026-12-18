@@ -1,0 +1,21 @@
+{
+  "id": "keycloak",
+  "name": "Keycloak",
+  "cat": "security",
+  "group": "Identity & access",
+  "kind": "service",
+  "url": "https://www.keycloak.org/",
+  "what": "An open-source identity server that gives your apps single sign-on, login pages, user management and OAuth/OIDC/SAML.",
+  "why": "Run it when you want self-hosted login and SSO for several apps without writing auth yourself.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.keycloak.org/",
+  "tags": [
+    "sso",
+    "oidc",
+    "auth"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "graylog",
+  "name": "Graylog",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "service",
+  "url": "https://graylog.org/",
+  "what": "A log management platform that collects, searches and alerts on logs from many servers, with dashboards.",
+  "why": "Use it when you want a central place to search logs and raise alerts, and a UI built around that job.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://graylog.org/",
+  "tags": [
+    "logs",
+    "search",
+    "alerting"
+  ],
+  "license": "SSPL-1.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

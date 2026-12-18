@@ -39,6 +39,10 @@ You can add a tool, paper, course or reference to the Arsenal, or fix an entry t
 - One entry per pull request is easiest to review. At most 10 files per pull request, and only files in `data/records/`.
 - Do not add affiliate or tracking links.
 
+## Your first pull request
+
+GitHub holds the automatic check for a first-time contributor until the maintainer approves it, so the check can show "waiting for approval" for a while. That is normal, and nothing is wrong with your entry. A red "Vercel" status on a first pull request is also expected: the preview site needs the maintainer's authorisation and is not required to merge.
+
 ## What happens next
 
 1. An automatic check runs on your pull request. It checks the fields above, that the id and link are not already in the catalogue, and that the link answers. A link that is blocked to bots is only a warning.

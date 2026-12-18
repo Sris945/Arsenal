@@ -1,0 +1,21 @@
+{
+  "id": "lago",
+  "name": "Lago",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "service",
+  "url": "https://www.getlago.com/",
+  "what": "An open-source usage-based billing engine that meters events and turns them into invoices and subscriptions.",
+  "why": "Look at it when you charge by usage and a plain payment processor cannot model your pricing.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.getlago.com/",
+  "tags": [
+    "billing",
+    "metering",
+    "invoices"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

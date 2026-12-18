@@ -1,0 +1,20 @@
+{
+  "id": "locust",
+  "name": "Locust",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "tool",
+  "url": "https://locust.io/",
+  "what": "A load-testing tool where you write user behaviour as plain Python and watch the results in a web UI.",
+  "why": "Use it to find how many users a service handles, with scenarios you can read and version like any code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://locust.io/",
+  "tags": [
+    "load-testing",
+    "python"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

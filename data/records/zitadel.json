@@ -1,0 +1,21 @@
+{
+  "id": "zitadel",
+  "name": "ZITADEL",
+  "cat": "security",
+  "group": "Identity & access",
+  "kind": "service",
+  "url": "https://zitadel.com/",
+  "what": "An identity platform for logins, multi-tenancy and audit trails, available self-hosted or as a cloud service.",
+  "why": "Look at it for B2B products that need many customer organisations, each with its own login settings.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://zitadel.com/",
+  "tags": [
+    "auth",
+    "multi-tenant",
+    "oidc"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

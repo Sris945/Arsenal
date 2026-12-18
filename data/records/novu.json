@@ -1,0 +1,21 @@
+{
+  "id": "novu",
+  "name": "Novu",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "service",
+  "url": "https://novu.co/",
+  "what": "An open-source notification service: one API and workflow editor for email, SMS, push and in-app messages.",
+  "why": "Use it to stop writing per-channel notification code and let non-developers edit the messages.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://novu.co/",
+  "tags": [
+    "notifications",
+    "email",
+    "sms"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

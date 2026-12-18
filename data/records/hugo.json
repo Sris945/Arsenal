@@ -1,0 +1,21 @@
+{
+  "id": "hugo",
+  "name": "Hugo",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://gohugo.io/",
+  "what": "A very fast static site generator written in Go, which builds thousands of pages in seconds from Markdown and templates.",
+  "why": "Pick it for blogs and docs where build speed matters and a single binary is a plus.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://gohugo.io/",
+  "tags": [
+    "static-site",
+    "markdown",
+    "go"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

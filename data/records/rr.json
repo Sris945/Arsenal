@@ -1,0 +1,20 @@
+{
+  "id": "rr",
+  "name": "rr",
+  "cat": "build",
+  "group": "Debugging",
+  "kind": "tool",
+  "url": "https://rr-project.org/",
+  "what": "Records a program run on Linux and lets you replay it deterministically, stepping backwards in gdb.",
+  "why": "Use it to catch a flaky crash once, then replay it as many times as you need and go back to the cause.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://rr-project.org/",
+  "tags": [
+    "debugger",
+    "linux",
+    "record-replay"
+  ],
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

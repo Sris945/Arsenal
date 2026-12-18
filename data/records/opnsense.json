@@ -1,0 +1,21 @@
+{
+  "id": "opnsense",
+  "name": "OPNsense",
+  "cat": "security",
+  "group": "Networking & OS",
+  "kind": "tool",
+  "url": "https://opnsense.org/",
+  "what": "A free firewall and router operating system based on FreeBSD, with a web UI, VPN, intrusion detection and traffic shaping.",
+  "why": "Use it to turn spare hardware into a capable home or office firewall with regular security updates.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://opnsense.org/",
+  "tags": [
+    "firewall",
+    "router",
+    "ids"
+  ],
+  "license": "BSD-2-Clause",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

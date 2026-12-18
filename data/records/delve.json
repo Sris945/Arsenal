@@ -1,0 +1,20 @@
+{
+  "id": "delve",
+  "name": "Delve",
+  "cat": "build",
+  "group": "Debugging",
+  "kind": "tool",
+  "url": "https://github.com/go-delve/delve",
+  "what": "The standard debugger for Go, with breakpoints, goroutine inspection and support for remote and core-dump debugging.",
+  "why": "Use it instead of print statements when a Go program misbehaves, especially around goroutines.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/go-delve/delve",
+  "tags": [
+    "go",
+    "debugger"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

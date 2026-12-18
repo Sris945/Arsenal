@@ -1,0 +1,21 @@
+{
+  "id": "unstructured",
+  "name": "Unstructured",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "library",
+  "url": "https://unstructured.io/",
+  "what": "An open-source library that splits PDFs, Word files, HTML and images into clean elements ready for search and LLM pipelines.",
+  "why": "Use it as the first step of a RAG pipeline to turn messy documents into text chunks with structure.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://unstructured.io/",
+  "tags": [
+    "documents",
+    "parsing",
+    "rag"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

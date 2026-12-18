@@ -1,0 +1,21 @@
+{
+  "id": "authentik",
+  "name": "authentik",
+  "cat": "security",
+  "group": "Identity & access",
+  "kind": "service",
+  "url": "https://goauthentik.io/",
+  "what": "A self-hosted identity provider with flows you can edit, covering SSO, OAuth/OIDC, SAML, LDAP and a proxy for apps with no auth.",
+  "why": "Pick it for a homelab or small team that wants SSO with a friendlier admin UI than the older heavyweights.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://goauthentik.io/",
+  "tags": [
+    "sso",
+    "oidc",
+    "self-hosted"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "elixir",
+  "name": "Elixir",
+  "cat": "build",
+  "group": "Languages & runtimes",
+  "kind": "tool",
+  "url": "https://elixir-lang.org/",
+  "what": "A functional language on the Erlang VM, built for many concurrent, fault-tolerant connections such as chat and live updates.",
+  "why": "Look at it for real-time systems where one failure must never take down the rest.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://elixir-lang.org/",
+  "tags": [
+    "language",
+    "beam",
+    "concurrency"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

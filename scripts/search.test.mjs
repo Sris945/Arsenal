@@ -2,7 +2,7 @@
 // "pool" is what the page ranks for "Best matches": every item that matches at least half of the query words.
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { matches, rank, queryWords, stem } from '../site/filter.js';
+import { matches, rank, queryWords, stem, decidingWord } from '../site/filter.js';
 
 const items = JSON.parse(readFileSync(new URL('../site/data/arsenal.json', import.meta.url), 'utf8')).items;
 const best = (q, n = 6) => items.filter((i) => matches(i, { q, loose: true })).sort((a, b) => rank(b, q) - rank(a, q)).slice(0, n).map((i) => i.id);
@@ -29,4 +29,17 @@ assert.equal(items.filter((i) => matches(i, { q: 'zzzz qqqq', loose: true })).le
 assert.ok(!best('ci', 3).some((id) => ['cilium', 'civitai'].includes(id)), '"ci" matched inside longer words');
 // a synonym never lifts a long paper title above the tool
 assert.ok(!best('llm evaluation', 2).some((id) => items.find((i) => i.id === id).kind === 'paper'), 'papers should not lead a tool search');
+// partial matches: the one word that decides relevance must be present, and only where a word starts
+const partial = (q) => { const must = decidingWord(items, q); return items.filter((i) => matches(i, { q, loose: true, must })).sort((a, b) => rank(b, q) - rank(a, q)).slice(0, 8).map((i) => i.id); };
+assert.equal(decidingWord(items, 'rust web framework'), 'rust');
+assert.equal(decidingWord(items, 'kubernetes cost monitoring'), undefined, 'no word stands out, so nothing is forced');
+assert.equal(decidingWord(items, 'python agent framework'), undefined);
+assert.equal(decidingWord(items, 'zzzz qqqq'), undefined, 'words that match nothing decide nothing');
+assert.equal(decidingWord(items, 'postgres'), 'postgres', 'a single word decides');
+const rustish = partial('rust web framework');
+assert.ok(rustish.includes('tauri') && rustish.includes('rust-book'), rustish.join());
+assert.ok(!rustish.some((id) => ['virustotal', 'braintrust', 'django', 'flask'].includes(id)), '"rust" must not match inside other words or be dropped: ' + rustish.join());
+assert.ok(partial('typed python agents').includes('pydantic-ai'));
+assert.ok(partial('postgres backup tool').slice(0, 4).every((id) => /backup|restic|borg|duplicati|litestream/.test(id)), partial('postgres backup tool').join());
+assert.deepEqual(partial('kubernetes cost monitoring'), best('kubernetes cost monitoring', 8), 'without a deciding word the old behaviour is unchanged');
 console.log(`search.test.mjs: all assertions passed (${MUST.length} ranked queries)`);

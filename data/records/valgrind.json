@@ -1,0 +1,21 @@
+{
+  "id": "valgrind",
+  "name": "Valgrind",
+  "cat": "build",
+  "group": "Debugging",
+  "kind": "tool",
+  "url": "https://valgrind.org/",
+  "what": "A toolkit for finding memory errors, leaks and threading bugs in native programs by running them on a virtual CPU.",
+  "why": "Run it on C and C++ code when you suspect leaks or invalid memory access that ordinary tests do not show.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://valgrind.org/",
+  "tags": [
+    "memory",
+    "c",
+    "cpp"
+  ],
+  "license": "GPL-2.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

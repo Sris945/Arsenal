@@ -1,0 +1,21 @@
+{
+  "id": "remix",
+  "name": "Remix",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://remix.run/",
+  "what": "A React framework built around web standards, with nested routes, loaders and actions for data and forms.",
+  "why": "Use it when you like React but want routing, data loading and forms handled by the framework.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://remix.run/",
+  "tags": [
+    "react",
+    "routing",
+    "ssr"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

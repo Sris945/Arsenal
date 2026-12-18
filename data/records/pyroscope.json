@@ -1,0 +1,20 @@
+{
+  "id": "pyroscope",
+  "name": "Grafana Pyroscope",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "service",
+  "url": "https://grafana.com/oss/pyroscope/",
+  "what": "A continuous profiling database that shows which functions burn CPU and memory in production, as flame graphs over time.",
+  "why": "Add it when metrics say a service is slow but not why, and you want to see the hot code paths.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://grafana.com/oss/pyroscope/",
+  "tags": [
+    "profiling",
+    "flamegraph"
+  ],
+  "license": "AGPL-3.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "growthbook",
+  "name": "GrowthBook",
+  "cat": "devops",
+  "group": "Platform engineering",
+  "kind": "service",
+  "url": "https://www.growthbook.io/",
+  "what": "An open-source feature flag and A/B testing platform that reads results from your own data warehouse.",
+  "why": "Use it when you want experiments analysed on data you already own, not a separate analytics copy.",
+  "cost": "freemium",
+  "status": "active",
+  "source": "https://www.growthbook.io/",
+  "tags": [
+    "feature-flags",
+    "ab-testing"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

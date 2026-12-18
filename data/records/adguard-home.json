@@ -1,0 +1,21 @@
+{
+  "id": "adguard-home",
+  "name": "AdGuard Home",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "service",
+  "url": "https://adguard.com/adguard-home.html",
+  "what": "A self-hosted DNS server that blocks ads and trackers network-wide, with encrypted DNS and per-device rules.",
+  "why": "Pick it over Pi-hole if you want built-in DNS-over-HTTPS and a single binary to run.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://adguard.com/adguard-home.html",
+  "tags": [
+    "dns",
+    "ad-blocking",
+    "homelab"
+  ],
+  "license": "GPL-3.0",
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

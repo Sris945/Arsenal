@@ -1,0 +1,20 @@
+{
+  "id": "stripe",
+  "name": "Stripe",
+  "cat": "automation",
+  "group": "Integration platforms",
+  "kind": "service",
+  "url": "https://stripe.com/docs",
+  "what": "A payments platform with APIs for one-off charges, subscriptions, invoices and payouts, with good developer docs.",
+  "why": "Use it to take card payments without handling card data; fees are a percentage per transaction.",
+  "cost": "paid",
+  "status": "active",
+  "source": "https://stripe.com/docs",
+  "tags": [
+    "payments",
+    "subscriptions",
+    "api"
+  ],
+  "verified": "2026-12-18",
+  "trust": "listed"
+}

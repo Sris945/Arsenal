@@ -1,4 +1,4 @@
-import { COSTS, STATUSES, PLATFORMS, KINDS, safeUrl, matches, parseHash, buildHash, cleanItem, rank, buildRecord, newFileUrl, queryWords } from './filter.js';
+import { COSTS, STATUSES, PLATFORMS, KINDS, safeUrl, matches, decidingWord, parseHash, buildHash, cleanItem, rank, buildRecord, newFileUrl, queryWords } from './filter.js';
 
 const $ = (s) => document.querySelector(s);
 // DOM builder: children are appended as text nodes, never parsed as HTML, so catalogue and visitor text cannot inject markup.
@@ -87,7 +87,8 @@ function render() {
   let pool = allItems().filter((i) => matches(i, { ...f, c: '' }));
   // nothing matched every word: show items that match some of them, and say so
   const loose = Boolean(f.q) && !pool.length && queryWords(f.q).length > 1;
-  if (loose) pool = allItems().filter((i) => matches(i, { ...f, c: '', loose: true }));
+  const must = loose || queryWords(f.q).length > 1 ? decidingWord(allItems(), f.q) : undefined;
+  if (loose) pool = allItems().filter((i) => matches(i, { ...f, c: '', loose: true, must }));
   const shown = f.c ? pool.filter((i) => i.cat === f.c) : pool;
   for (const [id, el] of Object.entries(chipEls)) {
     el.btn.setAttribute('aria-pressed', String((f.c || '') === id));
@@ -108,7 +109,7 @@ function render() {
       [...groups].map(([g, list]) => h('div', { class: 'group', id: gid(cid, g) }, h('h3', {}, g), lazyGrid(f.q ? [...list].sort((a, b) => rank(b, f.q) - rank(a, f.q)) : list)))));
   }
   // a flat strip of the best few, because grouped results can bury the right tool several groups down
-  const near = queryWords(f.q).length ? allItems().filter((i) => matches(i, { ...f, loose: true })) : [];
+  const near = queryWords(f.q).length ? allItems().filter((i) => matches(i, { ...f, loose: true, must })) : [];
   const best = near.length > shown.length || shown.length >= 8 ? near.sort((a, b) => rank(b, f.q) - rank(a, f.q)).slice(0, 6) : [];
   if (best.length) out.unshift(h('section', { class: 'col col--best' }, h('div', { class: 'col__head' }, h('h2', { id: 'h-best' }, 'Best matches'), h('span', { class: 'n' }, String(best.length))), h('div', { class: 'group' }, h('div', { class: 'grid' }, best.map(card)))));
   $('#jump').replaceChildren(h('option', { value: '' }, 'Group'), ...jump);
