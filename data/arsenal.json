@@ -314,9 +314,9 @@
    "id": "antigravity-awesome-skills",
    "name": "Antigravity (Awesome Skills)",
    "cat": "agents",
-   "url": "https://github.com/sickn33/antigravity-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
    "links": [
-    "https://github.com/sickn33/antigravity-awesome-skills"
+    "https://github.com/sickn33/agentic-awesome-skills"
    ],
    "desc": "Listed under IDEs in your stack — it's a skill library that extends Claude Code, Cursor, Gemini CLI with pre-built agentic playbooks. 21,000+ stars. V7.1.0 Stars Patch. Universal across all major AI coding assistants.",
    "tags": [
@@ -326,11 +326,11 @@
     "mit"
    ],
    "from": "snapshot",
+   "status": "active",
    "kind": "IDEs & Coding Assistants",
    "group": "Skills & rules",
    "what": "Listed under IDEs in your stack — it's a skill library that extends Claude Code, Cursor, Gemini CLI with pre-built agentic playbooks.",
    "cost": "unknown",
-   "status": "unclear",
    "verified": null
   },
   {
@@ -444,11 +444,11 @@
     "conversational"
    ],
    "from": "snapshot",
+   "status": "active",
    "kind": "Local LLMs & Inference",
    "group": "Local LLMs",
    "what": "Custom/internal real-time conversational voice model at 7B parameters.",
    "cost": "unknown",
-   "status": "unclear",
    "verified": null
   },
   {
@@ -759,11 +759,11 @@
     "120+-roles"
    ],
    "from": "snapshot",
+   "status": "active",
    "kind": "AI Platform",
    "group": "Agents & orchestration",
    "what": "New open-source project: 120+ specialized AI 'employees' you can drop into Claude Code, Cursor, or any coding tool instantly.",
    "cost": "unknown",
-   "status": "unclear",
    "verified": null
   },
   {
@@ -1718,7 +1718,7 @@
    "what": "A library of animated React components and backgrounds that install as source code you own.",
    "why": "Reach for it when you want copy-in animated React components or backgrounds you can edit directly.",
    "cost": "freemium",
-   "status": "unclear",
+   "status": "active",
    "platforms": [
     "web"
    ],
@@ -1780,7 +1780,7 @@
    "what": "A fully featured React components library with over 120 components and 70 hooks.",
    "why": "Reach for it when building accessible React web apps and you want many components and hooks out of the box.",
    "cost": "open-source",
-   "status": "unclear",
+   "status": "active",
    "platforms": [
     "web",
     "mcp"
@@ -1807,12 +1807,12 @@
     "frontend"
    ],
    "from": "added",
+   "status": "active",
    "kind": "Tailwind UI Component Library",
    "group": "Component libraries",
    "cost": "open-source",
    "license": "MIT",
    "what": "Tailwind CSS component ecosystem with interactive UI components, blocks, templates, Figma design system and React/Svelte integrations.",
-   "status": "unclear",
    "verified": null
   },
   {
