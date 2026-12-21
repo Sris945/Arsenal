@@ -17,22 +17,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           path: trusted
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Gate self-test
         run: node trusted/scripts/check-pr.test.mjs
       - name: AI reviewer self-test
         run: node trusted/scripts/ai-review.test.mjs
+      - name: Unit tests (no network, no built data needed)
+        run: |
+          for t in site/filter.test.mjs scripts/validate-record.test.mjs scripts/gemini-review.test.mjs scripts/mark-reviewed.test.mjs scripts/build-pages.test.mjs scripts/build-reach.test.mjs scripts/mcp-tools.test.mjs; do
+            echo "== $t"; node "trusted/$t"
+          done
       - name: Check the changed records
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
@@ -42,3 +47,5 @@ jobs:
           rm -rf trusted/data/records
           cp -R data/records trusted/data/records
           node trusted/scripts/build-data.mjs
+      - name: Search regression test (needs the catalogue built above)
+        run: node trusted/scripts/search.test.mjs
