@@ -1,5 +1,5 @@
 # Advisory AI review of contributed records. It never approves, merges, labels or edits anything:
-# it posts (or updates) one comment. It does nothing until the ANTHROPIC_API_KEY secret exists.
+# it posts (or updates) one comment. It does nothing until the GEMINI_API_KEY secret exists.
 #
 # Why workflow_run: it runs this file from the default branch with the secret available, even
 # for fork PRs, and only after "PR check" has passed. The PR's code is never checked out or run:
@@ -38,12 +38,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm ci --ignore-scripts --prefix scripts/ai-review
       - run: node scripts/ai-review/review.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           PR_NUMBER: ${{ inputs.pr_number }}
-          # Optional repo variable. Empty means the default model; claude-haiku-5-5 is much cheaper.
+          # Optional repo variable. Empty means the default model (see scripts/ai-review/gemini.mjs).
           ARSENAL_REVIEW_MODEL: ${{ vars.ARSENAL_REVIEW_MODEL }}

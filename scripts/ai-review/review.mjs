@@ -1,35 +1,25 @@
 // Advisory AI review of the records in a pull request. Runs from the default branch (never PR code) and only READS the PR's
 // record files as data. It posts or updates ONE comment. It cannot approve, label, merge or edit anything.
-//   CI:     env GITHUB_TOKEN, GITHUB_REPOSITORY, ANTHROPIC_API_KEY, and HEAD_SHA (workflow_run) or PR_NUMBER (manual run)
+//   CI:     env GITHUB_TOKEN, GITHUB_REPOSITORY, GEMINI_API_KEY, and HEAD_SHA (workflow_run) or PR_NUMBER (manual run)
 //   local:  node scripts/ai-review/review.mjs --local data/records/jest.json [--dry-run]   (no GitHub; --dry-run skips the model)
 import { readFileSync } from 'node:fs';
 import { basename } from 'node:path';
 import { validateRecord } from '../validate-record.mjs';
+import { makeGeminiCall, DEFAULT_MODEL } from './gemini.mjs';
 import { MARKER, MAX_RUNS, SAFE_ID, reviewOne, renderComment, buildPrompt, findCandidates, fetchPageText, SYSTEM, schema } from './core.mjs';
 
-const MODEL = process.env.ARSENAL_REVIEW_MODEL || 'claude-opus-5-5'; // set ARSENAL_REVIEW_MODEL=claude-haiku-5-5 for a much cheaper review
+const MODEL = process.env.ARSENAL_REVIEW_MODEL || DEFAULT_MODEL;
 const args = process.argv.slice(2), flag = (n) => args.includes(n), opt = (n) => args[args.indexOf(n) + 1];
 const DRY = flag('--dry-run');
 const catalogue = JSON.parse(readFileSync(new URL('../../data/arsenal.json', import.meta.url), 'utf8'));
 const cats = Object.keys(catalogue.collections);
 
-async function makeCallModel() {
-  const { default: Anthropic } = await import('@anthropic-ai/sdk');
-  const client = new Anthropic(); // reads ANTHROPIC_API_KEY from the environment
-  return async (system, user, sch) => {
-    const res = await client.messages.create({
-      model: MODEL, max_tokens: 4000, system,
-      output_config: { effort: 'low', format: { type: 'json_schema', schema: sch } },
-      messages: [{ role: 'user', content: user }],
-    });
-    return { stop_reason: res.stop_reason, text: res.content.filter((b) => b.type === 'text').map((b) => b.text).join('') };
-  };
-}
+const makeCallModel = async () => makeGeminiCall({ key: process.env.GEMINI_API_KEY, model: MODEL });
 
 async function main() {
   if (flag('--local')) return local(opt('--local'));
-  const { GITHUB_TOKEN: tok, GITHUB_REPOSITORY: repo, ANTHROPIC_API_KEY: key, HEAD_SHA, PR_NUMBER } = process.env;
-  if (!key && !DRY) { console.log('ANTHROPIC_API_KEY is not set: the AI review is switched off. Nothing to do.'); return; }
+  const { GITHUB_TOKEN: tok, GITHUB_REPOSITORY: repo, GEMINI_API_KEY: key, HEAD_SHA, PR_NUMBER } = process.env;
+  if (!key && !DRY) { console.log('GEMINI_API_KEY is not set: the AI review is switched off. Nothing to do.'); return; }
   if (!tok || !repo) throw new Error('GITHUB_TOKEN and GITHUB_REPOSITORY are required');
   const gh = async (path, init = {}, raw = false) => {
     const r = await fetch(path.startsWith('https://') ? path : `https://api.github.com/repos/${repo}${path}`, { ...init, headers: { authorization: `Bearer ${tok}`, accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', 'x-github-api-version': '2022-11-28', ...(init.body ? { 'content-type': 'application/json' } : {}) } });

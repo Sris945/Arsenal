@@ -1,7 +1,0 @@
-{
-  "name": "arsenal-ai-review",
-  "private": true,
-  "type": "module",
-  "description": "Advisory AI review of record PRs. Its only dependency is the Anthropic SDK, pinned and locked.",
-  "dependencies": { "@anthropic-ai/sdk": "1.21.0" }
-}
