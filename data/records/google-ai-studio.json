@@ -1,0 +1,28 @@
+{
+  "id": "google-ai-studio",
+  "name": "Google AI Studio",
+  "cat": "ai",
+  "group": "Hosting & APIs",
+  "kind": "service",
+  "url": "https://aistudio.google.com/",
+  "links": [
+    "https://ai.google.dev/gemini-api/docs/api-key",
+    "https://ai.google.dev/gemini-api/docs/pricing"
+  ],
+  "what": "Google's web workspace for trying Gemini models, and where you create the API key for the Gemini API.",
+  "why": "Reach for it to prototype with Gemini and get a free-tier key for your own app. On the free tier, Google uses your prompts to improve its products.",
+  "cost": "freemium",
+  "price": "Free tier on select models; paid tier billed per token",
+  "status": "active",
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "tags": [
+    "gemini",
+    "llm-api",
+    "free-tier"
+  ],
+  "source": "https://ai.google.dev/gemini-api/docs/pricing",
+  "verified": "2026-12-21"
+}

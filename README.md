@@ -2,7 +2,7 @@
 
 A catalogue of tools, models, agent skills, papers and references worth keeping. Each entry says what it is, when to reach for it, what it costs, whether it is still maintained, and when it was last checked.
 
-**1,000 entries** in 12 collections: Build, UI & Design, AI platforms, Agents & skills, Data & Databases, DevOps & Cloud, Automation & No-code, Research, Security, Learning, Life and Saves.
+**1,000+ entries** in 12 collections: Build, UI & Design, AI platforms, Agents & skills, Data & Databases, DevOps & Cloud, Automation & No-code, Research, Security, Learning, Life and Saves.
 
 ## How it works
 

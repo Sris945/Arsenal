@@ -8,7 +8,8 @@
   "links": [
     "https://openrouter.ai/docs",
     "https://openrouter.ai/docs/quickstart",
-    "https://openrouter.ai/models"
+    "https://openrouter.ai/models",
+    "https://openrouter.ai/docs/faq"
   ],
   "what": "Single API endpoint giving access to hundreds of AI models, handling fallbacks automatically and picking cost-effective options.",
   "why": "Reach for it to call many LLM providers through one API endpoint, with automatic fallbacks, instead of integrating each provider separately.",
@@ -25,6 +26,7 @@
     "model-routing"
   ],
   "source": "https://openrouter.ai/docs/quickstart",
-  "verified": "2026-12-04",
-  "trust": "listed"
+  "verified": "2026-12-21",
+  "trust": "listed",
+  "price": "Free models: 50 requests/day, or 1,000/day after buying 10+ credits"
 }

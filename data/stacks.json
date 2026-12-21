@@ -97,5 +97,18 @@
       { "id": "mit-ocw", "role": "Free university course material" },
       { "id": "roadmap-sh", "role": "A map of what to learn next" }
     ]
+  },
+  {
+    "id": "free-llm-apis",
+    "title": "Get a free API key for language models",
+    "blurb": "Five hosted services that give out a free API key, and one way to need no key. Free tiers change often, so check each page. Google says its free tier uses your prompts to improve its products: send nothing private.",
+    "items": [
+      { "id": "google-ai-studio", "role": "Gemini API key; free tier uses your prompts to improve Google products" },
+      { "id": "groq", "role": "Fast open-model inference; free plan with per-model limits" },
+      { "id": "cloudflare-workers-ai", "role": "50+ open models; 10,000 Neurons a day free" },
+      { "id": "openrouter", "role": "Many models, one key; free models: 50 a day, 1,000 with credits" },
+      { "id": "nvidia-nim-build-nvidia-com", "role": "Hosted open models; its homepage says free inference" },
+      { "id": "ollama", "role": "No key at all: run open models on your own machine" }
+    ]
   }
 ]

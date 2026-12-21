@@ -1,0 +1,23 @@
+{
+  "id": "cloudflare-workers-ai",
+  "name": "Cloudflare Workers AI",
+  "cat": "ai",
+  "group": "Hosting & APIs",
+  "kind": "service",
+  "url": "https://developers.cloudflare.com/workers-ai/",
+  "what": "Runs 50+ open-source models on serverless GPUs, called from a Worker, Pages or the Cloudflare API, with a free daily allowance.",
+  "why": "Reach for it to call open models without running GPUs yourself. The free allowance is 10,000 Neurons a day, resetting at 00:00 UTC; above that you need the paid plan.",
+  "cost": "freemium",
+  "price": "10,000 Neurons/day free; then $0.011 per 1,000 Neurons",
+  "status": "active",
+  "platforms": [
+    "api"
+  ],
+  "tags": [
+    "open-models",
+    "serverless-gpu",
+    "cloudflare"
+  ],
+  "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+  "verified": "2026-12-21"
+}
