@@ -4,17 +4,20 @@
   "cat": "security",
   "group": "Training & CTF",
   "kind": "service",
-  "url": "https://picoctf.org/",
+  "url": "https://cylabacademy.org/",
   "what": "A free, beginner-friendly capture-the-flag platform from Carnegie Mellon, with an always-open practice gym.",
   "why": "Use it to start learning security through puzzles with no cost and no setup.",
   "cost": "free",
   "status": "active",
-  "source": "https://picoctf.org/",
+  "source": "https://cylabacademy.org/",
   "tags": [
     "ctf",
     "beginner",
     "education"
   ],
-  "verified": "2026-12-16",
-  "trust": "listed"
+  "verified": "2026-12-21",
+  "trust": "listed",
+  "links": [
+    "https://picoctf.org/"
+  ]
 }
