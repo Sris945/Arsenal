@@ -25,5 +25,8 @@
   "mitre-attack": { "cost": "free", "license": "MITRE custom royalty-free licence", "price": "Free for research, development and commercial use under MITRE's licence", "source": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/LICENSE.txt", "checked": "2026-12-07" },
   "stanford-cs224n": { "cost": "free", "price": "Materials free; free 2024 lecture videos on YouTube; Stanford enrolment is paid", "source": "https://web.stanford.edu/class/cs224n/", "checked": "2026-12-07" },
   "mcp-reference-servers": { "cost": "open-source", "license": "Apache-2.0 and MIT", "source": "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE", "checked": "2026-12-07" },
-  "official-mcp-registry": { "cost": "open-source", "license": "Apache-2.0 and MIT", "source": "https://github.com/modelcontextprotocol/registry/blob/main/LICENSE", "checked": "2026-12-07" }
+  "official-mcp-registry": { "cost": "open-source", "license": "Apache-2.0 and MIT", "source": "https://github.com/modelcontextprotocol/registry/blob/main/LICENSE", "checked": "2026-12-07" },
+  "lovable": { "cost":"freemium","price":"Free plan: 5 build credits a day, up to 30 a month","source":"https://lovable.dev/pricing","checked":"2026-12-21" },
+  "flowbite": { "cost":"open-source","license":"MIT","source":"https://github.com/themesberg/flowbite","checked":"2026-12-21" },
+  "uiverse": { "cost":"free","source":"https://uiverse.io/","checked":"2026-12-21" }
 }
