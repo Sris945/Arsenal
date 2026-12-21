@@ -1,0 +1,32 @@
+{
+  "id": "langflow",
+  "name": "Langflow",
+  "cat": "ai",
+  "group": "Platforms & self-hosting",
+  "kind": "tool",
+  "url": "https://langflow.org/",
+  "links": [
+    "https://github.com/langflow-ai/langflow"
+  ],
+  "what": "A low-code visual builder for deploying AI agents, RAG applications and MCP servers, with Python customization.",
+  "why": "Reach for it to prototype and deploy agent or RAG flows visually, then expose them as APIs.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "web",
+    "desktop",
+    "api",
+    "mcp",
+    "self-host"
+  ],
+  "tags": [
+    "rag",
+    "agents",
+    "mcp",
+    "open-source",
+    "low-code"
+  ],
+  "source": "https://langflow.org/",
+  "verified": "2026-12-01"
+}

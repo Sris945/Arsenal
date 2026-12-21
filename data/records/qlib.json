@@ -1,0 +1,26 @@
+{
+  "id": "qlib",
+  "name": "Qlib",
+  "cat": "research",
+  "group": "Tools & ML code",
+  "kind": "framework",
+  "url": "https://github.com/microsoft/qlib",
+  "what": "An open-source, AI-oriented quantitative investment platform for ML-based quant research, from idea to production.",
+  "why": "Reach for it to build and backtest machine-learning quant models on financial data in Python.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "cli"
+  ],
+  "install": "pip install pyqlib",
+  "tags": [
+    "quant",
+    "finance",
+    "machine-learning",
+    "reinforcement-learning",
+    "trading"
+  ],
+  "source": "https://github.com/microsoft/qlib",
+  "verified": "2026-12-01"
+}

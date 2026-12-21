@@ -40,7 +40,7 @@ See `scripts/validate-record.mjs` for the full rules. A minimal entry:
 
 ## Trust levels
 
-- `reviewed`: the maintainer checked the entry against its source.
+- `reviewed`: the maintainer checked the entry against its source. The maintainer sets it with `node scripts/mark-reviewed.mjs <id>...`, which edits only `trust` and `verified` in the record.
 - `listed`: it passed the automated checks (valid format, link responds). Costs, licences and descriptions may still be wrong, so check before relying on them.
 - `flagged`: a known risk.
 

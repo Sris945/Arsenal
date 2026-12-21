@@ -1,0 +1,25 @@
+{
+  "id": "dify",
+  "name": "Dify",
+  "cat": "ai",
+  "group": "Platforms & self-hosting",
+  "kind": "tool",
+  "url": "https://dify.ai/",
+  "links": [
+    "https://github.com/langgenius/dify"
+  ],
+  "what": "A platform for building agentic workflows and RAG pipelines, with broad model and tool support, deployable on cloud, VPC or self-hosted.",
+  "why": "Reach for it to build and ship LLM apps, RAG pipelines and agent workflows on one platform, in the cloud or self-hosted.",
+  "cost": "source-available",
+  "price": "Apache 2.0 plus conditions: no multi-tenant hosting without a commercial licence",
+  "license": "Modified Apache 2.0",
+  "status": "active",
+  "tags": [
+    "llmops",
+    "self-hosted",
+    "observability",
+    "rag"
+  ],
+  "source": "https://dify.ai/",
+  "verified": "2026-12-01"
+}

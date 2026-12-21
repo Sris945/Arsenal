@@ -1,0 +1,22 @@
+{
+  "id": "seclists",
+  "name": "SecLists",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "dataset",
+  "url": "https://github.com/danielmiessler/SecLists",
+  "what": "A collection of lists used in security assessments: usernames, passwords, URLs, sensitive-data patterns, fuzzing payloads and web shells.",
+  "why": "Reach for it when you need wordlists, payloads and sensitive-data patterns for authorised security testing, all in one repository.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "tags": [
+    "pentest",
+    "wordlists",
+    "payloads",
+    "3gib",
+    "mit"
+  ],
+  "source": "https://github.com/danielmiessler/SecLists",
+  "verified": "2026-12-01"
+}

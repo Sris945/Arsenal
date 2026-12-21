@@ -1,0 +1,27 @@
+{
+  "id": "ollama",
+  "name": "Ollama",
+  "cat": "build",
+  "group": "Local LLMs",
+  "kind": "tool",
+  "url": "https://ollama.com/",
+  "links": [
+    "https://github.com/ollama/ollama"
+  ],
+  "what": "A tool for running open AI models locally or in the cloud, with a model library and downloads.",
+  "why": "Reach for it to run the latest open models privately on your own machine, or in the cloud.",
+  "cost": "open-source",
+  "license": "MIT",
+  "status": "active",
+  "platforms": [
+    "self-host"
+  ],
+  "tags": [
+    "llama3",
+    "mistral",
+    "cli",
+    "openai-compatible"
+  ],
+  "source": "https://ollama.com/",
+  "verified": "2026-12-01"
+}

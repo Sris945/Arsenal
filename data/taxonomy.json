@@ -38,7 +38,6 @@
     "build/Local LLMs": [
       "huggingface-starcoder",
       "lm-studio",
-      "ollama",
       "personaplex-7b"
     ],
     "build/Automation": [
@@ -109,8 +108,6 @@
       "anythingllm",
       "atxp-chat",
       "comfyui",
-      "dify",
-      "langflow",
       "librechat",
       "nvidia-nim-build-nvidia-com",
       "perplexica",
@@ -153,11 +150,9 @@
     "research/Tools & ML code": [
       "urban-export",
       "evolving-ai-master-hyperrealistic-prompt",
-      "train-llm-from-scratch",
-      "qlib"
+      "train-llm-from-scratch"
     ],
     "security/Tools & OSINT": [
-      "seclists",
       "osiris-oss-palantir",
       "wuzen-panel-android-apk-builder"
     ],
@@ -192,8 +187,6 @@
       "mbti-result-intp-intj",
       "fmhy-free-media-heckyeah"
     ],
-    "automation/Workflow engines": [
-      "n8n"
-    ]
+    "automation/Workflow engines": []
   }
 }

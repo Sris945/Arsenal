@@ -192,13 +192,6 @@ Everything below is carried over from the live page, including descriptions, lin
 
 ### Local LLMs & Inference
 
-#### Ollama
-**Link:** https://ollama.ai/
-**Additional links:** https://ollama.ai/ · https://github.com/ollama/ollama
-**Description:** Run Llama 3, Mistral, Qwen, DeepSeek, Phi, Gemma locally via CLI. `ollama run llama3` is all it takes. REST API compatible with OpenAI format — drop-in for SAGE's Ollama-first architecture. macOS, Linux, Windows.
-**Tags:** llama3 mistral CLI OpenAI-compatible
-**Note / Source:** Primary link is Ollama; companion link is GitHub.
-
 #### LM Studio
 **Link:** https://lmstudio.ai/
 **Description:** GUI for discovering, downloading and running GGUF models locally. Built-in chat UI, local server with OpenAI-compatible API, model performance metrics. Easiest way to get started with local inference on desktop.
@@ -224,13 +217,6 @@ Everything below is carried over from the live page, including descriptions, lin
 **Description:** Visual drag-drop automation with 1,500+ app integrations. More powerful than Zapier for complex branching logic. Free tier: 1,000 ops/month. Handles webhooks, HTTP requests, data transformation natively.
 **Tags:** 1500+-apps webhooks no-code branching
 **Note / Source:** From tool_stack.txt · Updated 01/02/2026
-
-#### n8n
-**Link:** https://n8n.io/
-**Additional links:** https://n8n.io/ · https://github.com/n8n-io/n8n
-**Description:** Open-source workflow automation — self-host on your VPS for free. Code nodes (JS/Python) for custom logic. Native AI Agent nodes with LangChain integration. Docker: `docker run -it --rm -p 5678:5678 n8nio/n8n`.
-**Tags:** self-hosted open-source code-nodes LangChain
-**Note / Source:** Primary link is n8n; companion link is GitHub.
 
 #### Zapier + UiPath + Power Automate
 **Link:** https://zapier.com/
@@ -281,20 +267,6 @@ Everything below is carried over from the live page, including descriptions, lin
 ## AI Platforms & Tools
 
 ### AI Platform
-
-#### Langflow
-**Link:** https://langflow.org/
-**Additional links:** https://langflow.org/ · https://github.com/langflow-ai/langflow
-**Description:** Drag-and-drop canvas for building RAG and agent apps. Visual pipeline + code when needed. Exports as API or Python. Native integrations with every vector DB. Deploy as MCP server. 95K+ downloads/month. v1.9.1.
-**Tags:** RAG agents MCP open-source 95K/mo-dl
-**Note / Source:** Live page describes it as replacing Relevance AI.
-
-#### Dify
-**Link:** https://dify.ai/
-**Additional links:** https://dify.ai/ · https://github.com/langgenius/dify
-**Description:** Complete backend for building and shipping LLM apps — prompt management, RAG, agents, observability, workflow builder + API gateway. Self-hosted or cloud. Open source core.
-**Tags:** LLMOps self-hosted observability RAG
-**Note / Source:** Live page describes it as replacing Humanloop + LangSmith.
 
 #### ComfyUI
 **Link:** https://github.com/comfyanonymous/ComfyUI
@@ -365,12 +337,6 @@ Everything below is carried over from the live page, including descriptions, lin
 ## Open Source Repos
 
 ### Security OSS
-
-#### SecLists
-**Link:** https://github.com/danielmiessler/SecLists
-**Description:** The Pentester's Companion. Usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and more. Maintained by Daniel Miessler, Jason Haddix, Ignacio Portal, g0tmi1k. MIT License.
-**Tags:** pentest wordlists payloads 3GiB MIT
-**Note / Source:** Clone: `git clone --depth 1 https://github.com/danielmiessler/SecLists.git`
 
 ### ML OSS
 
@@ -739,13 +705,6 @@ Everything below is carried over from the live page, including descriptions, lin
 **Description:** Microsoft Playwright command-line interface designed for coding agents. Provides token-efficient browser automation, screenshots, snapshots, selectors, sessions, test generation and installable skills without loading a large MCP tool schema into model context.
 **Tags:** playwright browser automation testing claude-code coding-agent cli e2e
 **Note / Source:** High-priority addition because it complements Claude Code and other coding agents with browser verification and testing.
-
-### Qlib
-**Subcategory / Type:** Quant Finance / ML Research
-**Link:** https://github.com/microsoft/qlib
-**Description:** Microsoft's AI-oriented quantitative investment platform for research and production. Supports supervised learning, market dynamics modelling, reinforcement learning and automated R&D workflows, with datasets and tooling for quantitative research.
-**Tags:** qlib quant finance machine-learning reinforcement-learning research trading
-**Note / Source:** Especially relevant to the Arsenal because it bridges ML research, quantitative finance and production experimentation.
 
 ### Hermes Agent
 **Subcategory / Type:** Autonomous Agent / Memory / Skills
