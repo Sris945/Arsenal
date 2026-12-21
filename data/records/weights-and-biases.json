@@ -24,7 +24,8 @@
     "llm-evaluation"
   ],
   "source": "https://wandb.ai/",
-  "cost": "unknown",
-  "verified": "2026-12-04",
-  "trust": "listed"
+  "cost": "freemium",
+  "verified": "2026-12-21",
+  "trust": "listed",
+  "price": "Free plan; paid plans on its pricing page"
 }
