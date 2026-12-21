@@ -1,0 +1,20 @@
+{
+  "id": "akii-seo-ai-search-optimizer",
+  "name": "Akii SEO & AI Search Optimizer",
+  "cat": "agents",
+  "group": "Skills & plugins",
+  "kind": "plugin",
+  "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+  "what": "An open-source Claude Code plugin with skills for technical SEO audits, structured data and search visibility.",
+  "why": "Use it to audit a site or repository and prepare page-specific JSON-LD from the content the page presents.",
+  "cost": "open-source",
+  "status": "active",
+  "tags": [
+    "claude-code",
+    "seo",
+    "structured-data"
+  ],
+  "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/releases/tag/v3.0.4",
+  "verified": "2026-12-14",
+  "license": "MIT"
+}
