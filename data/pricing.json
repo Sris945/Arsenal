@@ -29,5 +29,8 @@
   "lovable": { "cost":"freemium","price":"Free plan: 5 build credits a day, up to 30 a month","source":"https://lovable.dev/pricing","checked":"2026-12-21" },
   "flowbite": { "cost":"open-source","license":"MIT","source":"https://github.com/themesberg/flowbite","checked":"2026-12-21" },
   "uiverse": { "cost":"free","source":"https://uiverse.io/","checked":"2026-12-21" },
-  "nvidia-nim-build-nvidia-com": { "cost":"freemium","price":"Free prototyping API with the free Developer Program; production is licensed","source":"https://docs.api.nvidia.com/nim/docs/product","checked":"2026-12-21" }
+  "nvidia-nim-build-nvidia-com": { "cost":"freemium","price":"Free prototyping API with the free Developer Program; production is licensed","source":"https://docs.api.nvidia.com/nim/docs/product","checked":"2026-12-21" },
+  "park-ui": { "cost":"open-source","license":"MIT","source":"https://github.com/chakra-ui/park-ui","checked":"2026-12-21" },
+  "autoresearch-karpathy": { "cost":"open-source","license":"MIT","source":"https://github.com/karpathy/autoresearch","checked":"2026-12-21" },
+  "web-design-guidelines": { "cost":"open-source","license":"MIT","source":"https://github.com/vercel-labs/agent-skills","checked":"2026-12-21" }
 }
