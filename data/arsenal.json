@@ -703,8 +703,8 @@
    "group": "Platforms & self-hosting",
    "what": "build.nvidia.com provides free inference endpoints with leading models, plus agentic skills and blueprints.",
    "why": "Reach for it to try hosted models through inference endpoints, or to find blueprints and DGX Station playbooks.",
-   "cost": "free",
-   "price": "Homepage says 'Free inference with leading models'; no pricing page linked",
+   "cost": "freemium",
+   "price": "Free prototyping API with the free Developer Program; production is licensed",
    "status": "unclear",
    "platforms": [
     "web",

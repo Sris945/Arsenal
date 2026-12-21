@@ -28,5 +28,6 @@
   "official-mcp-registry": { "cost": "open-source", "license": "Apache-2.0 and MIT", "source": "https://github.com/modelcontextprotocol/registry/blob/main/LICENSE", "checked": "2026-12-07" },
   "lovable": { "cost":"freemium","price":"Free plan: 5 build credits a day, up to 30 a month","source":"https://lovable.dev/pricing","checked":"2026-12-21" },
   "flowbite": { "cost":"open-source","license":"MIT","source":"https://github.com/themesberg/flowbite","checked":"2026-12-21" },
-  "uiverse": { "cost":"free","source":"https://uiverse.io/","checked":"2026-12-21" }
+  "uiverse": { "cost":"free","source":"https://uiverse.io/","checked":"2026-12-21" },
+  "nvidia-nim-build-nvidia-com": { "cost":"freemium","price":"Free prototyping API with the free Developer Program; production is licensed","source":"https://docs.api.nvidia.com/nim/docs/product","checked":"2026-12-21" }
 }
