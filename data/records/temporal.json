@@ -14,7 +14,7 @@
   "why": "The README says it lets developers build scalable applications without sacrificing productivity or reliability. A local dev server starts with 'temporal server start-dev'.",
   "cost": "open-source",
   "license": "The MIT License",
-  "status": "unclear",
+  "status": "active",
   "platforms": [
     "cli",
     "web",
@@ -28,6 +28,6 @@
     "go"
   ],
   "source": "https://github.com/temporalio/temporal",
-  "verified": "2026-12-07",
+  "verified": "2026-12-21",
   "trust": "listed"
 }
