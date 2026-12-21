@@ -16,5 +16,6 @@
     "cli"
   ],
   "verified": "2026-12-16",
-  "trust": "listed"
+  "trust": "listed",
+  "license": "AGPL-3.0 (client); MIT (warpui crates)"
 }

@@ -5,7 +5,7 @@
   "group": "Time-series & graph",
   "kind": "service",
   "url": "https://www.timescale.com/",
-  "what": "A time-series extension for PostgreSQL that adds fast ingest and time-based queries.",
+  "what": "A time-series extension for PostgreSQL (company now called Tiger Data) that adds fast ingest and time-based queries.",
   "why": "Use it to keep time-series data inside Postgres, with all its tools and SQL.",
   "cost": "freemium",
   "status": "active",
@@ -16,5 +16,6 @@
     "sql"
   ],
   "verified": "2026-12-16",
-  "trust": "listed"
+  "trust": "listed",
+  "license": "Apache-2.0 / Tiger Data License"
 }

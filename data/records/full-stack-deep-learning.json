@@ -5,7 +5,7 @@
   "group": "Courses",
   "kind": "course",
   "url": "https://fullstackdeeplearning.com/",
-  "what": "A free course on building and deploying real deep-learning and LLM applications, beyond model training.",
+  "what": "A free course on building and deploying deep-learning applications beyond model training; the 2022 edition is online, with LLM material in a separate 2023 LLM Bootcamp.",
   "why": "Use it for the practical side: data, tooling, deployment and product thinking.",
   "cost": "free",
   "status": "active",

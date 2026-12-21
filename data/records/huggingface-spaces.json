@@ -5,7 +5,7 @@
   "group": "Hosting & APIs",
   "kind": "service",
   "url": "https://huggingface.co/spaces",
-  "what": "Host and share machine-learning demos and apps built with Gradio, Streamlit or Docker, with a free tier.",
+  "what": "Host and share machine-learning demos and apps built with Gradio, Streamlit, Docker or static HTML. Static Spaces are free; Gradio and Docker Spaces need a paid plan.",
   "why": "Use it to publish a model demo in minutes and let others try it in the browser.",
   "cost": "freemium",
   "status": "active",

@@ -15,7 +15,7 @@
     "service-mesh",
     "hashicorp"
   ],
-  "license": "BSL-1.1",
+  "license": "BUSL-1.1",
   "verified": "2026-12-16",
   "trust": "listed"
 }
