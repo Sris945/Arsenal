@@ -11,7 +11,7 @@
     "https://platform.claude.com/docs/en/agent-sdk/hooks"
   ],
   "what": "Python SDK for Claude Agent, exposing query() and ClaudeSDKClient, with in-process custom tools and hooks.",
-  "why": "Reach for it to run Claude Code-style agents from Python with the Claude Code CLI bundled, custom Python tools as in-process MCP servers, and hooks; the README covers migration from the Claude Code SDK.",
+  "why": "Reach for it to run Claude Code-style agents from Python with custom tools as in-process MCP servers and hooks. The repo is MIT, but its README says use is governed by Anthropic's Commercial Terms of Service.",
   "cost": "open-source",
   "license": "MIT",
   "status": "active",
@@ -23,6 +23,6 @@
     "python"
   ],
   "source": "https://github.com/anthropics/claude-agent-sdk-python",
-  "verified": "2026-12-04",
+  "verified": "2026-12-21",
   "trust": "listed"
 }

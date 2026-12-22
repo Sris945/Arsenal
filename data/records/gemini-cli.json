@@ -10,8 +10,8 @@
     "https://github.com/google-gemini/gemini-cli",
     "https://www.npmjs.com/package/@google/gemini-cli"
   ],
-  "what": "Open-source terminal agent maintained for enterprise Gemini Code Assist workflows on Google Cloud.",
-  "why": "Relevant when your organization has Gemini Code Assist Standard/Enterprise or Code Assist for GitHub. The README says individual free access moved to Antigravity CLI on June 18, 2026.",
+  "what": "Open-source terminal agent for Gemini Code Assist on Google Cloud; its site says it is being replaced by Antigravity.",
+  "why": "Relevant only if your organization has Gemini Code Assist Standard/Enterprise, which keeps access during the transition. The README says individual free access moved to Antigravity CLI on June 18, 2026.",
   "cost": "open-source",
   "license": "Apache-2.0",
   "status": "active",
@@ -25,6 +25,6 @@
     "google"
   ],
   "source": "https://github.com/google-gemini/gemini-cli",
-  "verified": "2026-12-04",
+  "verified": "2026-12-21",
   "trust": "listed"
 }
