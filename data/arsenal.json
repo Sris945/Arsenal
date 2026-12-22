@@ -1784,8 +1784,7 @@
    "what": "Composable, accessible UI components with thoughtful defaults, for building your own design system component library.",
    "why": "Reach for it when you want component code you can customize and extend for your own library or design system.",
    "cost": "open-source",
-   "price": "MIT licence",
-   "license": null,
+   "license": "MIT",
    "status": "active",
    "platforms": [],
    "install": null,
@@ -25513,7 +25512,7 @@
    "trust": "listed",
    "desc": "Reach for it to catch bugs and security issues in PRs with one-click suggested fixes. The FAQ says open-source projects are free and GitLab is supported.",
    "from": "record",
-   "license": "MIT",
+   "license": "Hosted service; repo is MIT",
    "lastPush": "2026-11-10",
    "stars": 1894
   },
