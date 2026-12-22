@@ -6,7 +6,7 @@
   "kind": "agent",
   "url": "https://github.com/SWE-agent/SWE-agent",
   "what": "Princeton and Stanford agent that takes a GitHub issue and tries to fix it by editing and running code in a repo.",
-  "why": "Use it to study or run an autonomous issue-fixing agent and compare it with other coding agents.",
+  "why": "Use it to study or run an autonomous issue-fixing agent and compare it with other coding agents. Its README says development has moved to mini-SWE-agent, which supersedes it.",
   "cost": "open-source",
   "status": "active",
   "platforms": [
@@ -19,6 +19,6 @@
   ],
   "source": "https://github.com/SWE-agent/SWE-agent",
   "license": "MIT",
-  "verified": "2026-12-14",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
