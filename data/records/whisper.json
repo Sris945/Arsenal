@@ -13,7 +13,7 @@
   "why": "The README shows a whisper command-line tool and a Python transcribe() API. It states the code and model weights are released under the MIT License.",
   "cost": "open-source",
   "license": "MIT License",
-  "status": "unclear",
+  "status": "active",
   "platforms": [
     "cli"
   ],
@@ -25,6 +25,6 @@
     "python"
   ],
   "source": "https://github.com/openai/whisper",
-  "verified": "2026-12-07",
+  "verified": "2026-12-22",
   "trust": "listed"
 }

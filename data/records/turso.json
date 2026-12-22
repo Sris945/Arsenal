@@ -6,7 +6,7 @@
   "kind": "service",
   "url": "https://turso.tech/",
   "what": "A hosted SQLite-compatible database built on libSQL, designed to run close to users at the edge.",
-  "why": "Use it when you like SQLite but need a hosted, replicated version for a deployed app.",
+  "why": "Use it when you like SQLite but need a hosted, replicated version for a deployed app. The site now says Turso is part of Supabase.",
   "cost": "freemium",
   "status": "active",
   "source": "https://turso.tech/",
@@ -16,6 +16,6 @@
     "edge"
   ],
   "license": "MIT",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "trust": "listed"
 }

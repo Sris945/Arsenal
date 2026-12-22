@@ -6,9 +6,9 @@
   "kind": "library",
   "url": "https://www.tremor.so/",
   "what": "React components for dashboards, including charts, KPI cards and tables, built on Tailwind CSS and Radix.",
-  "why": "Use it to build an analytics dashboard quickly with consistent styling.",
+  "why": "Use it to build an analytics dashboard quickly with consistent styling. The site says Tremor is joining Vercel; the GitHub repo has had no push since October 2025.",
   "cost": "open-source",
-  "status": "active",
+  "status": "stale",
   "platforms": [
     "web"
   ],
@@ -19,6 +19,6 @@
   ],
   "source": "https://www.tremor.so/",
   "license": "Apache-2.0",
-  "verified": "2026-12-14",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
