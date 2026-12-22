@@ -32,5 +32,12 @@
   "nvidia-nim-build-nvidia-com": { "cost":"freemium","price":"Free prototyping API with the free Developer Program; production is licensed","source":"https://docs.api.nvidia.com/nim/docs/product","checked":"2026-12-21" },
   "park-ui": { "cost":"open-source","license":"MIT","source":"https://github.com/chakra-ui/park-ui","checked":"2026-12-21" },
   "autoresearch-karpathy": { "cost":"open-source","license":"MIT","source":"https://github.com/karpathy/autoresearch","checked":"2026-12-21" },
-  "web-design-guidelines": { "cost":"open-source","license":"MIT","source":"https://github.com/vercel-labs/agent-skills","checked":"2026-12-21" }
+  "web-design-guidelines": { "cost":"open-source","license":"MIT","source":"https://github.com/vercel-labs/agent-skills","checked":"2026-12-21" },
+  "antigravity-awesome-skills": { "cost":"open-source","license":"MIT","source":"https://github.com/sickn33/agentic-awesome-skills","checked":"2026-12-22" },
+  "personaplex-7b": { "cost":"open-source","license":"MIT code; model licence separate","source":"https://github.com/NVIDIA/PersonaPlex","checked":"2026-12-22" },
+  "agency-agents": { "cost":"open-source","license":"MIT","source":"https://github.com/msitarzewski/agency-agents","checked":"2026-12-22" },
+  "ai-agents-for-beginners": { "cost":"free","license":"MIT","source":"https://github.com/microsoft/ai-agents-for-beginners","checked":"2026-12-22" },
+  "fmhy-free-media-heckyeah": { "cost":"free","source":"https://fmhy.net/","checked":"2026-12-22" },
+  "time-complexity-cheat-sheet": { "cost":"free","source":"https://bigocheatsheet.com/","checked":"2026-12-22" },
+  "qualcomm-academy-free-ai-cert": { "cost":"free","source":"https://academy.qualcomm.com/","checked":"2026-12-22" }
 }

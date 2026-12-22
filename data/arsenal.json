@@ -144,7 +144,7 @@
    "kind": "AI-Integrated Development (Vibe Coding)",
    "group": "Vibe coding",
    "what": "Prompt → full React + Supabase app with authentication, database, and deployment.",
-   "why": null,
+   "why": "Reach for it to turn a prompt into a working app without setting up a stack yourself. Starting is free: the free plan gives 5 build credits a day, up to 30 a month.",
    "cost": "freemium",
    "price": "Free plan: 5 build credits a day, up to 30 a month",
    "license": null,
@@ -272,6 +272,7 @@
     "anthropic"
    ],
    "from": "snapshot",
+   "why": "Reach for it to have Claude read and change a codebase from your terminal. It needs a paid Claude plan or API usage; the pricing page lists Pro from $17 a month billed annually.",
    "kind": "IDEs & Coding Assistants",
    "group": "Coding assistants",
    "cost": "paid",
@@ -312,7 +313,7 @@
   },
   {
    "id": "antigravity-awesome-skills",
-   "name": "Antigravity (Awesome Skills)",
+   "name": "Agentic Awesome Skills (formerly Antigravity)",
    "cat": "agents",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "links": [
@@ -327,10 +328,12 @@
    ],
    "from": "snapshot",
    "status": "active",
+   "what": "Library of 3,899+ installable SKILL.md skills for AI coding agents, formerly Antigravity Awesome Skills, now Agentic Awesome Skills.",
+   "why": "Reach for it to find ready-made skills for tasks such as reviewing a pull request or planning a database migration. It lists Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot and others as compatible.",
    "kind": "IDEs & Coding Assistants",
    "group": "Skills & rules",
-   "what": "Listed under IDEs in your stack — it's a skill library that extends Claude Code, Cursor, Gemini CLI with pre-built agentic playbooks.",
-   "cost": "unknown",
+   "cost": "open-source",
+   "license": "MIT",
    "verified": null
   },
   {
@@ -445,10 +448,12 @@
    ],
    "from": "snapshot",
    "status": "active",
+   "what": "NVIDIA research model for real-time, full-duplex speech-to-speech conversation, with persona set by a text role prompt and an audio voice sample.",
+   "why": "Reach for it to experiment with voice agents that listen and talk at once. The code is MIT, but the model weights need you to accept a licence on Hugging Face first.",
    "kind": "Local LLMs & Inference",
    "group": "Local LLMs",
-   "what": "Custom/internal real-time conversational voice model at 7B parameters.",
-   "cost": "unknown",
+   "cost": "open-source",
+   "license": "MIT code; model licence separate",
    "verified": null
   },
   {
@@ -468,6 +473,7 @@
     "export-ppt"
    ],
    "from": "snapshot",
+   "why": "Reach for it to generate a first-draft presentation from a prompt, then edit it. Its page could not be read automatically when checked, so look at current pricing on the site.",
    "kind": "Presentations",
    "group": "Workspace",
    "what": "Gamma: prompt → beautiful presentation with AI.",
@@ -677,11 +683,12 @@
    ],
    "note": "Source: @harshhhgautam + @givemetoools · 33.2K saves",
    "from": "snapshot",
+   "what": "Chat site that offered several premium AI models under one login; its page now says the service has been suspended by its owner.",
+   "why": "Not usable now: the page says \"This service has been suspended by its owner\". Kept so the link is not re-added by mistake.",
+   "status": "shut-down",
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
-   "what": "Access all premium frontier AI models in one place — no individual subscriptions needed.",
    "cost": "unknown",
-   "status": "unclear",
    "verified": null
   },
   {
@@ -763,10 +770,12 @@
    ],
    "from": "snapshot",
    "status": "active",
+   "what": "Collection of specialised AI agent personas, such as frontend, community and QA roles, that you drop into Claude Code, Cursor and other coding tools.",
+   "why": "Reach for it to give a coding agent a ready-made specialist role instead of writing prompts yourself. A companion desktop app browses the roster and installs it into Claude Code, Cursor, Codex and Gemini.",
    "kind": "AI Platform",
    "group": "Agents & orchestration",
-   "what": "New open-source project: 120+ specialized AI 'employees' you can drop into Claude Code, Cursor, or any coding tool instantly.",
-   "cost": "unknown",
+   "cost": "open-source",
+   "license": "MIT",
    "verified": null
   },
   {
@@ -815,6 +824,7 @@
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
    "what": "Vercel's AI program selecting 40 teams for 6 weeks.",
+   "why": "The Vercel homepage no longer mentions this programme in the text I could read, so check Vercel's site for whether applications are open before relying on it.",
    "cost": "free",
    "price": "No fee or equity taken; credits-based programme, applications by cohort",
    "status": "unclear",
@@ -864,6 +874,8 @@
    ],
    "note": "Source: @deon_tech · 1,403 saves",
    "from": "snapshot",
+   "what": "Autonomous vulnerability-discovery agent with a staged detect-then-validate pipeline, built on a Rust, Apache-2.0 base.",
+   "why": "Reach for it only to test software you own or are authorised to test. The README calls it a working harness with real gaps, not polished software.",
    "kind": "MCP Project",
    "group": "Agents & orchestration",
    "license": "Apache-2.0",
@@ -871,8 +883,7 @@
    "status": "active",
    "lastPush": "2026-10-03",
    "stars": 507,
-   "verified": "2026-12-01",
-   "what": "Mantis Hack"
+   "verified": "2026-12-01"
   },
   {
    "id": "fmhy-free-media-heckyeah",
@@ -891,9 +902,11 @@
    ],
    "note": "Source: @ariacodez — 27.4K saves",
    "from": "snapshot",
+   "what": "Large community index of links to free software, media and other resources.",
+   "why": "Use it as a starting point for finding free resources. It only links to other sites, so check each one and the licence of anything you download.",
    "kind": "Resource",
    "group": "Saves",
-   "what": "The largest collection of free resources on the internet.",
+   "cost": "free",
    "verified": null
   },
   {
@@ -996,9 +1009,10 @@
     "trick"
    ],
    "from": "snapshot",
+   "what": "Shortcut folder that lists all Windows Control Panel settings in one place, made by creating a folder named GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}.",
+   "why": "Use it to reach every Control Panel setting from one folder. Wikipedia calls it the Windows Master Control Panel shortcut and says it works on Windows Vista and later, including 10 and 11.",
    "kind": "Windows Tip",
    "group": "Networking & OS",
-   "what": "Create a folder named exactly: `GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}` — Hit Enter.",
    "cost": "unknown",
    "status": "unclear",
    "verified": null,
@@ -1020,6 +1034,7 @@
     "free-tier"
    ],
    "from": "snapshot",
+   "why": "Reach for it to run circuits on IBM quantum hardware through the IBM Quantum Platform; you sign in with an IBM account. The page highlights its Nighthawk processor.",
    "kind": "Platform",
    "group": "Courses & certs",
    "what": "Access the world's largest fleet of utility-scale quantum computers.",
@@ -1042,8 +1057,10 @@
     "ai-fundamentals"
    ],
    "from": "snapshot",
+   "why": "Reach for it for free introductory AI training. The Academy also lists paid courses, so check that the course you pick is marked free.",
    "kind": "Certification",
    "group": "Courses & certs",
+   "cost": "free",
    "what": "Free AI Upskilling Certificate: Technical Foundations.",
    "verified": null
   },
@@ -1064,8 +1081,10 @@
    ],
    "note": "Source: @projectnest.dev · 29.4K saves",
    "from": "snapshot",
+   "why": "Use it as a quick lookup of time and space complexity for common algorithms and data structures, for example when preparing for technical interviews.",
    "kind": "Reference",
    "group": "References",
+   "cost": "free",
    "what": "Reference for common Big-O patterns such as O(n), O(n²) nested loops, O(log n) halving, O(n log n) divide-and-conquer, plus recurrence examples.",
    "verified": null
   },
@@ -1086,6 +1105,7 @@
    ],
    "note": "Source: @fitandfearlessankit · 75.4K saves",
    "from": "snapshot",
+   "why": "Use it to practise coding-interview problems grouped by pattern. The page is script-rendered, so check the site for its current content and any paid plans.",
    "kind": "Reference",
    "group": "References",
    "what": "Eight patterns that cover a large fraction of common LeetCode problems.",
@@ -1093,7 +1113,7 @@
   },
   {
    "id": "database-iceberg",
-   "name": "Database Iceberg",
+   "name": "DB-Engines",
    "cat": "learning",
    "url": "https://db-engines.com/",
    "links": [
@@ -1108,9 +1128,10 @@
    ],
    "note": "Source: @lewismenelaws · 3.9K likes",
    "from": "snapshot",
+   "what": "DB-Engines is an initiative that collects and presents information on relational and NoSQL database management systems.",
+   "why": "Use it to look up and compare database systems. The old description called this link a \"database iceberg\", which the site is not.",
    "kind": "Reference",
    "group": "References",
-   "what": "The complete database iceberg from PostgreSQL, MySQL, MongoDB, Redis, SQLite at the tip down to obscure deep-tier databases.",
    "verified": null
   },
   {
@@ -1232,6 +1253,7 @@
     "developer-tools"
    ],
    "from": "added",
+   "why": "Reach for it to find community-made rules, plugins and prompts for Cursor. The site blocked automated reading, so check each item's source before using it.",
    "kind": "Cursor Rules / Plugins / Prompts",
    "group": "Skills & rules",
    "what": "Community directory for Cursor plugins, rules, prompts and reusable configurations.",
@@ -1407,6 +1429,7 @@
     "inspiration"
    ],
    "from": "added",
+   "why": "Use it to copy ready-made UI elements such as buttons, loaders and cards as HTML/CSS, Tailwind, React or Figma. The elements are community-contributed, so check each one's terms.",
    "kind": "UI Component Library / Inspiration",
    "group": "Component libraries",
    "cost": "free",
@@ -1469,6 +1492,8 @@
     "skill"
    ],
    "from": "added",
+   "what": "Vercel's agent skill that reviews UI code against the Web Interface Guidelines.",
+   "why": "Use it to have an agent audit your UI code for interface and accessibility problems when you ask it to review your UI. It is one skill in the vercel-labs/agent-skills repo.",
    "kind": "Agent Skill / UI Audit",
    "group": "Skills & rules",
    "status": "active",
@@ -1476,8 +1501,7 @@
    "stars": 35277,
    "verified": "2026-12-01",
    "cost": "open-source",
-   "license": "MIT",
-   "what": "Vercel's official collection of agent skills"
+   "license": "MIT"
   },
   {
    "id": "awesome-design-skills",
@@ -1499,6 +1523,8 @@
     "frontend"
    ],
    "from": "added",
+   "what": "Curated registry of 67 design-system skill files for AI coding tools such as Claude Design, Google Stitch, Codex and Cursor.",
+   "why": "Use it to pull a ready-made design skill into a project with one npx typeui.sh pull command. Each skill ships a SKILL.md for agents and a DESIGN.md for humans.",
    "kind": "Agent Skills / Design Systems",
    "group": "Skills & rules",
    "license": "MIT",
@@ -1506,8 +1532,7 @@
    "status": "active",
    "lastPush": "2026-06-28",
    "stars": 3855,
-   "verified": "2026-12-01",
-   "what": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools"
+   "verified": "2026-12-01"
   },
   {
    "id": "image-to-code",
@@ -1530,6 +1555,7 @@
    ],
    "note": "Moved: image-to-code now lives in Leonxlnx/imagegen-skills (taste-skill 2.1.1+). Grouped under the Taste Skill ecosystem",
    "from": "added",
+   "why": "Reach for it to have an agent generate design images first (website comps, app screens, brand kits) and then build the site to match. These skills moved here from taste-skill in October 2026.",
    "kind": "Agent Skill / Image-to-Frontend",
    "group": "Skills & rules",
    "license": "MIT",
@@ -1658,6 +1684,8 @@
     "anthropic"
    ],
    "from": "added",
+   "what": "Curated list of skills, agents, status lines, developer tooling and plugins for Claude Code; the README says it is not affiliated with Anthropic.",
+   "why": "Use it to discover community add-ons for Claude Code. The CC BY-NC-ND licence bars commercial use and derivatives.",
    "kind": "Claude Code Ecosystem / Skills / MCP",
    "group": "Ecosystem lists",
    "license": "CC BY-NC-ND 4.0",
@@ -1666,8 +1694,7 @@
    "stars": 59143,
    "verified": "2026-12-01",
    "cost": "free",
-   "price": "Free to read; the licence bars commercial use and derivatives",
-   "what": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins"
+   "price": "Free to read; the licence bars commercial use and derivatives"
   },
   {
    "id": "pilotdeck",
@@ -1689,6 +1716,8 @@
     "productivity"
    ],
    "from": "added",
+   "what": "Open-source agent operating system from OpenBMB built around a \"WorkSpace\", with persistent memory for long-running tasks.",
+   "why": "Reach for it to run long tasks in a persistent workspace with memory. Version 2.0 added one-click install and Word, Excel and PowerPoint skills. It is AGPL-3.0, so check that before using it in a product.",
    "kind": "Agent OS / Productivity / Memory",
    "group": "Agents & orchestration",
    "license": "AGPL-3.0",
@@ -1696,8 +1725,7 @@
    "status": "active",
    "lastPush": "2026-11-27",
    "stars": 5052,
-   "verified": "2026-12-01",
-   "what": "Task-oriented AI Agent productivity platform"
+   "verified": "2026-12-01"
   },
   {
    "id": "react-bits",
@@ -1814,6 +1842,7 @@
    ],
    "from": "added",
    "status": "active",
+   "why": "Use it for ready-made Tailwind CSS components, blocks and templates, with React and Svelte integrations. The core library on GitHub is MIT-licensed. The site blocked automated reading.",
    "kind": "Tailwind UI Component Library",
    "group": "Component libraries",
    "cost": "open-source",
@@ -2115,6 +2144,8 @@
     "agents"
    ],
    "from": "added",
+   "what": "Local-first AI memory that stores conversation history verbatim and retrieves it with semantic search, with a pluggable backend and no API calls.",
+   "why": "Reach for it to give an agent long-term memory without sending data out. The README reports 96.6% R@5 on LongMemEval (its own claim) and warns that other websites using its name are impostors.",
    "kind": "Local AI Memory / RAG / MCP",
    "group": "Agents & orchestration",
    "license": "MIT",
@@ -2122,8 +2153,7 @@
    "status": "active",
    "lastPush": "2026-12-01",
    "stars": 60773,
-   "verified": "2026-12-01",
-   "what": "The best-benchmarked open-source AI memory system. And it's free."
+   "verified": "2026-12-01"
   },
   {
    "id": "ai-agents-for-beginners",
@@ -2144,8 +2174,11 @@
     "course"
    ],
    "from": "added",
+   "why": "Suits developers starting out with agents: the course covers agentic frameworks, tool use, agentic RAG, planning and multi-agent systems. It is Microsoft's, MIT-licensed, and translated into many languages.",
    "kind": "AI Agents Course",
    "group": "Courses & certs",
+   "cost": "free",
+   "license": "MIT",
    "what": "Microsoft's practical course for learning AI agent fundamentals, agentic frameworks, design patterns, tool use, agentic RAG, trustworthy agents, planning, multi-agent systems and related concepts, wit",
    "verified": null
   },
