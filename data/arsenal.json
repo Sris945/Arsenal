@@ -926,9 +926,9 @@
     "foundational"
    ],
    "from": "snapshot",
+   "what": "The Transformer architecture, built on attention alone with no recurrence or convolution. It is the base of most modern large language models.",
    "kind": "Foundational",
    "group": "Papers",
-   "what": "The Transformer architecture — foundation of all modern LLMs.",
    "verified": null
   },
   {
