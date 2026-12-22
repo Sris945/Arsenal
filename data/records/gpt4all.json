@@ -6,9 +6,9 @@
   "kind": "tool",
   "url": "https://www.nomic.ai/gpt4all",
   "what": "A desktop app that runs open language models locally and privately on ordinary hardware.",
-  "why": "Use it for a simple, offline chat app with local documents and no account.",
+  "why": "Use it for a simple, offline chat app with local documents and no account. The GitHub repo has had no push since May 2025.",
   "cost": "open-source",
-  "status": "active",
+  "status": "stale",
   "source": "https://www.nomic.ai/gpt4all",
   "tags": [
     "local",
@@ -16,6 +16,6 @@
     "privacy"
   ],
   "license": "MIT",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
