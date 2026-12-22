@@ -848,6 +848,8 @@
    ],
    "note": "Source: @marc.kbf",
    "from": "snapshot",
+   "what": "Hand-written PyTorch code that takes a language model from raw text and pretraining through fine-tuning and reinforcement learning to chat.",
+   "why": "Reach for it to learn how an LLM is trained end to end by reading each algorithm in plain PyTorch, without trl, peft or transformers. Small models can train on a laptop CPU or a single GPU.",
    "kind": "ML OSS",
    "group": "Tools & ML code",
    "license": "MIT",
@@ -855,8 +857,7 @@
    "status": "active",
    "lastPush": "2026-11-16",
    "stars": 13347,
-   "verified": "2026-12-01",
-   "what": "A straightforward method for training your LLM, from downloading data to generating text."
+   "verified": "2026-12-01"
   },
   {
    "id": "mantis-hack",
@@ -4153,7 +4154,7 @@
    "what": "Microsoft's multi-agent framework, now archived and no longer maintained; Microsoft Agent Framework is its successor.",
    "why": "Not recommended for new projects. The README points new users to Microsoft Agent Framework and existing users to a migration guide.",
    "cost": "open-source",
-   "license": "CC-BY-4.0",
+   "license": "MIT (code); CC-BY-4.0 (docs)",
    "status": "archived",
    "tags": [
     "multi-agent",
@@ -6347,7 +6348,7 @@
    "what": "Semantic code analysis engine that lets you write queries against code as if it were data to find vulnerability variants.",
    "why": "Use it to write or run queries that find a class of vulnerability across a codebase; the page says it is free for research and open source, and other uses need sales contact.",
    "cost": "freemium",
-   "license": "MIT",
+   "license": "Queries MIT; CLI under GitHub terms",
    "status": "active",
    "platforms": [
     "cli",
@@ -22986,7 +22987,7 @@
    "trust": "listed",
    "desc": "Reach for it to review PRs across multiple repos and enforce standards. Its open-source PR-Agent is a separate, MIT-licensed community project.",
    "from": "record",
-   "license": "MIT",
+   "license": "Hosted platform; PR-Agent is MIT",
    "lastPush": "2026-12-02",
    "stars": 16867,
    "icon": "qodo-icon"
@@ -23908,7 +23909,7 @@
    "trust": "listed",
    "desc": "Reach for it to call hosted image, video, speech and LLM models via API, or to deploy your own model packaged with the open-source Cog tool.",
    "from": "record",
-   "license": "Apache-2.0",
+   "license": "Hosted service; Cog is Apache-2.0",
    "lastPush": "2026-11-24",
    "stars": 9499,
    "icon": "si-replicate"

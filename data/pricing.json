@@ -39,5 +39,9 @@
   "ai-agents-for-beginners": { "cost":"free","license":"MIT","source":"https://github.com/microsoft/ai-agents-for-beginners","checked":"2026-12-22" },
   "fmhy-free-media-heckyeah": { "cost":"free","source":"https://fmhy.net/","checked":"2026-12-22" },
   "time-complexity-cheat-sheet": { "cost":"free","source":"https://bigocheatsheet.com/","checked":"2026-12-22" },
-  "qualcomm-academy-free-ai-cert": { "cost":"free","source":"https://academy.qualcomm.com/","checked":"2026-12-22" }
+  "qualcomm-academy-free-ai-cert": { "cost":"free","source":"https://academy.qualcomm.com/","checked":"2026-12-22" },
+  "autogen": { "cost":"open-source", "license":"MIT (code); CC-BY-4.0 (docs)","source":"https://github.com/microsoft/autogen","checked":"2026-12-22" },
+  "codeql": { "cost":"freemium", "license":"Queries MIT; CLI under GitHub terms","source":"https://github.com/github/codeql","checked":"2026-12-22" },
+  "replicate": { "cost":"paid", "price":"CPU $0.000100/sec; Nvidia T4 GPU $0.000225/sec", "license":"Hosted service; Cog is Apache-2.0","source":"https://github.com/replicate/cog","checked":"2026-12-22" },
+  "qodo": { "cost":"freemium", "price":"$30/month Pro Team credit pack (about 19 PR reviews)", "license":"Hosted platform; PR-Agent is MIT","source":"https://www.qodo.ai/","checked":"2026-12-22" }
 }
