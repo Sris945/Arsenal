@@ -5,8 +5,8 @@
   "group": "Pipelines & modelling",
   "kind": "tool",
   "url": "https://github.com/dbt-labs/dbt-core",
-  "what": "A SQL-first tool for transforming data inside a warehouse, with tests, docs and version control.",
-  "why": "Use it to turn raw tables into trusted models with reviewable SQL instead of ad-hoc scripts.",
+  "what": "SQL-first tool for transforming data inside a warehouse, with tests, docs and version control. The repo main branch is now dbt v2.0, a Rust rewrite.",
+  "why": "Use it to turn raw tables into trusted models with reviewable SQL. The repo was renamed dbt-labs/dbt: main holds dbt v2.0 (Apache-2.0 source), v1 Python is on the 1.latest branch, and the packaged dbt distribution has its own product licence.",
   "cost": "open-source",
   "status": "active",
   "source": "https://docs.getdbt.com/docs/introduction",
@@ -16,6 +16,6 @@
     "etl"
   ],
   "license": "Apache-2.0",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
