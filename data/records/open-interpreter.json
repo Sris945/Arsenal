@@ -10,7 +10,7 @@
     "https://www.openinterpreter.com/docs/terminal"
   ],
   "what": "Terminal coding agent, a fork of OpenAI's Codex written in Rust, aimed at low-cost open models. It supports MCP, ACP and AGENTS.md.",
-  "why": "Reach for it to run a terminal coding agent against open or low-cost models with switchable harnesses. The README says this is the new Rust version and the original Python project is a community-maintained fork. The official install pipes a script into a shell.",
+  "why": "Reach for it to run a terminal coding agent against open or low-cost models. The README calls this the new Rust version, with the original Python project now a community fork. Its site also shows a desktop workstation. The install pipes a script into a shell.",
   "cost": "open-source",
   "license": "Apache License Version 2.0",
   "status": "active",
@@ -26,6 +26,6 @@
     "open-models"
   ],
   "source": "https://github.com/openinterpreter/openinterpreter",
-  "verified": "2026-12-07",
+  "verified": "2026-12-22",
   "trust": "listed"
 }

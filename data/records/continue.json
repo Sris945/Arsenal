@@ -10,8 +10,8 @@
     "https://github.com/continuedev/continue",
     "https://www.npmjs.com/package/@continuedev/cli"
   ],
-  "what": "Open-source coding agent available as a CLI, VS Code extension, and JetBrains plugin.",
-  "why": "Choose it for an open-source assistant in VS Code or the terminal. The README says the repo is no longer actively maintained and is read-only, so check that before adopting it.",
+  "what": "Open-source coding agent for the CLI, VS Code and JetBrains. Continue has joined Cursor, and the repository is no longer actively maintained.",
+  "why": "Not a current choice for new projects: the README says the repo is read-only and no longer actively maintained, and the site says Continue was acquired by Cursor. The Apache-2.0 code stays available.",
   "cost": "open-source",
   "license": "Apache-2.0",
   "status": "unclear",
@@ -25,6 +25,6 @@
     "open-source"
   ],
   "source": "https://github.com/continuedev/continue",
-  "verified": "2026-12-04",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
