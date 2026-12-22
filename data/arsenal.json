@@ -1082,11 +1082,11 @@
    ],
    "note": "Source: @projectnest.dev · 29.4K saves",
    "from": "snapshot",
+   "what": "Cheat sheet of best, average and worst-case time and space complexities for common data structures, sorting algorithms and heaps, with a Big-O growth chart.",
    "why": "Use it as a quick lookup of time and space complexity for common algorithms and data structures, for example when preparing for technical interviews.",
    "kind": "Reference",
    "group": "References",
    "cost": "free",
-   "what": "Reference for common Big-O patterns such as O(n), O(n²) nested loops, O(log n) halving, O(n log n) divide-and-conquer, plus recurrence examples.",
    "verified": null
   },
   {
@@ -1106,10 +1106,10 @@
    ],
    "note": "Source: @fitandfearlessankit · 75.4K saves",
    "from": "snapshot",
+   "what": "NeetCode is a coding-interview prep site with courses and a head-to-head Versus Mode.",
    "why": "Use it to practise coding-interview problems grouped by pattern. The page is script-rendered, so check the site for its current content and any paid plans.",
    "kind": "Reference",
    "group": "References",
-   "what": "Eight patterns that cover a large fraction of common LeetCode problems.",
    "verified": null
   },
   {
@@ -1753,6 +1753,7 @@
    "what": "A library of animated React components and backgrounds that install as source code you own.",
    "why": "Reach for it when you want copy-in animated React components or backgrounds you can edit directly.",
    "cost": "freemium",
+   "license": "MIT + Commons Clause",
    "status": "active",
    "platforms": [
     "web"
@@ -1814,6 +1815,7 @@
    "what": "A fully featured React components library with over 120 components and 70 hooks.",
    "why": "Reach for it when building accessible React web apps and you want many components and hooks out of the box.",
    "cost": "open-source",
+   "license": "MIT",
    "status": "active",
    "platforms": [
     "web",

@@ -44,5 +44,7 @@
   "codeql": { "cost":"freemium", "license":"Queries MIT; CLI under GitHub terms","source":"https://github.com/github/codeql","checked":"2026-12-22" },
   "replicate": { "cost":"paid", "price":"CPU $0.000100/sec; Nvidia T4 GPU $0.000225/sec", "license":"Hosted service; Cog is Apache-2.0","source":"https://github.com/replicate/cog","checked":"2026-12-22" },
   "qodo": { "cost":"freemium", "price":"$30/month Pro Team credit pack (about 19 PR reviews)", "license":"Hosted platform; PR-Agent is MIT","source":"https://www.qodo.ai/","checked":"2026-12-22" },
-  "sourcery": { "cost":"freemium","license":"Hosted service; repo is MIT","source":"https://github.com/sourcery-ai/sourcery","checked":"2026-12-22" }
+  "sourcery": { "cost":"freemium","license":"Hosted service; repo is MIT","source":"https://github.com/sourcery-ai/sourcery","checked":"2026-12-22" },
+  "mantine": { "cost":"open-source","license":"MIT","source":"https://github.com/mantinedev/mantine","checked":"2026-12-22" },
+  "react-bits": { "cost":"freemium","license":"MIT + Commons Clause","source":"https://github.com/DavidHDev/react-bits","checked":"2026-12-22" }
 }
