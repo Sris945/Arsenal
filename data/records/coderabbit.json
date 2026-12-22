@@ -13,7 +13,7 @@
   "what": "Agentic AI code review for pull requests, also available in the CLI and IDE, with walkthroughs, pre-merge checks and one-click fixes.",
   "why": "Reach for it to get automated reviews on every PR. The pricing page says public repositories get free reviews, with no setup beyond installing the app.",
   "cost": "freemium",
-  "price": "Essentials $24/user/mo billed annually ($30 monthly)",
+  "price": "Usage-based: 1 Carrot = $1; Essentials 1 per review, Advanced 3; 14-day trial",
   "status": "active",
   "platforms": [
     "web",
@@ -28,6 +28,6 @@
     "code-review"
   ],
   "source": "https://www.coderabbit.ai/pricing",
-  "verified": "2026-12-04",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
