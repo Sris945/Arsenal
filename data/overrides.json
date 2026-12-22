@@ -12,5 +12,10 @@
   "comfyui": { "url": "https://github.com/Comfy-Org/ComfyUI" },
   "image-to-code": { "url": "https://github.com/Leonxlnx/imagegen-skills", "note": "Moved: image-to-code now lives in Leonxlnx/imagegen-skills (taste-skill 2.1.1+). Grouped under the Taste Skill ecosystem." },
   "flowbite": { "status": "active" },
-  "perplexica": { "name": "Vane (formerly Perplexica)" }
+  "perplexica": { "name":"Vane (formerly Perplexica)","why":"Reach for it to self-host a private answering engine that cites its sources, using local models through Ollama or cloud providers. Web search runs through SearxNG." },
+  "hermes-agent": {"what":"Self-improving AI agent from Nous Research that remembers your preferences, searches past conversations and turns complex tasks into reusable skills.","why":"Reach for it when you want a persistent agent you can run on a laptop or server and reach from Telegram, Discord, Slack or the command line. Models can be switched with a command, with no code changes."},
+  "awesome-llm-apps": {"why":"Use it to browse runnable example AI agents, agent skills and RAG apps built on Gemini, OpenAI, Claude and open-source models. Some examples need your own API keys, and the README warns that API usage may cost money."},
+  "autoresearch-karpathy": {"what":"Karpathy's experiment where an AI agent edits a small single-GPU LLM training setup, trains for 5 minutes, keeps or discards the change, and repeats overnight.","why":"Reach for it to see an autonomous research loop in a small codebase. You steer the agent by editing program.md, not the Python files."},
+  "anythingllm": {"what":"Desktop and Docker app for chatting with your documents using local or cloud models, with agents, web scraping and custom skills; the site says it runs on-device.","why":"Reach for it when you want a private all-in-one local AI assistant without wiring up separate tools. The site says no accounts or API keys are needed."},
+  "librechat": {"what":"Open-source, self-hostable chat platform that brings many AI providers into one interface, with agents, MCP, artifacts, a code interpreter and multi-user auth.","why":"Reach for it to give a team one ChatGPT-style interface over OpenAI, Anthropic, Google, Ollama and other providers. The site now says LibreChat is joining ClickHouse."}
 }

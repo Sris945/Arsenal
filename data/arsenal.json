@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "collections": {
   "build": "Build",
   "ui": "UI & Design",
@@ -564,7 +564,7 @@
    "why": "Reach for it when you need fine control over diffusion model workflows, custom nodes and local GPU inference.",
    "cost": "open-source",
    "license": "GPL-3.0",
-   "status": "renamed",
+   "status": "active",
    "platforms": [
     "desktop",
     "cli",
@@ -595,6 +595,8 @@
     "agents"
    ],
    "from": "snapshot",
+   "what": "Desktop and Docker app for chatting with your documents using local or cloud models, with agents, web scraping and custom skills; the site says it runs on-device.",
+   "why": "Reach for it when you want a private all-in-one local AI assistant without wiring up separate tools. The site says no accounts or API keys are needed.",
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
    "license": "MIT",
@@ -602,8 +604,7 @@
    "status": "active",
    "lastPush": "2026-11-24",
    "stars": 68814,
-   "verified": "2026-12-01",
-   "what": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience "
+   "verified": "2026-12-01"
   },
   {
    "id": "librechat",
@@ -622,6 +623,8 @@
     "mit"
    ],
    "from": "snapshot",
+   "what": "Open-source, self-hostable chat platform that brings many AI providers into one interface, with agents, MCP, artifacts, a code interpreter and multi-user auth.",
+   "why": "Reach for it to give a team one ChatGPT-style interface over OpenAI, Anthropic, Google, Ollama and other providers. The site now says LibreChat is joining ClickHouse.",
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
    "license": "MIT",
@@ -629,8 +632,7 @@
    "status": "active",
    "lastPush": "2026-12-01",
    "stars": 47719,
-   "verified": "2026-12-01",
-   "what": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active"
+   "verified": "2026-12-01"
   },
   {
    "id": "perplexica",
@@ -648,6 +650,7 @@
     "searxng"
    ],
    "from": "snapshot",
+   "why": "Reach for it to self-host a private answering engine that cites its sources, using local models through Ollama or cloud providers. Web search runs through SearxNG.",
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
    "license": "MIT",
@@ -782,6 +785,8 @@
     "experiments"
    ],
    "from": "snapshot",
+   "what": "Karpathy's experiment where an AI agent edits a small single-GPU LLM training setup, trains for 5 minutes, keeps or discards the change, and repeats overnight.",
+   "why": "Reach for it to see an autonomous research loop in a small codebase. You steer the agent by editing program.md, not the Python files.",
    "kind": "AI Platform",
    "group": "Agents & orchestration",
    "status": "active",
@@ -789,8 +794,7 @@
    "stars": 100862,
    "verified": "2026-12-01",
    "cost": "open-source",
-   "license": "MIT",
-   "what": "AI agents running research on single-GPU nanochat training automatically"
+   "license": "MIT"
   },
   {
    "id": "vercel-ai-accelerator",
@@ -1592,6 +1596,8 @@
     "open-source"
    ],
    "from": "added",
+   "what": "Self-improving AI agent from Nous Research that remembers your preferences, searches past conversations and turns complex tasks into reusable skills.",
+   "why": "Reach for it when you want a persistent agent you can run on a laptop or server and reach from Telegram, Discord, Slack or the command line. Models can be switched with a command, with no code changes.",
    "kind": "Autonomous Agent / Memory / Skills",
    "group": "Agents & orchestration",
    "license": "MIT",
@@ -1599,8 +1605,7 @@
    "status": "active",
    "lastPush": "2026-12-01",
    "stars": 267422,
-   "verified": "2026-12-01",
-   "what": "The agent that grows with you"
+   "verified": "2026-12-01"
   },
   {
    "id": "awesome-llm-apps",
@@ -1622,6 +1627,7 @@
     "apps"
    ],
    "from": "added",
+   "why": "Use it to browse runnable example AI agents, agent skills and RAG apps built on Gemini, OpenAI, Claude and open-source models. Some examples need your own API keys, and the README warns that API usage may cost money.",
    "kind": "LLM Apps / Agents / RAG",
    "group": "Ecosystem lists",
    "license": "Apache-2.0",
