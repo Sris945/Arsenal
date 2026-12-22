@@ -6,7 +6,7 @@
   "kind": "tool",
   "url": "https://deno.com/",
   "what": "A secure JavaScript and TypeScript runtime with built-in tooling, by the creator of Node.js.",
-  "why": "Use it for scripts and servers with TypeScript, permissions and a formatter and test runner included.",
+  "why": "Use it for scripts and servers with TypeScript, permissions and a formatter and test runner included. The site says Deno is joining Cloudflare.",
   "cost": "open-source",
   "status": "active",
   "source": "https://deno.com/",
@@ -16,6 +16,6 @@
     "runtime"
   ],
   "license": "MIT",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
