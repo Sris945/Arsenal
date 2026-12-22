@@ -2,6 +2,8 @@ name: PR check
 
 # Trigger is pull_request (not pull_request_target): fork PRs get a read-only token and no secrets.
 # The gate scripts run from the BASE commit, so a PR cannot change the rules it is judged by.
+# The contributor rules (records only, at most 10 files, no link edits) apply to everyone except the repo owner,
+# whose PRs still run every test and the full build but may touch CI, scripts and data. user.login is the PR author, set by GitHub.
 # Known limit: GitHub reads this workflow file from the PR, so a PR that edits it can skip its own check.
 # Read the Files tab before merging anything that touches .github/. (pull_request_target would fix that,
 # but it failed to start in this repo, see the history of this file.)
@@ -38,7 +40,8 @@ jobs:
           for t in site/filter.test.mjs scripts/validate-record.test.mjs scripts/gemini-review.test.mjs scripts/mark-reviewed.test.mjs scripts/build-pages.test.mjs scripts/build-reach.test.mjs scripts/mcp-tools.test.mjs; do
             echo "== $t"; node "trusted/$t"
           done
-      - name: Check the changed records
+      - name: Check the changed records (contributors only)
+        if: github.event.pull_request.user.login != github.repository_owner
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: node trusted/scripts/check-pr.mjs "$BASE"
