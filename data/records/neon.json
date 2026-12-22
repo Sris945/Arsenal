@@ -6,7 +6,7 @@
   "kind": "service",
   "url": "https://neon.com/",
   "what": "Serverless Postgres that separates storage and compute, with instant branches of your database.",
-  "why": "Use it for Postgres that scales to zero and gives every pull request its own database branch.",
+  "why": "Use it for Postgres that scales to zero and gives every pull request its own database branch. The site now says Neon is part of the Databricks platform.",
   "cost": "freemium",
   "status": "active",
   "source": "https://neon.com/",
@@ -16,6 +16,6 @@
     "branching"
   ],
   "license": "Apache-2.0",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
