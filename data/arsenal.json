@@ -9598,14 +9598,15 @@
     "search-api"
    ],
    "source": "https://exa.ai/docs",
-   "cost": "open-source",
+   "cost": "freemium",
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Use it when an agent needs web search and page contents without custom integration code. The Exa API authenticates with an EXA_API_KEY bearer key. The page read gives no security warning.",
    "from": "record",
-   "license": "MIT",
+   "license": "MIT (MCP server repo)",
    "lastPush": "2026-12-02",
    "stars": 5296,
+   "price": "Free tier: $10 API credits a month; then pay as you go",
    "icon": "exa-icon"
   },
   {

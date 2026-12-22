@@ -46,5 +46,6 @@
   "qodo": { "cost":"freemium", "price":"$30/month Pro Team credit pack (about 19 PR reviews)", "license":"Hosted platform; PR-Agent is MIT","source":"https://www.qodo.ai/","checked":"2026-12-22" },
   "sourcery": { "cost":"freemium","license":"Hosted service; repo is MIT","source":"https://github.com/sourcery-ai/sourcery","checked":"2026-12-22" },
   "mantine": { "cost":"open-source","license":"MIT","source":"https://github.com/mantinedev/mantine","checked":"2026-12-22" },
-  "react-bits": { "cost":"freemium","license":"MIT + Commons Clause","source":"https://github.com/DavidHDev/react-bits","checked":"2026-12-22" }
+  "react-bits": { "cost":"freemium","license":"MIT + Commons Clause","source":"https://github.com/DavidHDev/react-bits","checked":"2026-12-22" },
+  "exa-mcp": { "cost":"freemium","price":"Free tier: $10 API credits a month; then pay as you go","license":"MIT (MCP server repo)","source":"https://exa.ai/pricing","checked":"2026-12-22" }
 }
