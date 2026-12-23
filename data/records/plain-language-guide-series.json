@@ -7,8 +7,7 @@
   "url": "https://digital.gov/guides/plain-language",
   "links": [
     "https://digital.gov/guides/plain-language/principles",
-    "https://digital.gov/guides/plain-language/writing",
-    "https://github.com/gsa/plainlanguage.gov"
+    "https://digital.gov/guides/plain-language/writing"
   ],
   "what": "US GSA Digital.gov guide series on plain language, adapted from PlainLanguage.gov, which now redirects here (HTTP 301).",
   "why": "Suits web managers and content strategists writing for the public. It covers principles, writing, design and testing for understanding.",
@@ -20,7 +19,7 @@
     "content"
   ],
   "source": "https://digital.gov/guides/plain-language",
-  "verified": "2026-12-07",
+  "verified": "2026-12-21",
   "trust": "listed",
-  "cost": "unknown"
+  "cost": "free"
 }
