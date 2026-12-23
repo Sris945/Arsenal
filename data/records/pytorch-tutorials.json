@@ -9,7 +9,7 @@
     "https://github.com/pytorch/tutorials",
     "https://docs.pytorch.org/docs/stable/index.html"
   ],
-  "what": "Official PyTorch tutorials by PyTorch Contributors: Learn the Basics, recipes, and topics from vision to distributed training; page header shows v2.15.0+cu132.",
+  "what": "Official PyTorch tutorials: Learn the Basics, short recipes, and topics from vision to distributed training, with notebooks you can open in Colab.",
   "why": "Suits beginners starting with the Learn the Basics workflow, and advanced users needing distributed training, torch.compile, profiling or custom operator guides.",
   "cost": "free",
   "status": "active",
@@ -20,6 +20,6 @@
     "distributed"
   ],
   "source": "https://docs.pytorch.org/tutorials",
-  "verified": "2026-12-07",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
