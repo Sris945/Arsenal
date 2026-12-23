@@ -2,6 +2,8 @@ name: PR check
 
 # Trigger is pull_request (not pull_request_target): fork PRs get a read-only token and no secrets.
 # The gate scripts run from the BASE commit, so a PR cannot change the rules it is judged by.
+# The contributor rules (records only, at most 10 files, no link edits) apply to everyone except the repo owner,
+# whose PRs still run every test and the full build but may touch CI, scripts and data. user.login is the PR author, set by GitHub.
 # Known limit: GitHub reads this workflow file from the PR, so a PR that edits it can skip its own check.
 # Read the Files tab before merging anything that touches .github/. (pull_request_target would fix that,
 # but it failed to start in this repo, see the history of this file.)
@@ -17,23 +19,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           path: trusted
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Gate self-test
         run: node trusted/scripts/check-pr.test.mjs
       - name: AI reviewer self-test
         run: node trusted/scripts/ai-review.test.mjs
-      - name: Check the changed records
+      - name: Unit tests (no network, no built data needed)
+        run: |
+          for t in site/filter.test.mjs scripts/validate-record.test.mjs scripts/gemini-review.test.mjs scripts/mark-reviewed.test.mjs scripts/build-pages.test.mjs scripts/build-reach.test.mjs scripts/mcp-tools.test.mjs; do
+            echo "== $t"; node "trusted/$t"
+          done
+      - name: Check the changed records (contributors only)
+        if: github.event.pull_request.user.login != github.repository_owner
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: node trusted/scripts/check-pr.mjs "$BASE"
@@ -42,3 +50,5 @@ jobs:
           rm -rf trusted/data/records
           cp -R data/records trusted/data/records
           node trusted/scripts/build-data.mjs
+      - name: Search regression test (needs the catalogue built above)
+        run: node trusted/scripts/search.test.mjs
