@@ -4,8 +4,9 @@
   "cat": "learning",
   "group": "Agent engineering",
   "kind": "reference",
-  "url": "https://github.com/anthropics/anthropic-cookbook",
+  "url": "https://github.com/anthropics/claude-cookbooks",
   "links": [
+    "https://github.com/anthropics/claude-cookbooks",
     "https://platform.claude.com/cookbook/tool-evaluation-tool-evaluation"
   ],
   "what": "Anthropic's GitHub repo of notebooks and recipes for building with Claude (tool use, multimodal, RAG, agents); the repo is titled claude-cookbooks.",
@@ -18,7 +19,7 @@
     "code-examples",
     "agents"
   ],
-  "source": "https://github.com/anthropics/anthropic-cookbook",
-  "verified": "2026-12-04",
+  "source": "https://github.com/anthropics/claude-cookbooks",
+  "verified": "2026-12-21",
   "trust": "listed"
 }
