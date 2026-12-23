@@ -31,11 +31,11 @@ jobs:
     timeout-minutes: 10
     steps:
       # Only the default branch is checked out: the reviewer's own code, never the PR's.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.repository.default_branch }}
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - run: node scripts/ai-review/review.mjs
