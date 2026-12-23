@@ -10,7 +10,7 @@
     "https://exercism.org/docs",
     "https://github.com/exercism"
   ],
-  "what": "Coding practice site with exercises in 85 programming languages, human mentoring, automated analysis, and a CLI or in-browser editor.",
+  "what": "Coding practice site with exercises in 89 programming languages, human mentoring, automated analysis, and a CLI or in-browser editor.",
   "why": "Suits programmers who want to practice a language and get mentor feedback on their code. Runs as a not-for-profit and states it is free.",
   "cost": "free",
   "status": "active",
@@ -25,6 +25,6 @@
     "programming-languages"
   ],
   "source": "https://exercism.org/",
-  "verified": "2026-12-07",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
