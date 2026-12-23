@@ -32,3 +32,6 @@ site/s/
 site/compare/
 site/llms.txt
 site/llms-full.txt
+
+# Build output: Vercel and CI regenerate it with scripts/build-data.mjs
+site/data/arsenal.json
