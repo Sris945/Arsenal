@@ -6,8 +6,8 @@
   "kind": "reference",
   "url": "https://github.com/HackTricks-wiki/hacktricks",
   "what": "Large community wiki of pentesting techniques, tools and checklists across web, network, cloud and mobile.",
-  "why": "Use it as a lookup when you meet an unfamiliar service or technique during a test.",
-  "cost": "open-source",
+  "why": "Use it as a lookup when you meet an unfamiliar service or technique during a test. Its text is licensed for noncommercial reuse only.",
+  "cost": "free",
   "status": "active",
   "platforms": [
     "web"
@@ -18,6 +18,7 @@
     "wiki"
   ],
   "source": "https://github.com/HackTricks-wiki/hacktricks",
-  "verified": "2026-12-14",
-  "trust": "listed"
+  "verified": "2026-12-22",
+  "trust": "listed",
+  "license": "CC BY-NC 4.0 (text)"
 }
