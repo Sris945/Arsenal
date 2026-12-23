@@ -23,7 +23,8 @@
     "hnsw"
   ],
   "source": "https://raw.githubusercontent.com/pgvector/pgvector/master/README.md",
-  "verified": "2026-12-07",
+  "verified": "2026-12-21",
   "trust": "listed",
-  "cost": "unknown"
+  "cost": "open-source",
+  "license": "PostgreSQL"
 }
