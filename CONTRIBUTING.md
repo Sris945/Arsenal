@@ -39,6 +39,16 @@ You can add a tool, paper, course or reference to the Arsenal, or fix an entry t
 - One entry per pull request is easiest to review. At most 10 files per pull request, and only files in `data/records/`.
 - Do not add affiliate or tracking links.
 
+## What belongs here
+
+Arsenal is a catalogue for developers: tools, libraries, frameworks, models, agent skills and servers, papers, courses and references that help people build software. Entries outside that scope are closed, even if they are good.
+
+- **Say if you are connected to it.** If you build, own, sell or are paid to promote the thing you submit, say so in the pull request description. Being connected is not a reason to reject it; hiding it is.
+- **No bulk promotion.** Submitting the same project to many lists, or submitting many pull requests at once, is treated as promotion and closed. Keep to one open pull request at a time.
+- **Give the licence of the code**, not only of the content or documentation, when they differ. If the page does not say, use `"cost": "unknown"` and leave `license` out.
+- **No claims we cannot check.** Medical, legal and financial claims need a source a reader can follow; we do not list tools whose main purpose is advice in those areas.
+- The maintainer decides what is in scope, and may close a pull request without a long discussion.
+
 ## Your first pull request
 
 GitHub holds the automatic check for a first-time contributor until the maintainer approves it, so the check can show "waiting for approval" for a while. That is normal, and nothing is wrong with your entry. A red "Vercel" status on a first pull request is also expected: the preview site needs the maintainer's authorisation and is not required to merge.
