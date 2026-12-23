@@ -5,8 +5,8 @@
   "group": "Dev tooling",
   "kind": "tool",
   "url": "https://bun.sh/",
-  "what": "All-in-one JavaScript runtime, bundler, test runner and package manager written in Zig.",
-  "why": "Use it to run TypeScript directly and speed up installs, tests and scripts.",
+  "what": "All-in-one JavaScript runtime, bundler, test runner and package manager in a single binary.",
+  "why": "Use it to run TypeScript directly and speed up installs, tests and scripts. The site says Bun has joined Anthropic.",
   "cost": "open-source",
   "status": "active",
   "platforms": [
@@ -19,6 +19,6 @@
   ],
   "source": "https://bun.sh/",
   "license": "MIT",
-  "verified": "2026-12-14",
+  "verified": "2026-12-22",
   "trust": "listed"
 }
