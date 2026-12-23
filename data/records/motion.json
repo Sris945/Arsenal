@@ -24,6 +24,7 @@
     "vue"
   ],
   "source": "https://motion.dev",
-  "verified": "2026-12-04",
-  "trust": "listed"
+  "verified": "2026-12-22",
+  "trust": "listed",
+  "license": "MIT"
 }
