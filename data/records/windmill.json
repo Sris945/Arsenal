@@ -13,7 +13,7 @@
   "what": "Code-first platform for workflows, apps and AI agents; scripts in Python, TypeScript, Go, Bash, SQL and more become UIs, APIs and cron jobs.",
   "why": "The README says scripts are turned into sharable UIs, APIs and cron jobs and can be composed into flows, data pipelines, AI agents or apps. It offers a CLI, a VS Code extension and an MCP server.",
   "license": "AGPLv3, Apache 2.0 and proprietary (EE)",
-  "status": "unclear",
+  "status": "active",
   "platforms": [
     "web",
     "cli",
@@ -30,7 +30,7 @@
     "rust"
   ],
   "source": "https://github.com/windmill-labs/windmill",
-  "verified": "2026-12-21",
+  "verified": "2026-12-23",
   "trust": "listed",
   "cost": "open-source"
 }
