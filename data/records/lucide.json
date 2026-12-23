@@ -10,7 +10,7 @@
     "https://lucide.dev/license",
     "https://lucide.dev/guide/"
   ],
-  "what": "Open-source icon library of 2177 consistent, customizable SVG icons, available as packages for many frameworks.",
+  "what": "Open-source icon library of more than 2,200 consistent, customizable SVG icons, available as packages for many frameworks.",
   "why": "Reach for it when a project needs a consistent, tree-shakable SVG icon set for web or React Native UIs with adjustable color, size and stroke width.",
   "cost": "open-source",
   "license": "ISC",
@@ -27,6 +27,6 @@
     "icon-library"
   ],
   "source": "https://lucide.dev/",
-  "verified": "2026-12-04",
+  "verified": "2026-12-21",
   "trust": "listed"
 }

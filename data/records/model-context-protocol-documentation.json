@@ -16,6 +16,7 @@
     "open-standard"
   ],
   "source": "https://modelcontextprotocol.io/",
-  "verified": "2026-12-04",
-  "trust": "listed"
+  "verified": "2026-12-21",
+  "trust": "listed",
+  "license": "Apache-2.0; docs CC-BY-4.0; some MIT"
 }

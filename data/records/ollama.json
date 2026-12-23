@@ -23,5 +23,6 @@
     "openai-compatible"
   ],
   "source": "https://ollama.com/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-21",
+  "price": "Free to run locally; Pro cloud plan $20/month"
 }
