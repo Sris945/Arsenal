@@ -6,7 +6,7 @@
   "kind": "course",
   "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
   "what": "Anthropic's GitHub course of 9 chapters with exercises plus an appendix on prompt chaining, tool use and search and retrieval.",
-  "why": "Suits beginners to advanced users writing prompts for Claude, with exercises and answer key. Dated: the README says it uses Claude 3 Haiku, and no update date is shown.",
+  "why": "Suits learners writing prompts for Claude, with exercises and an answer key. The README says it is no longer maintained, was written for retired models, and the repo will be archived on or after December 21, 2026.",
   "cost": "free",
   "status": "stale",
   "tags": [
@@ -16,6 +16,6 @@
     "exercises"
   ],
   "source": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
-  "verified": "2026-12-07",
+  "verified": "2026-12-21",
   "trust": "listed"
 }
