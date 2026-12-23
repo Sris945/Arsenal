@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-22",
  "collections": {
   "build": "Build",
   "ui": "UI & Design",
@@ -144,8 +144,9 @@
    "kind": "AI-Integrated Development (Vibe Coding)",
    "group": "Vibe coding",
    "what": "Prompt → full React + Supabase app with authentication, database, and deployment.",
-   "why": null,
-   "cost": "unknown",
+   "why": "Reach for it to turn a prompt into a working app without setting up a stack yourself. Starting is free: the free plan gives 5 build credits a day, up to 30 a month.",
+   "cost": "freemium",
+   "price": "Free plan: 5 build credits a day, up to 30 a month",
    "license": null,
    "status": "unclear",
    "platforms": [],
@@ -271,6 +272,7 @@
     "anthropic"
    ],
    "from": "snapshot",
+   "why": "Reach for it to have Claude read and change a codebase from your terminal. It needs a paid Claude plan or API usage; the pricing page lists Pro from $17 a month billed annually.",
    "kind": "IDEs & Coding Assistants",
    "group": "Coding assistants",
    "cost": "paid",
@@ -311,11 +313,11 @@
   },
   {
    "id": "antigravity-awesome-skills",
-   "name": "Antigravity (Awesome Skills)",
+   "name": "Agentic Awesome Skills (formerly Antigravity)",
    "cat": "agents",
-   "url": "https://github.com/sickn33/antigravity-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
    "links": [
-    "https://github.com/sickn33/antigravity-awesome-skills"
+    "https://github.com/sickn33/agentic-awesome-skills"
    ],
    "desc": "Listed under IDEs in your stack — it's a skill library that extends Claude Code, Cursor, Gemini CLI with pre-built agentic playbooks. 21,000+ stars. V7.1.0 Stars Patch. Universal across all major AI coding assistants.",
    "tags": [
@@ -325,11 +327,13 @@
     "mit"
    ],
    "from": "snapshot",
+   "status": "active",
+   "what": "Library of 3,899+ installable SKILL.md skills for AI coding agents, formerly Antigravity Awesome Skills, now Agentic Awesome Skills.",
+   "why": "Reach for it to find ready-made skills for tasks such as reviewing a pull request or planning a database migration. It lists Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot and others as compatible.",
    "kind": "IDEs & Coding Assistants",
    "group": "Skills & rules",
-   "what": "Listed under IDEs in your stack — it's a skill library that extends Claude Code, Cursor, Gemini CLI with pre-built agentic playbooks.",
-   "cost": "unknown",
-   "status": "unclear",
+   "cost": "open-source",
+   "license": "MIT",
    "verified": null
   },
   {
@@ -364,39 +368,6 @@
    "install": null,
    "verified": "2026-12-01",
    "icon": "sentry"
-  },
-  {
-   "id": "ollama",
-   "name": "Ollama",
-   "cat": "build",
-   "url": "https://ollama.com/",
-   "links": [
-    "https://ollama.com/",
-    "https://github.com/ollama/ollama"
-   ],
-   "desc": "Run Llama 3, Mistral, Qwen, DeepSeek, Phi, Gemma locally via CLI. `ollama run llama3` is all it takes. REST API compatible with OpenAI format — drop-in for SAGE's Ollama-first architecture. macOS, Linux, Windows.",
-   "tags": [
-    "llama3",
-    "mistral",
-    "cli",
-    "openai-compatible"
-   ],
-   "from": "snapshot",
-   "kind": "Local LLMs & Inference",
-   "group": "Local LLMs",
-   "what": "A tool for running open AI models locally or in the cloud, with a model library and downloads.",
-   "why": "Reach for it to run the latest open models privately on your own machine, or in the cloud.",
-   "cost": "open-source",
-   "license": "MIT",
-   "status": "active",
-   "platforms": [
-    "self-host"
-   ],
-   "install": null,
-   "verified": "2026-12-01",
-   "lastPush": "2026-12-01",
-   "stars": 188708,
-   "icon": "ollama"
   },
   {
    "id": "lm-studio",
@@ -476,49 +447,14 @@
     "conversational"
    ],
    "from": "snapshot",
+   "status": "active",
+   "what": "NVIDIA research model for real-time, full-duplex speech-to-speech conversation, with persona set by a text role prompt and an audio voice sample.",
+   "why": "Reach for it to experiment with voice agents that listen and talk at once. The code is MIT, but the model weights need you to accept a licence on Hugging Face first.",
    "kind": "Local LLMs & Inference",
    "group": "Local LLMs",
-   "what": "Custom/internal real-time conversational voice model at 7B parameters.",
-   "cost": "unknown",
-   "status": "unclear",
+   "cost": "open-source",
+   "license": "MIT code; model licence separate",
    "verified": null
-  },
-  {
-   "id": "n8n",
-   "name": "n8n",
-   "cat": "automation",
-   "url": "https://n8n.io/",
-   "links": [
-    "https://n8n.io/",
-    "https://github.com/n8n-io/n8n"
-   ],
-   "desc": "Open-source workflow automation — self-host on your VPS for free. Code nodes (JS/Python) for custom logic. Native AI Agent nodes with LangChain integration. Docker: `docker run -it --rm -p 5678:5678 n8nio/n8n`.",
-   "tags": [
-    "self-hosted",
-    "open-source",
-    "code-nodes",
-    "langchain"
-   ],
-   "from": "snapshot",
-   "kind": "AI Workflow Automation",
-   "group": "Workflow engines",
-   "what": "A workflow automation platform for building AI agents and workflows, with a visual builder and 500+ integrations.",
-   "why": "Reach for it to connect apps and APIs into AI-driven workflows, with human approval steps and self-hosting available.",
-   "cost": "source-available",
-   "price": "Free to self-host for internal or non-commercial use; see licence",
-   "license": "Sustainable Use License v1.0",
-   "status": "active",
-   "platforms": [
-    "web",
-    "api",
-    "mcp",
-    "self-host"
-   ],
-   "install": null,
-   "verified": "2026-12-01",
-   "lastPush": "2026-12-01",
-   "stars": 212704,
-   "icon": "n8n"
   },
   {
    "id": "gamma-presentations-ai",
@@ -537,6 +473,7 @@
     "export-ppt"
    ],
    "from": "snapshot",
+   "why": "Reach for it to generate a first-draft presentation from a prompt, then edit it. Its page could not be read automatically when checked, so look at current pricing on the site.",
    "kind": "Presentations",
    "group": "Workspace",
    "what": "Gamma: prompt → beautiful presentation with AI.",
@@ -611,73 +548,6 @@
    "verified": "2026-12-01"
   },
   {
-   "id": "langflow",
-   "name": "Langflow",
-   "cat": "ai",
-   "url": "https://langflow.org/",
-   "links": [
-    "https://langflow.org/",
-    "https://github.com/langflow-ai/langflow"
-   ],
-   "desc": "Drag-and-drop canvas for building RAG and agent apps. Visual pipeline + code when needed. Exports as API or Python. Native integrations with every vector DB. Deploy as MCP server. 95K+ downloads/month. v1.9.1.",
-   "tags": [
-    "rag",
-    "agents",
-    "mcp",
-    "open-source",
-    "95k/mo-dl"
-   ],
-   "from": "snapshot",
-   "kind": "AI Platform",
-   "group": "Platforms & self-hosting",
-   "what": "A low-code visual builder for deploying AI agents, RAG applications and MCP servers, with Python customization.",
-   "why": "Reach for it to prototype and deploy agent or RAG flows visually, then expose them as APIs.",
-   "cost": "open-source",
-   "license": "MIT",
-   "status": "active",
-   "platforms": [
-    "web",
-    "desktop",
-    "api",
-    "mcp",
-    "self-host"
-   ],
-   "install": null,
-   "verified": "2026-12-01",
-   "lastPush": "2026-12-01",
-   "stars": 157053,
-   "icon": "si-langflow"
-  },
-  {
-   "id": "dify",
-   "name": "Dify",
-   "cat": "ai",
-   "url": "https://dify.ai/",
-   "links": [
-    "https://dify.ai/",
-    "https://github.com/langgenius/dify"
-   ],
-   "desc": "Complete backend for building and shipping LLM apps — prompt management, RAG, agents, observability, workflow builder + API gateway. Self-hosted or cloud. Open source core.",
-   "tags": [
-    "llmops",
-    "self-hosted",
-    "observability",
-    "rag"
-   ],
-   "from": "snapshot",
-   "kind": "AI Platform",
-   "group": "Platforms & self-hosting",
-   "license": "Modified Apache 2.0",
-   "status": "active",
-   "lastPush": "2026-12-01",
-   "stars": 162217,
-   "verified": "2026-12-01",
-   "cost": "source-available",
-   "price": "Apache 2.0 plus conditions: no multi-tenant hosting without a commercial licence",
-   "what": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-   "icon": "dify"
-  },
-  {
    "id": "comfyui",
    "name": "ComfyUI",
    "cat": "ai",
@@ -700,7 +570,7 @@
    "why": "Reach for it when you need fine control over diffusion model workflows, custom nodes and local GPU inference.",
    "cost": "open-source",
    "license": "GPL-3.0",
-   "status": "renamed",
+   "status": "active",
    "platforms": [
     "desktop",
     "cli",
@@ -731,6 +601,8 @@
     "agents"
    ],
    "from": "snapshot",
+   "what": "Desktop and Docker app for chatting with your documents using local or cloud models, with agents, web scraping and custom skills; the site says it runs on-device.",
+   "why": "Reach for it when you want a private all-in-one local AI assistant without wiring up separate tools. The site says no accounts or API keys are needed.",
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
    "license": "MIT",
@@ -738,8 +610,7 @@
    "status": "active",
    "lastPush": "2026-11-24",
    "stars": 68814,
-   "verified": "2026-12-01",
-   "what": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience "
+   "verified": "2026-12-01"
   },
   {
    "id": "librechat",
@@ -758,6 +629,8 @@
     "mit"
    ],
    "from": "snapshot",
+   "what": "Open-source, self-hostable chat platform that brings many AI providers into one interface, with agents, MCP, artifacts, a code interpreter and multi-user auth.",
+   "why": "Reach for it to give a team one ChatGPT-style interface over OpenAI, Anthropic, Google, Ollama and other providers. The site now says LibreChat is joining ClickHouse.",
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
    "license": "MIT",
@@ -765,12 +638,11 @@
    "status": "active",
    "lastPush": "2026-12-01",
    "stars": 47719,
-   "verified": "2026-12-01",
-   "what": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active"
+   "verified": "2026-12-01"
   },
   {
    "id": "perplexica",
-   "name": "Perplexica",
+   "name": "Vane (formerly Perplexica)",
    "cat": "ai",
    "url": "https://github.com/ItzCrazyKns/Perplexica",
    "links": [
@@ -784,6 +656,7 @@
     "searxng"
    ],
    "from": "snapshot",
+   "why": "Reach for it to self-host a private answering engine that cites its sources, using local models through Ollama or cloud providers. Web search runs through SearxNG.",
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
    "license": "MIT",
@@ -810,11 +683,12 @@
    ],
    "note": "Source: @harshhhgautam + @givemetoools · 33.2K saves",
    "from": "snapshot",
+   "what": "Chat site that offered several premium AI models under one login; its page now says the service has been suspended by its owner.",
+   "why": "Not usable now: the page says \"This service has been suspended by its owner\". Kept so the link is not re-added by mistake.",
+   "status": "shut-down",
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
-   "what": "Access all premium frontier AI models in one place — no individual subscriptions needed.",
    "cost": "unknown",
-   "status": "unclear",
    "verified": null
   },
   {
@@ -839,8 +713,8 @@
    "group": "Platforms & self-hosting",
    "what": "build.nvidia.com provides free inference endpoints with leading models, plus agentic skills and blueprints.",
    "why": "Reach for it to try hosted models through inference endpoints, or to find blueprints and DGX Station playbooks.",
-   "cost": "free",
-   "price": "Homepage says 'Free inference with leading models'; no pricing page linked",
+   "cost": "freemium",
+   "price": "Free prototyping API with the free Developer Program; production is licensed",
    "status": "unclear",
    "platforms": [
     "web",
@@ -895,11 +769,13 @@
     "120+-roles"
    ],
    "from": "snapshot",
+   "status": "active",
+   "what": "Collection of specialised AI agent personas, such as frontend, community and QA roles, that you drop into Claude Code, Cursor and other coding tools.",
+   "why": "Reach for it to give a coding agent a ready-made specialist role instead of writing prompts yourself. A companion desktop app browses the roster and installs it into Claude Code, Cursor, Codex and Gemini.",
    "kind": "AI Platform",
    "group": "Agents & orchestration",
-   "what": "New open-source project: 120+ specialized AI 'employees' you can drop into Claude Code, Cursor, or any coding tool instantly.",
-   "cost": "unknown",
-   "status": "unclear",
+   "cost": "open-source",
+   "license": "MIT",
    "verified": null
   },
   {
@@ -918,6 +794,8 @@
     "experiments"
    ],
    "from": "snapshot",
+   "what": "Karpathy's experiment where an AI agent edits a small single-GPU LLM training setup, trains for 5 minutes, keeps or discards the change, and repeats overnight.",
+   "why": "Reach for it to see an autonomous research loop in a small codebase. You steer the agent by editing program.md, not the Python files.",
    "kind": "AI Platform",
    "group": "Agents & orchestration",
    "status": "active",
@@ -925,8 +803,7 @@
    "stars": 100862,
    "verified": "2026-12-01",
    "cost": "open-source",
-   "price": "MIT licence",
-   "what": "AI agents running research on single-GPU nanochat training automatically"
+   "license": "MIT"
   },
   {
    "id": "vercel-ai-accelerator",
@@ -947,38 +824,12 @@
    "kind": "AI Platform",
    "group": "Platforms & self-hosting",
    "what": "Vercel's AI program selecting 40 teams for 6 weeks.",
+   "why": "The Vercel homepage no longer mentions this programme in the text I could read, so check Vercel's site for whether applications are open before relying on it.",
    "cost": "free",
    "price": "No fee or equity taken; credits-based programme, applications by cohort",
    "status": "unclear",
    "verified": "2026-12-01",
    "icon": "vercel"
-  },
-  {
-   "id": "seclists",
-   "name": "SecLists",
-   "cat": "security",
-   "url": "https://github.com/danielmiessler/SecLists",
-   "links": [
-    "https://github.com/danielmiessler/SecLists"
-   ],
-   "desc": "The Pentester's Companion. Usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and more. Maintained by Daniel Miessler, Jason Haddix, Ignacio Portal, g0tmi1k. MIT License.",
-   "tags": [
-    "pentest",
-    "wordlists",
-    "payloads",
-    "3gib",
-    "mit"
-   ],
-   "from": "snapshot",
-   "kind": "Security OSS",
-   "group": "Tools & OSINT",
-   "license": "MIT",
-   "cost": "open-source",
-   "status": "active",
-   "lastPush": "2026-12-01",
-   "stars": 75067,
-   "verified": "2026-12-01",
-   "what": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more."
   },
   {
    "id": "train-llm-from-scratch",
@@ -997,6 +848,8 @@
    ],
    "note": "Source: @marc.kbf",
    "from": "snapshot",
+   "what": "Hand-written PyTorch code that takes a language model from raw text and pretraining through fine-tuning and reinforcement learning to chat.",
+   "why": "Reach for it to learn how an LLM is trained end to end by reading each algorithm in plain PyTorch, without trl, peft or transformers. Small models can train on a laptop CPU or a single GPU.",
    "kind": "ML OSS",
    "group": "Tools & ML code",
    "license": "MIT",
@@ -1004,8 +857,7 @@
    "status": "active",
    "lastPush": "2026-11-16",
    "stars": 13347,
-   "verified": "2026-12-01",
-   "what": "A straightforward method for training your LLM, from downloading data to generating text."
+   "verified": "2026-12-01"
   },
   {
    "id": "mantis-hack",
@@ -1023,6 +875,8 @@
    ],
    "note": "Source: @deon_tech · 1,403 saves",
    "from": "snapshot",
+   "what": "Autonomous vulnerability-discovery agent with a staged detect-then-validate pipeline, built on a Rust, Apache-2.0 base.",
+   "why": "Reach for it only to test software you own or are authorised to test. The README calls it a working harness with real gaps, not polished software.",
    "kind": "MCP Project",
    "group": "Agents & orchestration",
    "license": "Apache-2.0",
@@ -1030,8 +884,7 @@
    "status": "active",
    "lastPush": "2026-10-03",
    "stars": 507,
-   "verified": "2026-12-01",
-   "what": "Mantis Hack"
+   "verified": "2026-12-01"
   },
   {
    "id": "fmhy-free-media-heckyeah",
@@ -1050,9 +903,11 @@
    ],
    "note": "Source: @ariacodez — 27.4K saves",
    "from": "snapshot",
+   "what": "Large community index of links to free software, media and other resources.",
+   "why": "Use it as a starting point for finding free resources. It only links to other sites, so check each one and the licence of anything you download.",
    "kind": "Resource",
    "group": "Saves",
-   "what": "The largest collection of free resources on the internet.",
+   "cost": "free",
    "verified": null
   },
   {
@@ -1071,9 +926,9 @@
     "foundational"
    ],
    "from": "snapshot",
+   "what": "The Transformer architecture, built on attention alone with no recurrence or convolution. It is the base of most modern large language models.",
    "kind": "Foundational",
    "group": "Papers",
-   "what": "The Transformer architecture — foundation of all modern LLMs.",
    "verified": null
   },
   {
@@ -1155,9 +1010,10 @@
     "trick"
    ],
    "from": "snapshot",
+   "what": "Shortcut folder that lists all Windows Control Panel settings in one place, made by creating a folder named GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}.",
+   "why": "Use it to reach every Control Panel setting from one folder. Wikipedia calls it the Windows Master Control Panel shortcut and says it works on Windows Vista and later, including 10 and 11.",
    "kind": "Windows Tip",
    "group": "Networking & OS",
-   "what": "Create a folder named exactly: `GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}` — Hit Enter.",
    "cost": "unknown",
    "status": "unclear",
    "verified": null,
@@ -1179,6 +1035,7 @@
     "free-tier"
    ],
    "from": "snapshot",
+   "why": "Reach for it to run circuits on IBM quantum hardware through the IBM Quantum Platform; you sign in with an IBM account. The page highlights its Nighthawk processor.",
    "kind": "Platform",
    "group": "Courses & certs",
    "what": "Access the world's largest fleet of utility-scale quantum computers.",
@@ -1201,8 +1058,10 @@
     "ai-fundamentals"
    ],
    "from": "snapshot",
+   "why": "Reach for it for free introductory AI training. The Academy also lists paid courses, so check that the course you pick is marked free.",
    "kind": "Certification",
    "group": "Courses & certs",
+   "cost": "free",
    "what": "Free AI Upskilling Certificate: Technical Foundations.",
    "verified": null
   },
@@ -1223,9 +1082,11 @@
    ],
    "note": "Source: @projectnest.dev · 29.4K saves",
    "from": "snapshot",
+   "what": "Cheat sheet of best, average and worst-case time and space complexities for common data structures, sorting algorithms and heaps, with a Big-O growth chart.",
+   "why": "Use it as a quick lookup of time and space complexity for common algorithms and data structures, for example when preparing for technical interviews.",
    "kind": "Reference",
    "group": "References",
-   "what": "Reference for common Big-O patterns such as O(n), O(n²) nested loops, O(log n) halving, O(n log n) divide-and-conquer, plus recurrence examples.",
+   "cost": "free",
    "verified": null
   },
   {
@@ -1245,14 +1106,15 @@
    ],
    "note": "Source: @fitandfearlessankit · 75.4K saves",
    "from": "snapshot",
+   "what": "NeetCode is a coding-interview prep site with courses and a head-to-head Versus Mode.",
+   "why": "Use it to practise coding-interview problems grouped by pattern. The page is script-rendered, so check the site for its current content and any paid plans.",
    "kind": "Reference",
    "group": "References",
-   "what": "Eight patterns that cover a large fraction of common LeetCode problems.",
    "verified": null
   },
   {
    "id": "database-iceberg",
-   "name": "Database Iceberg",
+   "name": "DB-Engines",
    "cat": "learning",
    "url": "https://db-engines.com/",
    "links": [
@@ -1267,9 +1129,10 @@
    ],
    "note": "Source: @lewismenelaws · 3.9K likes",
    "from": "snapshot",
+   "what": "DB-Engines is an initiative that collects and presents information on relational and NoSQL database management systems.",
+   "why": "Use it to look up and compare database systems. The old description called this link a \"database iceberg\", which the site is not.",
    "kind": "Reference",
    "group": "References",
-   "what": "The complete database iceberg from PostgreSQL, MySQL, MongoDB, Redis, SQLite at the tip down to obscure deep-tier databases.",
    "verified": null
   },
   {
@@ -1391,6 +1254,7 @@
     "developer-tools"
    ],
    "from": "added",
+   "why": "Reach for it to find community-made rules, plugins and prompts for Cursor. The site blocked automated reading, so check each item's source before using it.",
    "kind": "Cursor Rules / Plugins / Prompts",
    "group": "Skills & rules",
    "what": "Community directory for Cursor plugins, rules, prompts and reusable configurations.",
@@ -1566,10 +1430,11 @@
     "inspiration"
    ],
    "from": "added",
+   "why": "Use it to copy ready-made UI elements such as buttons, loaders and cards as HTML/CSS, Tailwind, React or Figma. The elements are community-contributed, so check each one's terms.",
    "kind": "UI Component Library / Inspiration",
    "group": "Component libraries",
+   "cost": "free",
    "what": "Large community-built open-source UI element library with copyable HTML/CSS, Tailwind, React and Figma implementations, spanning buttons, loaders, cards, inputs, effects and more.",
-   "cost": "unknown",
    "status": "unclear",
    "verified": null
   },
@@ -1628,6 +1493,8 @@
     "skill"
    ],
    "from": "added",
+   "what": "Vercel's agent skill that reviews UI code against the Web Interface Guidelines.",
+   "why": "Use it to have an agent audit your UI code for interface and accessibility problems when you ask it to review your UI. It is one skill in the vercel-labs/agent-skills repo.",
    "kind": "Agent Skill / UI Audit",
    "group": "Skills & rules",
    "status": "active",
@@ -1635,8 +1502,7 @@
    "stars": 35277,
    "verified": "2026-12-01",
    "cost": "open-source",
-   "price": "MIT licence",
-   "what": "Vercel's official collection of agent skills"
+   "license": "MIT"
   },
   {
    "id": "awesome-design-skills",
@@ -1658,6 +1524,8 @@
     "frontend"
    ],
    "from": "added",
+   "what": "Curated registry of 67 design-system skill files for AI coding tools such as Claude Design, Google Stitch, Codex and Cursor.",
+   "why": "Use it to pull a ready-made design skill into a project with one npx typeui.sh pull command. Each skill ships a SKILL.md for agents and a DESIGN.md for humans.",
    "kind": "Agent Skills / Design Systems",
    "group": "Skills & rules",
    "license": "MIT",
@@ -1665,8 +1533,7 @@
    "status": "active",
    "lastPush": "2026-06-28",
    "stars": 3855,
-   "verified": "2026-12-01",
-   "what": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools"
+   "verified": "2026-12-01"
   },
   {
    "id": "image-to-code",
@@ -1689,6 +1556,7 @@
    ],
    "note": "Moved: image-to-code now lives in Leonxlnx/imagegen-skills (taste-skill 2.1.1+). Grouped under the Taste Skill ecosystem",
    "from": "added",
+   "why": "Reach for it to have an agent generate design images first (website comps, app screens, brand kits) and then build the site to match. These skills moved here from taste-skill in October 2026.",
    "kind": "Agent Skill / Image-to-Frontend",
    "group": "Skills & rules",
    "license": "MIT",
@@ -1736,40 +1604,6 @@
    "icon": "playwright"
   },
   {
-   "id": "qlib",
-   "name": "Qlib",
-   "cat": "research",
-   "url": "https://github.com/microsoft/qlib",
-   "links": [
-    "https://github.com/microsoft/qlib"
-   ],
-   "desc": "Microsoft's AI-oriented quantitative investment platform for research and production. Supports supervised learning, market dynamics modelling, reinforcement learning and automated R&D workflows, with datasets and tooling for quantitative research.",
-   "tags": [
-    "qlib",
-    "quant",
-    "finance",
-    "machine-learning",
-    "reinforcement-learning",
-    "research",
-    "trading"
-   ],
-   "from": "added",
-   "kind": "Quant Finance / ML Research",
-   "group": "Tools & ML code",
-   "what": "An open-source, AI-oriented quantitative investment platform for ML-based quant research, from idea to production.",
-   "why": "Reach for it to build and backtest machine-learning quant models on financial data in Python.",
-   "cost": "open-source",
-   "license": "MIT",
-   "status": "active",
-   "platforms": [
-    "cli"
-   ],
-   "install": "pip install pyqlib",
-   "verified": "2026-12-01",
-   "lastPush": "2026-11-04",
-   "stars": 50742
-  },
-  {
    "id": "hermes-agent",
    "name": "Hermes Agent",
    "cat": "agents",
@@ -1789,6 +1623,8 @@
     "open-source"
    ],
    "from": "added",
+   "what": "Self-improving AI agent from Nous Research that remembers your preferences, searches past conversations and turns complex tasks into reusable skills.",
+   "why": "Reach for it when you want a persistent agent you can run on a laptop or server and reach from Telegram, Discord, Slack or the command line. Models can be switched with a command, with no code changes.",
    "kind": "Autonomous Agent / Memory / Skills",
    "group": "Agents & orchestration",
    "license": "MIT",
@@ -1796,8 +1632,7 @@
    "status": "active",
    "lastPush": "2026-12-01",
    "stars": 267422,
-   "verified": "2026-12-01",
-   "what": "The agent that grows with you"
+   "verified": "2026-12-01"
   },
   {
    "id": "awesome-llm-apps",
@@ -1819,6 +1654,7 @@
     "apps"
    ],
    "from": "added",
+   "why": "Use it to browse runnable example AI agents, agent skills and RAG apps built on Gemini, OpenAI, Claude and open-source models. Some examples need your own API keys, and the README warns that API usage may cost money.",
    "kind": "LLM Apps / Agents / RAG",
    "group": "Ecosystem lists",
    "license": "Apache-2.0",
@@ -1849,6 +1685,8 @@
     "anthropic"
    ],
    "from": "added",
+   "what": "Curated list of skills, agents, status lines, developer tooling and plugins for Claude Code; the README says it is not affiliated with Anthropic.",
+   "why": "Use it to discover community add-ons for Claude Code. The CC BY-NC-ND licence bars commercial use and derivatives.",
    "kind": "Claude Code Ecosystem / Skills / MCP",
    "group": "Ecosystem lists",
    "license": "CC BY-NC-ND 4.0",
@@ -1857,8 +1695,7 @@
    "stars": 59143,
    "verified": "2026-12-01",
    "cost": "free",
-   "price": "Free to read; the licence bars commercial use and derivatives",
-   "what": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins"
+   "price": "Free to read; the licence bars commercial use and derivatives"
   },
   {
    "id": "pilotdeck",
@@ -1880,6 +1717,8 @@
     "productivity"
    ],
    "from": "added",
+   "what": "Open-source agent operating system from OpenBMB built around a \"WorkSpace\", with persistent memory for long-running tasks.",
+   "why": "Reach for it to run long tasks in a persistent workspace with memory. Version 2.0 added one-click install and Word, Excel and PowerPoint skills. It is AGPL-3.0, so check that before using it in a product.",
    "kind": "Agent OS / Productivity / Memory",
    "group": "Agents & orchestration",
    "license": "AGPL-3.0",
@@ -1887,8 +1726,7 @@
    "status": "active",
    "lastPush": "2026-11-27",
    "stars": 5052,
-   "verified": "2026-12-01",
-   "what": "Task-oriented AI Agent productivity platform"
+   "verified": "2026-12-01"
   },
   {
    "id": "react-bits",
@@ -1915,7 +1753,8 @@
    "what": "A library of animated React components and backgrounds that install as source code you own.",
    "why": "Reach for it when you want copy-in animated React components or backgrounds you can edit directly.",
    "cost": "freemium",
-   "status": "unclear",
+   "license": "MIT + Commons Clause",
+   "status": "active",
    "platforms": [
     "web"
    ],
@@ -1946,8 +1785,7 @@
    "what": "Composable, accessible UI components with thoughtful defaults, for building your own design system component library.",
    "why": "Reach for it when you want component code you can customize and extend for your own library or design system.",
    "cost": "open-source",
-   "price": "MIT licence",
-   "license": null,
+   "license": "MIT",
    "status": "active",
    "platforms": [],
    "install": null,
@@ -1977,7 +1815,8 @@
    "what": "A fully featured React components library with over 120 components and 70 hooks.",
    "why": "Reach for it when building accessible React web apps and you want many components and hooks out of the box.",
    "cost": "open-source",
-   "status": "unclear",
+   "license": "MIT",
+   "status": "active",
    "platforms": [
     "web",
     "mcp"
@@ -2004,11 +1843,13 @@
     "frontend"
    ],
    "from": "added",
+   "status": "active",
+   "why": "Use it for ready-made Tailwind CSS components, blocks and templates, with React and Svelte integrations. The core library on GitHub is MIT-licensed. The site blocked automated reading.",
    "kind": "Tailwind UI Component Library",
    "group": "Component libraries",
+   "cost": "open-source",
+   "license": "MIT",
    "what": "Tailwind CSS component ecosystem with interactive UI components, blocks, templates, Figma design system and React/Svelte integrations.",
-   "cost": "unknown",
-   "status": "unclear",
    "verified": null
   },
   {
@@ -2035,8 +1876,8 @@
    "what": "A component library built with Ark UI and Panda CSS that works across several JavaScript frameworks.",
    "why": "Reach for it when you want ready-made design system components built on Ark UI and Panda CSS.",
    "cost": "open-source",
-   "price": "MIT licence",
-   "status": "unclear",
+   "license": "MIT",
+   "status": "active",
    "verified": "2026-12-01"
   },
   {
@@ -2305,6 +2146,8 @@
     "agents"
    ],
    "from": "added",
+   "what": "Local-first AI memory that stores conversation history verbatim and retrieves it with semantic search, with a pluggable backend and no API calls.",
+   "why": "Reach for it to give an agent long-term memory without sending data out. The README reports 96.6% R@5 on LongMemEval (its own claim) and warns that other websites using its name are impostors.",
    "kind": "Local AI Memory / RAG / MCP",
    "group": "Agents & orchestration",
    "license": "MIT",
@@ -2312,8 +2155,7 @@
    "status": "active",
    "lastPush": "2026-12-01",
    "stars": 60773,
-   "verified": "2026-12-01",
-   "what": "The best-benchmarked open-source AI memory system. And it's free."
+   "verified": "2026-12-01"
   },
   {
    "id": "ai-agents-for-beginners",
@@ -2334,8 +2176,11 @@
     "course"
    ],
    "from": "added",
+   "why": "Suits developers starting out with agents: the course covers agentic frameworks, tool use, agentic RAG, planning and multi-agent systems. It is Microsoft's, MIT-licensed, and translated into many languages.",
    "kind": "AI Agents Course",
    "group": "Courses & certs",
+   "cost": "free",
+   "license": "MIT",
    "what": "Microsoft's practical course for learning AI agent fundamentals, agentic frameworks, design patterns, tool use, agentic RAG, trustworthy agents, planning, multi-agent systems and related concepts, wit",
    "verified": null
   },
@@ -2778,6 +2623,33 @@
     "https://arxiv.org/abs/1412.6980"
    ],
    "from": "record"
+  },
+  {
+   "id": "adguard-home",
+   "name": "AdGuard Home",
+   "cat": "devops",
+   "group": "Networking & VPN",
+   "kind": "service",
+   "url": "https://adguard.com/adguard-home.html",
+   "what": "A self-hosted DNS server that blocks ads and trackers network-wide, with encrypted DNS and per-device rules.",
+   "why": "Pick it over Pi-hole if you want built-in DNS-over-HTTPS and a single binary to run.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://adguard.com/adguard-home.html",
+   "tags": [
+    "dns",
+    "ad-blocking",
+    "homelab"
+   ],
+   "license": "GPL-3.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Pick it over Pi-hole if you want built-in DNS-over-HTTPS and a single binary to run.",
+   "links": [
+    "https://adguard.com/adguard-home.html"
+   ],
+   "from": "record",
+   "icon": "adguard"
   },
   {
    "id": "adr-github-io",
@@ -3263,6 +3135,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "license": "MIT / Elastic-2.0",
    "desc": "Use it to move data from SaaS tools and databases without writing each connector yourself.",
    "links": [
     "https://airbyte.com/"
@@ -3324,6 +3197,32 @@
    ],
    "from": "record",
    "icon": "si-airtable"
+  },
+  {
+   "id": "akii-seo-ai-search-optimizer",
+   "name": "Akii SEO & AI Search Optimizer",
+   "cat": "agents",
+   "group": "Skills & plugins",
+   "kind": "plugin",
+   "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+   "what": "An open-source Claude Code plugin with skills for technical SEO audits, structured data and search visibility.",
+   "why": "Use it to audit a site or repository and prepare page-specific JSON-LD from the content the page presents.",
+   "cost": "open-source",
+   "status": "active",
+   "tags": [
+    "claude-code",
+    "seo",
+    "structured-data"
+   ],
+   "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/releases/tag/v3.0.4",
+   "verified": "2026-12-14",
+   "license": "MIT",
+   "desc": "Use it to audit a site or repository and prepare page-specific JSON-LD from the content the page presents.",
+   "links": [
+    "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
+   ],
+   "from": "record",
+   "trust": "listed"
   },
   {
    "id": "alembic",
@@ -3561,7 +3460,8 @@
    "from": "record",
    "license": "MIT",
    "lastPush": "2026-11-20",
-   "stars": 55649
+   "stars": 55649,
+   "icon": "anthropic-icon"
   },
   {
    "id": "anthropic-hh-rlhf",
@@ -3629,7 +3529,8 @@
    ],
    "from": "record",
    "lastPush": "2026-08-28",
-   "stars": 40282
+   "stars": 40282,
+   "icon": "anthropic-icon"
   },
   {
    "id": "anthropics-skills",
@@ -3720,7 +3621,8 @@
    "links": [
     "https://arrow.apache.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "apachearrow"
   },
   {
    "id": "apache-druid",
@@ -3756,7 +3658,7 @@
    "group": "Streaming & messaging",
    "kind": "tool",
    "url": "https://flink.apache.org/",
-   "what": "A framework for processing unbounded data streams with state and exact-once guarantees.",
+   "what": "A framework for stateful processing of unbounded and bounded data streams with exactly-once state consistency.",
    "why": "Use it for real-time pipelines such as fraud detection or live aggregation over event streams.",
    "cost": "open-source",
    "status": "active",
@@ -3906,7 +3808,8 @@
    "links": [
     "https://apify.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "apify-icon"
   },
   {
    "id": "apple-hig",
@@ -3934,7 +3837,8 @@
    "links": [
     "https://developer.apple.com/design/human-interface-guidelines/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "apple"
   },
   {
    "id": "appsmith",
@@ -4014,7 +3918,8 @@
    "links": [
     "https://argo-rollouts.readthedocs.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "argo-icon"
   },
   {
    "id": "argo-workflows",
@@ -4139,6 +4044,60 @@
    "from": "record"
   },
   {
+   "id": "authelia",
+   "name": "Authelia",
+   "cat": "security",
+   "group": "Identity & access",
+   "kind": "service",
+   "url": "https://www.authelia.com/",
+   "what": "A small self-hosted login portal that sits in front of your reverse proxy and adds two-factor and SSO to web apps.",
+   "why": "Use it to put one login with 2FA in front of the internal tools you host at home or in a small team.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.authelia.com/",
+   "tags": [
+    "2fa",
+    "reverse-proxy",
+    "auth"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to put one login with 2FA in front of the internal tools you host at home or in a small team.",
+   "links": [
+    "https://www.authelia.com/"
+   ],
+   "from": "record",
+   "icon": "authelia"
+  },
+  {
+   "id": "authentik",
+   "name": "authentik",
+   "cat": "security",
+   "group": "Identity & access",
+   "kind": "service",
+   "url": "https://goauthentik.io/",
+   "what": "A self-hosted identity provider with flows you can edit, covering SSO, OAuth/OIDC, SAML, LDAP and a proxy for apps with no auth.",
+   "why": "Pick it for a homelab or small team that wants SSO with a friendlier admin UI than the older heavyweights.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://goauthentik.io/",
+   "tags": [
+    "sso",
+    "oidc",
+    "self-hosted"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Pick it for a homelab or small team that wants SSO with a friendlier admin UI than the older heavyweights.",
+   "links": [
+    "https://goauthentik.io/"
+   ],
+   "from": "record",
+   "icon": "authentik"
+  },
+  {
    "id": "autogen-paper",
    "name": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
    "cat": "research",
@@ -4196,7 +4155,7 @@
    "what": "Microsoft's multi-agent framework, now archived and no longer maintained; Microsoft Agent Framework is its successor.",
    "why": "Not recommended for new projects. The README points new users to Microsoft Agent Framework and existing users to a migration guide.",
    "cost": "open-source",
-   "license": "CC-BY-4.0",
+   "license": "MIT (code); CC-BY-4.0 (docs)",
    "status": "archived",
    "tags": [
     "multi-agent",
@@ -4352,7 +4311,8 @@
    "links": [
     "https://www.awwwards.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "awwwards"
   },
   {
    "id": "axe-core",
@@ -4497,6 +4457,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "ICLR 2015",
    "desc": "Read it to see where attention began, a few years before the Transformer made it the whole model.",
    "links": [
     "https://arxiv.org/abs/1409.0473"
@@ -4618,7 +4579,8 @@
    "links": [
     "https://github.com/sharkdp/bat"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "bat"
   },
   {
    "status": "active",
@@ -4933,7 +4895,8 @@
    "links": [
     "https://www.borgbackup.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "borgbackup"
   },
   {
    "id": "braintrust",
@@ -5503,7 +5466,8 @@
    "links": [
     "https://certbot.eff.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "certbot"
   },
   {
    "id": "chain-of-thought-prompting-reasoning-paper",
@@ -5634,7 +5598,8 @@
    "links": [
     "https://changedetection.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "changedetection"
   },
   {
    "id": "chart-js",
@@ -5725,6 +5690,32 @@
    "links": [
     "https://cheerio.js.org/"
    ],
+   "from": "record",
+   "icon": "cheerio"
+  },
+  {
+   "id": "chezmoi",
+   "name": "chezmoi",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://www.chezmoi.io/",
+   "what": "Manages your dotfiles across machines from one git repo, with templates, encrypted secrets and per-machine differences.",
+   "why": "Use it to set up a new laptop with your shell and editor config in one command.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.chezmoi.io/",
+   "tags": [
+    "dotfiles",
+    "config"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to set up a new laptop with your shell and editor config in one command.",
+   "links": [
+    "https://www.chezmoi.io/"
+   ],
    "from": "record"
   },
   {
@@ -5788,7 +5779,8 @@
    "desc": "The README shows an in-memory client for prototyping and a client-server mode via 'chroma run'. It also offers a hosted Chroma Cloud service.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 29839
+   "stars": 29839,
+   "icon": "chroma"
   },
   {
    "id": "chrome-devtools-mcp",
@@ -6197,6 +6189,35 @@
    "icon": "cloudflare"
   },
   {
+   "id": "cloudflare-workers-ai",
+   "name": "Cloudflare Workers AI",
+   "cat": "ai",
+   "group": "Hosting & APIs",
+   "kind": "service",
+   "url": "https://developers.cloudflare.com/workers-ai/",
+   "what": "Runs 50+ open-source models on serverless GPUs, called from a Worker, Pages or the Cloudflare API, with a free daily allowance.",
+   "why": "Reach for it to call open models without running GPUs yourself. The free allowance is 10,000 Neurons a day, resetting at 00:00 UTC; above that you need the paid plan.",
+   "cost": "freemium",
+   "price": "10,000 Neurons/day free; then $0.011 per 1,000 Neurons",
+   "status": "active",
+   "platforms": [
+    "api"
+   ],
+   "tags": [
+    "open-models",
+    "serverless-gpu",
+    "cloudflare"
+   ],
+   "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "verified": "2026-12-21",
+   "desc": "Reach for it to call open models without running GPUs yourself. The free allowance is 10,000 Neurons a day, resetting at 00:00 UTC; above that you need the paid plan.",
+   "links": [
+    "https://developers.cloudflare.com/workers-ai/"
+   ],
+   "from": "record",
+   "trust": "listed"
+  },
+  {
    "id": "cloudflare-workers",
    "name": "Cloudflare Workers",
    "cat": "devops",
@@ -6328,7 +6349,7 @@
    "what": "Semantic code analysis engine that lets you write queries against code as if it were data to find vulnerability variants.",
    "why": "Use it to write or run queries that find a class of vulnerability across a codebase; the page says it is free for research and open source, and other uses need sales contact.",
    "cost": "freemium",
-   "license": "MIT",
+   "license": "Queries MIT; CLI under GitHub terms",
    "status": "active",
    "platforms": [
     "cli",
@@ -6411,7 +6432,8 @@
    "links": [
     "https://www.codewars.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "codewars"
   },
   {
    "id": "codex-cli",
@@ -6645,7 +6667,7 @@
     "service-mesh",
     "hashicorp"
    ],
-   "license": "BSL-1.1",
+   "license": "BUSL-1.1",
    "verified": "2026-12-16",
    "trust": "listed",
    "desc": "Use it to let services find and securely talk to each other across machines and clouds.",
@@ -6814,7 +6836,8 @@
    "desc": "Suits teams that want structured commit history for generated changelogs and automatic version bumps. The page lists v1.0.0 as the latest version.",
    "from": "record",
    "lastPush": "2026-03-11",
-   "stars": 9408
+   "stars": 9408,
+   "icon": "conventionalcommits"
   },
   {
    "id": "coolify",
@@ -6868,6 +6891,32 @@
    "desc": "Use it to find a palette quickly and check contrast before building a theme.",
    "links": [
     "https://coolors.co/"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "coredns",
+   "name": "CoreDNS",
+   "cat": "devops",
+   "group": "Networking & VPN",
+   "kind": "service",
+   "url": "https://coredns.io/",
+   "what": "A fast DNS server built from plugins, and the default DNS service inside Kubernetes clusters.",
+   "why": "Use it when you need to customise how a cluster or a small network resolves names.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://coredns.io/",
+   "tags": [
+    "dns",
+    "kubernetes",
+    "cncf"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it when you need to customise how a cluster or a small network resolves names.",
+   "links": [
+    "https://coredns.io/"
    ],
    "from": "record"
   },
@@ -7085,7 +7134,8 @@
    "links": [
     "https://www.crossplane.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "crossplane-icon"
   },
   {
    "id": "crowdsec",
@@ -7120,7 +7170,7 @@
    "group": "Courses",
    "kind": "course",
    "url": "https://cs229.stanford.edu/",
-   "what": "Stanford's classic machine-learning course, with lecture notes, problem sets and recorded lectures online.",
+   "what": "Stanford's classic machine-learning course: supervised and unsupervised learning, learning theory and reinforcement learning. Current-term materials are shared only with Stanford affiliates.",
    "why": "Use it for the maths-first foundation behind supervised learning, SVMs and probabilistic models.",
    "cost": "free",
    "status": "active",
@@ -7388,7 +7438,8 @@
    "links": [
     "https://d3js.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "d3"
   },
   {
    "id": "dagger",
@@ -7637,6 +7688,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "ICLR 2021",
    "desc": "Read it to see how image generation got fast enough to be practical.",
    "links": [
     "https://arxiv.org/abs/2010.02502"
@@ -7812,7 +7864,8 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Relevant if you train reasoning models with RL: it describes emergent reasoning from RL alone and says the patterns can be used to improve smaller models.",
-   "from": "record"
+   "from": "record",
+   "icon": "deepseek-icon"
   },
   {
    "id": "deepseek-v3-paper",
@@ -7854,7 +7907,8 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Describes MLA, DeepSeekMoE, auxiliary-loss-free load balancing and multi-token prediction. The abstract states it needed 2.788M H800 GPU hours and is comparable to leading closed-source models.",
-   "from": "record"
+   "from": "record",
+   "icon": "deepseek-icon"
   },
   {
    "id": "deepspeed",
@@ -7931,6 +7985,31 @@
    "desc": "Use it to make git diffs far easier to read in the terminal.",
    "links": [
     "https://github.com/dandavison/delta"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "delve",
+   "name": "Delve",
+   "cat": "build",
+   "group": "Debugging",
+   "kind": "tool",
+   "url": "https://github.com/go-delve/delve",
+   "what": "The standard debugger for Go, with breakpoints, goroutine inspection and support for remote and core-dump debugging.",
+   "why": "Use it instead of print statements when a Go program misbehaves, especially around goroutines.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/go-delve/delve",
+   "tags": [
+    "go",
+    "debugger"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it instead of print statements when a Go program misbehaves, especially around goroutines.",
+   "links": [
+    "https://github.com/go-delve/delve"
    ],
    "from": "record"
   },
@@ -8116,7 +8195,8 @@
    "links": [
     "https://www.jetify.com/devbox"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "devbox"
   },
   {
    "id": "development-containers-specification",
@@ -8239,6 +8319,38 @@
    "stars": 35050
   },
   {
+   "id": "dify",
+   "name": "Dify",
+   "cat": "ai",
+   "group": "Platforms & self-hosting",
+   "kind": "tool",
+   "url": "https://dify.ai/",
+   "links": [
+    "https://dify.ai/",
+    "https://github.com/langgenius/dify"
+   ],
+   "what": "A platform for building agentic workflows and RAG pipelines, with broad model and tool support, deployable on cloud, VPC or self-hosted.",
+   "why": "Reach for it to build and ship LLM apps, RAG pipelines and agent workflows on one platform, in the cloud or self-hosted.",
+   "cost": "source-available",
+   "price": "Apache 2.0 plus conditions: no multi-tenant hosting without a commercial licence",
+   "license": "Modified Apache 2.0",
+   "status": "active",
+   "tags": [
+    "llmops",
+    "self-hosted",
+    "observability",
+    "rag"
+   ],
+   "source": "https://dify.ai/",
+   "verified": "2026-12-01",
+   "desc": "Reach for it to build and ship LLM apps, RAG pipelines and agent workflows on one platform, in the cloud or self-hosted.",
+   "from": "record",
+   "trust": "listed",
+   "lastPush": "2026-12-01",
+   "stars": 162217,
+   "icon": "dify"
+  },
+  {
    "id": "directus",
    "name": "Directus",
    "cat": "automation",
@@ -8255,7 +8367,7 @@
     "cms",
     "api"
    ],
-   "license": "BSL-1.1",
+   "license": "MSCL-1.0",
    "verified": "2026-12-16",
    "trust": "listed",
    "desc": "Use it to add an admin panel and REST or GraphQL API on top of an existing database.",
@@ -8326,6 +8438,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "NIPS 2014 Deep Learning Workshop",
    "desc": "Read it for the origin of knowledge distillation, now used to make small, cheap models.",
    "links": [
     "https://arxiv.org/abs/1503.02531"
@@ -8632,6 +8745,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "CVPR 2023",
    "desc": "Read it for the personalisation method behind many custom image models.",
    "links": [
     "https://arxiv.org/abs/2208.12242"
@@ -8840,14 +8954,15 @@
     "encryption",
     "cloud"
    ],
-   "license": "LGPL-2.1",
+   "license": "MIT",
    "verified": "2026-12-16",
    "trust": "listed",
    "desc": "Use it for scheduled backups with a web interface, to cloud or local storage.",
    "links": [
     "https://duplicati.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "duplicati"
   },
   {
    "id": "dvc",
@@ -8961,6 +9076,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "license": "AGPL-3.0 OR SSPL-1.0 OR Elastic-2.0",
    "desc": "Use it when you need powerful text search and aggregations and can run or pay for a cluster.",
    "links": [
     "https://www.elastic.co/elasticsearch"
@@ -9026,6 +9142,59 @@
    "icon": "elevenlabs-icon"
   },
   {
+   "id": "eleventy",
+   "name": "Eleventy",
+   "cat": "build",
+   "group": "Docs & knowledge tooling",
+   "kind": "tool",
+   "url": "https://www.11ty.dev/",
+   "what": "A simple static site generator for JavaScript that works with many template languages and ships no client-side code by default.",
+   "why": "Use it for fast, content-first sites where you want full control of the HTML.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.11ty.dev/",
+   "tags": [
+    "static-site",
+    "javascript"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for fast, content-first sites where you want full control of the HTML.",
+   "links": [
+    "https://www.11ty.dev/"
+   ],
+   "from": "record",
+   "icon": "eleventy"
+  },
+  {
+   "id": "elixir",
+   "name": "Elixir",
+   "cat": "build",
+   "group": "Languages & runtimes",
+   "kind": "tool",
+   "url": "https://elixir-lang.org/",
+   "what": "A functional language on the Erlang VM, built for many concurrent, fault-tolerant connections such as chat and live updates.",
+   "why": "Look at it for real-time systems where one failure must never take down the rest.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://elixir-lang.org/",
+   "tags": [
+    "language",
+    "beam",
+    "concurrency"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Look at it for real-time systems where one failure must never take down the rest.",
+   "links": [
+    "https://elixir-lang.org/"
+   ],
+   "from": "record",
+   "icon": "elixir"
+  },
+  {
    "id": "eloquent-javascript",
    "name": "Eloquent JavaScript",
    "cat": "learning",
@@ -9071,7 +9240,7 @@
     "extensible"
    ],
    "license": "GPL-3.0-or-later",
-   "verified": "2026-12-16",
+   "verified": "2026-12-21",
    "trust": "listed",
    "desc": "Use it if you want one environment for code, notes, mail and more, shaped to your own workflow.",
    "links": [
@@ -9233,6 +9402,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "license": "MIT / GPL-3.0",
    "desc": "Use it to make your own cheap sensors and switches for a smart home with no C code.",
    "links": [
     "https://esphome.io/"
@@ -9428,14 +9598,15 @@
     "search-api"
    ],
    "source": "https://exa.ai/docs",
-   "cost": "open-source",
+   "cost": "freemium",
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Use it when an agent needs web search and page contents without custom integration code. The Exa API authenticates with an EXA_API_KEY bearer key. The page read gives no security warning.",
    "from": "record",
-   "license": "MIT",
+   "license": "MIT (MCP server repo)",
    "lastPush": "2026-12-02",
    "stars": 5296,
+   "price": "Free tier: $10 API credits a month; then pay as you go",
    "icon": "exa-icon"
   },
   {
@@ -9739,6 +9910,33 @@
    "stars": 27305
   },
   {
+   "id": "fastify",
+   "name": "Fastify",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://fastify.dev/",
+   "what": "A low-overhead Node.js web framework with a plugin system and built-in JSON-schema validation.",
+   "why": "Choose it over Express when throughput and typed validation matter on a Node API.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://fastify.dev/",
+   "tags": [
+    "node",
+    "api",
+    "performance"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Choose it over Express when throughput and typed validation matter on a Node API.",
+   "links": [
+    "https://fastify.dev/"
+   ],
+   "from": "record",
+   "icon": "fastify-icon"
+  },
+  {
    "id": "fastmcp",
    "name": "FastMCP",
    "cat": "agents",
@@ -9913,7 +10111,8 @@
    "links": [
     "https://www.figma.com/community"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "figma"
   },
   {
    "id": "figma-mcp-server",
@@ -10011,7 +10210,8 @@
    "links": [
     "https://www.firecrawl.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "firecrawl-icon"
   },
   {
    "id": "fireworks-ai",
@@ -10069,6 +10269,31 @@
    ],
    "from": "record",
    "icon": "si-fishshell"
+  },
+  {
+   "id": "flagsmith",
+   "name": "Flagsmith",
+   "cat": "devops",
+   "group": "Platform engineering",
+   "kind": "service",
+   "url": "https://www.flagsmith.com/",
+   "what": "An open-source feature flag and remote config service, hosted or on your own servers.",
+   "why": "Use it for flags plus remote config in one tool, with a free self-hosted edition.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://www.flagsmith.com/",
+   "tags": [
+    "feature-flags",
+    "remote-config"
+   ],
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for flags plus remote config in one tool, with a free self-hosted edition.",
+   "links": [
+    "https://www.flagsmith.com/"
+   ],
+   "from": "record"
   },
   {
    "id": "flan-instruction-finetuning-paper",
@@ -10329,7 +10554,8 @@
    "links": [
     "https://fluentbit.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "fluentbit"
   },
   {
    "id": "flutter",
@@ -10435,7 +10661,8 @@
    "links": [
     "https://www.red-gate.com/products/flyway/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "flyway"
   },
   {
    "id": "fontsource",
@@ -10492,7 +10719,8 @@
    "links": [
     "https://www.freecodecamp.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "freecodecamp"
   },
   {
    "id": "freshrss",
@@ -10619,7 +10847,7 @@
    "group": "Courses",
    "kind": "course",
    "url": "https://fullstackdeeplearning.com/",
-   "what": "A free course on building and deploying real deep-learning and LLM applications, beyond model training.",
+   "what": "A free course on building and deploying deep-learning applications beyond model training; the 2022 edition is online, with LLM material in a separate 2023 LLM Bootcamp.",
    "why": "Use it for the practical side: data, tooling, deployment and product thinking.",
    "cost": "free",
    "status": "active",
@@ -11165,11 +11393,38 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "ICLR 2023",
    "desc": "Read it for the training lessons and the INT4 inference story for a very large open model.",
    "links": [
     "https://arxiv.org/abs/2210.02414"
    ],
    "from": "record"
+  },
+  {
+   "id": "gnu-stow",
+   "name": "GNU Stow",
+   "cat": "build",
+   "group": "Dev tooling",
+   "kind": "tool",
+   "url": "https://www.gnu.org/software/stow/",
+   "what": "A symlink farm manager: keep each package of dotfiles in its own folder and link them into your home directory.",
+   "why": "Use it for the simplest possible dotfiles setup, with nothing to learn but one command.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.gnu.org/software/stow/",
+   "tags": [
+    "dotfiles",
+    "symlinks"
+   ],
+   "license": "GPL-3.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for the simplest possible dotfiles setup, with nothing to learn but one command.",
+   "links": [
+    "https://www.gnu.org/software/stow/"
+   ],
+   "from": "record",
+   "icon": "gnu"
   },
   {
    "id": "go-lang",
@@ -11199,6 +11454,38 @@
    "icon": "si-go"
   },
   {
+   "id": "google-ai-studio",
+   "name": "Google AI Studio",
+   "cat": "ai",
+   "group": "Hosting & APIs",
+   "kind": "service",
+   "url": "https://aistudio.google.com/",
+   "links": [
+    "https://aistudio.google.com/",
+    "https://ai.google.dev/gemini-api/docs/api-key",
+    "https://ai.google.dev/gemini-api/docs/pricing"
+   ],
+   "what": "Google's web workspace for trying Gemini models, and where you create the API key for the Gemini API.",
+   "why": "Reach for it to prototype with Gemini and get a free-tier key for your own app. On the free tier, Google uses your prompts to improve its products.",
+   "cost": "freemium",
+   "price": "Free tier on select models; paid tier billed per token",
+   "status": "active",
+   "platforms": [
+    "web",
+    "api"
+   ],
+   "tags": [
+    "gemini",
+    "llm-api",
+    "free-tier"
+   ],
+   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "verified": "2026-12-21",
+   "desc": "Reach for it to prototype with Gemini and get a free-tier key for your own app. On the free tier, Google uses your prompts to improve its products.",
+   "from": "record",
+   "trust": "listed"
+  },
+  {
    "id": "google-developer-documentation-style-guide",
    "name": "Google Developer Documentation Style Guide",
    "cat": "life",
@@ -11225,7 +11512,8 @@
    "trust": "listed",
    "cost": "unknown",
    "desc": "Suits technical writers and developers who need a reference for style questions. It includes a word list, voice and tone, and text formatting guidance.",
-   "from": "record"
+   "from": "record",
+   "icon": "google-icon"
   },
   {
    "id": "google-machine-learning-crash-course",
@@ -11252,7 +11540,8 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Suits newcomers wanting self-contained modules from regression to neural networks, embeddings, an Intro to LLMs module, production ML and fairness. No update date is shown on the page.",
-   "from": "record"
+   "from": "record",
+   "icon": "google-icon"
   },
   {
    "id": "google-sre-book",
@@ -11277,7 +11566,8 @@
    "links": [
     "https://sre.google/sre-book/table-of-contents/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "google-icon"
   },
   {
    "id": "google-sre-books",
@@ -11306,7 +11596,8 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Suits engineers and operators learning how Google runs reliable production systems. The page offers the first edition, the Workbook and the security book to read online, while the 2nd Edition is linked as a Google Books purchase.",
-   "from": "record"
+   "from": "record",
+   "icon": "google-icon"
   },
   {
    "id": "goose",
@@ -11533,6 +11824,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "EMNLP 2023",
    "desc": "Read it to understand the KV-cache saving used in LLaMA 2 70B and many newer models.",
    "links": [
     "https://arxiv.org/abs/2305.13245"
@@ -11734,7 +12026,7 @@
     "spec"
    ],
    "license": "OWFa 1.0",
-   "verified": "2026-12-16",
+   "verified": "2026-12-21",
    "trust": "listed",
    "desc": "Use it when many different clients need flexible views of the same data, at the cost of extra server complexity.",
    "links": [
@@ -11782,6 +12074,33 @@
    "trust": "listed",
    "desc": "Addresses global sensemaking questions where conventional RAG fails. Shown to improve answer comprehensiveness and diversity over a RAG baseline on datasets in the 1 million token range.",
    "from": "record"
+  },
+  {
+   "id": "graylog",
+   "name": "Graylog",
+   "cat": "devops",
+   "group": "Observability",
+   "kind": "service",
+   "url": "https://graylog.org/",
+   "what": "A log management platform that collects, searches and alerts on logs from many servers, with dashboards.",
+   "why": "Use it when you want a central place to search logs and raise alerts, and a UI built around that job.",
+   "cost": "source-available",
+   "status": "active",
+   "source": "https://graylog.org/",
+   "tags": [
+    "logs",
+    "search",
+    "alerting"
+   ],
+   "license": "SSPL-1.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it when you want a central place to search logs and raise alerts, and a UI built around that job.",
+   "links": [
+    "https://graylog.org/"
+   ],
+   "from": "record",
+   "icon": "graylog-icon"
   },
   {
    "id": "great-expectations",
@@ -11878,7 +12197,8 @@
    "url": "https://groq.com/",
    "links": [
     "https://groq.com/",
-    "https://console.groq.com/home"
+    "https://console.groq.com/home",
+    "https://console.groq.com/docs/rate-limits"
    ],
    "what": "Groq is the inference cloud built for speed, security, and reliability, and says it invented the LPU chip it runs on.",
    "why": "Reach for it when you need fast LLM inference through a hosted cloud API; the page states SOC 2 Type II compliance.",
@@ -11891,13 +12211,40 @@
     "fast-inference",
     "llm-hosting"
    ],
-   "source": "https://groq.com/",
-   "cost": "unknown",
-   "verified": "2026-12-04",
+   "source": "https://console.groq.com/docs/rate-limits",
+   "cost": "freemium",
+   "verified": "2026-12-21",
    "trust": "listed",
+   "price": "Free plan with per-model rate limits; paid Developer plan",
    "desc": "Reach for it when you need fast LLM inference through a hosted cloud API; the page states SOC 2 Type II compliance.",
    "from": "record",
    "icon": "groq"
+  },
+  {
+   "id": "growthbook",
+   "name": "GrowthBook",
+   "cat": "devops",
+   "group": "Platform engineering",
+   "kind": "service",
+   "url": "https://www.growthbook.io/",
+   "what": "An open-source feature flag and A/B testing platform that reads results from your own data warehouse.",
+   "why": "Use it when you want experiments analysed on data you already own, not a separate analytics copy.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://www.growthbook.io/",
+   "tags": [
+    "feature-flags",
+    "ab-testing"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it when you want experiments analysed on data you already own, not a separate analytics copy.",
+   "links": [
+    "https://www.growthbook.io/"
+   ],
+   "from": "record",
+   "icon": "growth-book-icon"
   },
   {
    "id": "grpc",
@@ -11923,7 +12270,8 @@
    "links": [
     "https://grpc.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "grpc"
   },
   {
    "id": "grugbrain-dev",
@@ -12281,7 +12629,7 @@
     "proxy",
     "tcp"
    ],
-   "license": "GPL-2.0",
+   "license": "GPL-2.0-or-later",
    "verified": "2026-12-16",
    "trust": "listed",
    "desc": "Use it to spread traffic across servers with health checks and fine control.",
@@ -12890,6 +13238,33 @@
    "icon": "si-homebridge"
   },
   {
+   "id": "hono",
+   "name": "Hono",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://hono.dev/",
+   "what": "A tiny, fast web framework built on Web Standards that runs on Cloudflare Workers, Deno, Bun, Node and more.",
+   "why": "Pick it for APIs that must run at the edge or move between runtimes without rewrites.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://hono.dev/",
+   "tags": [
+    "typescript",
+    "edge",
+    "api"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Pick it for APIs that must run at the edge or move between runtimes without rewrites.",
+   "links": [
+    "https://hono.dev/"
+   ],
+   "from": "record",
+   "icon": "hono"
+  },
+  {
    "id": "how-far-can-camels-go",
    "name": "How Far Can Camels Go? The State of Instruction Tuning",
    "cat": "research",
@@ -12922,6 +13297,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "NeurIPS 2023 Datasets and Benchmarks Track",
    "desc": "Read it for evidence on which instruction datasets help and how open models compare to proprietary ones.",
    "links": [
     "https://arxiv.org/abs/2306.04751"
@@ -12982,6 +13358,33 @@
    "from": "record"
   },
   {
+   "id": "htmx",
+   "name": "htmx",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "library",
+   "url": "https://htmx.org/",
+   "what": "A small JavaScript library that lets plain HTML attributes make AJAX requests and swap parts of the page, with no build step.",
+   "why": "Use it to add interactivity to a server-rendered app without adopting a front-end framework.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://htmx.org/",
+   "tags": [
+    "html",
+    "hypermedia",
+    "frontend"
+   ],
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "license": "0BSD",
+   "desc": "Use it to add interactivity to a server-rendered app without adopting a front-end framework.",
+   "links": [
+    "https://htmx.org/"
+   ],
+   "from": "record",
+   "icon": "htmx-icon"
+  },
+  {
    "id": "htop",
    "name": "htop",
    "cat": "build",
@@ -13005,7 +13408,8 @@
    "links": [
     "https://htop.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "htop"
   },
   {
    "id": "httpie",
@@ -13137,7 +13541,7 @@
    "group": "Hosting & APIs",
    "kind": "service",
    "url": "https://huggingface.co/spaces",
-   "what": "Host and share machine-learning demos and apps built with Gradio, Streamlit or Docker, with a free tier.",
+   "what": "Host and share machine-learning demos and apps built with Gradio, Streamlit, Docker or static HTML. Static Spaces are free; Gradio and Docker Spaces need a paid plan.",
    "why": "Use it to publish a model demo in minutes and let others try it in the browser.",
    "cost": "freemium",
    "status": "active",
@@ -13181,6 +13585,33 @@
     "https://github.com/huginn/huginn"
    ],
    "from": "record"
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo",
+   "cat": "build",
+   "group": "Docs & knowledge tooling",
+   "kind": "tool",
+   "url": "https://gohugo.io/",
+   "what": "A very fast static site generator written in Go, which builds thousands of pages in seconds from Markdown and templates.",
+   "why": "Pick it for blogs and docs where build speed matters and a single binary is a plus.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://gohugo.io/",
+   "tags": [
+    "static-site",
+    "markdown",
+    "go"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Pick it for blogs and docs where build speed matters and a single binary is a plus.",
+   "links": [
+    "https://gohugo.io/"
+   ],
+   "from": "record",
+   "icon": "hugo"
   },
   {
    "id": "hurl",
@@ -13251,6 +13682,32 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Describes a retrieval method needing no relevance labels that beats Contriever and is comparable to fine-tuned retrievers. The generated document may contain false details, which the encoder filters.",
+   "from": "record"
+  },
+  {
+   "id": "hyperfine",
+   "name": "hyperfine",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "tool",
+   "url": "https://github.com/sharkdp/hyperfine",
+   "what": "A command-line benchmarking tool that runs a command many times and reports mean, spread and comparisons between commands.",
+   "why": "Use it to settle \"is this faster?\" for scripts and CLIs with real numbers, instead of timing a single run.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/sharkdp/hyperfine",
+   "tags": [
+    "benchmark",
+    "cli",
+    "performance"
+   ],
+   "license": "MIT OR Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to settle \"is this faster?\" for scripts and CLIs with real numbers, instead of timing a single run.",
+   "links": [
+    "https://github.com/sharkdp/hyperfine"
+   ],
    "from": "record"
   },
   {
@@ -13333,6 +13790,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "ML Safety Workshop, NeurIPS 2022",
    "desc": "Read it for an early formal look at prompt injection and its two main attack types.",
    "links": [
     "https://arxiv.org/abs/2211.09527"
@@ -13357,7 +13815,7 @@
     "conversion"
    ],
    "license": "ImageMagick License",
-   "verified": "2026-12-16",
+   "verified": "2026-12-21",
    "trust": "listed",
    "desc": "Use it for batch image work in scripts. Be careful with untrusted input files, since image parsers have had security flaws.",
    "links": [
@@ -13458,7 +13916,7 @@
     "env",
     "security"
    ],
-   "license": "MIT",
+   "license": "MIT (ee/ dirs separate)",
    "verified": "2026-12-16",
    "trust": "listed",
    "desc": "Use it as a friendlier, self-hostable way to keep environment variables out of repos.",
@@ -13486,7 +13944,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
-   "license": "Apache-2.0",
+   "license": "MIT OR Apache-2.0",
    "desc": "Use it to store and query time-stamped data from servers, devices and apps.",
    "links": [
     "https://www.influxdata.com/products/influxdb/"
@@ -13518,7 +13976,8 @@
    "links": [
     "https://www.infracost.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "infracost"
   },
   {
    "id": "inngest",
@@ -13721,7 +14180,8 @@
    "links": [
     "https://archive.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "internetarchive"
   },
   {
    "id": "invokeai",
@@ -13928,7 +14388,35 @@
    "links": [
     "https://github.com/jax-ml/jax"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "jax"
+  },
+  {
+   "id": "jekyll",
+   "name": "Jekyll",
+   "cat": "build",
+   "group": "Docs & knowledge tooling",
+   "kind": "tool",
+   "url": "https://jekyllrb.com/",
+   "what": "The Ruby static site generator behind GitHub Pages, turning Markdown and Liquid templates into a plain site.",
+   "why": "Use it when you want a site on GitHub Pages with the least setup.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://jekyllrb.com/",
+   "tags": [
+    "static-site",
+    "github-pages",
+    "ruby"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it when you want a site on GitHub Pages with the least setup.",
+   "links": [
+    "https://jekyllrb.com/"
+   ],
+   "from": "record",
+   "icon": "jekyll"
   },
   {
    "id": "jenkins",
@@ -14134,7 +14622,8 @@
    "desc": "Use it for project commands without make's build-system complexity. Caveats from the docs: each recipe line runs in a fresh shell, and Windows needs sh or a configured shell.",
    "from": "record",
    "lastPush": "2026-12-07",
-   "stars": 37060
+   "stars": 37060,
+   "icon": "just"
   },
   {
    "id": "k3s",
@@ -14253,7 +14742,8 @@
    "links": [
     "https://www.kaggle.com/learn"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "kaggle"
   },
   {
    "id": "kali-linux",
@@ -14356,11 +14846,13 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "license": "MIT",
    "desc": "Use it so users can see what changed between versions without reading every commit.",
    "links": [
     "https://keepachangelog.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "keepachangelog"
   },
   {
    "id": "keepassxc",
@@ -14477,6 +14969,33 @@
    "stars": 4890
   },
   {
+   "id": "keycloak",
+   "name": "Keycloak",
+   "cat": "security",
+   "group": "Identity & access",
+   "kind": "service",
+   "url": "https://www.keycloak.org/",
+   "what": "An open-source identity server that gives your apps single sign-on, login pages, user management and OAuth/OIDC/SAML.",
+   "why": "Run it when you want self-hosted login and SSO for several apps without writing auth yourself.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.keycloak.org/",
+   "tags": [
+    "sso",
+    "oidc",
+    "auth"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Run it when you want self-hosted login and SSO for several apps without writing auth yourself.",
+   "links": [
+    "https://www.keycloak.org/"
+   ],
+   "from": "record",
+   "icon": "keycloak"
+  },
+  {
    "status": "active",
    "source": "https://www.khanacademy.org/",
    "id": "khan-academy",
@@ -14503,7 +15022,8 @@
    "links": [
     "https://www.khanacademy.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "khan_academy-icon"
   },
   {
    "id": "kind",
@@ -14756,6 +15276,32 @@
    "from": "record"
   },
   {
+   "id": "lago",
+   "name": "Lago",
+   "cat": "automation",
+   "group": "Internal tools & no-code apps",
+   "kind": "service",
+   "url": "https://www.getlago.com/",
+   "what": "An open-source usage-based billing engine that meters events and turns them into invoices and subscriptions.",
+   "why": "Look at it when you charge by usage and a plain payment processor cannot model your pricing.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://www.getlago.com/",
+   "tags": [
+    "billing",
+    "metering",
+    "invoices"
+   ],
+   "license": "AGPL-3.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Look at it when you charge by usage and a plain payment processor cannot model your pricing.",
+   "links": [
+    "https://www.getlago.com/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "lancedb",
    "name": "LanceDB",
    "cat": "data",
@@ -14853,6 +15399,46 @@
    "lastPush": "2026-12-04",
    "stars": 150381,
    "icon": "langchain"
+  },
+  {
+   "id": "langflow",
+   "name": "Langflow",
+   "cat": "ai",
+   "group": "Platforms & self-hosting",
+   "kind": "tool",
+   "url": "https://langflow.org/",
+   "links": [
+    "https://langflow.org/",
+    "https://github.com/langflow-ai/langflow"
+   ],
+   "what": "A low-code visual builder for deploying AI agents, RAG applications and MCP servers, with Python customization.",
+   "why": "Reach for it to prototype and deploy agent or RAG flows visually, then expose them as APIs.",
+   "cost": "open-source",
+   "license": "MIT",
+   "status": "active",
+   "platforms": [
+    "web",
+    "desktop",
+    "api",
+    "mcp",
+    "self-host"
+   ],
+   "tags": [
+    "rag",
+    "agents",
+    "mcp",
+    "open-source",
+    "low-code"
+   ],
+   "source": "https://langflow.org/",
+   "verified": "2026-12-01",
+   "desc": "Reach for it to prototype and deploy agent or RAG flows visually, then expose them as APIs.",
+   "from": "record",
+   "trust": "listed",
+   "install": null,
+   "lastPush": "2026-12-01",
+   "stars": 157053,
+   "icon": "si-langflow"
   },
   {
    "id": "langfuse",
@@ -15240,6 +15826,32 @@
    "from": "record",
    "lastPush": "2026-12-05",
    "stars": 84387
+  },
+  {
+   "id": "lazyvim",
+   "name": "LazyVim",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://www.lazyvim.org/",
+   "what": "A ready-made Neovim setup built on lazy.nvim, with LSP, completion, git and a file tree configured out of the box.",
+   "why": "Use it to get a modern Neovim without writing a config from scratch, and tweak it as you learn.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.lazyvim.org/",
+   "tags": [
+    "neovim",
+    "editor"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to get a modern Neovim without writing a config from scratch, and tweak it as you learn.",
+   "links": [
+    "https://www.lazyvim.org/"
+   ],
+   "from": "record",
+   "icon": "lazyvim"
   },
   {
    "id": "learning-how-to-learn",
@@ -16066,6 +16678,32 @@
    "stars": 14586
   },
   {
+   "id": "lnav",
+   "name": "lnav",
+   "cat": "devops",
+   "group": "Observability",
+   "kind": "tool",
+   "url": "https://lnav.org/",
+   "what": "A terminal log file viewer that merges many logs by time, colours them, and lets you filter and run SQL over the lines.",
+   "why": "Use it to dig through log files over SSH when you have no logging stack, with no setup beyond installing one binary.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://lnav.org/",
+   "tags": [
+    "logs",
+    "terminal",
+    "sql"
+   ],
+   "license": "BSD-2-Clause",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to dig through log files over SSH when you have no logging stack, with no setup beyond installing one binary.",
+   "links": [
+    "https://lnav.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "lobechat",
    "name": "LobeHub (formerly LobeChat)",
    "cat": "ai",
@@ -16172,6 +16810,32 @@
    "stars": 50733
   },
   {
+   "id": "locust",
+   "name": "Locust",
+   "cat": "build",
+   "group": "Testing & observability",
+   "kind": "tool",
+   "url": "https://locust.io/",
+   "what": "A load-testing tool where you write user behaviour as plain Python and watch the results in a web UI.",
+   "why": "Use it to find how many users a service handles, with scenarios you can read and version like any code.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://locust.io/",
+   "tags": [
+    "load-testing",
+    "python"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to find how many users a service handles, with scenarios you can read and version like any code.",
+   "links": [
+    "https://locust.io/"
+   ],
+   "from": "record",
+   "icon": "locust"
+  },
+  {
    "id": "logseq",
    "name": "Logseq",
    "cat": "life",
@@ -16226,7 +16890,8 @@
    "links": [
     "https://grafana.com/oss/loki/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "grafana"
   },
   {
    "id": "longhorn",
@@ -16252,7 +16917,8 @@
    "links": [
     "https://longhorn.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "longhorn"
   },
   {
    "id": "lora-low-rank-adaptation-llms-paper",
@@ -16729,7 +17395,8 @@
    "links": [
     "https://matplotlib.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "matplotlib-icon"
   },
   {
    "id": "mattpocock-skills",
@@ -17109,7 +17776,8 @@
    "links": [
     "https://memcached.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "memcached"
   },
   {
    "id": "memgpt-llms-as-operating-systems-paper",
@@ -17666,6 +18334,32 @@
    "from": "record"
   },
   {
+   "id": "mkdocs",
+   "name": "MkDocs",
+   "cat": "build",
+   "group": "Docs & knowledge tooling",
+   "kind": "tool",
+   "url": "https://www.mkdocs.org/",
+   "what": "Builds a documentation site from Markdown files and one YAML config, with themes and a search box.",
+   "why": "Use it for project documentation that lives next to the code in the same repo.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.mkdocs.org/",
+   "tags": [
+    "docs",
+    "markdown",
+    "static-site"
+   ],
+   "license": "BSD-2-Clause",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for project documentation that lives next to the code in the same repo.",
+   "links": [
+    "https://www.mkdocs.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "mlc-llm",
    "name": "MLC LLM",
    "cat": "ai",
@@ -18083,6 +18777,45 @@
    "icon": "si-mysql"
   },
   {
+   "id": "n8n",
+   "name": "n8n",
+   "cat": "automation",
+   "group": "Workflow engines",
+   "kind": "tool",
+   "url": "https://n8n.io/",
+   "links": [
+    "https://n8n.io/",
+    "https://github.com/n8n-io/n8n"
+   ],
+   "what": "A workflow automation platform for building AI agents and workflows, with a visual builder and 500+ integrations.",
+   "why": "Reach for it to connect apps and APIs into AI-driven workflows, with human approval steps and self-hosting available.",
+   "cost": "source-available",
+   "price": "Free to self-host for internal or non-commercial use; see licence",
+   "license": "Sustainable Use License v1.0",
+   "status": "active",
+   "platforms": [
+    "web",
+    "api",
+    "mcp",
+    "self-host"
+   ],
+   "tags": [
+    "self-hosted",
+    "open-source",
+    "code-nodes",
+    "langchain"
+   ],
+   "source": "https://n8n.io/",
+   "verified": "2026-12-01",
+   "desc": "Reach for it to connect apps and APIs into AI-driven workflows, with human approval steps and self-hosting available.",
+   "from": "record",
+   "trust": "listed",
+   "install": null,
+   "lastPush": "2026-12-01",
+   "stars": 212704,
+   "icon": "n8n"
+  },
+  {
    "id": "nand2tetris",
    "name": "Nand2Tetris",
    "cat": "learning",
@@ -18323,14 +19056,15 @@
     "metrics",
     "realtime"
    ],
-   "license": "GPL-3.0",
+   "license": "GPL-3.0-or-later (agent)",
    "verified": "2026-12-16",
    "trust": "listed",
    "desc": "Use it for instant per-second visibility on a server with almost no setup.",
    "links": [
     "https://www.netdata.cloud/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "netdata"
   },
   {
    "id": "netlify-documentation",
@@ -18442,7 +19176,8 @@
    "links": [
     "https://nginxproxymanager.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "nginxproxymanager"
   },
   {
    "id": "nginx",
@@ -18677,7 +19412,7 @@
    "group": "Internal tools & no-code apps",
    "kind": "tool",
    "url": "https://nocodb.com/",
-   "what": "An open-source Airtable alternative that turns any SQL database into a spreadsheet-style interface with APIs.",
+   "what": "A source-available Airtable alternative that turns any SQL database into a spreadsheet-style interface with APIs.",
    "why": "Use it to give non-developers a friendly view of a database you host yourself.",
    "cost": "source-available",
    "status": "active",
@@ -18694,7 +19429,8 @@
    "links": [
     "https://nocodb.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "nocodb"
   },
   {
    "id": "node-red",
@@ -18783,6 +19519,33 @@
    "icon": "notion"
   },
   {
+   "id": "novu",
+   "name": "Novu",
+   "cat": "automation",
+   "group": "Internal tools & no-code apps",
+   "kind": "service",
+   "url": "https://novu.co/",
+   "what": "An open-source notification service: one API and workflow editor for email, SMS, push and in-app messages.",
+   "why": "Use it to stop writing per-channel notification code and let non-developers edit the messages.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://novu.co/",
+   "tags": [
+    "notifications",
+    "email",
+    "sms"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to stop writing per-channel notification code and let non-developers edit the messages.",
+   "links": [
+    "https://novu.co/"
+   ],
+   "from": "record",
+   "icon": "novu"
+  },
+  {
    "id": "ntfy",
    "name": "ntfy",
    "cat": "automation",
@@ -18806,7 +19569,8 @@
    "links": [
     "https://ntfy.sh/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "ntfy"
   },
   {
    "id": "nuclei",
@@ -19011,6 +19775,41 @@
     "https://ohmyz.sh/"
    ],
    "from": "record"
+  },
+  {
+   "id": "ollama",
+   "name": "Ollama",
+   "cat": "build",
+   "group": "Local LLMs",
+   "kind": "tool",
+   "url": "https://ollama.com/",
+   "links": [
+    "https://ollama.com/",
+    "https://github.com/ollama/ollama"
+   ],
+   "what": "A tool for running open AI models locally or in the cloud, with a model library and downloads.",
+   "why": "Reach for it to run the latest open models privately on your own machine, or in the cloud.",
+   "cost": "open-source",
+   "license": "MIT",
+   "status": "active",
+   "platforms": [
+    "self-host"
+   ],
+   "tags": [
+    "llama3",
+    "mistral",
+    "cli",
+    "openai-compatible"
+   ],
+   "source": "https://ollama.com/",
+   "verified": "2026-12-01",
+   "desc": "Reach for it to run the latest open models privately on your own machine, or in the cloud.",
+   "from": "record",
+   "trust": "listed",
+   "install": null,
+   "lastPush": "2026-12-01",
+   "stars": 188708,
+   "icon": "ollama"
   },
   {
    "id": "onnx-runtime",
@@ -19296,7 +20095,8 @@
    "from": "record",
    "license": "MIT",
    "lastPush": "2026-12-03",
-   "stars": 77635
+   "stars": 77635,
+   "icon": "openai-icon"
   },
   {
    "id": "openapi-specification",
@@ -19328,7 +20128,8 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Reach for it when you need the authoritative text or schemas for a given OpenAPI version. The publications site links to Learn OpenAPI for examples and to a community list of tools.",
-   "from": "record"
+   "from": "record",
+   "icon": "openapi-icon"
   },
   {
    "id": "opencode",
@@ -19367,6 +20168,32 @@
    "lastPush": "2026-12-04",
    "stars": 230982,
    "icon": "opencode-icon"
+  },
+  {
+   "id": "openfeature",
+   "name": "OpenFeature",
+   "cat": "devops",
+   "group": "Platform engineering",
+   "kind": "spec",
+   "url": "https://openfeature.dev/",
+   "what": "A vendor-neutral standard and set of SDKs for feature flags, so you can swap flag providers without changing app code.",
+   "why": "Adopt it to avoid locking your code to one flag vendor, and to switch providers later.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://openfeature.dev/",
+   "tags": [
+    "feature-flags",
+    "standard",
+    "cncf"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Adopt it to avoid locking your code to one flag vendor, and to switch providers later.",
+   "links": [
+    "https://openfeature.dev/"
+   ],
+   "from": "record"
   },
   {
    "id": "openhands",
@@ -19441,7 +20268,8 @@
     "https://openrouter.ai",
     "https://openrouter.ai/docs",
     "https://openrouter.ai/docs/quickstart",
-    "https://openrouter.ai/models"
+    "https://openrouter.ai/models",
+    "https://openrouter.ai/docs/faq"
    ],
    "what": "Single API endpoint giving access to hundreds of AI models, handling fallbacks automatically and picking cost-effective options.",
    "why": "Reach for it to call many LLM providers through one API endpoint, with automatic fallbacks, instead of integrating each provider separately.",
@@ -19458,8 +20286,9 @@
     "model-routing"
    ],
    "source": "https://openrouter.ai/docs/quickstart",
-   "verified": "2026-12-04",
+   "verified": "2026-12-21",
    "trust": "listed",
+   "price": "Free models: 50 requests/day, or 1,000/day after buying 10+ credits",
    "desc": "Reach for it to call many LLM providers through one API endpoint, with automatic fallbacks, instead of integrating each provider separately.",
    "from": "record",
    "icon": "openrouter"
@@ -19471,7 +20300,7 @@
    "group": "Search",
    "kind": "service",
    "url": "https://opensearch.org/",
-   "what": "A community-driven fork of Elasticsearch and Kibana under the Apache licence, backed by AWS.",
+   "what": "A community-driven fork of Elasticsearch and Kibana under Apache 2.0, governed by the OpenSearch Software Foundation within the Linux Foundation.",
    "why": "Use it when you want an Elasticsearch-style engine with a permissive, fully open licence.",
    "cost": "open-source",
    "status": "active",
@@ -19587,7 +20416,8 @@
    "desc": "Reach for it when instrumenting LLM calls or agent tools so traces and metrics use standard attribute names across observability backends.",
    "from": "record",
    "lastPush": "2026-12-04",
-   "stars": 583
+   "stars": 583,
+   "icon": "opentelemetry-icon"
   },
   {
    "id": "opentelemetry",
@@ -19642,6 +20472,33 @@
    ],
    "from": "record",
    "icon": "si-opentofu"
+  },
+  {
+   "id": "opnsense",
+   "name": "OPNsense",
+   "cat": "security",
+   "group": "Networking & OS",
+   "kind": "tool",
+   "url": "https://opnsense.org/",
+   "what": "A free firewall and router operating system based on FreeBSD, with a web UI, VPN, intrusion detection and traffic shaping.",
+   "why": "Use it to turn spare hardware into a capable home or office firewall with regular security updates.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://opnsense.org/",
+   "tags": [
+    "firewall",
+    "router",
+    "ids"
+   ],
+   "license": "BSD-2-Clause",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to turn spare hardware into a capable home or office firewall with regular security updates.",
+   "links": [
+    "https://opnsense.org/"
+   ],
+   "from": "record",
+   "icon": "opnsense"
   },
   {
    "id": "opt-paper",
@@ -19764,7 +20621,8 @@
    "links": [
     "https://osquery.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "osquery"
   },
   {
    "id": "ostep",
@@ -19956,7 +20814,8 @@
    "desc": "Use it as a checklist of technical security controls when building or testing a web application. The site also names procurement as a use, for specifying security verification requirements in contracts.",
    "from": "record",
    "lastPush": "2026-12-02",
-   "stars": 3866
+   "stars": 3866,
+   "icon": "owasp"
   },
   {
    "id": "owasp-cheat-sheet-series",
@@ -19987,7 +20846,8 @@
    "desc": "Use it as a quick, topic-specific reference when implementing secure features such as authentication, input validation or session management.",
    "from": "record",
    "lastPush": "2026-12-03",
-   "stars": 34320
+   "stars": 34320,
+   "icon": "owasp"
   },
   {
    "id": "owasp-juice-shop",
@@ -20045,7 +20905,8 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Use it to scope security reviews and threat models for applications built on large language models.",
-   "from": "record"
+   "from": "record",
+   "icon": "owasp"
   },
   {
    "id": "owasp-zap",
@@ -20132,6 +20993,31 @@
    ],
    "from": "record",
    "icon": "si-packer"
+  },
+  {
+   "id": "paddleocr",
+   "name": "PaddleOCR",
+   "cat": "ai",
+   "group": "Platforms & self-hosting",
+   "kind": "tool",
+   "url": "https://github.com/PaddlePaddle/PaddleOCR",
+   "what": "An OCR toolkit that finds and reads text in images and PDFs, with strong support for Chinese and many other scripts.",
+   "why": "Pick it when Tesseract struggles with layout-heavy pages, tables or non-Latin scripts.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/PaddlePaddle/PaddleOCR",
+   "tags": [
+    "ocr",
+    "document-ai"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Pick it when Tesseract struggles with layout-heavy pages, tables or non-Latin scripts.",
+   "links": [
+    "https://github.com/PaddlePaddle/PaddleOCR"
+   ],
+   "from": "record"
   },
   {
    "id": "pagedattention-vllm-paper",
@@ -20351,7 +21237,8 @@
    "links": [
     "https://parceljs.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "parcel-icon"
   },
   {
    "id": "patterns-for-building-llm-based-systems-products",
@@ -20528,6 +21415,33 @@
    "stars": 23953
   },
   {
+   "id": "phoenix-framework",
+   "name": "Phoenix",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://www.phoenixframework.org/",
+   "what": "The main web framework for Elixir, with channels for real-time features and LiveView for interactive pages without writing JavaScript.",
+   "why": "Use it for apps with lots of live updates, where you want one language on server and page.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://www.phoenixframework.org/",
+   "tags": [
+    "elixir",
+    "web",
+    "realtime"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for apps with lots of live updates, where you want one language on server and page.",
+   "links": [
+    "https://www.phoenixframework.org/"
+   ],
+   "from": "record",
+   "icon": "phoenix"
+  },
+  {
    "id": "phosphor-icons",
    "name": "Phosphor Icons",
    "cat": "ui",
@@ -20566,28 +21480,56 @@
    "icon": "si-phosphoricons"
   },
   {
+   "id": "pi-hole",
+   "name": "Pi-hole",
+   "cat": "devops",
+   "group": "Networking & VPN",
+   "kind": "service",
+   "url": "https://pi-hole.net/",
+   "what": "A network-wide DNS sinkhole that blocks ads and trackers for every device on your network, with a web dashboard.",
+   "why": "Run it on a spare Raspberry Pi or container to block ads at home without installing anything per device.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://pi-hole.net/",
+   "tags": [
+    "dns",
+    "ad-blocking",
+    "homelab"
+   ],
+   "license": "EUPL-1.2",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Run it on a spare Raspberry Pi or container to block ads at home without installing anything per device.",
+   "links": [
+    "https://pi-hole.net/"
+   ],
+   "from": "record",
+   "icon": "pihole"
+  },
+  {
    "id": "picoctf",
    "name": "picoCTF",
    "cat": "security",
    "group": "Training & CTF",
    "kind": "service",
-   "url": "https://picoctf.org/",
+   "url": "https://cylabacademy.org/",
    "what": "A free, beginner-friendly capture-the-flag platform from Carnegie Mellon, with an always-open practice gym.",
    "why": "Use it to start learning security through puzzles with no cost and no setup.",
    "cost": "free",
    "status": "active",
-   "source": "https://picoctf.org/",
+   "source": "https://cylabacademy.org/",
    "tags": [
     "ctf",
     "beginner",
     "education"
    ],
-   "verified": "2026-12-16",
+   "verified": "2026-12-21",
    "trust": "listed",
-   "desc": "Use it to start learning security through puzzles with no cost and no setup.",
    "links": [
+    "https://cylabacademy.org/",
     "https://picoctf.org/"
    ],
+   "desc": "Use it to start learning security through puzzles with no cost and no setup.",
    "from": "record"
   },
   {
@@ -20667,8 +21609,8 @@
    "group": "Integration platforms",
    "kind": "service",
    "url": "https://pipedream.com/",
-   "what": "Low-code workflows that mix prebuilt app triggers with your own Node.js or Python steps.",
-   "why": "Use it when no-code tools stop short and you want to drop into real code for one step.",
+   "what": "An integration platform for AI agents (Connect: managed auth and 10,000+ tools; Conduit: agent gateway). Its older workflow product, with Node.js/Python steps, is deprecated.",
+   "why": "Use it to give AI agents authenticated access to thousands of APIs. Do not start new projects on its legacy workflows.",
    "cost": "freemium",
    "status": "active",
    "source": "https://pipedream.com/",
@@ -20679,11 +21621,12 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
-   "desc": "Use it when no-code tools stop short and you want to drop into real code for one step.",
+   "desc": "Use it to give AI agents authenticated access to thousands of APIs. Do not start new projects on its legacy workflows.",
    "links": [
     "https://pipedream.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "pipedream"
   },
   {
    "id": "plain-language-guide-series",
@@ -21039,7 +21982,8 @@
    "links": [
     "https://portswigger.net/web-security"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "portswigger"
   },
   {
    "id": "postgresql",
@@ -21598,6 +22542,31 @@
    "icon": "si-puppeteer"
   },
   {
+   "id": "py-spy",
+   "name": "py-spy",
+   "cat": "build",
+   "group": "Debugging",
+   "kind": "tool",
+   "url": "https://github.com/benfred/py-spy",
+   "what": "A sampling profiler for Python that attaches to a running process and shows where it spends time, without changing the code.",
+   "why": "Use it to find why a live Python program is slow or stuck, with almost no overhead and no restart.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/benfred/py-spy",
+   "tags": [
+    "python",
+    "profiling"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to find why a live Python program is slow or stuck, with almost no overhead and no restart.",
+   "links": [
+    "https://github.com/benfred/py-spy"
+   ],
+   "from": "record"
+  },
+  {
    "id": "pydantic-ai",
    "name": "Pydantic AI",
    "cat": "agents",
@@ -21729,6 +22698,32 @@
    "stars": 5293
   },
   {
+   "id": "pyroscope",
+   "name": "Grafana Pyroscope",
+   "cat": "devops",
+   "group": "Observability",
+   "kind": "service",
+   "url": "https://grafana.com/oss/pyroscope/",
+   "what": "A continuous profiling database that shows which functions burn CPU and memory in production, as flame graphs over time.",
+   "why": "Add it when metrics say a service is slow but not why, and you want to see the hot code paths.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://grafana.com/oss/pyroscope/",
+   "tags": [
+    "profiling",
+    "flamegraph"
+   ],
+   "license": "AGPL-3.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Add it when metrics say a service is slow but not why, and you want to see the hot code paths.",
+   "links": [
+    "https://grafana.com/oss/pyroscope/"
+   ],
+   "from": "record",
+   "icon": "grafana"
+  },
+  {
    "id": "pytest",
    "name": "pytest",
    "cat": "build",
@@ -21822,7 +22817,8 @@
    "from": "record",
    "license": "BSD-3-Clause",
    "lastPush": "2026-12-04",
-   "stars": 9460
+   "stars": 9460,
+   "icon": "pytorch-icon"
   },
   {
    "id": "pytorch",
@@ -21892,6 +22888,40 @@
    "icon": "qdrant-icon"
   },
   {
+   "id": "qlib",
+   "name": "Qlib",
+   "cat": "research",
+   "group": "Tools & ML code",
+   "kind": "framework",
+   "url": "https://github.com/microsoft/qlib",
+   "what": "An open-source, AI-oriented quantitative investment platform for ML-based quant research, from idea to production.",
+   "why": "Reach for it to build and backtest machine-learning quant models on financial data in Python.",
+   "cost": "open-source",
+   "license": "MIT",
+   "status": "active",
+   "platforms": [
+    "cli"
+   ],
+   "install": "pip install pyqlib",
+   "tags": [
+    "quant",
+    "finance",
+    "machine-learning",
+    "reinforcement-learning",
+    "trading"
+   ],
+   "source": "https://github.com/microsoft/qlib",
+   "verified": "2026-12-01",
+   "desc": "Reach for it to build and backtest machine-learning quant models on financial data in Python.",
+   "links": [
+    "https://github.com/microsoft/qlib"
+   ],
+   "from": "record",
+   "trust": "listed",
+   "lastPush": "2026-11-04",
+   "stars": 50742
+  },
+  {
    "id": "qlora-efficient-finetuning-quantized-llms-paper",
    "name": "QLoRA: Efficient Finetuning of Quantized LLMs",
    "cat": "research",
@@ -21959,7 +22989,7 @@
    "trust": "listed",
    "desc": "Reach for it to review PRs across multiple repos and enforce standards. Its open-source PR-Agent is a separate, MIT-licensed community project.",
    "from": "record",
-   "license": "MIT",
+   "license": "Hosted platform; PR-Agent is MIT",
    "lastPush": "2026-12-02",
    "stars": 16867,
    "icon": "qodo-icon"
@@ -22376,7 +23406,7 @@
    "group": "Home & personal automation",
    "kind": "tool",
    "url": "https://www.raycast.com/",
-   "what": "A launcher for macOS with an extension store for snippets, window management and scripts.",
+   "what": "A fast launcher for macOS and Windows with an extension store for snippets, window management, clipboard history and scripts.",
    "why": "Use it to start apps, run scripts and automate small tasks from the keyboard. The free plan is generous.",
    "cost": "freemium",
    "status": "active",
@@ -22760,6 +23790,33 @@
    "from": "record"
   },
   {
+   "id": "remix",
+   "name": "Remix",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://remix.run/",
+   "what": "A full-stack web framework built on Web APIs (Remix 3), with its own UI runtime, router, sessions and components. It is no longer React-based.",
+   "why": "Use it for web apps on standard Request/Response APIs. Remix 3 has its own component runtime, so do not assume React hooks or Remix 2 conventions.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://remix.run/",
+   "tags": [
+    "react",
+    "routing",
+    "ssr"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for web apps on standard Request/Response APIs. Remix 3 has its own component runtime, so do not assume React hooks or Remix 2 conventions.",
+   "links": [
+    "https://remix.run/"
+   ],
+   "from": "record",
+   "icon": "remix-icon"
+  },
+  {
    "id": "render",
    "name": "Render",
    "cat": "devops",
@@ -22854,7 +23911,7 @@
    "trust": "listed",
    "desc": "Reach for it to call hosted image, video, speech and LLM models via API, or to deploy your own model packaged with the open-source Cog tool.",
    "from": "record",
-   "license": "Apache-2.0",
+   "license": "Hosted service; Cog is Apache-2.0",
    "lastPush": "2026-11-24",
    "stars": 9499,
    "icon": "si-replicate"
@@ -23000,6 +24057,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "NeurIPS 2019",
    "desc": "Read it to understand the norm used in LLaMA-style models and why dropping mean-centering works.",
    "links": [
     "https://arxiv.org/abs/1910.07467"
@@ -23168,6 +24226,32 @@
    "from": "record"
   },
   {
+   "id": "rr",
+   "name": "rr",
+   "cat": "build",
+   "group": "Debugging",
+   "kind": "tool",
+   "url": "https://rr-project.org/",
+   "what": "Records a program run on Linux and lets you replay it deterministically, stepping backwards in gdb.",
+   "why": "Use it to catch a flaky crash once, then replay it as many times as you need and go back to the cause.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://rr-project.org/",
+   "tags": [
+    "debugger",
+    "linux",
+    "record-replay"
+   ],
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "license": "MIT",
+   "desc": "Use it to catch a flaky crash once, then replay it as many times as you need and go back to the cause.",
+   "links": [
+    "https://rr-project.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "ruff",
    "name": "Ruff",
    "cat": "build",
@@ -23231,7 +24315,8 @@
    "links": [
     "https://www.rundeck.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "rundeck"
   },
   {
    "id": "rust-book",
@@ -23259,7 +24344,8 @@
    "links": [
     "https://doc.rust-lang.org/book/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "rust"
   },
   {
    "id": "scaling-laws-neural-language-models-paper",
@@ -23453,6 +24539,36 @@
     "https://github.com/bitnami-labs/sealed-secrets"
    ],
    "from": "record"
+  },
+  {
+   "id": "seclists",
+   "name": "SecLists",
+   "cat": "security",
+   "group": "Tools & OSINT",
+   "kind": "dataset",
+   "url": "https://github.com/danielmiessler/SecLists",
+   "what": "A collection of lists used in security assessments: usernames, passwords, URLs, sensitive-data patterns, fuzzing payloads and web shells.",
+   "why": "Reach for it when you need wordlists, payloads and sensitive-data patterns for authorised security testing, all in one repository.",
+   "cost": "open-source",
+   "license": "MIT",
+   "status": "active",
+   "tags": [
+    "pentest",
+    "wordlists",
+    "payloads",
+    "3gib",
+    "mit"
+   ],
+   "source": "https://github.com/danielmiessler/SecLists",
+   "verified": "2026-12-01",
+   "desc": "Reach for it when you need wordlists, payloads and sensitive-data patterns for authorised security testing, all in one repository.",
+   "links": [
+    "https://github.com/danielmiessler/SecLists"
+   ],
+   "from": "record",
+   "trust": "listed",
+   "lastPush": "2026-12-01",
+   "stars": 75067
   },
   {
    "id": "selenium",
@@ -23985,14 +25101,15 @@
     "opentelemetry",
     "apm"
    ],
-   "license": "MIT",
+   "license": "MIT (ee/ dirs separate)",
    "verified": "2026-12-16",
    "trust": "listed",
    "desc": "Use it as a self-hostable alternative to Datadog with OpenTelemetry at its core.",
    "links": [
     "https://signoz.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "signoz"
   },
   {
    "id": "silverbullet",
@@ -24046,6 +25163,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "venue": "ICML 2020",
    "desc": "Read it to understand contrastive self-supervised learning and which choices, such as augmentations and batch size, matter.",
    "links": [
     "https://arxiv.org/abs/2002.05709"
@@ -24235,7 +25353,8 @@
    "links": [
     "https://www.smashingmagazine.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "smashingmagazine"
   },
   {
    "id": "smithery",
@@ -24396,7 +25515,7 @@
    "trust": "listed",
    "desc": "Reach for it to catch bugs and security issues in PRs with one-click suggested fixes. The FAQ says open-source projects are free and GitLab is supported.",
    "from": "record",
-   "license": "MIT",
+   "license": "Hosted service; repo is MIT",
    "lastPush": "2026-11-10",
    "stars": 1894
   },
@@ -25053,6 +26172,32 @@
    "from": "record"
   },
   {
+   "id": "stripe",
+   "name": "Stripe",
+   "cat": "automation",
+   "group": "Integration platforms",
+   "kind": "service",
+   "url": "https://stripe.com/docs",
+   "what": "A payments platform with APIs for one-off charges, subscriptions, invoices and payouts, with good developer docs.",
+   "why": "Use it to take card payments without handling card data; fees are a percentage per transaction.",
+   "cost": "paid",
+   "status": "active",
+   "source": "https://stripe.com/docs",
+   "tags": [
+    "payments",
+    "subscriptions",
+    "api"
+   ],
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to take card payments without handling card data; fees are a percentage per transaction.",
+   "links": [
+    "https://stripe.com/docs"
+   ],
+   "from": "record",
+   "icon": "stripe"
+  },
+  {
    "id": "supabase-mcp",
    "name": "Supabase MCP",
    "cat": "agents",
@@ -25258,6 +26403,33 @@
    ],
    "from": "record",
    "icon": "svelte-icon"
+  },
+  {
+   "id": "sveltekit",
+   "name": "SvelteKit",
+   "cat": "build",
+   "group": "Web frameworks",
+   "kind": "framework",
+   "url": "https://svelte.dev/docs/kit",
+   "what": "The official app framework for Svelte, with file-based routing, server rendering and adapters for many hosts.",
+   "why": "Use it for a full site or app in Svelte, from static pages to server-rendered routes.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://svelte.dev/docs/kit",
+   "tags": [
+    "svelte",
+    "ssr",
+    "routing"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for a full site or app in Svelte, from static pages to server-rendered routes.",
+   "links": [
+    "https://svelte.dev/docs/kit"
+   ],
+   "from": "record",
+   "icon": "svelte-kit"
   },
   {
    "id": "svgomg",
@@ -25831,7 +27003,8 @@
    "links": [
     "https://tekton.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "tekton"
   },
   {
    "id": "temporal",
@@ -26006,6 +27179,31 @@
    "from": "record"
   },
   {
+   "id": "tesseract",
+   "name": "Tesseract OCR",
+   "cat": "ai",
+   "group": "Platforms & self-hosting",
+   "kind": "tool",
+   "url": "https://github.com/tesseract-ocr/tesseract",
+   "what": "An open-source OCR engine that reads text from images and scanned pages in more than 100 languages.",
+   "why": "Use it for local, free text extraction from scans before reaching for a paid OCR API.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/tesseract-ocr/tesseract",
+   "tags": [
+    "ocr",
+    "text-extraction"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for local, free text extraction from scans before reaching for a paid OCR API.",
+   "links": [
+    "https://github.com/tesseract-ocr/tesseract"
+   ],
+   "from": "record"
+  },
+  {
    "id": "text-generation-inference",
    "name": "Text Generation Inference",
    "cat": "ai",
@@ -26160,7 +27358,8 @@
    "links": [
     "https://github.com/TheAlgorithms/Python"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "thealgorithms"
   },
   {
    "id": "the-odin-project",
@@ -26188,7 +27387,8 @@
    "links": [
     "https://www.theodinproject.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "theodinproject"
   },
   {
    "id": "the-pragmatic-engineer",
@@ -26299,7 +27499,8 @@
    "links": [
     "https://www.pingcap.com/tidb/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "tidb"
   },
   {
    "id": "tiddlywiki",
@@ -26335,7 +27536,7 @@
    "group": "Time-series & graph",
    "kind": "service",
    "url": "https://www.timescale.com/",
-   "what": "A time-series extension for PostgreSQL that adds fast ingest and time-based queries.",
+   "what": "A time-series extension for PostgreSQL (company now called Tiger Data) that adds fast ingest and time-based queries.",
    "why": "Use it to keep time-series data inside Postgres, with all its tools and SQL.",
    "cost": "freemium",
    "status": "active",
@@ -26347,6 +27548,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "license": "Apache-2.0 / Tiger Data License",
    "desc": "Use it to keep time-series data inside Postgres, with all its tools and SQL.",
    "links": [
     "https://www.timescale.com/"
@@ -26428,7 +27630,7 @@
     "productivity",
     "sync"
    ],
-   "verified": "2026-12-16",
+   "verified": "2026-12-21",
    "trust": "listed",
    "desc": "Use it for a simple, reliable to-do system that syncs everywhere. The free plan covers most personal use.",
    "links": [
@@ -27004,7 +28206,8 @@
    "links": [
     "https://tryhackme.com/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "tryhackme"
   },
   {
    "id": "turborepo",
@@ -27084,6 +28287,32 @@
     "https://12factor.net/"
    ],
    "from": "record"
+  },
+  {
+   "id": "twilio",
+   "name": "Twilio",
+   "cat": "automation",
+   "group": "Integration platforms",
+   "kind": "service",
+   "url": "https://www.twilio.com/",
+   "what": "A cloud platform with APIs for SMS, voice, WhatsApp and email, billed per message or minute.",
+   "why": "Use it for reliable SMS and phone verification when you do not want to run telecom links yourself.",
+   "cost": "paid",
+   "status": "active",
+   "source": "https://www.twilio.com/",
+   "tags": [
+    "sms",
+    "voice",
+    "api"
+   ],
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it for reliable SMS and phone verification when you do not want to run telecom links yourself.",
+   "links": [
+    "https://www.twilio.com/"
+   ],
+   "from": "record",
+   "icon": "twilio-icon"
   },
   {
    "id": "txtai",
@@ -27200,7 +28429,8 @@
    "links": [
     "https://typesense.org/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "typesense-icon"
   },
   {
    "id": "typst",
@@ -27255,6 +28485,32 @@
    "desc": "Use it to steer an agent toward a coherent visual style rather than default templates.",
    "links": [
     "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+   ],
+   "from": "record"
+  },
+  {
+   "id": "unbound",
+   "name": "Unbound",
+   "cat": "devops",
+   "group": "Networking & VPN",
+   "kind": "service",
+   "url": "https://nlnetlabs.nl/projects/unbound/about/",
+   "what": "A validating, recursive DNS resolver that you run yourself, so lookups do not go through a third party.",
+   "why": "Use it behind Pi-hole or on a router for private, DNSSEC-checked name resolution.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://nlnetlabs.nl/projects/unbound/about/",
+   "tags": [
+    "dns",
+    "dnssec",
+    "privacy"
+   ],
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it behind Pi-hole or on a router for private, DNSSEC-checked name resolution.",
+   "links": [
+    "https://nlnetlabs.nl/projects/unbound/about/"
    ],
    "from": "record"
   },
@@ -27323,6 +28579,31 @@
    "from": "record"
   },
   {
+   "id": "unleash",
+   "name": "Unleash",
+   "cat": "devops",
+   "group": "Platform engineering",
+   "kind": "service",
+   "url": "https://www.getunleash.io/",
+   "what": "An open-source feature flag service with gradual rollouts, targeting rules and SDKs for most languages.",
+   "why": "Use it to ship code dark and turn features on for a few users first, with a self-hosted option.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://www.getunleash.io/",
+   "tags": [
+    "feature-flags",
+    "rollouts"
+   ],
+   "license": "AGPL-3.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to ship code dark and turn features on for a few users first, with a self-hosted option.",
+   "links": [
+    "https://www.getunleash.io/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "unsloth",
    "name": "Unsloth",
    "cat": "ai",
@@ -27357,6 +28638,32 @@
    "verified": "2026-12-07",
    "trust": "listed",
    "desc": "Use it to fine-tune models with LoRA, QLoRA, GRPO or DPO. The README claims 2x faster training with 70% less VRAM. Studio UI and CLI files are AGPL-3.0, and server-side tools are on by default when exposed.",
+   "from": "record"
+  },
+  {
+   "id": "unstructured",
+   "name": "Unstructured",
+   "cat": "data",
+   "group": "Data tooling",
+   "kind": "library",
+   "url": "https://unstructured.io/",
+   "what": "An open-source library that splits PDFs, Word files, HTML and images into clean elements ready for search and LLM pipelines.",
+   "why": "Use it as the first step of a RAG pipeline to turn messy documents into text chunks with structure.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://unstructured.io/",
+   "tags": [
+    "documents",
+    "parsing",
+    "rag"
+   ],
+   "license": "Apache-2.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it as the first step of a RAG pipeline to turn messy documents into text chunks with structure.",
+   "links": [
+    "https://unstructured.io/"
+   ],
    "from": "record"
   },
   {
@@ -27413,7 +28720,8 @@
    "links": [
     "https://docs.astral.sh/uv/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "uv"
   },
   {
    "id": "vae-paper",
@@ -27475,6 +28783,32 @@
    "from": "record"
   },
   {
+   "id": "valgrind",
+   "name": "Valgrind",
+   "cat": "build",
+   "group": "Debugging",
+   "kind": "tool",
+   "url": "https://valgrind.org/",
+   "what": "A toolkit for finding memory errors, leaks and threading bugs in native programs by running them on a virtual CPU.",
+   "why": "Run it on C and C++ code when you suspect leaks or invalid memory access that ordinary tests do not show.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://valgrind.org/",
+   "tags": [
+    "memory",
+    "c",
+    "cpp"
+   ],
+   "license": "GPL-3.0",
+   "verified": "2026-12-21",
+   "trust": "listed",
+   "desc": "Run it on C and C++ code when you suspect leaks or invalid memory access that ordinary tests do not show.",
+   "links": [
+    "https://valgrind.org/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "valkey",
    "name": "Valkey",
    "cat": "data",
@@ -27498,7 +28832,34 @@
    "links": [
     "https://valkey.io/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "valkey-icon"
+  },
+  {
+   "id": "vaultwarden",
+   "name": "Vaultwarden",
+   "cat": "security",
+   "group": "Identity & access",
+   "kind": "service",
+   "url": "https://github.com/dani-garcia/vaultwarden",
+   "what": "A lightweight, unofficial server that speaks the Bitwarden API, so the normal Bitwarden apps work against your own host.",
+   "why": "Use it to self-host a team or family password vault on a tiny server instead of paying for a hosted tier.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://github.com/dani-garcia/vaultwarden",
+   "tags": [
+    "passwords",
+    "self-hosted"
+   ],
+   "license": "AGPL-3.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Use it to self-host a team or family password vault on a tiny server instead of paying for a hosted tier.",
+   "links": [
+    "https://github.com/dani-garcia/vaultwarden"
+   ],
+   "from": "record",
+   "icon": "vaultwarden"
   },
   {
    "id": "vector",
@@ -27524,7 +28885,8 @@
    "links": [
     "https://vector.dev/"
    ],
-   "from": "record"
+   "from": "record",
+   "icon": "vector"
   },
   {
    "id": "vercel-agent-skills",
@@ -27887,8 +29249,8 @@
    "group": "Dev tooling",
    "kind": "tool",
    "url": "https://volta.sh/",
-   "what": "A fast manager for Node.js versions that pins the right tool versions per project.",
-   "why": "Use it so every developer and CI run uses the same Node and npm versions.",
+   "what": "A Node.js version manager that pins tool versions per project. The project is now unmaintained.",
+   "why": "Existing projects still use it, but it is unmaintained; new projects should consider mise instead.",
    "cost": "open-source",
    "status": "active",
    "source": "https://volta.sh/",
@@ -27900,7 +29262,7 @@
    "license": "BSD-2-Clause",
    "verified": "2026-12-16",
    "trust": "listed",
-   "desc": "Use it so every developer and CI run uses the same Node and npm versions.",
+   "desc": "Existing projects still use it, but it is unmaintained; new projects should consider mise instead.",
    "links": [
     "https://volta.sh/"
    ],
@@ -28073,6 +29435,7 @@
    ],
    "verified": "2026-12-16",
    "trust": "listed",
+   "license": "AGPL-3.0 (client); MIT (warpui crates)",
    "desc": "Use it if you want a terminal that feels more like an editor. It needs an account to sign in.",
    "links": [
     "https://www.warp.dev/"
@@ -28195,7 +29558,8 @@
    "verified": "2026-12-04",
    "trust": "listed",
    "desc": "Use it to work through beginner HTML, CSS, and JavaScript courses, or to look up Core Web Vitals and Baseline browser support guidance.",
-   "from": "record"
+   "from": "record",
+   "icon": "web.dev-icon"
   },
   {
    "id": "webaim-contrast-checker",
@@ -28818,6 +30182,31 @@
    "from": "record"
   },
   {
+   "id": "zellij",
+   "name": "Zellij",
+   "cat": "build",
+   "group": "Editors & terminals",
+   "kind": "tool",
+   "url": "https://zellij.dev/",
+   "what": "A terminal workspace with panes, tabs and layouts, written in Rust, with sensible defaults and a plugin system.",
+   "why": "Try it as a friendlier tmux: key hints are on screen and layouts are saved as plain files.",
+   "cost": "open-source",
+   "status": "active",
+   "source": "https://zellij.dev/",
+   "tags": [
+    "terminal",
+    "multiplexer"
+   ],
+   "license": "MIT",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Try it as a friendlier tmux: key hints are on screen and layouts are saved as plain files.",
+   "links": [
+    "https://zellij.dev/"
+   ],
+   "from": "record"
+  },
+  {
    "id": "zep",
    "name": "Zep",
    "cat": "agents",
@@ -28966,6 +30355,32 @@
    ],
    "from": "record",
    "icon": "si-zigbee2mqtt"
+  },
+  {
+   "id": "zitadel",
+   "name": "ZITADEL",
+   "cat": "security",
+   "group": "Identity & access",
+   "kind": "service",
+   "url": "https://zitadel.com/",
+   "what": "An identity platform for logins, multi-tenancy and audit trails, available self-hosted or as a cloud service.",
+   "why": "Look at it for B2B products that need many customer organisations, each with its own login settings.",
+   "cost": "freemium",
+   "status": "active",
+   "source": "https://zitadel.com/",
+   "tags": [
+    "auth",
+    "multi-tenant",
+    "oidc"
+   ],
+   "license": "AGPL-3.0",
+   "verified": "2026-12-18",
+   "trust": "listed",
+   "desc": "Look at it for B2B products that need many customer organisations, each with its own login settings.",
+   "links": [
+    "https://zitadel.com/"
+   ],
+   "from": "record"
   },
   {
    "id": "zotero",
