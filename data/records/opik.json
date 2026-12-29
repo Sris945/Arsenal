@@ -1,0 +1,26 @@
+{
+  "id": "opik",
+  "name": "Opik",
+  "cat": "ai",
+  "group": "Evaluation & tracking",
+  "kind": "tool",
+  "url": "https://www.comet.com/docs/opik/",
+  "what": "An open-source platform to debug, evaluate and monitor LLM apps, RAG systems and agent workflows.",
+  "why": "Use it to trace prompts and score outputs, self-hosted or on Comet's cloud.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/comet-ml/opik",
+  "tags": [
+    "llm",
+    "observability",
+    "evaluation",
+    "tracing"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

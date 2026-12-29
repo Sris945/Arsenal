@@ -1,0 +1,22 @@
+{
+  "id": "react-hook-form",
+  "name": "React Hook Form",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://react-hook-form.com/",
+  "what": "A React library for form state and validation using hooks, for web and React Native.",
+  "why": "Use it for performant forms with little re-rendering and schema-based validation.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/react-hook-form/react-hook-form",
+  "tags": [
+    "react",
+    "forms",
+    "validation",
+    "hooks"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

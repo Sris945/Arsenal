@@ -1,0 +1,22 @@
+{
+  "id": "valibot",
+  "name": "Valibot",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://valibot.dev/",
+  "what": "A modular, type-safe schema library for validating structural data with a small bundle size.",
+  "why": "Use it as a lighter alternative to Zod when bundle size matters.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/open-circle/valibot",
+  "tags": [
+    "typescript",
+    "validation",
+    "schema",
+    "tree-shakable"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

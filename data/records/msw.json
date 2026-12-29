@@ -1,0 +1,22 @@
+{
+  "id": "msw",
+  "name": "Mock Service Worker",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "library",
+  "url": "https://mswjs.io/",
+  "what": "An API mocking library for JavaScript that intercepts requests in the browser and Node.",
+  "why": "Use it to test and develop front ends against realistic mocked APIs.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/mswjs/msw",
+  "tags": [
+    "mocking",
+    "api",
+    "testing",
+    "javascript"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
