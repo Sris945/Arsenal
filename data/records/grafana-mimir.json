@@ -1,0 +1,25 @@
+{
+  "id": "grafana-mimir",
+  "name": "Grafana Mimir",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://grafana.com/oss/mimir/",
+  "what": "A horizontally scalable, highly available, multi-tenant long-term store for Prometheus metrics.",
+  "why": "Use it when one Prometheus server is no longer enough for storage or query load.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/grafana/mimir",
+  "tags": [
+    "metrics",
+    "prometheus",
+    "grafana",
+    "long-term-storage"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

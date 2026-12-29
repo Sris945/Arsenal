@@ -1,0 +1,25 @@
+{
+  "id": "alertmanager",
+  "name": "Alertmanager",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://prometheus.io/docs/alerting/latest/alertmanager/",
+  "what": "The Prometheus component that groups, deduplicates, silences and routes alerts to email, chat and pagers.",
+  "why": "Use it to turn raw Prometheus alerts into a few notifications sent to the right people.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/prometheus/alertmanager",
+  "tags": [
+    "alerting",
+    "prometheus",
+    "notifications",
+    "on-call"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

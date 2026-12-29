@@ -1,0 +1,27 @@
+{
+  "id": "posthog",
+  "name": "PostHog",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "service",
+  "url": "https://posthog.com/",
+  "what": "A product analytics platform with session replay, feature flags and experiments, cloud-hosted or self-hosted.",
+  "why": "Use it to see what users do in your product; the cloud tier has a free monthly allowance.",
+  "cost": "freemium",
+  "price": "Free monthly allowance (e.g. 1M analytics events); usage-based after",
+  "status": "active",
+  "source": "https://posthog.com/pricing",
+  "tags": [
+    "product-analytics",
+    "session-replay",
+    "feature-flags",
+    "experiments"
+  ],
+  "license": "MIT (ee/ directory separate)",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

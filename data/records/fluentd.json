@@ -1,0 +1,25 @@
+{
+  "id": "fluentd",
+  "name": "Fluentd",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://www.fluentd.org/",
+  "what": "A CNCF data collector that unifies log collection and routing through a large plugin ecosystem.",
+  "why": "Use it to gather logs from many sources and forward them to storage and search backends.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/fluent/fluentd",
+  "tags": [
+    "logging",
+    "cncf",
+    "plugins",
+    "log-forwarding"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

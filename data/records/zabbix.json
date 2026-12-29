@@ -1,0 +1,26 @@
+{
+  "id": "zabbix",
+  "name": "Zabbix",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://www.zabbix.com/",
+  "what": "A monitoring platform for networks, servers, virtual machines, applications and cloud services, with alerting and dashboards.",
+  "why": "Use it for traditional infrastructure monitoring with agents, SNMP and auto-discovery.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/zabbix/zabbix",
+  "tags": [
+    "monitoring",
+    "snmp",
+    "alerting",
+    "infrastructure"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
