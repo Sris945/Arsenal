@@ -1,0 +1,25 @@
+{
+  "id": "artillery",
+  "name": "Artillery",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "tool",
+  "url": "https://www.artillery.io/",
+  "what": "A load-testing toolkit that runs scenario-based tests for HTTP, WebSocket and more, defined in YAML.",
+  "why": "Use it to find out where an API slows or breaks before real users do.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/artilleryio/artillery",
+  "tags": [
+    "load-testing",
+    "performance",
+    "yaml",
+    "http"
+  ],
+  "license": "MPL-2.0",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

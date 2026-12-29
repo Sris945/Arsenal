@@ -1,0 +1,25 @@
+{
+  "id": "immer",
+  "name": "Immer",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://immerjs.github.io/immer/",
+  "what": "A library that lets you write immutable updates by mutating a draft copy of the state.",
+  "why": "Use it to update deeply nested state without spread-operator chains.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/immerjs/immer",
+  "tags": [
+    "immutable",
+    "state",
+    "javascript",
+    "reducers"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "api"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

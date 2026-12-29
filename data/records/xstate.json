@@ -1,0 +1,25 @@
+{
+  "id": "xstate",
+  "name": "XState",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://stately.ai/docs",
+  "what": "A library for modelling logic as state machines, statecharts and actors, with a visual editor.",
+  "why": "Use it for flows with many states (checkout, wizards, connections) where booleans become unmanageable.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/statelyai/xstate",
+  "tags": [
+    "state-machine",
+    "statecharts",
+    "actors",
+    "typescript"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "api"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

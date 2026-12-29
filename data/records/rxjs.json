@@ -1,0 +1,25 @@
+{
+  "id": "rxjs",
+  "name": "RxJS",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://rxjs.dev/",
+  "what": "A library for composing asynchronous and event-based programs using observable streams.",
+  "why": "Use it when event streams, retries and cancellation get too tangled for plain promises.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/ReactiveX/rxjs",
+  "tags": [
+    "reactive",
+    "observables",
+    "async",
+    "typescript"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "api"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "jsdom",
+  "name": "jsdom",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "library",
+  "url": "https://github.com/jsdom/jsdom",
+  "what": "A JavaScript implementation of the DOM and many browser APIs, for use inside Node.js.",
+  "why": "Use it to unit-test DOM code or scrape and manipulate HTML without launching a browser.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/jsdom/jsdom",
+  "tags": [
+    "dom",
+    "testing",
+    "node",
+    "html"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "api"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

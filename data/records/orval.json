@@ -1,0 +1,25 @@
+{
+  "id": "orval",
+  "name": "Orval",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://orval.dev/",
+  "what": "Generates typed API clients, hooks and mocks from an OpenAPI specification.",
+  "why": "Use it to keep a TypeScript front end in sync with an API without hand-writing fetch code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/orval-labs/orval",
+  "tags": [
+    "openapi",
+    "codegen",
+    "typescript",
+    "api-client"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
