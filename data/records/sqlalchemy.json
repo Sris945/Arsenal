@@ -1,0 +1,22 @@
+{
+  "id": "sqlalchemy",
+  "name": "SQLAlchemy",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "library",
+  "url": "https://www.sqlalchemy.org/",
+  "what": "The database toolkit and object-relational mapper for Python, with a SQL expression language.",
+  "why": "Use it to talk to SQL databases from Python with either raw-style queries or an ORM.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/sqlalchemy/sqlalchemy",
+  "tags": [
+    "python",
+    "orm",
+    "sql",
+    "database"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

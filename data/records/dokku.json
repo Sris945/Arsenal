@@ -1,0 +1,26 @@
+{
+  "id": "dokku",
+  "name": "Dokku",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "tool",
+  "url": "https://dokku.com/",
+  "what": "A small, open-source Docker-powered platform as a service that manages apps from build to scale on your own server.",
+  "why": "Use it for git-push deploys like Heroku on a single machine you control.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://dokku.com/",
+  "tags": [
+    "paas",
+    "docker",
+    "self-hosted",
+    "heroku-alternative"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
