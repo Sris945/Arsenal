@@ -60,9 +60,11 @@ const has = (text, v) => (v.length <= 3 ? new RegExp('(^|[^a-z0-9])' + v.replace
 const whole = (text, v) => new RegExp('(^|[^a-z0-9])' + v.replace(/[^a-z0-9]/g, '\\$&') + '([^a-z0-9]|$)').test(text);
 function wordScore(i, w) {
   const name = String(i.name ?? '').toLowerCase(), tags = (i.tags ?? []).join(' ').toLowerCase(), h = hay(i);
+  // the id with punctuation dropped ("next-js" -> "nextjs") so a spelling like "nextjs", "vscode" or "nodered" finds the entry
+  const sq = String(i.id ?? '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const tier = (v) => {
     if (v.length <= 3) return name === v ? 5 : whole(name, v) ? 4 : whole(tags, v) ? 2 : has(h, v) ? 1 : 0;
-    return name === v ? 5 : name.startsWith(v) ? 4 : name.includes(v) ? 3 : tags.includes(v) ? 2 : h.includes(v) ? 1 : 0;
+    return name === v || sq === v ? 5 : name.startsWith(v) || sq.startsWith(v) ? 4 : name.includes(v) ? 3 : tags.includes(v) ? 2 : h.includes(v) ? 1 : 0;
   };
   return Math.max(...variants(w).map((v) => (v === w ? tier(v) : Math.min(tier(v), 2) * 0.9)));
 }
