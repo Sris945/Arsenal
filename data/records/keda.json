@@ -1,0 +1,25 @@
+{
+  "id": "keda",
+  "name": "KEDA",
+  "cat": "devops",
+  "group": "Platform engineering",
+  "kind": "tool",
+  "url": "https://keda.sh/",
+  "what": "Kubernetes-based event-driven autoscaling that scales workloads on queue length, streams and other event sources.",
+  "why": "Use it to scale pods, even to zero, from what is waiting to be processed rather than from CPU alone.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/kedacore/keda",
+  "tags": [
+    "kubernetes",
+    "autoscaling",
+    "events",
+    "cncf"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

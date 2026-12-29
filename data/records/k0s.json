@@ -1,0 +1,26 @@
+{
+  "id": "k0s",
+  "name": "k0s",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://docs.k0sproject.io/",
+  "what": "A single-binary Kubernetes distribution with zero friction to install and run.",
+  "why": "Use it for small clusters, edge sites and labs where you want Kubernetes without much setup.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/k0sproject/k0s",
+  "tags": [
+    "kubernetes",
+    "distribution",
+    "edge",
+    "single-binary"
+  ],
+  "license": "Apache-2.0 (docs CC-BY-SA-4.0)",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

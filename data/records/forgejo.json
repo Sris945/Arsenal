@@ -1,0 +1,26 @@
+{
+  "id": "forgejo",
+  "name": "Forgejo",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "tool",
+  "url": "https://forgejo.org/",
+  "what": "A self-hosted, lightweight software forge for Git hosting, issues and pull requests, run by a non-profit community.",
+  "why": "Use it for a self-hosted forge that is exclusively free software, with federation work under way.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://forgejo.org/",
+  "tags": [
+    "git",
+    "self-hosted",
+    "forge",
+    "codeberg"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
