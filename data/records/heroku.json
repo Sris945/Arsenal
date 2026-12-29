@@ -1,0 +1,22 @@
+{
+  "id": "heroku",
+  "name": "Heroku",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "service",
+  "url": "https://www.heroku.com/",
+  "what": "A platform for deploying and running apps in managed containers called dynos, with Git-based deploys.",
+  "why": "Use it for simple managed hosting; no free tier, dynos start at $5 a month.",
+  "cost": "paid",
+  "price": "Eco dynos $5/month, Basic $7/month, Standard-1X $25/month",
+  "status": "active",
+  "source": "https://www.heroku.com/pricing",
+  "tags": [
+    "paas",
+    "hosting",
+    "dynos",
+    "deploy"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

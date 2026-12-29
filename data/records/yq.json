@@ -1,0 +1,25 @@
+{
+  "id": "yq",
+  "name": "yq",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://github.com/mikefarah/yq",
+  "what": "A portable command-line processor for YAML, JSON, XML, CSV, TOML and properties files.",
+  "why": "Use it to read and edit config files in scripts and CI with a jq-like syntax.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/mikefarah/yq",
+  "tags": [
+    "yaml",
+    "json",
+    "cli",
+    "config"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "planetscale",
+  "name": "PlanetScale",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://planetscale.com/",
+  "what": "A managed database service offering Postgres and Vitess-based MySQL with sharding for large scale.",
+  "why": "Use it for hosted MySQL or Postgres that can scale out; paid plans only.",
+  "cost": "paid",
+  "price": "Postgres from $5/month; Vitess MySQL from $39/month",
+  "status": "active",
+  "source": "https://planetscale.com/pricing",
+  "tags": [
+    "mysql",
+    "postgres",
+    "vitess",
+    "managed-database"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

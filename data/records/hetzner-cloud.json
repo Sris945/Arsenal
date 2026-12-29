@@ -1,0 +1,22 @@
+{
+  "id": "hetzner-cloud",
+  "name": "Hetzner Cloud",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "service",
+  "url": "https://www.hetzner.com/cloud/",
+  "what": "Virtual servers from a German host, sold in cost-optimised, regular and dedicated-CPU plans.",
+  "why": "Use it for cheap VPS hosting; plans start around €5.49 a month before VAT.",
+  "cost": "paid",
+  "price": "From about €5.49/month excl. VAT",
+  "status": "active",
+  "source": "https://www.hetzner.com/cloud/",
+  "tags": [
+    "vps",
+    "hosting",
+    "cloud",
+    "europe"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

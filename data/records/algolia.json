@@ -1,0 +1,22 @@
+{
+  "id": "algolia",
+  "name": "Algolia",
+  "cat": "data",
+  "group": "Search",
+  "kind": "service",
+  "url": "https://www.algolia.com/",
+  "what": "A hosted search service that gives apps fast typo-tolerant keyword and AI search through an API.",
+  "why": "Use it to add site search without running your own index; the Grow plan starts free.",
+  "cost": "freemium",
+  "price": "Grow: start free, 10K search requests/month included, then $0.50 per 1K",
+  "status": "active",
+  "source": "https://www.algolia.com/pricing/",
+  "tags": [
+    "search",
+    "api",
+    "saas",
+    "indexing"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

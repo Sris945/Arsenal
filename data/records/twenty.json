@@ -1,0 +1,26 @@
+{
+  "id": "twenty",
+  "name": "Twenty",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://twenty.com/",
+  "what": "An open-source CRM for managing contacts, companies and sales pipelines, positioned as an alternative to Salesforce.",
+  "why": "Use it as a self-hostable CRM you can customise; most of the code is AGPL.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/twentyhq/twenty",
+  "tags": [
+    "crm",
+    "sales",
+    "self-hosted",
+    "open-source"
+  ],
+  "license": "AGPL-3.0 (mostly; see LICENSE)",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
