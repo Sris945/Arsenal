@@ -1,0 +1,26 @@
+{
+  "id": "woodpecker-ci",
+  "name": "Woodpecker CI",
+  "cat": "devops",
+  "group": "CI & delivery",
+  "kind": "tool",
+  "url": "https://woodpecker-ci.org/",
+  "what": "A simple but powerful CI/CD engine with container-based pipelines and good extensibility.",
+  "why": "Use it for light self-hosted CI that pairs well with Gitea and Forgejo.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/woodpecker-ci/woodpecker",
+  "tags": [
+    "ci",
+    "cd",
+    "containers",
+    "self-hosted"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

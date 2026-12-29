@@ -1,0 +1,25 @@
+{
+  "id": "kubescape",
+  "name": "Kubescape",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://kubescape.io/",
+  "what": "An open-source Kubernetes security platform that scans manifests, CI pipelines and running clusters for misconfigurations.",
+  "why": "Use it to check a cluster against security frameworks and get fix suggestions.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/kubescape/kubescape",
+  "tags": [
+    "kubernetes",
+    "security",
+    "misconfiguration",
+    "compliance"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

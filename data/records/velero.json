@@ -1,0 +1,25 @@
+{
+  "id": "velero",
+  "name": "Velero",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://velero.io/",
+  "what": "Backs up and migrates Kubernetes applications and their persistent volumes.",
+  "why": "Use it for cluster backups, disaster recovery and moving workloads between clusters.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/velero-io/velero",
+  "tags": [
+    "kubernetes",
+    "backup",
+    "disaster-recovery",
+    "migration"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
