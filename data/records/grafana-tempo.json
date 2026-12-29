@@ -1,0 +1,25 @@
+{
+  "id": "grafana-tempo",
+  "name": "Grafana Tempo",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://grafana.com/oss/tempo/",
+  "what": "A high-volume, minimal-dependency distributed tracing backend that stores traces in object storage.",
+  "why": "Use it to keep traces cheaply and look them up by trace ID alongside Grafana metrics and logs.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/grafana/tempo",
+  "tags": [
+    "tracing",
+    "grafana",
+    "opentelemetry",
+    "observability"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

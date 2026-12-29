@@ -1,0 +1,27 @@
+{
+  "id": "plausible",
+  "name": "Plausible Analytics",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "service",
+  "url": "https://plausible.io/",
+  "what": "Lightweight, cookie-free, privacy-friendly web analytics, hosted in the EU or self-hosted.",
+  "why": "Use it for a simple analytics dashboard without a cookie banner; hosted plans start with a free trial.",
+  "cost": "open-source",
+  "price": "Self-host free; hosted cloud plans start with a free trial",
+  "status": "active",
+  "source": "https://github.com/plausible/analytics",
+  "tags": [
+    "web-analytics",
+    "privacy",
+    "cookieless",
+    "self-hosted"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

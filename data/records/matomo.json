@@ -1,0 +1,26 @@
+{
+  "id": "matomo",
+  "name": "Matomo",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://matomo.org/",
+  "what": "A web analytics platform that you can self-host or use as a paid cloud service, built as a privacy-focused alternative to Google Analytics.",
+  "why": "Use it to own your visitor data; the software is free to download, and hosting is optional and paid.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/matomo-org/matomo",
+  "tags": [
+    "web-analytics",
+    "privacy",
+    "gdpr",
+    "self-hosted"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "telegraf",
+  "name": "Telegraf",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://www.influxdata.com/time-series-platform/telegraf/",
+  "what": "A plugin-driven agent that collects, processes and writes metrics, logs and other data from systems and services.",
+  "why": "Use it to gather host and service metrics and ship them to InfluxDB, Prometheus or many other outputs.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/influxdata/telegraf",
+  "tags": [
+    "metrics",
+    "agent",
+    "influxdb",
+    "plugins"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

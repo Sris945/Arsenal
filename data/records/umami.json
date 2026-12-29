@@ -1,0 +1,26 @@
+{
+  "id": "umami",
+  "name": "Umami",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://umami.is/",
+  "what": "A privacy-first web and product analytics platform covering traffic, campaigns and user behaviour.",
+  "why": "Use it to run your own simple analytics with a small footprint.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/umami-software/umami",
+  "tags": [
+    "web-analytics",
+    "privacy",
+    "self-hosted",
+    "dashboards"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
