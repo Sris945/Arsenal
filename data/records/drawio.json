@@ -1,0 +1,26 @@
+{
+  "id": "drawio",
+  "name": "draw.io (diagrams.net)",
+  "cat": "ui",
+  "group": "Design tools",
+  "kind": "tool",
+  "url": "https://www.drawio.com/",
+  "what": "A diagram editor for flowcharts, architecture and network diagrams, in the browser or as a desktop app.",
+  "why": "Use it for diagrams you keep in your own storage; free forever with no sign-up, source under Apache 2.0.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.drawio.com/",
+  "tags": [
+    "diagrams",
+    "flowchart",
+    "architecture",
+    "whiteboard"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "web",
+    "desktop"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

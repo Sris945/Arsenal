@@ -1,0 +1,22 @@
+{
+  "id": "redis",
+  "name": "Redis",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://redis.io/",
+  "what": "An in-memory data store used as a cache, message broker and fast database for strings, hashes and lists.",
+  "why": "Use it for caching, sessions and queues; releases from 8.0 are available under AGPLv3.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://redis.io/",
+  "tags": [
+    "redis",
+    "cache",
+    "key-value",
+    "in-memory"
+  ],
+  "license": "AGPL-3.0 (8+); BSD-3 up to 7.2",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

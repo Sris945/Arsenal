@@ -1,0 +1,25 @@
+{
+  "id": "yarn",
+  "name": "Yarn",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://yarnpkg.com/",
+  "what": "A JavaScript package manager with workspaces, Plug'n'Play installs and constraints for monorepos.",
+  "why": "Use it as an alternative to npm or pnpm, especially in monorepos; Yarn 4 is the current line.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://yarnpkg.com/",
+  "tags": [
+    "package-manager",
+    "node",
+    "monorepo",
+    "javascript"
+  ],
+  "license": "BSD-2-Clause",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
