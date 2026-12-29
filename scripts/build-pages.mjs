@@ -37,6 +37,7 @@ export function head({ title, description, path, type = 'website', extra = '', n
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/atom+xml" title="${NAME}: new entries" href="/feed.xml">
+<script src="/theme.js"></script>
 <link rel="stylesheet" href="/pages.css">
 ${extra}</head>`;
 }
@@ -44,8 +45,9 @@ ${extra}</head>`;
 export const shell = (headHtml, crumbs, main) => `${headHtml}
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"> ${NAME}</a>
-<nav aria-label="Breadcrumb"><ol>${crumbs.map(([label, href]) => `<li>${href ? `<a href="${esc(href)}">${esc(label)}</a>` : `<span aria-current="page">${esc(label)}</span>`}</li>`).join('')}</ol></nav></header>
+<header class="top"><div class="top__in"><a class="brand" href="/"><img class="brand__mark" src="/favicon.svg" alt="" width="34" height="34"><span class="brand__t"><span class="brand__n">${NAME}</span><span class="brand__s">Knowledge base</span></span></a>
+<nav class="top__nav" aria-label="Site"><a href="/c/">Collections</a><a href="/s/">Starter stacks</a><a href="/compare/">Compare</a></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol>${crumbs.map(([label, href]) => `<li>${href ? `<a href="${esc(href)}">${esc(label)}</a>` : `<span aria-current="page">${esc(label)}</span>`}</li>`).join('')}</ol></nav></div></header>
 <main id="main">
 ${main}
 </main>

@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { head, shell, esc, cut, text, ld, isDate, SITE, NAME, SAFE_ID } from './build-pages.mjs';
-import { COSTS, safeUrl } from '../site/filter.js';
+import { COSTS, STATUSES, safeUrl } from '../site/filter.js';
 
 const REPO = 'https://github.com/Sris945/Arsenal';
 const keep = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v != null && v !== '' && !(Array.isArray(v) && !v.length)));
@@ -41,21 +41,34 @@ export function checkStacks(stacks, ids) {
   return errors;
 }
 
+const hue = (id) => [...id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) % 8;
+// the same logo tile as the home cards: the entry's icon, or a coloured letter when it has none
+const mark = (e) => (e.icon
+  ? `<span class="ico" aria-hidden="true"><img src="/icons/${esc(e.icon)}.svg" alt="" width="24" height="24" loading="lazy"></span>`
+  : `<span class="ico ico--letter ico--h${hue(e.id)}" aria-hidden="true">${esc((e.name.match(/[A-Za-z0-9]/) ?? ['?'])[0].toUpperCase())}</span>`);
+const OPEN = new Set(['free', 'open-source', 'source-available']);
+
 const stackPage = (s, byId) => {
   const rows = s.items.map((it) => ({ ...it, e: byId.get(it.id) }));
-  const main = `<h1>${esc(s.title)}</h1>
+  const open = rows.filter((r) => OPEN.has(r.e.cost)).length, freemium = rows.filter((r) => r.e.cost === 'freemium').length;
+  const paid = rows.filter((r) => r.e.cost === 'paid').length, unknown = rows.length - open - freemium - paid;
+  const mix = [[open, 'open-source', 'free or open source'], [freemium, 'freemium', 'freemium'], [paid, 'paid', 'paid'], [unknown, 'unknown', 'pricing not stated']]
+    .filter(([n]) => n).map(([n, c, label]) => `<span class="pill pill--${c}">${n} ${label}</span>`).join('');
+  const main = `<p class="eyebrow">Starter stack · ${rows.length} tools</p>
+<h1>${esc(s.title)}</h1>
 <p class="lead">${esc(s.blurb)}</p>
-<ol class="stack">${rows.map(({ role, e }) => `<li><a href="/t/${esc(e.id)}/">${esc(e.name)}</a> <span class="role">${esc(role)}</span> <span class="meta">${esc([COSTS[e.cost] ?? e.cost, e.license].filter(Boolean).join(' · '))}</span></li>`).join('\n')}</ol>
-<p><a href="/compare/?ids=${esc(rows.slice(0, 3).map((r) => r.e.id).join(','))}">Compare the first three</a> · <a href="/s/">All starter stacks</a></p>
+<p class="mix">${mix}</p>
+<ol class="steps">${rows.map(({ role, e }, n) => `<li class="step"><span class="step__n" aria-hidden="true">${String(n + 1).padStart(2, '0')}</span>${mark(e)}<div class="step__body"><a class="step__name" href="/t/${esc(e.id)}/">${esc(e.name)}</a><p class="step__role">${esc(role)}</p><p class="step__meta">${e.cost ? `<span class="pill pill--${esc(e.cost)}">${esc(COSTS[e.cost] ?? e.cost)}</span>` : ''}${e.license ? `<span class="lic">${esc(e.license)}</span>` : ''}${e.status && e.status !== 'active' ? `<span class="st">${esc(STATUSES[e.status] ?? e.status)}</span>` : ''}</p></div></li>`).join('\n')}</ol>
+<p class="cta"><a class="btn" href="/compare/?ids=${esc(rows.slice(0, 3).map((r) => r.e.id).join(','))}">Compare the first three</a><a class="btn btn--2" href="/s/">All starter stacks</a></p>
 <p class="note">A starter stack is a short list picked by the maintainer. It is a place to begin, not a recommendation for every project. Each entry has its own page with cost, licence and status.</p>`;
   const ldoc = { '@context': 'https://schema.org', '@type': 'ItemList', name: s.title, description: s.blurb, itemListElement: rows.map((r, n) => ({ '@type': 'ListItem', position: n + 1, name: r.e.name, url: `${SITE}/t/${r.e.id}/` })) };
   return shell(head({ title: `${cut(s.title, 60)}: a starter stack | ${NAME}`, description: cut(s.blurb, 155), path: `/s/${s.id}/`, extra: `<script type="application/ld+json">${ld(ldoc)}</script>\n` }),
     [['Home', '/'], ['Starter stacks', '/s/'], [cut(s.title, 40), null]], main);
 };
 
-const stacksIndex = (stacks) => shell(head({ title: `Starter stacks | ${NAME}`, description: `${stacks.length} short, hand-picked lists of tools that work well together, from running local models to a Postgres data stack.`, path: '/s/' }),
+const stacksIndex = (stacks, byId) => shell(head({ title: `Starter stacks | ${NAME}`, description: `${stacks.length} short, hand-picked lists of tools that work well together, from running local models to a Postgres data stack.`, path: '/s/' }),
   [['Home', '/'], ['Starter stacks', null]],
-  `<h1>Starter stacks</h1>\n<p class="lead">Short lists of tools that work well together, picked by the maintainer. Each one names what each tool is for.</p>\n<ul class="list">${stacks.map((s) => `<li><a href="/s/${esc(s.id)}/">${esc(s.title)}</a> <span>${esc(cut(s.blurb, 120))} (${s.items.length} entries)</span></li>`).join('')}</ul>`);
+  `<p class="eyebrow">${stacks.length} stacks</p>\n<h1>Starter stacks</h1>\n<p class="lead">Short lists of tools that work well together, picked by the maintainer. Each one names what each tool is for.</p>\n<ul class="scards">${stacks.map((s) => `<li class="scard"><div class="scard__ico">${s.items.slice(0, 6).map((it) => mark(byId.get(it.id))).join('')}</div><h2 class="scard__t"><a href="/s/${esc(s.id)}/">${esc(s.title)}</a></h2><p class="scard__b">${esc(cut(s.blurb, 140))}</p><p class="scard__n">${s.items.length} tools</p></li>`).join('')}</ul>`);
 
 const apiPage = (n) => shell(head({ title: `JSON API | ${NAME}`, description: `A free, read-only JSON API for ${n} developer tools, papers and guides. CC0 data, CORS open, no key.`, path: '/api/' }),
   [['Home', '/'], ['JSON API', null]],
@@ -116,7 +129,7 @@ export function buildReach({ data, stacks, outDir, today = new Date().toISOStrin
   for (const [id, name] of Object.entries(cols)) if (counts[id]) put(`api/v1/c/${id}.json`, { collection: { id, name, count: counts[id] }, items: all.filter((e) => e.collection === id) });
   for (const e of all) put(`api/v1/t/${e.id}.json`, e);
   put('api/index.html', apiPage(all.length));
-  put('s/index.html', stacksIndex(stacks));
+  put('s/index.html', stacksIndex(stacks, byId));
   for (const s of stacks) put(`s/${s.id}/index.html`, stackPage(s, byId));
   put('compare/index.html', comparePage());
 
