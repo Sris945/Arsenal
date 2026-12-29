@@ -37,7 +37,8 @@ for (const id of ['good', 'evil', 'paper-one', 'gone']) {
   assert.ok(m, `${id}: JSON-LD present`);
   const j = JSON.parse(m[1]);
   assert.equal(j['@context'], 'https://schema.org');
-  assert.equal((html.match(/<script/g) ?? []).length, 1, `${id}: only the JSON-LD script`);
+  // the one fixed theme script is expected; any other script tag still fails
+  assert.equal((html.replace('<script src="/theme.js"></script>', '').match(/<script/g) ?? []).length, 1, `${id}: only the JSON-LD script`);
 }
 assert.equal(JSON.parse(read('t/good/index.html').match(/ld\+json">(.*?)<\/script>/s)[1])['@type'], 'SoftwareApplication');
 assert.equal(JSON.parse(read('t/paper-one/index.html').match(/ld\+json">(.*?)<\/script>/s)[1])['@type'], 'ScholarlyArticle');
