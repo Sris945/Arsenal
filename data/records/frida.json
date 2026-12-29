@@ -1,0 +1,25 @@
+{
+  "id": "frida",
+  "name": "Frida",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://frida.re/",
+  "what": "A dynamic instrumentation toolkit that injects scripts into running apps on desktop and mobile to inspect and change behaviour.",
+  "why": "Use it to trace function calls and analyse apps you are authorised to test.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/frida/frida",
+  "tags": [
+    "instrumentation",
+    "reverse-engineering",
+    "mobile",
+    "hooking"
+  ],
+  "license": "wxWindows Library Licence 3.1",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

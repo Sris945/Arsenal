@@ -1,0 +1,25 @@
+{
+  "id": "mkcert",
+  "name": "mkcert",
+  "cat": "security",
+  "group": "Identity & access",
+  "kind": "tool",
+  "url": "https://mkcert.dev/",
+  "what": "A zero-config tool that makes locally trusted development certificates for any names you choose.",
+  "why": "Use it to get HTTPS on localhost without browser warnings. The last commit was in August 2024.",
+  "cost": "open-source",
+  "status": "stale",
+  "source": "https://github.com/FiloSottile/mkcert",
+  "tags": [
+    "certificates",
+    "https",
+    "localhost",
+    "tls"
+  ],
+  "license": "BSD-3-Clause",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

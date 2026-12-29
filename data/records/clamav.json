@@ -1,0 +1,25 @@
+{
+  "id": "clamav",
+  "name": "ClamAV",
+  "cat": "security",
+  "group": "Detection & monitoring",
+  "kind": "tool",
+  "url": "https://www.clamav.net/",
+  "what": "An open-source antivirus engine for scanning files, mail and web traffic for malware.",
+  "why": "Use it for scanning uploads or mail on servers; documentation lives at docs.clamav.net.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/Cisco-Talos/clamav",
+  "tags": [
+    "antivirus",
+    "malware",
+    "scanner",
+    "mail"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

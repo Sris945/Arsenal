@@ -1,0 +1,25 @@
+{
+  "id": "veracrypt",
+  "name": "VeraCrypt",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://www.veracrypt.fr/",
+  "what": "Free open-source disk encryption software for Windows, macOS and Linux, based on TrueCrypt.",
+  "why": "Use it to encrypt a drive, partition or container, including pre-boot authentication on Windows.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.veracrypt.fr/en/Home.html",
+  "tags": [
+    "encryption",
+    "disk",
+    "privacy",
+    "truecrypt"
+  ],
+  "license": "VeraCrypt License (see repo)",
+  "platforms": [
+    "desktop"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
