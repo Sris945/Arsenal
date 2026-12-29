@@ -1,0 +1,25 @@
+{
+  "id": "sanity-studio",
+  "name": "Sanity Studio",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "tool",
+  "url": "https://www.sanity.io/",
+  "what": "An open-source, React-based editing studio for structured content stored in the Sanity hosted backend.",
+  "why": "Use it for custom editorial workflows with real-time collaboration; the studio is open source, the content store is a hosted service.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/sanity-io/sanity",
+  "tags": [
+    "cms",
+    "headless",
+    "react",
+    "structured-content"
+  ],
+  "license": "MIT (studio; hosted backend is paid)",
+  "platforms": [
+    "web"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

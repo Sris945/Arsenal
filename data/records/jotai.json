@@ -1,0 +1,25 @@
+{
+  "id": "jotai",
+  "name": "Jotai",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://jotai.org/",
+  "what": "A primitive, atom-based state management library for React with minimal API.",
+  "why": "Use it when you want fine-grained state without a store boilerplate; atoms compose like hooks.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/pmndrs/jotai",
+  "tags": [
+    "react",
+    "state",
+    "atoms",
+    "typescript"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "api"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

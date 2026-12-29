@@ -1,0 +1,25 @@
+{
+  "id": "webdriverio",
+  "name": "WebdriverIO",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "framework",
+  "url": "https://webdriver.io/",
+  "what": "A browser and mobile automation test framework for Node.js, built on WebDriver and WebDriver BiDi.",
+  "why": "Use it for end-to-end tests across browsers and native mobile apps with one API.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/webdriverio/webdriverio",
+  "tags": [
+    "e2e",
+    "testing",
+    "selenium",
+    "mobile"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

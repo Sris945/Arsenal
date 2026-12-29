@@ -1,0 +1,25 @@
+{
+  "id": "react-router",
+  "name": "React Router",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "library",
+  "url": "https://reactrouter.com/",
+  "what": "A routing library for React that also works as a full-stack framework with loaders and actions.",
+  "why": "Use it for client routing, or as a framework when you want data loading tied to routes.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/remix-run/react-router",
+  "tags": [
+    "react",
+    "routing",
+    "ssr",
+    "framework"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "api"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

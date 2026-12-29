@@ -1,0 +1,26 @@
+{
+  "id": "mockoon",
+  "name": "Mockoon",
+  "cat": "build",
+  "group": "Testing & observability",
+  "kind": "tool",
+  "url": "https://mockoon.com/",
+  "what": "A desktop app and CLI for running mock REST APIs locally, with no account or remote deployment.",
+  "why": "Use it to develop front ends against a fake API before the real one exists.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/mockoon/mockoon",
+  "tags": [
+    "mock-api",
+    "rest",
+    "desktop",
+    "testing"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "desktop",
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
