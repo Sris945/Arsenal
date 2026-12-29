@@ -1,0 +1,25 @@
+{
+  "id": "poetry",
+  "name": "Poetry",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://python-poetry.org/",
+  "what": "A Python tool for managing dependencies, virtual environments and packaging from a single pyproject.toml.",
+  "why": "Use it to lock Python dependencies and publish packages with one tool.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/python-poetry/poetry",
+  "tags": [
+    "python",
+    "package-manager",
+    "packaging",
+    "lockfile"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

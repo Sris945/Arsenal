@@ -1,0 +1,22 @@
+{
+  "id": "plantuml",
+  "name": "PlantUML",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://plantuml.com/",
+  "what": "Generates UML and other diagrams from plain-text descriptions, usable from the command line or editors.",
+  "why": "Use it to keep sequence and architecture diagrams as text in version control.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/plantuml/plantuml",
+  "tags": [
+    "diagrams",
+    "uml",
+    "text-to-diagram",
+    "documentation"
+  ],
+  "license": "GPL, LGPL, Apache and more (your choice)",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
