@@ -1,0 +1,29 @@
+{
+  "id": "netbird",
+  "name": "NetBird",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "service",
+  "url": "https://netbird.io/",
+  "what": "A WireGuard-based mesh VPN that connects devices and servers into one private network, with access policies and SSO.",
+  "why": "Use it to reach machines behind NAT without opening ports; self-host it or use the managed cloud.",
+  "cost": "freemium",
+  "price": "Cloud free for up to 5 users; paid from €6 per user per month",
+  "status": "active",
+  "source": "https://github.com/netbirdio/netbird",
+  "tags": [
+    "vpn",
+    "wireguard",
+    "zero-trust",
+    "mesh"
+  ],
+  "license": "BSD-3 client / AGPL-3.0 server",
+  "platforms": [
+    "cli",
+    "desktop",
+    "mobile",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

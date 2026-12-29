@@ -1,0 +1,26 @@
+{
+  "id": "wg-easy",
+  "name": "wg-easy",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "tool",
+  "url": "https://wg-easy.github.io/wg-easy/latest/",
+  "what": "A Docker-run WireGuard VPN server with a web admin page for creating and managing client configs.",
+  "why": "Use it to stand up a personal VPN in minutes and hand out QR-code configs without editing WireGuard files.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/wg-easy/wg-easy",
+  "tags": [
+    "wireguard",
+    "vpn",
+    "docker",
+    "self-hosted"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

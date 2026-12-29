@@ -1,0 +1,26 @@
+{
+  "id": "nebula",
+  "name": "Nebula",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "tool",
+  "url": "https://github.com/slackhq/nebula",
+  "what": "A scalable overlay networking tool from Slack that builds an encrypted mesh between hosts using certificates.",
+  "why": "Use it to link servers across clouds and data centres with host-level firewall rules and no central VPN gateway.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/slackhq/nebula",
+  "tags": [
+    "overlay",
+    "mesh",
+    "vpn",
+    "slack"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

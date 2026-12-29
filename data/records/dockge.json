@@ -1,0 +1,26 @@
+{
+  "id": "dockge",
+  "name": "Dockge",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://github.com/louislam/dockge",
+  "what": "A web UI for managing Docker Compose stacks that edits real compose.yaml files on disk.",
+  "why": "Use it to run and update compose stacks from a browser without being locked into a UI-only format.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/louislam/dockge",
+  "tags": [
+    "docker",
+    "compose",
+    "self-hosted",
+    "ui"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

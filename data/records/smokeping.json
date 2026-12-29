@@ -1,0 +1,26 @@
+{
+  "id": "smokeping",
+  "name": "SmokePing",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://oss.oetiker.ch/smokeping/",
+  "what": "A latency logger that pings targets on a schedule and graphs round-trip time and packet loss.",
+  "why": "Use it to see whether a flaky connection is slow, lossy or spiking over days, not just at one moment.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/oetiker/SmokePing",
+  "tags": [
+    "latency",
+    "ping",
+    "network-monitoring",
+    "rrdtool"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

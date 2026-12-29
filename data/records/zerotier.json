@@ -1,0 +1,29 @@
+{
+  "id": "zerotier",
+  "name": "ZeroTier",
+  "cat": "devops",
+  "group": "Networking & VPN",
+  "kind": "service",
+  "url": "https://www.zerotier.com/",
+  "what": "A peer-to-peer virtual network that links laptops, servers and devices as if they shared one LAN.",
+  "why": "Use it for a quick private network between machines anywhere, without configuring a VPN server.",
+  "cost": "freemium",
+  "price": "Free personal plan; paid from $18 per month",
+  "status": "active",
+  "source": "https://github.com/zerotier/ZeroTierOne",
+  "tags": [
+    "vpn",
+    "p2p",
+    "sd-wan",
+    "networking"
+  ],
+  "license": "MPL-2.0 core + source-available",
+  "platforms": [
+    "cli",
+    "desktop",
+    "mobile",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

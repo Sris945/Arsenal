@@ -1,0 +1,26 @@
+{
+  "id": "passbolt",
+  "name": "Passbolt",
+  "cat": "security",
+  "group": "Identity & access",
+  "kind": "tool",
+  "url": "https://www.passbolt.com/",
+  "what": "An open-source password manager built for teams, with end-to-end encrypted sharing and a browser extension.",
+  "why": "Use it to share credentials across a team without chat or spreadsheets; the Community Edition can be self-hosted.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/passbolt/passbolt_api",
+  "tags": [
+    "password-manager",
+    "teams",
+    "self-hosted",
+    "encryption"
+  ],
+  "license": "AGPL-3.0 (Community Edition)",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
