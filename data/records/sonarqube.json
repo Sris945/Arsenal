@@ -1,0 +1,23 @@
+{
+  "id": "sonarqube",
+  "name": "SonarQube",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "tool",
+  "url": "https://www.sonarsource.com/products/sonarqube/",
+  "what": "A code-quality and security analyser that flags bugs, vulnerabilities and code smells across many languages.",
+  "why": "Use it as a quality gate in CI; a free Community Build exists, with paid editions for larger teams.",
+  "cost": "freemium",
+  "price": "Community Build free; paid editions and Cloud plans on the pricing page",
+  "status": "active",
+  "source": "https://www.sonarsource.com/plans-and-pricing/",
+  "tags": [
+    "code-quality",
+    "static-analysis",
+    "sast",
+    "ci"
+  ],
+  "license": "LGPL-3.0 (Community Build)",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "snyk",
+  "name": "Snyk",
+  "cat": "security",
+  "group": "Code & dependency scanning",
+  "kind": "service",
+  "url": "https://snyk.io/",
+  "what": "A security platform that scans your code, dependencies, containers and infrastructure files for vulnerabilities.",
+  "why": "Use it to find and fix vulnerable packages in CI; the free plan suits individuals and small teams.",
+  "cost": "freemium",
+  "price": "Free; Team from $25/month; Enterprise by quote",
+  "status": "active",
+  "source": "https://snyk.io/plans/",
+  "tags": [
+    "sast",
+    "sca",
+    "dependencies",
+    "vulnerabilities"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

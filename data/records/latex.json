@@ -1,0 +1,22 @@
+{
+  "id": "latex",
+  "name": "LaTeX",
+  "cat": "life",
+  "group": "Writing",
+  "kind": "tool",
+  "url": "https://www.latex-project.org/",
+  "what": "A document preparation system for typesetting papers, theses and books, especially with maths.",
+  "why": "Use it for scientific and technical documents; it is free software under the LaTeX Project Public License.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://www.latex-project.org/",
+  "tags": [
+    "typesetting",
+    "documents",
+    "maths",
+    "academic"
+  ],
+  "license": "LPPL",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
