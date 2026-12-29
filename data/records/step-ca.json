@@ -1,0 +1,26 @@
+{
+  "id": "step-ca",
+  "name": "step-ca",
+  "cat": "security",
+  "group": "Identity & access",
+  "kind": "tool",
+  "url": "https://smallstep.com/certificates",
+  "what": "A private certificate authority and ACME server for issuing X.509 and SSH certificates automatically.",
+  "why": "Use it to run your own internal CA so services get short-lived certificates.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/smallstep/certificates",
+  "tags": [
+    "pki",
+    "certificates",
+    "acme",
+    "ssh"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "cli",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lynis",
+  "name": "Lynis",
+  "cat": "security",
+  "group": "Detection & monitoring",
+  "kind": "tool",
+  "url": "https://cisofy.com/lynis/",
+  "what": "A security auditing tool for Linux, macOS and UNIX systems that checks hardening and compliance.",
+  "why": "Use it to get a quick list of hardening suggestions for a server you run.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/CISOfy/lynis",
+  "tags": [
+    "audit",
+    "hardening",
+    "compliance",
+    "linux"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

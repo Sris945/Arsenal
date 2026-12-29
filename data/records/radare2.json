@@ -1,0 +1,25 @@
+{
+  "id": "radare2",
+  "name": "radare2",
+  "cat": "security",
+  "group": "Tools & OSINT",
+  "kind": "tool",
+  "url": "https://www.radare.org/",
+  "what": "A UNIX-like reverse engineering framework and command-line toolset for disassembly, debugging and binary analysis.",
+  "why": "Use it to take apart binaries when learning reverse engineering or analysing malware samples safely.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/radareorg/radare2",
+  "tags": [
+    "reverse-engineering",
+    "disassembler",
+    "binary-analysis",
+    "debugger"
+  ],
+  "license": "LGPL-3.0",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
