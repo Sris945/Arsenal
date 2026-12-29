@@ -1,0 +1,25 @@
+{
+  "id": "tigerbeetle",
+  "name": "TigerBeetle",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://tigerbeetle.com/",
+  "what": "A financial transactions database designed for mission-critical safety and performance, tracking accounts and transfers.",
+  "why": "Use it as a ledger for payments and balances where double-entry correctness matters.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/tigerbeetle/tigerbeetle",
+  "tags": [
+    "ledger",
+    "financial",
+    "accounting",
+    "distributed"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

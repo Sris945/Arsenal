@@ -1,0 +1,25 @@
+{
+  "id": "dragonfly",
+  "name": "Dragonfly",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://www.dragonflydb.io/",
+  "what": "A multi-threaded in-memory data store that works as a drop-in replacement for Redis and Memcached.",
+  "why": "Use it for caching at higher throughput on one machine; it is source-available, not open source.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://github.com/dragonflydb/dragonfly",
+  "tags": [
+    "redis-compatible",
+    "cache",
+    "in-memory",
+    "key-value"
+  ],
+  "license": "Dragonfly Source-Available License",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

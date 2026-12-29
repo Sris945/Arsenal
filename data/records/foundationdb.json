@@ -1,0 +1,25 @@
+{
+  "id": "foundationdb",
+  "name": "FoundationDB",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://apple.github.io/foundationdb/",
+  "what": "An open-source, distributed, transactional key-value store with strict ACID guarantees.",
+  "why": "Use it as a reliable foundation for building other databases or services that need strong consistency.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/apple/foundationdb",
+  "tags": [
+    "key-value",
+    "acid",
+    "distributed",
+    "apple"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

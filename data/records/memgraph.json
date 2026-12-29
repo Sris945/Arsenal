@@ -1,0 +1,25 @@
+{
+  "id": "memgraph",
+  "name": "Memgraph",
+  "cat": "data",
+  "group": "Time-series & graph",
+  "kind": "service",
+  "url": "https://memgraph.com/",
+  "what": "An in-memory graph database queried with Cypher, aimed at real-time analytics and GraphRAG.",
+  "why": "Use it for fast graph queries on streaming data; the code is under the Business Source License and an enterprise licence.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://github.com/memgraph/memgraph",
+  "tags": [
+    "graph",
+    "cypher",
+    "in-memory",
+    "graphrag"
+  ],
+  "license": "BSL 1.1 / Memgraph Enterprise",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
