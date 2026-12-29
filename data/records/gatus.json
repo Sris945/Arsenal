@@ -1,0 +1,26 @@
+{
+  "id": "gatus",
+  "name": "Gatus",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "tool",
+  "url": "https://gatus.io/",
+  "what": "A developer-oriented health dashboard and status page configured in YAML, with alerting on failed checks.",
+  "why": "Use it to monitor endpoints against explicit conditions and publish a status page without a database.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/TwiN/gatus",
+  "tags": [
+    "monitoring",
+    "status-page",
+    "uptime",
+    "yaml"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

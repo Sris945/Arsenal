@@ -1,0 +1,26 @@
+{
+  "id": "homepage-dashboard",
+  "name": "Homepage",
+  "cat": "life",
+  "group": "Systems",
+  "kind": "tool",
+  "url": "https://gethomepage.dev/",
+  "what": "A customisable self-hosted start page that shows your services and their live status via Docker and API integrations.",
+  "why": "Use it as one dashboard for a homelab, with widgets pulled from the services you already run.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/gethomepage/homepage",
+  "tags": [
+    "dashboard",
+    "homelab",
+    "docker",
+    "self-hosted"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
