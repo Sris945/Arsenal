@@ -330,6 +330,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.6); backdrop-filter: blur(3px); }
 .hero__search .btn { min-height: 52px; padding: 0 28px; }
 .hero__try { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin-top: 12px; font: 400 13px/1 var(--font-mono); color: var(--p-muted); }
 .hero__try .tag { border-color: var(--line); }
+.hero__stacks { margin-top: 10px; font: 400 14px/1.5 var(--font-text); color: var(--p-muted); }
 .hero .stats { margin-top: 32px; }
 .hero { padding-block: 40px 56px; }
 /* cards: cost pills, coloured letter tiles, tighter stack */
