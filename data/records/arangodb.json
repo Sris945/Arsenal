@@ -1,0 +1,25 @@
+{
+  "id": "arangodb",
+  "name": "ArangoDB",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://arangodb.com/",
+  "what": "A native multi-model database for documents, graphs and key-value data, queried with one language.",
+  "why": "Use it when one dataset needs both document and graph queries; releases from 2024 use the Business Source License.",
+  "cost": "source-available",
+  "status": "active",
+  "source": "https://github.com/arangodb/arangodb",
+  "tags": [
+    "multi-model",
+    "graph",
+    "document",
+    "aql"
+  ],
+  "license": "BSL 1.1",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

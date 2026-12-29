@@ -1,0 +1,26 @@
+{
+  "id": "rqlite",
+  "name": "rqlite",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://rqlite.io/",
+  "what": "A lightweight, fault-tolerant, distributed relational database built on SQLite.",
+  "why": "Use it when you want SQLite's simplicity with replication and automatic failover.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/rqlite/rqlite",
+  "tags": [
+    "sqlite",
+    "distributed",
+    "raft",
+    "high-availability"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "self-host",
+    "api"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

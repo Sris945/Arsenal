@@ -1,0 +1,22 @@
+{
+  "id": "libsql",
+  "name": "libSQL",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "library",
+  "url": "https://turso.tech/libsql",
+  "what": "A fork of SQLite that is open source and open to contributions, adding features such as replication.",
+  "why": "Use it as the embeddable engine behind Turso when you need more than stock SQLite offers.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/tursodatabase/libsql",
+  "tags": [
+    "sqlite",
+    "fork",
+    "embedded",
+    "turso"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

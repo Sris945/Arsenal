@@ -1,0 +1,22 @@
+{
+  "id": "sqlite-vec",
+  "name": "sqlite-vec",
+  "cat": "data",
+  "group": "Vector databases",
+  "kind": "library",
+  "url": "https://github.com/asg017/sqlite-vec",
+  "what": "A small SQLite extension for vector search that runs anywhere SQLite does.",
+  "why": "Use it to add similarity search to an existing SQLite file without a separate vector database.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/asg017/sqlite-vec",
+  "tags": [
+    "sqlite",
+    "vector-search",
+    "embeddings",
+    "extension"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

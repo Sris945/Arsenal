@@ -1,0 +1,25 @@
+{
+  "id": "garnet",
+  "name": "Garnet",
+  "cat": "data",
+  "group": "NoSQL & key-value",
+  "kind": "service",
+  "url": "https://microsoft.github.io/garnet/",
+  "what": "A remote cache-store from Microsoft Research that speaks the Redis protocol with strong throughput and latency.",
+  "why": "Use it as a Redis-compatible cache with a .NET codebase you can extend.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/microsoft/garnet",
+  "tags": [
+    "redis-compatible",
+    "cache",
+    "microsoft",
+    "key-value"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
