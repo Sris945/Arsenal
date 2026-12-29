@@ -1,0 +1,27 @@
+{
+  "id": "hoppscotch",
+  "name": "Hoppscotch",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://hoppscotch.io/",
+  "what": "An open-source API development tool for building and testing requests, in the browser, on desktop or self-hosted.",
+  "why": "Use it as a lightweight, open alternative to Postman for REST, GraphQL and WebSocket.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/hoppscotch/hoppscotch",
+  "tags": [
+    "api",
+    "rest",
+    "graphql",
+    "postman-alternative"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "desktop",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

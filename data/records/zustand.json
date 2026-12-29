@@ -1,0 +1,22 @@
+{
+  "id": "zustand",
+  "name": "Zustand",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://zustand-demo.pmnd.rs/",
+  "what": "A small, fast state-management library for React using simple hooks and stores.",
+  "why": "Use it for client-side state without the boilerplate of larger libraries.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/pmndrs/zustand",
+  "tags": [
+    "react",
+    "state-management",
+    "hooks",
+    "typescript"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
