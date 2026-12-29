@@ -1,0 +1,25 @@
+{
+  "id": "kamal",
+  "name": "Kamal",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "tool",
+  "url": "https://kamal-deploy.org/",
+  "what": "Deploys web apps with Docker to any server, with zero-downtime deploys and rolling restarts.",
+  "why": "Use it to ship an app to your own VMs or bare metal without Kubernetes.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://kamal-deploy.org/",
+  "tags": [
+    "deploy",
+    "docker",
+    "ssh",
+    "zero-downtime"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
