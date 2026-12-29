@@ -1,0 +1,26 @@
+{
+  "id": "kanboard",
+  "name": "Kanboard",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://kanboard.org/",
+  "what": "Free, open-source Kanban project management software focused on simplicity and minimalism.",
+  "why": "Use it as a self-hosted board with work-in-progress limits and drag-and-drop tasks.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://kanboard.org/",
+  "tags": [
+    "kanban",
+    "project-management",
+    "self-hosted",
+    "tasks"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

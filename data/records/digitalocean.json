@@ -1,0 +1,22 @@
+{
+  "id": "digitalocean",
+  "name": "DigitalOcean",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "service",
+  "url": "https://www.digitalocean.com/",
+  "what": "A cloud provider selling virtual servers called Droplets, plus managed databases and app hosting.",
+  "why": "Use it for straightforward VPS hosting; Droplets start at $4 a month and bill per second.",
+  "cost": "paid",
+  "price": "Droplets from $4/month (0.5 GiB RAM)",
+  "status": "active",
+  "source": "https://www.digitalocean.com/pricing/droplets",
+  "tags": [
+    "vps",
+    "droplets",
+    "hosting",
+    "cloud"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "railway",
+  "name": "Railway",
+  "cat": "devops",
+  "group": "Hosting & platforms",
+  "kind": "service",
+  "url": "https://railway.com/",
+  "what": "A cloud platform that deploys apps and databases from a repo and bills only for the resources they use.",
+  "why": "Use it for quick deploys of small apps; a free plan and trial credits exist.",
+  "cost": "freemium",
+  "price": "Free $0 with trial credits; Hobby $5 minimum usage; Pro $20 minimum usage",
+  "status": "active",
+  "source": "https://railway.com/pricing",
+  "tags": [
+    "paas",
+    "hosting",
+    "deploy",
+    "usage-based"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

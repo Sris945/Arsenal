@@ -1,0 +1,22 @@
+{
+  "id": "mdx",
+  "name": "MDX",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "library",
+  "url": "https://mdxjs.com/",
+  "what": "A format that lets you use JSX components inside Markdown content.",
+  "why": "Use it for docs and blogs that need interactive charts or alerts mixed into prose.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/mdx-js/mdx",
+  "tags": [
+    "markdown",
+    "jsx",
+    "react",
+    "content"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
