@@ -18,6 +18,8 @@ const MUST = [
   ['llm evaluation', 'promptfoo', 12], ['mcp server', 'awesome-mcp-servers', 6], ['pentest', 'metasploit', 6], ['backup', 'restic', 6],
   ['text to speech', 'kokoro-tts', 6], ['diagram', 'mermaid', 6], ['react components', 'shadcn-ui', 6], ['js bundler', 'esbuild', 6],
   ['django', 'django', 3], ['jest', 'jest', 3], ['ffmpeg', 'ffmpeg', 3],
+  // spellings that only match the id, not the display name ("Next.js", "Go", "Node-RED", "Fly.io", "LM Studio"); the editor itself comes first
+  ['nextjs', 'nextjs', 3], ['golang', 'go-lang', 3], ['nodered', 'node-red', 3], ['flyio', 'fly-io', 3], ['lmstudio', 'lm-studio', 3], ['vscode', 'vscode', 1],
 ];
 for (const [q, id, n] of MUST) assert.ok(best(q, n).includes(id), `"${q}" should list ${id} in its first ${n}, got: ${best(q, n).join(', ')}`);
 
