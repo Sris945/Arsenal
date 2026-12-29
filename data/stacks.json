@@ -4,12 +4,30 @@
     "title": "Run language models on your own machine",
     "blurb": "Download open models, run them locally, put a chat window on top, and learn how they work. Nothing here needs an account with a model vendor.",
     "items": [
-      { "id": "ollama", "role": "Download and run models with one command" },
-      { "id": "llama-cpp", "role": "The inference engine many local tools build on" },
-      { "id": "lm-studio", "role": "A desktop app if you prefer clicking to a terminal" },
-      { "id": "open-webui", "role": "A chat interface that talks to your local models" },
-      { "id": "vllm", "role": "Serve a model to several users at higher throughput" },
-      { "id": "hugging-face-llm-course", "role": "Learn how the models work" }
+      {
+        "id": "ollama",
+        "role": "Download and run models with one command"
+      },
+      {
+        "id": "llama-cpp",
+        "role": "The inference engine many local tools build on"
+      },
+      {
+        "id": "lm-studio",
+        "role": "A desktop app if you prefer clicking to a terminal"
+      },
+      {
+        "id": "open-webui",
+        "role": "A chat interface that talks to your local models"
+      },
+      {
+        "id": "vllm",
+        "role": "Serve a model to several users at higher throughput"
+      },
+      {
+        "id": "hugging-face-llm-course",
+        "role": "Learn how the models work"
+      }
     ]
   },
   {
@@ -17,14 +35,38 @@
     "title": "Build and test an AI agent",
     "blurb": "A framework to orchestrate the steps, typed output, tools over MCP, then tracing and tests so you can tell whether a change helped.",
     "items": [
-      { "id": "langgraph", "role": "Orchestrate multi-step agent workflows" },
-      { "id": "claude-agent-sdk", "role": "A ready-made agent loop with tools" },
-      { "id": "pydantic-ai", "role": "Typed agents in Python" },
-      { "id": "instructor", "role": "Get structured output from a model" },
-      { "id": "mcp-python-sdk", "role": "Expose tools and data over MCP" },
-      { "id": "langfuse", "role": "Trace what the agent actually did" },
-      { "id": "promptfoo", "role": "Test prompts and models against cases" },
-      { "id": "your-ai-product-needs-evals", "role": "Read this before you trust your own demo" }
+      {
+        "id": "langgraph",
+        "role": "Orchestrate multi-step agent workflows"
+      },
+      {
+        "id": "claude-agent-sdk",
+        "role": "A ready-made agent loop with tools"
+      },
+      {
+        "id": "pydantic-ai",
+        "role": "Typed agents in Python"
+      },
+      {
+        "id": "instructor",
+        "role": "Get structured output from a model"
+      },
+      {
+        "id": "mcp-python-sdk",
+        "role": "Expose tools and data over MCP"
+      },
+      {
+        "id": "langfuse",
+        "role": "Trace what the agent actually did"
+      },
+      {
+        "id": "promptfoo",
+        "role": "Test prompts and models against cases"
+      },
+      {
+        "id": "your-ai-product-needs-evals",
+        "role": "Read this before you trust your own demo"
+      }
     ]
   },
   {
@@ -32,13 +74,34 @@
     "title": "A small self-hosted setup",
     "blurb": "Containers, a reverse proxy, private remote access, home automation, and monitoring that tells you when something stops.",
     "items": [
-      { "id": "docker", "role": "Run each service in a container" },
-      { "id": "portainer", "role": "Manage containers from a web page" },
-      { "id": "caddy", "role": "Reverse proxy with automatic HTTPS" },
-      { "id": "tailscale", "role": "Reach it all from anywhere without opening ports" },
-      { "id": "home-assistant", "role": "Automate your home devices" },
-      { "id": "uptime-kuma", "role": "Get told when a service goes down" },
-      { "id": "grafana", "role": "Dashboards for the numbers you care about" }
+      {
+        "id": "docker",
+        "role": "Run each service in a container"
+      },
+      {
+        "id": "portainer",
+        "role": "Manage containers from a web page"
+      },
+      {
+        "id": "caddy",
+        "role": "Reverse proxy with automatic HTTPS"
+      },
+      {
+        "id": "tailscale",
+        "role": "Reach it all from anywhere without opening ports"
+      },
+      {
+        "id": "home-assistant",
+        "role": "Automate your home devices"
+      },
+      {
+        "id": "uptime-kuma",
+        "role": "Get told when a service goes down"
+      },
+      {
+        "id": "grafana",
+        "role": "Dashboards for the numbers you care about"
+      }
     ]
   },
   {
@@ -46,15 +109,42 @@
     "title": "Learn security by doing",
     "blurb": "Free practice ranges first, then the standard tools. Only test systems you own or have written permission to test.",
     "items": [
-      { "id": "overthewire", "role": "Start here: command-line wargames" },
-      { "id": "picoctf", "role": "Beginner-friendly capture-the-flag practice" },
-      { "id": "tryhackme", "role": "Guided rooms that teach as you go" },
-      { "id": "portswigger-web-security-academy", "role": "Web vulnerabilities, with labs" },
-      { "id": "hackthebox", "role": "Harder machines once you are comfortable" },
-      { "id": "nmap", "role": "Find what is running on a network" },
-      { "id": "wireshark", "role": "See the traffic itself" },
-      { "id": "burp-suite", "role": "Intercept and probe web requests" },
-      { "id": "owasp-zap", "role": "A free alternative for web scanning" }
+      {
+        "id": "overthewire",
+        "role": "Start here: command-line wargames"
+      },
+      {
+        "id": "picoctf",
+        "role": "Beginner-friendly capture-the-flag practice"
+      },
+      {
+        "id": "tryhackme",
+        "role": "Guided rooms that teach as you go"
+      },
+      {
+        "id": "portswigger-web-security-academy",
+        "role": "Web vulnerabilities, with labs"
+      },
+      {
+        "id": "hackthebox",
+        "role": "Harder machines once you are comfortable"
+      },
+      {
+        "id": "nmap",
+        "role": "Find what is running on a network"
+      },
+      {
+        "id": "wireshark",
+        "role": "See the traffic itself"
+      },
+      {
+        "id": "burp-suite",
+        "role": "Intercept and probe web requests"
+      },
+      {
+        "id": "owasp-zap",
+        "role": "A free alternative for web scanning"
+      }
     ]
   },
   {
@@ -62,13 +152,34 @@
     "title": "A data stack built around Postgres and DuckDB",
     "blurb": "One reliable database, a fast engine for analysis, tools to move and transform data, and a way to look at it.",
     "items": [
-      { "id": "postgresql", "role": "The main database" },
-      { "id": "pgvector", "role": "Vector search inside Postgres" },
-      { "id": "duckdb", "role": "Fast analytics on files and tables" },
-      { "id": "airbyte", "role": "Move data in from other systems" },
-      { "id": "dbt-core", "role": "Transform data with tested SQL" },
-      { "id": "dagster", "role": "Schedule and monitor the pipelines" },
-      { "id": "metabase", "role": "Let people explore the results" }
+      {
+        "id": "postgresql",
+        "role": "The main database"
+      },
+      {
+        "id": "pgvector",
+        "role": "Vector search inside Postgres"
+      },
+      {
+        "id": "duckdb",
+        "role": "Fast analytics on files and tables"
+      },
+      {
+        "id": "airbyte",
+        "role": "Move data in from other systems"
+      },
+      {
+        "id": "dbt-core",
+        "role": "Transform data with tested SQL"
+      },
+      {
+        "id": "dagster",
+        "role": "Schedule and monitor the pipelines"
+      },
+      {
+        "id": "metabase",
+        "role": "Let people explore the results"
+      }
     ]
   },
   {
@@ -76,14 +187,38 @@
     "title": "Build a UI and keep it good",
     "blurb": "Styling and components to start from, a place to develop them in isolation, and tests for behaviour, accessibility and speed.",
     "items": [
-      { "id": "tailwind-css", "role": "Utility-first styling" },
-      { "id": "shadcn-ui", "role": "Components you copy into your project" },
-      { "id": "radix-ui", "role": "Accessible unstyled primitives" },
-      { "id": "storybook", "role": "Develop and document components in isolation" },
-      { "id": "vitest", "role": "Fast unit tests" },
-      { "id": "playwright", "role": "End-to-end tests in real browsers" },
-      { "id": "axe-core", "role": "Catch accessibility problems automatically" },
-      { "id": "lighthouse", "role": "Measure performance and best practice" }
+      {
+        "id": "tailwind-css",
+        "role": "Utility-first styling"
+      },
+      {
+        "id": "shadcn-ui",
+        "role": "Components you copy into your project"
+      },
+      {
+        "id": "radix-ui",
+        "role": "Accessible unstyled primitives"
+      },
+      {
+        "id": "storybook",
+        "role": "Develop and document components in isolation"
+      },
+      {
+        "id": "vitest",
+        "role": "Fast unit tests"
+      },
+      {
+        "id": "playwright",
+        "role": "End-to-end tests in real browsers"
+      },
+      {
+        "id": "axe-core",
+        "role": "Catch accessibility problems automatically"
+      },
+      {
+        "id": "lighthouse",
+        "role": "Measure performance and best practice"
+      }
     ]
   },
   {
@@ -91,11 +226,26 @@
     "title": "Learn how computers really work",
     "blurb": "A broad first course, then build a computer from logic gates, then write a language. A map of what to learn next sits alongside.",
     "items": [
-      { "id": "cs50", "role": "A broad, friendly first course" },
-      { "id": "nand2tetris", "role": "Build a whole computer from logic gates" },
-      { "id": "crafting-interpreters", "role": "Write a programming language" },
-      { "id": "mit-ocw", "role": "Free university course material" },
-      { "id": "roadmap-sh", "role": "A map of what to learn next" }
+      {
+        "id": "cs50",
+        "role": "A broad, friendly first course"
+      },
+      {
+        "id": "nand2tetris",
+        "role": "Build a whole computer from logic gates"
+      },
+      {
+        "id": "crafting-interpreters",
+        "role": "Write a programming language"
+      },
+      {
+        "id": "mit-ocw",
+        "role": "Free university course material"
+      },
+      {
+        "id": "roadmap-sh",
+        "role": "A map of what to learn next"
+      }
     ]
   },
   {
@@ -103,12 +253,190 @@
     "title": "Get a free API key for language models",
     "blurb": "Five hosted services that give out a free API key, and one way to need no key. Free tiers change often, so check each page. Google says its free tier uses your prompts to improve its products: send nothing private.",
     "items": [
-      { "id": "google-ai-studio", "role": "Gemini API key; free tier uses your prompts to improve Google products" },
-      { "id": "groq", "role": "Fast open-model inference; free plan with per-model limits" },
-      { "id": "cloudflare-workers-ai", "role": "50+ open models; 10,000 Neurons a day free" },
-      { "id": "openrouter", "role": "Many models, one key; free models: 50 a day, 1,000 with credits" },
-      { "id": "nvidia-nim-build-nvidia-com", "role": "Hosted open models; its homepage says free inference" },
-      { "id": "ollama", "role": "No key at all: run open models on your own machine" }
+      {
+        "id": "google-ai-studio",
+        "role": "Gemini API key; free tier uses your prompts to improve Google products"
+      },
+      {
+        "id": "groq",
+        "role": "Fast open-model inference; free plan with per-model limits"
+      },
+      {
+        "id": "cloudflare-workers-ai",
+        "role": "50+ open models; 10,000 Neurons a day free"
+      },
+      {
+        "id": "openrouter",
+        "role": "Many models, one key; free models: 50 a day, 1,000 with credits"
+      },
+      {
+        "id": "nvidia-nim-build-nvidia-com",
+        "role": "Hosted open models; its homepage says free inference"
+      },
+      {
+        "id": "ollama",
+        "role": "No key at all: run open models on your own machine"
+      }
+    ]
+  },
+  {
+    "id": "indie-saas",
+    "title": "Ship a small SaaS",
+    "blurb": "The pieces a solo developer needs to take a paid web product live: app framework, database with login, payments, background jobs, flags, and monitoring.",
+    "items": [
+      {
+        "id": "nextjs",
+        "role": "App framework: pages, server code and API routes in one project"
+      },
+      {
+        "id": "supabase",
+        "role": "Postgres database with login, file storage and generated APIs"
+      },
+      {
+        "id": "stripe",
+        "role": "Take one-off and subscription payments"
+      },
+      {
+        "id": "trigger-dev",
+        "role": "Background jobs and scheduled tasks without time limits"
+      },
+      {
+        "id": "growthbook",
+        "role": "Feature flags and A/B tests on your own data"
+      },
+      {
+        "id": "fly-io",
+        "role": "Run the app close to users on small machines"
+      },
+      {
+        "id": "sentry",
+        "role": "Catch errors and slow requests in production"
+      },
+      {
+        "id": "uptime-kuma",
+        "role": "Get an alert when the site goes down"
+      }
+    ]
+  },
+  {
+    "id": "web-app-basics",
+    "title": "Modern web app basics",
+    "blurb": "A typed, tested front-end and API setup with sensible defaults: build tool, language, styling, components, database access, tests and linting.",
+    "items": [
+      {
+        "id": "vite",
+        "role": "Fast dev server and production build"
+      },
+      {
+        "id": "typescript",
+        "role": "Catch mistakes before the code runs"
+      },
+      {
+        "id": "tailwind-css",
+        "role": "Style with utility classes instead of custom CSS files"
+      },
+      {
+        "id": "shadcn-ui",
+        "role": "Accessible components you copy in and own"
+      },
+      {
+        "id": "trpc",
+        "role": "Typed API calls between server and client, no schema step"
+      },
+      {
+        "id": "drizzle-orm",
+        "role": "Typed database queries that read like SQL"
+      },
+      {
+        "id": "vitest",
+        "role": "Unit tests that reuse your Vite config"
+      },
+      {
+        "id": "playwright",
+        "role": "End-to-end tests in real browsers"
+      },
+      {
+        "id": "biome",
+        "role": "One fast tool for formatting and linting"
+      }
+    ]
+  },
+  {
+    "id": "docs-and-writing",
+    "title": "Docs and technical writing",
+    "blurb": "Tools and guides for writing documentation people can follow: a docs site, a prose linter, diagrams, grammar checks and a structure to organise it all.",
+    "items": [
+      {
+        "id": "diataxis",
+        "role": "Split docs into tutorials, how-tos, reference and explanation"
+      },
+      {
+        "id": "write-the-docs",
+        "role": "Community, talks and practical advice on documentation"
+      },
+      {
+        "id": "starlight",
+        "role": "Docs site framework built on Astro"
+      },
+      {
+        "id": "vale",
+        "role": "Lint prose against a style guide in CI"
+      },
+      {
+        "id": "languagetool",
+        "role": "Grammar and style checks in the browser"
+      },
+      {
+        "id": "mermaid",
+        "role": "Draw diagrams from text inside Markdown"
+      },
+      {
+        "id": "excalidraw",
+        "role": "Quick hand-drawn style sketches and whiteboards"
+      },
+      {
+        "id": "pandoc",
+        "role": "Convert docs between Markdown, Word, HTML and PDF"
+      }
+    ]
+  },
+  {
+    "id": "observability-basics",
+    "title": "Observability basics",
+    "blurb": "Collect metrics, logs, traces and errors, see them on dashboards, and get alerted when something breaks, mostly with open-source tools you can self-host.",
+    "items": [
+      {
+        "id": "opentelemetry",
+        "role": "Vendor-neutral way to emit traces, metrics and logs"
+      },
+      {
+        "id": "prometheus",
+        "role": "Store metrics and fire alerts"
+      },
+      {
+        "id": "grafana",
+        "role": "Dashboards over metrics, logs and traces"
+      },
+      {
+        "id": "loki",
+        "role": "Cheap log storage that pairs with Grafana"
+      },
+      {
+        "id": "jaeger",
+        "role": "Follow one request across many services"
+      },
+      {
+        "id": "sentry",
+        "role": "Application errors with stack traces"
+      },
+      {
+        "id": "uptime-kuma",
+        "role": "Ping sites and services, alert on downtime"
+      },
+      {
+        "id": "healthchecks-io",
+        "role": "Know when a scheduled job fails to run"
+      }
     ]
   }
 ]
