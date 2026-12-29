@@ -1,0 +1,22 @@
+{
+  "id": "httpx",
+  "name": "HTTPX",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://www.python-httpx.org/",
+  "what": "A next-generation HTTP client for Python with sync and async APIs and HTTP/2 support.",
+  "why": "Use it as a modern alternative to Requests, especially in async code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/encode/httpx",
+  "tags": [
+    "python",
+    "http",
+    "async",
+    "client"
+  ],
+  "license": "BSD-3-Clause",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

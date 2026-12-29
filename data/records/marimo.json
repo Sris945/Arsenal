@@ -1,0 +1,26 @@
+{
+  "id": "marimo",
+  "name": "marimo",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://marimo.io/",
+  "what": "A reactive Python notebook stored as a plain script that you can run as a program or share as an app.",
+  "why": "Use it when you want notebooks that rerun dependent cells automatically and work with version control.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/marimo-team/marimo",
+  "tags": [
+    "notebooks",
+    "python",
+    "reactive",
+    "apps"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "web",
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

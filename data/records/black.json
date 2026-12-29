@@ -1,0 +1,25 @@
+{
+  "id": "black",
+  "name": "Black",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://black.readthedocs.io/en/stable/",
+  "what": "An opinionated Python code formatter that rewrites files to one consistent style.",
+  "why": "Use it to end style arguments in a team by formatting on save or in CI.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/psf/black",
+  "tags": [
+    "python",
+    "formatter",
+    "code-style",
+    "linting"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

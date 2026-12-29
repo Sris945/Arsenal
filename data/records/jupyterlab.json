@@ -1,0 +1,26 @@
+{
+  "id": "jupyterlab",
+  "name": "JupyterLab",
+  "cat": "data",
+  "group": "Data tooling",
+  "kind": "tool",
+  "url": "https://jupyterlab.readthedocs.io/",
+  "what": "The browser-based interface for Jupyter notebooks, code consoles, terminals and text editors in one workspace.",
+  "why": "Use it for exploratory analysis and teaching where code, output and notes sit together.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/jupyterlab/jupyterlab",
+  "tags": [
+    "notebooks",
+    "python",
+    "jupyter",
+    "data-science"
+  ],
+  "license": "BSD-3-Clause",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
