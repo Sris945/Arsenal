@@ -1,0 +1,22 @@
+{
+  "id": "markdown-it",
+  "name": "markdown-it",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://github.com/markdown-it/markdown-it",
+  "what": "A fast JavaScript Markdown parser with full CommonMark support, extensions and syntax plugins.",
+  "why": "Use it to render Markdown to HTML in Node or the browser with plugins for extra syntax.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/markdown-it/markdown-it",
+  "tags": [
+    "markdown",
+    "commonmark",
+    "parser",
+    "javascript"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

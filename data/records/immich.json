@@ -1,0 +1,27 @@
+{
+  "id": "immich",
+  "name": "Immich",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://immich.app/",
+  "what": "A self-hosted photo and video backup and management server with a mobile app and search.",
+  "why": "Use it as a private alternative to cloud photo services that you run on your own hardware.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/immich-app/immich",
+  "tags": [
+    "photos",
+    "self-hosted",
+    "backup",
+    "mobile"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "web",
+    "mobile",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

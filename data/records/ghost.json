@@ -1,0 +1,27 @@
+{
+  "id": "ghost",
+  "name": "Ghost",
+  "cat": "automation",
+  "group": "Internal tools & no-code apps",
+  "kind": "tool",
+  "url": "https://ghost.org/",
+  "what": "An open-source publishing platform for blogs, newsletters and paid memberships.",
+  "why": "Use it to run a publication with subscriptions; self-host it or pay for Ghost(Pro) hosting.",
+  "cost": "open-source",
+  "price": "Self-host free; Ghost(Pro) Starter from $18/month billed yearly",
+  "status": "active",
+  "source": "https://ghost.org/pricing/",
+  "tags": [
+    "cms",
+    "blogging",
+    "newsletters",
+    "memberships"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

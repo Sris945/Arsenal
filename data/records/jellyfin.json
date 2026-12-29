@@ -1,0 +1,26 @@
+{
+  "id": "jellyfin",
+  "name": "Jellyfin",
+  "cat": "automation",
+  "group": "Home & personal automation",
+  "kind": "tool",
+  "url": "https://jellyfin.org/",
+  "what": "A volunteer-built, free-software media server that streams your movies, shows and music to your devices.",
+  "why": "Use it to run your own media library with no premium tier or tracking.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/jellyfin/jellyfin",
+  "tags": [
+    "media-server",
+    "streaming",
+    "self-hosted",
+    "video"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "web",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
