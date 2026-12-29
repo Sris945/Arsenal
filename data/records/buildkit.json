@@ -1,0 +1,25 @@
+{
+  "id": "buildkit",
+  "name": "BuildKit",
+  "cat": "devops",
+  "group": "Containers & orchestration",
+  "kind": "tool",
+  "url": "https://github.com/moby/buildkit",
+  "what": "A concurrent, cache-efficient and Dockerfile-agnostic builder toolkit that powers docker build.",
+  "why": "Use it directly for faster image builds, remote caching and custom build frontends.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/moby/buildkit",
+  "tags": [
+    "docker",
+    "build",
+    "containers",
+    "cache"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
