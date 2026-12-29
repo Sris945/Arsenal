@@ -1,0 +1,25 @@
+{
+  "id": "vagrant",
+  "name": "Vagrant",
+  "cat": "devops",
+  "group": "Infrastructure as code",
+  "kind": "tool",
+  "url": "https://developer.hashicorp.com/vagrant",
+  "what": "A command-line tool that builds and manages reproducible development virtual machines from a Vagrantfile.",
+  "why": "Use it to give a team the same local environment from one file; it is MIT licensed.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/hashicorp/vagrant",
+  "tags": [
+    "virtual-machines",
+    "dev-environments",
+    "hashicorp",
+    "vagrantfile"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

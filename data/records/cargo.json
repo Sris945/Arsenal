@@ -1,0 +1,25 @@
+{
+  "id": "cargo",
+  "name": "Cargo",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://doc.rust-lang.org/cargo/",
+  "what": "The Rust package manager and build tool: it fetches crates, compiles, tests and publishes projects.",
+  "why": "Use it as the standard way to build, test and ship Rust code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/rust-lang/cargo",
+  "tags": [
+    "rust",
+    "package-manager",
+    "build-tool",
+    "crates"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

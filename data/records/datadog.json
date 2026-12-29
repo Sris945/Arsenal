@@ -1,0 +1,22 @@
+{
+  "id": "datadog",
+  "name": "Datadog",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "service",
+  "url": "https://www.datadoghq.com/",
+  "what": "A hosted monitoring platform for metrics, logs, traces and security across servers, containers and cloud services.",
+  "why": "Use it for one paid place to watch infrastructure and applications; a free trial is offered.",
+  "cost": "paid",
+  "price": "Per-product pricing with a free trial; see the pricing page",
+  "status": "active",
+  "source": "https://www.datadoghq.com/pricing/",
+  "tags": [
+    "monitoring",
+    "apm",
+    "logs",
+    "saas"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

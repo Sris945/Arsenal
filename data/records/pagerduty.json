@@ -1,0 +1,22 @@
+{
+  "id": "pagerduty",
+  "name": "PagerDuty",
+  "cat": "devops",
+  "group": "Observability",
+  "kind": "service",
+  "url": "https://www.pagerduty.com/",
+  "what": "An incident-response service that alerts on-call engineers, schedules rotations and tracks incidents.",
+  "why": "Use it to wake the right person when production breaks; paid plans with a free trial.",
+  "cost": "paid",
+  "price": "Starter $2,800/year platform fee; free trial",
+  "status": "active",
+  "source": "https://www.pagerduty.com/pricing/",
+  "tags": [
+    "on-call",
+    "incident-response",
+    "alerting",
+    "saas"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

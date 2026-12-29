@@ -1,0 +1,22 @@
+{
+  "id": "solidjs",
+  "name": "SolidJS",
+  "cat": "build",
+  "group": "Web frameworks",
+  "kind": "framework",
+  "url": "https://www.solidjs.com/",
+  "what": "A declarative JavaScript UI library with fine-grained reactivity and no virtual DOM.",
+  "why": "Use it for React-like components that update only what changed.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/solidjs/solid",
+  "tags": [
+    "javascript",
+    "ui",
+    "reactivity",
+    "components"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
