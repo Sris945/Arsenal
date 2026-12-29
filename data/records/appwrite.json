@@ -1,0 +1,28 @@
+{
+  "id": "appwrite",
+  "name": "Appwrite",
+  "cat": "data",
+  "group": "Relational & SQL",
+  "kind": "service",
+  "url": "https://appwrite.io/",
+  "what": "An open-source backend platform with auth, databases, storage and functions, self-hosted or on Appwrite Cloud.",
+  "why": "Use it as a Firebase-style backend you can host yourself.",
+  "cost": "open-source",
+  "price": "Self-host free; Cloud is usage-based, dedicated database tiers from $10/month",
+  "status": "active",
+  "source": "https://appwrite.io/pricing",
+  "tags": [
+    "backend",
+    "auth",
+    "baas",
+    "self-hosted"
+  ],
+  "license": "BSD-3-Clause",
+  "platforms": [
+    "web",
+    "api",
+    "self-host"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

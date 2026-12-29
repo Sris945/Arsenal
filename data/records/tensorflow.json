@@ -1,0 +1,22 @@
+{
+  "id": "tensorflow",
+  "name": "TensorFlow",
+  "cat": "ai",
+  "group": "Frameworks",
+  "kind": "framework",
+  "url": "https://www.tensorflow.org/",
+  "what": "An end-to-end open-source machine learning platform for building, training and deploying models.",
+  "why": "Use it for production ML pipelines and mobile or browser deployment; PyTorch is the usual alternative.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/tensorflow/tensorflow",
+  "tags": [
+    "machine-learning",
+    "deep-learning",
+    "python",
+    "google"
+  ],
+  "license": "Apache-2.0",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

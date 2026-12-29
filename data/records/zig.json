@@ -1,0 +1,25 @@
+{
+  "id": "zig",
+  "name": "Zig",
+  "cat": "build",
+  "group": "Languages & runtimes",
+  "kind": "tool",
+  "url": "https://ziglang.org/",
+  "what": "A general-purpose programming language and toolchain for robust, optimal and reusable software.",
+  "why": "Use it for low-level work where you want C-like control with a simpler language and a built-in build system.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://ziglang.org/",
+  "tags": [
+    "programming-language",
+    "systems",
+    "compiler",
+    "low-level"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

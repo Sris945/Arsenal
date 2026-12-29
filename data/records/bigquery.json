@@ -1,0 +1,22 @@
+{
+  "id": "bigquery",
+  "name": "BigQuery",
+  "cat": "data",
+  "group": "Analytics & OLAP",
+  "kind": "service",
+  "url": "https://cloud.google.com/bigquery",
+  "what": "Google Cloud's serverless data warehouse for running SQL over very large datasets.",
+  "why": "Use it for analytics on big tables without managing servers; the first 1 TiB of queries each month is free.",
+  "cost": "freemium",
+  "price": "First 1 TiB queried per month free; then $6.25 per TiB on demand",
+  "status": "active",
+  "source": "https://cloud.google.com/bigquery/pricing",
+  "tags": [
+    "data-warehouse",
+    "sql",
+    "analytics",
+    "google-cloud"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
