@@ -1,0 +1,22 @@
+{
+  "id": "plotly",
+  "name": "Plotly",
+  "cat": "ui",
+  "group": "Data visualization",
+  "kind": "library",
+  "url": "https://plotly.com/python/",
+  "what": "An interactive graphing library for Python that draws charts you can zoom, hover and export.",
+  "why": "Use it for dashboards and notebooks where readers need to explore the data.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/plotly/plotly.py",
+  "tags": [
+    "charts",
+    "python",
+    "interactive",
+    "visualization"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

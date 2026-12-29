@@ -1,0 +1,25 @@
+{
+  "id": "hatch",
+  "name": "Hatch",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "tool",
+  "url": "https://hatch.pypa.io/latest/",
+  "what": "A modern, extensible Python project manager that handles environments, builds, versions and publishing.",
+  "why": "Use it as one tool for creating, testing and releasing a Python package.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/pypa/hatch",
+  "tags": [
+    "python",
+    "packaging",
+    "project-management",
+    "build"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

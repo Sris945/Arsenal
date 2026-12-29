@@ -1,0 +1,25 @@
+{
+  "id": "quarto",
+  "name": "Quarto",
+  "cat": "build",
+  "group": "Docs & knowledge tooling",
+  "kind": "tool",
+  "url": "https://quarto.org/",
+  "what": "An open-source scientific and technical publishing system built on Pandoc, for articles, slides, websites and books.",
+  "why": "Use it to turn Jupyter notebooks or Markdown into reports, blogs and books in HTML, PDF and Word.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/quarto-dev/quarto-cli",
+  "tags": [
+    "publishing",
+    "pandoc",
+    "notebooks",
+    "reports"
+  ],
+  "license": "MIT (see COPYING.md)",
+  "platforms": [
+    "cli"
+  ],
+  "verified": "2026-12-29",
+  "trust": "listed"
+}

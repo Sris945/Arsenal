@@ -1,0 +1,22 @@
+{
+  "id": "rich",
+  "name": "Rich",
+  "cat": "build",
+  "group": "Dev tooling",
+  "kind": "library",
+  "url": "https://rich.readthedocs.io/en/latest/",
+  "what": "A Python library for rich text, tables, progress bars and tracebacks in the terminal.",
+  "why": "Use it to make command-line output readable without writing formatting code.",
+  "cost": "open-source",
+  "status": "active",
+  "source": "https://github.com/Textualize/rich",
+  "tags": [
+    "python",
+    "terminal",
+    "formatting",
+    "cli"
+  ],
+  "license": "MIT",
+  "verified": "2026-12-29",
+  "trust": "listed"
+}
